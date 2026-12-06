@@ -46,3 +46,16 @@ def put(root, date, key, value):
     records = events(root, date)
     records[key] = value
     write(ledger(root, date), {"requests": records})
+
+
+def available_in(history, limits, now, tokens):
+    """日次上限・単発上限なら None、短期制限なら最初に空くまでの秒数。"""
+    if tokens > limits["tpm"] or sum(e["day"] == str(day(now)) for e in history) >= limits["rpd"]:
+        return None
+    if fits(history, limits, now, tokens):
+        return 0
+    for stamp in sorted({e["timestamp"] for e in history}):
+        delay = stamp + 90.01 - now.timestamp()
+        if delay > 0 and fits(history, limits, now + timedelta(seconds=delay), tokens):
+            return delay
+    return None

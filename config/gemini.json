@@ -2,9 +2,9 @@
   "batch_size": 1,
   "max_attempts": 2,
   "project_limits": {
-    "rpm": 4,
+    "rpm": 12,
     "tpm": 200000,
-    "rpd": 16
+    "rpd": 400
   },
   "models": {
     "gemini-4-hydrogen": {
@@ -74,11 +74,13 @@
   "routes": {
     "S": [
       "gemini-4-hydrogen",
-      "gemini-3.8-flash"
+      "gemini-3.8-flash",
+      "gemini-3.5-flash-lite"
     ],
     "A": [
       "gemini-3.8-flash",
-      "gemini-3.6-flash"
+      "gemini-3.6-flash",
+      "gemini-3.5-flash-lite"
     ],
     "B": [
       "gemini-3.5-flash-lite",
@@ -89,7 +91,24 @@
       "gemini-3.1-flash-lite"
     ]
   },
-  "priority_options": {},
+  "priority_options": {
+    "S": {
+      "detail": "数学的対象・仮定・結論と使用理論を詳しく記す",
+      "output_limit": 4000
+    },
+    "A": {
+      "detail": "数論・数論幾何の対象と条件を正確に記す",
+      "output_limit": 3500
+    },
+    "B": {
+      "detail": "関連概念と主要結果を記す",
+      "output_limit": 3000
+    },
+    "C": {
+      "detail": "主要結果を簡潔に記す",
+      "output_limit": 2400
+    }
+  },
   "aging_days": 7,
   "rules": {
     "S": {
@@ -129,5 +148,8 @@
         "category theory"
       ]
     }
-  }
+  },
+  "max_papers": 1,
+  "max_seconds": 300,
+  "include_authors": false
 }
