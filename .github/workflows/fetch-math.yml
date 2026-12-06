@@ -2,6 +2,11 @@ name: Fetch arXiv mathematics
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: '最新 RSS の検証、または指定期間の候補調査'
+        type: choice
+        default: latest
+        options: [latest, period]
       date:
         description: '対象期間の終了日（JST、YYYY-MM-DD）。空欄は直近の午前9時'
         required: false
@@ -26,14 +31,23 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: 数学論文を取得
         env:
+          FETCH_MODE: ${{ inputs.mode }}
           REPORT_DATE: ${{ inputs.date }}
         run: |
-          args=()
+          args=(--mode "$FETCH_MODE" --xml-dir rss-xml)
           if [[ -n "$REPORT_DATE" ]]; then args+=(--date "$REPORT_DATE"); fi
           python src/fetch_math.py "${args[@]}"
-      - uses: actions/upload-artifact@v4
+      - name: 取得結果を集計
+        id: summary
+        if: ${{ !cancelled() && hashFiles('arxiv-math.json') != '' }}
+        run: |
+          jq -r '"status=\(.status)","count=\(.count)"' arxiv-math.json >> "$GITHUB_OUTPUT"
+      - name: "${{ steps.summary.outputs.status }}（${{ steps.summary.outputs.count }}件）の JSON と RSS を保存"
+        uses: actions/upload-artifact@v6
         if: ${{ !cancelled() && hashFiles('arxiv-math.json') != '' }}
         with:
           name: arxiv-math
-          path: arxiv-math.json
+          path: |
+            arxiv-math.json
+            rss-xml/*.xml
           retention-days: 1
