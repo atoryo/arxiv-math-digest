@@ -1,8 +1,10 @@
 """arXiv 公式 RSS と Atom API の読み取り。"""
+from collections import Counter
 import re
 import time
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
+from zoneinfo import ZoneInfo
 from xml.etree import ElementTree as ET
 
 import requests
@@ -24,7 +26,7 @@ class Client:
     def __init__(self):
         self.last = 0
 
-    def get(self, url, params=None):
+    def get(self, url, params=None, *, diagnostic=None, raw_path=None):
         for attempt in range(3):
             time.sleep(max(0, self.last + 3.1 - time.monotonic()))
             self.last = time.monotonic()
@@ -35,7 +37,13 @@ class Client:
                     raise SourceError("通信失敗") from None
                 time.sleep(3 * 2**attempt)
                 continue
+            if diagnostic is not None:
+                diagnostic["http_status"] = response.status_code
+                diagnostic["observed_at"] = datetime.now(UTC).isoformat()
             if response.status_code == 200:
+                if raw_path is not None:
+                    raw_path.write_bytes(response.content)
+                    diagnostic["xml_file"] = raw_path.name
                 return ET.fromstring(response.content)
             if response.status_code not in (429, 500, 502, 503, 504) or attempt == 2:
                 raise SourceError(f"HTTP {response.status_code}")
@@ -55,14 +63,25 @@ def field(node, tag):
     return value.strip()
 
 
-def feed(client, category):
-    channel = client.get(RSS + category).find("channel")
+def feed(client, category, diagnostics, xml_dir):
+    diagnostic = dict(url=RSS + category, http_status=None, observed_at=None)
+    diagnostics.append(diagnostic)
+    raw_path = xml_dir / f"{category}.xml" if xml_dir else None
+    channel = client.get(RSS + category, diagnostic=diagnostic, raw_path=raw_path).find("channel")
+    if channel is not None:
+        items = channel.findall("item")
+        diagnostic.update(title=channel.findtext("title"), link=channel.findtext("link"),
+                          description=channel.findtext("description"), pub_date=channel.findtext("pubDate"),
+                          last_build_date=channel.findtext("lastBuildDate"), item_count=len(items),
+                          announcement_counts=dict(Counter(i.findtext(X + "announce_type") or "unknown"
+                                                           for i in items)))
     if channel is None or field(channel, "title") != f"{category} updates on arXiv.org":
         raise SourceError("想定外の RSS チャンネル")
     stamp = parsedate_to_datetime(field(channel, "pubDate"))
     if stamp.tzinfo is None:
         raise SourceError("RSS の時差が不明")
-    return stamp, channel.findall("item")
+    diagnostic["announcement_date"] = stamp.astimezone(ZoneInfo("America/New_York")).date().isoformat()
+    return stamp, items, diagnostic
 
 
 def parse_item(item):
@@ -79,6 +98,8 @@ def parse_item(item):
     abstract = field(item, "description").partition("Abstract:")[2].strip()
     return dict(arxiv_id=paper_id, version=int(version), announcement_type=kind,
                 title=field(item, "title"), abstract=abstract or None, categories=cats,
+                rss_creator=item.findtext("{http://purl.org/dc/elements/1.1/}creator"),
+                rss_item_pub_date=item.findtext("pubDate"), scheduled_public_at=None,
                 authors=None, primary_category=None, submitted_at=None, updated_at=None,
                 public_at=None, html_url=None, abstract_url=f"https://arxiv.org/abs/{paper_id}v{version}",
                 pdf_url=f"https://arxiv.org/pdf/{paper_id}v{version}")

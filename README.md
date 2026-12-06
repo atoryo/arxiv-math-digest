@@ -13,15 +13,15 @@ python3.12 -m venv .venv
 .venv/bin/python src/fetch_math.py --output arxiv-math.json
 ```
 
-終了日を指定するには `--date YYYY-MM-DD`、改訂告知を含めるには `--include-revisions` を付けます。既定の終了点は直近の日本時間午前9時です。日付指定は最新 RSS の照合用で、過去のフィードを再生成する機能はありません。
+## モードと日付
 
-## 日付の意味と精度
+- `--mode latest`（既定）は現在提供されている RSS を検証します。期間制限はなく、JSON の期間は null です。
+- `--mode period --date YYYY-MM-DD` は日本時間 **[前日09:00, 指定日09:00)** の候補調査です。終了日を省略すると直近の午前9時を使います。最新 RSS の告知日を米東部の暦日として扱い、その日と対象期間が重なるときだけ候補を返します。暦日の照合は実際の公開を証明しません。過去のバッチの再取得や、期間全体の網羅性の検証には履歴が必要です。
+- 両モードで `--include-revisions` を付けると改訂も含みます。`--xml-dir rss-xml` で受信した RSS の原文を保存できます。
 
-対象期間は **[前日09:00 JST, 当日09:00 JST)** です。Atom API の published は著者の初回投稿日時、updated は取得版の投稿日時です。どちらも公開時刻の絞り込みには使いません。公開一覧は日別の照合に使えますが、各論文が最初に閲覧可能になった時刻を証明できません。[API マニュアル](https://info.arxiv.org/help/api/user-manual.html)・[数学の公開一覧](https://arxiv.org/list/math/recent)
+RSS の channel/pubDate はチャンネルの告知日、item/pubDate は項目の告知日、lastBuildDate はフィードの更新時刻です。各値を別々に保存します。announcement_date はチャンネルの告知日を America/New_York で解釈した日付です。公式の通常公開予定と当該バッチの対応は未確認のため scheduled_public_at は null です。実際の初回公開時刻 public_at も null とします。休日や遅延について通常の曜日表から時刻を補いません。[RSS 仕様](https://info.arxiv.org/help/rss_specifications.html)・[公開スケジュール](https://info.arxiv.org/help/availability.html)
 
-期間の照合に使うのは、公式 RSS の channel/pubDate に記録された**告知バッチの日付と時差**です。例えば、夏の金曜 00:00 EDT は同日 13:00 JST、冬の 00:00 EST は 14:00 JST です。この値は前夜の公開処理の実行時刻ではありません。通常の米東部20時公開は日本時間で夏は翌朝9時、冬は翌朝10時です。夏は境界と一致するため、実際の公開処理の前後で所属期間がずれる可能性があります。休日、臨時延期、RSS 更新遅延についても予定表から論文数や公開時刻を補いません。public_at は null です。[公開スケジュール](https://info.arxiv.org/help/availability.html)・[RSS 仕様](https://info.arxiv.org/help/rss_specifications.html)
-
-RSS が次のバッチに切り替わると、当日分の手動再検証ができない場合があります。対象期間外なら失敗を返します。期間内の正常な空フィードは 0 件として記録します。空フィードだけで一般公開がなかったとは断定できません。
+observed_at は本システムが RSS 応答を受け取った時刻、retrieved_at は今回の取得処理を終えた時刻です。Atom API の submitted_at は初版、updated_at は取得版の投稿日時です。RSS の概要と著者原文（rss_creator）を保存し、構造化された著者名、主カテゴリ、投稿日時は版付き ID の一括 API リクエストで補います。空フィードや期間外では Atom API へのリクエストはありません。[Atom API マニュアル](https://info.arxiv.org/help/api/user-manual.html)
 
 ## 取得の流れ
 
@@ -32,8 +32,19 @@ RSS が次のバッチに切り替わると、当日分の手動再検証がで�
 
 ## JSON と履歴
 
-count は保存したユニーク論文数、duplicates は絞り込み後に重複した件数です。期間、バッチ、取得日時、取得根拠、網羅性の注意、エラー一覧を同じ JSON に記録します。通信・解析失敗でも取得済みのレコードを出力し、終了コード 1 と fetch_failed で不完全な結果を区別します。将来の履歴保存では、バッチ・arXiv ID・版・告知種別を照合し、期間別に成功記録と欠落期間を保持できます。本段階では永続履歴を構築していません。
+JSON の schema_version は 2 です。count は保存論文数、duplicates は除外した重複数、rss_feeds はアクセスした各 RSS の HTTP ステータス、チャンネル情報、全項目数、告知種別別件数を記録します。HTTP 応答がなければステータスは null です。
+
+|status|意味|fetch_failed / 終了コード|
+|---|---|---|
+|success|latest の対象論文を取得・補完|false / 0|
+|empty|対象の最新フィードを読み、条件に合う項目が0件|false / 0|
+|out_of_period|最新フィードの告知暦日が対象期間と重ならない|false / 0|
+|coverage_unknown|告知暦日が重なる候補を取得。実際の公開時刻は不明|false / 0|
+|partial|論文を一部保存できたが、項目解析や API 補完などに失敗|true / 1|
+|failed|取得・解析に失敗し、有効な論文を保存できなかった|true / 1|
+
+period_coverage は period では常に unknown、latest では not_applicable です。正常な空フィードや out_of_period を、その24時間の公開件数の根拠には使えません。
 
 ## GitHub Actions
 
-ワークフローがデフォルトブランチに入った後、Actions → **Fetch arXiv mathematics** → **Run workflow** から実行します。通常は日付欄を空欄にします。標準 Ubuntu ランナーで単体テストと取得を実行し、ログに件数とエラー、Artifact **arxiv-math** に JSON を保存します。保存期間は1日です。取得用ジョブは手動起動のみで、Secrets は不要です。プライベートリポジトリではアカウントの無料利用枠が適用されます。
+ワークフローがデフォルトブランチに入った後、Actions → **Fetch arXiv mathematics** → **Run workflow** から実行します。最新 RSS を確認するときは latest を選び、日付欄を空欄にします。期間照合は period を選びます。標準 Ubuntu ランナーで単体テストと取得を実行し、ログに件数とエラー、Artifact **arxiv-math** に JSON と受信した RSS XML を保存します。保存期間は1日です。取得用ジョブは手動起動のみで、Secrets は不要です。プライベートリポジトリではアカウントの無料利用枠が適用されます。
