@@ -1,0 +1,53 @@
+name: Japanese abstract summaries
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'offline はモック、plan は実候補表示。smoke/preview/persist は API と利用台帳を使用'
+        type: choice
+        default: offline
+        options: [offline, plan, smoke, preview, persist]
+permissions: {}
+concurrency:
+  group: digest-data-writer
+  cancel-in-progress: false
+jobs:
+  offline:
+    if: inputs.mode == 'offline' || inputs.mode == 'plan'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt -r requirements-summary.txt
+      - run: python -m unittest discover -s tests -v
+      - if: inputs.mode == 'plan'
+        run: python src/summarize.py plan
+  live:
+    if: contains(fromJSON('["smoke","preview","persist"]'), inputs.mode) && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt -r requirements-summary.txt
+      - name: 予約・生成・確定
+        env:
+          MODE: ${{ inputs.mode }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_BILLING_DISABLED: ${{ vars.GEMINI_BILLING_DISABLED }}
+          GEMINI_VERIFIED_FREE_MODELS: ${{ vars.GEMINI_VERIFIED_FREE_MODELS }}
+        run: python src/summarize.py "$MODE"
+      - if: (inputs.mode == 'smoke' || inputs.mode == 'preview') && hashFiles('gemini-preview.json') != ''
+        uses: actions/upload-artifact@v6
+        with:
+          name: japanese-summary-preview
+          path: gemini-preview.json
+          retention-days: 1
