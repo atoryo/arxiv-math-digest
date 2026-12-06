@@ -1,0 +1,39 @@
+name: Fetch arXiv mathematics
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '対象期間の終了日（JST、YYYY-MM-DD）。空欄は直近の午前9時'
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: arxiv-manual-fetch
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: 数学論文を取得
+        env:
+          REPORT_DATE: ${{ inputs.date }}
+        run: |
+          args=()
+          if [[ -n "$REPORT_DATE" ]]; then args+=(--date "$REPORT_DATE"); fi
+          python src/fetch_math.py "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() && hashFiles('arxiv-math.json') != '' }}
+        with:
+          name: arxiv-math
+          path: arxiv-math.json
+          retention-days: 1
