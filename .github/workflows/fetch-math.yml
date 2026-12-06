@@ -37,7 +37,13 @@ jobs:
           args=(--mode "$FETCH_MODE" --xml-dir rss-xml)
           if [[ -n "$REPORT_DATE" ]]; then args+=(--date "$REPORT_DATE"); fi
           python src/fetch_math.py "${args[@]}"
-      - uses: actions/upload-artifact@v6
+      - name: 取得結果を集計
+        id: summary
+        if: ${{ !cancelled() && hashFiles('arxiv-math.json') != '' }}
+        run: |
+          jq -r '"status=\(.status)","count=\(.count)"' arxiv-math.json >> "$GITHUB_OUTPUT"
+      - name: "${{ steps.summary.outputs.status }}（${{ steps.summary.outputs.count }}件）の JSON と RSS を保存"
+        uses: actions/upload-artifact@v6
         if: ${{ !cancelled() && hashFiles('arxiv-math.json') != '' }}
         with:
           name: arxiv-math
