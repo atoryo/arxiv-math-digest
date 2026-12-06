@@ -29,7 +29,7 @@ def overlaps_announcement_day(stamp, start, end):
     return midnight < end and start < midnight + timedelta(days=1)
 
 
-def collect(day, revisions=False, client=None, *, mode="period", xml_dir=None):
+def collect(day, revisions=False, client=None, *, mode="period", xml_dir=None, observation_only=False):
     if mode not in ("period", "latest"):
         raise ValueError("不明な取得モード")
     client = client or Client()
@@ -60,6 +60,8 @@ def collect(day, revisions=False, client=None, *, mode="period", xml_dir=None):
             paper.update(announcement_date=info["announcement_date"], observed_at=info["observed_at"],
                          feed_url=info["url"], public_time_basis="実公開時刻の証拠なし")
             key = paper["arxiv_id"]
+            if observation_only:
+                key = (key, paper["version"], paper["announcement_type"], info["url"])
             if key in records:
                 report["duplicates"] += 1
                 if records[key]["version"] >= paper["version"]:
@@ -85,7 +87,8 @@ def collect(day, revisions=False, client=None, *, mode="period", xml_dir=None):
                         report["errors"].append(f"math.{suffix}: {error}")
             if records:
                 status = "success" if mode == "latest" else "coverage_unknown"
-                enrich(client, records.values())
+                if not observation_only:
+                    enrich(client, records.values())
     except SOURCE_ERRORS as error:
         report["errors"].append(str(error))
     if report["errors"]:
