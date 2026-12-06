@@ -13,8 +13,8 @@ from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from digest_history import paper_path, read, write
-from gemini_summary import CONFIG, Summary, classify, select, validate
-from summarize import Blocked, SMOKE_MODEL, execute, plan
+from gemini_summary import CONFIG, Summary, classify, validate
+from summarize import SMOKE_MODEL, Blocked, execute, plan
 from summary_budget import day, events, fits
 
 NOW = datetime(2026, 12, 6, 12, tzinfo=UTC)
@@ -23,9 +23,13 @@ ID = "2612.00001"
 
 def response(identifier=ID):
     result = dict.fromkeys(Summary.model_fields)
-    return result | dict(
-        arxiv_id=identifier, version=1, summary="有限集合を数える。", concepts=[], unknowns=[]
-    )
+    return result | {
+        "arxiv_id": identifier,
+        "version": 1,
+        "summary": "有限集合を数える。",
+        "concepts": [],
+        "unknowns": [],
+    }
 
 
 class SummaryTests(unittest.TestCase):
@@ -35,12 +39,17 @@ class SummaryTests(unittest.TestCase):
         self.root = Path(temp.name)
         self.cfg = json.loads(CONFIG.read_text())
         self.path = paper_path(self.root, ID)
-        self.meta = dict(
-            version=1, title="Finite sets", abstract="We count finite sets.", categories=["math.CO"]
-        )
-        self.entry = dict(
-            summary_status="pending", metadata=self.meta, announcements=[dict(type="cross")]
-        )
+        self.meta = {
+            "version": 1,
+            "title": "Finite sets",
+            "abstract": "We count finite sets.",
+            "categories": ["math.CO"],
+        }
+        self.entry = {
+            "summary_status": "pending",
+            "metadata": self.meta,
+            "announcements": [{"type": "cross"}],
+        }
         write(self.root / "cursor.json", {})
         self.save()
         self.allowed = {SMOKE_MODEL}
@@ -54,7 +63,9 @@ class SummaryTests(unittest.TestCase):
         self.addCleanup(self.env.stop)
 
     def save(self):
-        write(self.path, dict(arxiv_id=ID, versions={"1": self.entry}, first_seen_at=NOW.isoformat()))
+        write(
+            self.path, {"arxiv_id": ID, "versions": {"1": self.entry}, "first_seen_at": NOW.isoformat()}
+        )
 
     def reserve(self, key="request", now=NOW):
         return plan(self.root, self.cfg, "persist", self.allowed, now, key)
@@ -67,13 +78,13 @@ class SummaryTests(unittest.TestCase):
             ("x", "math.CO", "C"),
         ]:
             self.assertEqual(
-                classify(self.meta | dict(title=title, categories=[category]), self.cfg["rules"])[0],
+                classify(self.meta | {"title": title, "categories": [category]}, self.cfg["rules"])[0],
                 grade,
             )
 
     def test_filter_and_reservation(self):
         doc = read(self.path)
-        doc["versions"]["2"] = self.entry | dict(metadata=self.meta | dict(version=2))
+        doc["versions"]["2"] = self.entry | {"metadata": self.meta | {"version": 2}}
         write(self.path, doc)
         inputs, _, _ = self.reserve()
         self.assertEqual([p["arxiv_id"] for p in inputs], [ID])
@@ -83,15 +94,15 @@ class SummaryTests(unittest.TestCase):
         self.assertIsNone(self.reserve("second"))
 
     def test_output_validation(self):
-        inputs = [dict(arxiv_id=ID, version=1), dict(arxiv_id="2612.00002", version=1)]
+        inputs = [{"arxiv_id": ID, "version": 1}, {"arxiv_id": "2612.00002", "version": 1}]
         a, b = response(), response("2612.00002")
         self.assertEqual(set(validate(json.dumps({"papers": [b, a]}), inputs)), {ID, "2612.00002"})
         for rows in (
             [a],
             [a, a],
-            [a, b | dict(version=2)],
+            [a, b | {"version": 2}],
             [a, response("unknown")],
-            [a, b | dict(extra=4)],
+            [a, b | {"extra": 4}],
         ):
             with self.assertRaises(ValueError):
                 validate(json.dumps({"papers": rows}), inputs)
@@ -127,11 +138,11 @@ class SummaryTests(unittest.TestCase):
         self.cfg["project_limits"]["rpd"] = 2
         with self.assertRaises(Blocked):
             plan(self.root, self.cfg, "smoke", self.allowed, NOW, "more")
-        limits = dict(rpm=2, rpd=3, tpm=10)
-        history = [event | dict(reserved_input=8)]
+        limits = {"rpm": 2, "rpd": 3, "tpm": 10}
+        history = [event | {"reserved_input": 8}]
         self.assertFalse(fits(history, limits, NOW, 3))
         self.assertTrue(fits(history, limits, NOW + timedelta(seconds=91), 3))
-        self.assertFalse(fits(history, limits | dict(rpm=1), NOW, 1))
+        self.assertFalse(fits(history, limits | {"rpm": 1}, NOW, 1))
 
     def transaction(self, code, dry, fn):
         return fn(self.root)
@@ -181,7 +192,7 @@ class SummaryTests(unittest.TestCase):
         self.assertEqual(
             read(self.path)["versions"]["1"]["summary_selection"]["reason"], "later_cross_listing"
         )
-        self.entry["announcements"] = [dict(type="replace-cross")]
+        self.entry["announcements"] = [{"type": "replace-cross"}]
         self.save()
         self.assertIsNone(self.reserve())
 
@@ -189,11 +200,11 @@ class SummaryTests(unittest.TestCase):
         other = "2612.00002"
         write(
             paper_path(self.root, other),
-            dict(
-                arxiv_id=other,
-                versions={"1": self.entry},
-                first_seen_at=(NOW - timedelta(days=40)).isoformat(),
-            ),
+            {
+                "arxiv_id": other,
+                "versions": {"1": self.entry},
+                "first_seen_at": (NOW - timedelta(days=40)).isoformat(),
+            },
         )
         self.cfg["batch_size"] = 2
         args, _, _ = self.reserve()

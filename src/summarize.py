@@ -8,7 +8,15 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from digest_history import paper_path, read, write
-from gemini_summary import CONFIG, Output, PROMPT_VERSION, SYSTEM, generate, select, validate
+from gemini_summary import (
+    CONFIG,
+    PROMPT_VERSION,
+    SYSTEM,
+    Output,
+    generate,
+    select,
+    validate,
+)
 from history_branch import update
 from summary_budget import day, events, fits, prior, put
 
@@ -45,7 +53,9 @@ def plan(root, cfg, mode, verified, now, key):
     size = 1 if mode == "smoke" else cfg["batch_size"]
     if not 1 <= size <= 10:
         raise Blocked("batch_size は1〜10")
-    inputs = [dict(arxiv_id=i, version=1, abstract=a) for _, _, i, g, a in queue if g == grade][:size]
+    inputs = [{"arxiv_id": i, "version": 1, "abstract": a} for _, _, i, g, a in queue if g == grade][
+        :size
+    ]
     payload = json.dumps(inputs, ensure_ascii=False)
     history = prior(root, now)
     if any(e.get("reason") == "http_429" and e["day"] == str(day(now)) for e in history):
@@ -69,21 +79,21 @@ def plan(root, cfg, mode, verified, now, key):
         if not fits([e for e in history if e["model"] == model], cfg["models"][model], now, budget):
             reasons.append("モデル自主上限")
             continue
-        event = dict(
-            day=str(day(now)),
-            timestamp=now.timestamp(),
-            status="reserved",
-            mode=mode,
-            model=model,
-            switch_reasons=reasons,
-            quality_may_differ=bool(reasons),
-            priority=grade,
-            reserved_input=budget,
-            ids=[p["arxiv_id"] for p in inputs],
-            prompt_version=PROMPT_VERSION,
-            scope="abstract",
-            options=options,
-        )
+        event = {
+            "day": str(day(now)),
+            "timestamp": now.timestamp(),
+            "status": "reserved",
+            "mode": mode,
+            "model": model,
+            "switch_reasons": reasons,
+            "quality_may_differ": bool(reasons),
+            "priority": grade,
+            "reserved_input": budget,
+            "ids": [p["arxiv_id"] for p in inputs],
+            "prompt_version": PROMPT_VERSION,
+            "scope": "abstract",
+            "options": options,
+        }
         put(root, day(now), key, event)
         if persist:
             for p in inputs:
@@ -121,16 +131,16 @@ def finish(root, key, event, summaries, reason, tokens, now):
         if entry.get("summary_request") != key:
             raise Blocked("論文の予約が変更されました")
         entry.update(summary_status="failed" if reason else "complete", summary_failure=reason)
-        entry["summary_result"] = dict(
-            content=summaries.get(identifier),
-            model=event["model"],
-            prompt_version=PROMPT_VERSION,
-            input_scope="abstract",
-            generated_at=None if reason else now.isoformat(),
-            request_id=key,
-            request_tokens=tokens,
-            tokens_shared=len(event["ids"]) > 1,
-        )
+        entry["summary_result"] = {
+            "content": summaries.get(identifier),
+            "model": event["model"],
+            "prompt_version": PROMPT_VERSION,
+            "input_scope": "abstract",
+            "generated_at": None if reason else now.isoformat(),
+            "request_id": key,
+            "request_tokens": tokens,
+            "tokens_shared": len(event["ids"]) > 1,
+        }
         write(path, doc)
 
 
@@ -175,7 +185,7 @@ def execute(mode, cfg, code, transaction=update, send=generate):
                 summaries = validate(text, inputs)
             except (ValueError, TypeError):
                 reason = "invalid_output"
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- SDK の例外詳細には秘密情報が含まれ得る。
             # SDK 例外・モデル出力・キーをログに含めない。失敗時も予約は消さない。
             status = getattr(exc, "code", None)
             reason = f"http_{status}" if type(status) is int and 400 <= status <= 599 else "api_error"

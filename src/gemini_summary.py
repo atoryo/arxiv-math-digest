@@ -102,12 +102,12 @@ def select(root, cfg, now, persist):
             grade, reasons = classify(entry["metadata"], cfg["rules"])
             cross_only = not any(a["type"] == "new" for a in entry["announcements"])
             if persist:
-                entry["summary_selection"] = dict(
-                    reason=reason,
-                    priority=grade,
-                    matched=reasons,
-                    initial_publication_uncertain=cross_only,
-                )
+                entry["summary_selection"] = {
+                    "reason": reason,
+                    "priority": grade,
+                    "matched": reasons,
+                    "initial_publication_uncertain": cross_only,
+                }
             if reason is None:
                 age = (now - datetime.fromisoformat(doc["first_seen_at"])).days
                 rank = max(0, "SABC".index(grade) - max(0, age) // cfg["aging_days"])
@@ -123,12 +123,12 @@ def generate(model, payload, options):
     from google import genai
     from google.genai import types
 
-    config = dict(
-        system_instruction=SYSTEM,
-        response_mime_type="application/json",
-        response_json_schema=Output.model_json_schema(),
-        max_output_tokens=options["output_limit"],
-    )
+    config = {
+        "system_instruction": SYSTEM,
+        "response_mime_type": "application/json",
+        "response_json_schema": Output.model_json_schema(),
+        "max_output_tokens": options["output_limit"],
+    }
     if options["thinking"]:
         config["thinking_config"] = {"thinking_level": options["thinking"]}
     http = types.HttpOptions(
