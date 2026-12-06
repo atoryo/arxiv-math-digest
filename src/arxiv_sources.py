@@ -1,5 +1,6 @@
 """arXiv 公式 RSS と Atom API の読み取り。"""
 from collections import Counter
+from hashlib import sha256
 import re
 import time
 from datetime import UTC, datetime
@@ -26,7 +27,7 @@ class Client:
     def __init__(self):
         self.last = 0
 
-    def get(self, url, params=None, *, diagnostic=None, raw_path=None):
+    def get(self, url, params=None, *, diagnostic=None, raw_path=None, as_text=False):
         for attempt in range(3):
             time.sleep(max(0, self.last + 3.1 - time.monotonic()))
             self.last = time.monotonic()
@@ -44,7 +45,7 @@ class Client:
                 if raw_path is not None:
                     raw_path.write_bytes(response.content)
                     diagnostic["xml_file"] = raw_path.name
-                return ET.fromstring(response.content)
+                return response.text if as_text else ET.fromstring(response.content)
             if response.status_code not in (429, 500, 502, 503, 504) or attempt == 2:
                 raise SourceError(f"HTTP {response.status_code}")
             delay = response.headers.get("Retry-After", "0")
@@ -70,6 +71,8 @@ def feed(client, category, diagnostics, xml_dir):
     channel = client.get(RSS + category, diagnostic=diagnostic, raw_path=raw_path).find("channel")
     if channel is not None:
         items = channel.findall("item")
+        signatures = sorted(ET.tostring(item, encoding="utf-8") for item in items)
+        diagnostic["items_sha256"] = sha256(b"\0".join(signatures)).hexdigest()
         diagnostic.update(title=channel.findtext("title"), link=channel.findtext("link"),
                           description=channel.findtext("description"), pub_date=channel.findtext("pubDate"),
                           last_build_date=channel.findtext("lastBuildDate"), item_count=len(items),

@@ -1,0 +1,25 @@
+name: 数学論文の観測
+description: Python 3.12 で latest RSS を観測し、履歴の更新を検証する
+inputs:
+  mode:
+    required: true
+    description: dry-run または write
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: '3.12'
+    - shell: bash
+      run: python -m pip install -r requirements.txt
+    - shell: bash
+      run: python -m unittest discover -s tests -v
+    - shell: bash
+      env:
+        MODE: ${{ inputs.mode }}
+      run: |
+        case "$MODE" in
+          dry-run) python src/history_branch.py ;;
+          write) python src/history_branch.py --write ;;
+          *) exit 1 ;;
+        esac

@@ -1,0 +1,35 @@
+name: Observe arXiv history
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 書き込みを行わず取得と保存処理を検証する
+        type: boolean
+        default: true
+permissions: {}
+concurrency:
+  group: digest-data-writer
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: inputs.dry_run
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ./.github/actions/observe
+        with:
+          mode: dry-run
+  persist:
+    if: ${{ !inputs.dry_run && github.ref_name == github.event.repository.default_branch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ./.github/actions/observe
+        with:
+          mode: write
