@@ -13,6 +13,7 @@ from digest_history import paper_path, read, write
 from gemini_summary import (
     CONFIG,
     PROMPT_VERSION,
+    SCHEMA_VERSION,
     SYSTEM,
     Output,
     IdentityMismatch,
@@ -22,6 +23,7 @@ from gemini_summary import (
     validate,
 )
 from history_branch import update
+from math_quality import QualityError, prepare
 from summary_budget import day, events, available_in, prior, put
 from summary_recovery import list_open, manage
 from arxiv_sources import verification_paper
@@ -98,7 +100,22 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
         inputs.append(item)
         if len(inputs) == size:
             break
-    payload = json.dumps(inputs, ensure_ascii=False)
+    try:
+        protected, _ = prepare(inputs)
+    except QualityError as error:
+        print("数式の抽出失敗:", error.paper_id, str(error))
+        if persist:
+            path = paper_path(root, error.paper_id)
+            doc = read(path)
+            entry = doc["versions"]["1"]
+            entry.update(
+                summary_status="failed",
+                summary_failure=str(error),
+                summary_attempts=entry.get("summary_attempts", 0) + 1,
+            )
+            write(path, doc)
+        return inputs, None, {"input_error": str(error)}
+    payload = json.dumps(protected, ensure_ascii=False)
     history = prior(root, now)
     if any(e.get("reason") == "http_429" and e["day"] == str(day(now)) for e in history):
         raise Blocked("429 受信済み。次の太平洋暦日まで停止")
@@ -149,6 +166,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
             "reserved_input": budget,
             "ids": [p["arxiv_id"] for p in inputs],
             "prompt_version": PROMPT_VERSION,
+            "summary_schema_version": SCHEMA_VERSION,
             "scope": "abstract",
             "options": options,
         }
@@ -202,6 +220,7 @@ def finish(root, key, event, summaries, reason, tokens, now):
             "content": summaries.get(identifier),
             "model": event["model"],
             "prompt_version": PROMPT_VERSION,
+            "summary_schema_version": SCHEMA_VERSION,
             "input_scope": "abstract",
             "generated_at": None if reason else now.isoformat(),
             "request_id": key,
@@ -299,6 +318,8 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
         print("要約候補 0 件")
         return 0, False
     inputs, payload, event = planned
+    if payload is None:
+        return 0, True
     summaries, tokens, reason = {}, {}, None
     now = datetime.now(UTC)
     if (
@@ -320,6 +341,8 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
                 if isinstance(text, str) and os.environ["GEMINI_API_KEY"] in text:
                     raise ValueError("保存できない応答")
                 summaries = validate(text, inputs)
+            except QualityError as error:
+                reason = str(error)
             except IdentityMismatch:
                 reason = "identity_mismatch"
             except (ValueError, TypeError):
@@ -335,6 +358,8 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
         if mode == "paper":
             summaries = {
                 "source": inputs[0],
+                "prompt_version": PROMPT_VERSION,
+                "summary_schema_version": SCHEMA_VERSION,
                 "summary": summaries[inputs[0]["arxiv_id"]],
                 "model": event["model"],
                 "tokens": tokens,
