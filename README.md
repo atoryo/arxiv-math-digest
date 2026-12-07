@@ -164,3 +164,23 @@ paper モードの argument は例として `0704.0002v1` の形式です（数�
 検証エラーには未知・破損トークン、制御文字・新出ギリシャ文字などの疑わしい表記、既知の誤訳、根拠引用の不一致を区別して記録します。重要条件の検査は英語句（not necessarily proper、with coefficients）を使う限定的なルールです。原文の数式が文字単位で一致しても、仮定と結論の論理関係、比較の向き、全主要結果の網羅性や訳語の正しさは保証できません。
 
 再検証は Actions → **Japanese abstract summaries** → **paper** を選び、argument に `1905.08229v1`、`1503.02461v1`、`1012.2523v4` を1件ずつ指定します。各実行は通常の1回分の生成枠を使い、追加の品質判定 API は呼びません。Artifact の source と summary.results、quality、unknowns を照合してください。特に曲線の固有性を要求しないこと、係数付きの場合の結果、復元した式がどの主張に掛かるかを確認します。
+
+### 第7.6.1段階：生成が失敗したときの診断
+
+1905.08229v1 の旧実行では、2試行とも入力668、出力は997・1248トークンで、設定上限は4000でした。旧コードは終了理由が STOP 以外の応答を空文字に変換し、空応答・JSON 構文・スキーマ・日本語本文などの失敗を invalid_output に集約していました。ID 不一致と既知の数学品質エラーは当時も別コードでした。該当実行の Artifact は0件で、台帳に生応答・終了理由はありません。消費量だけから原因や打ち切りの有無は特定できません。[失敗した実行](https://github.com/atoryo/arxiv-math-digest/actions/runs/47731113242)
+
+新規生成は abstract-ja-4、出力スキーマは引き続き2です。入力に論文別の formula_reference（識別子 → 元の LaTeX）を追加しました。モデルは対応表で数式の意味を参照し、出力と引用には保護された識別子を使います。対応表を含む実際の JSON ペイロードが予約量の計算に入ります。
+
+利用台帳の diagnostic と失敗時のログには、finish_reason、reason、issues を記録します。終了理由が得られない場合は null または UNKNOWN です。issues の path は JSON 内のフィールド名と0始まりの配列位置です。スキーマエラーは先頭12件まで、未定義のキー名は <field> と表示します。
+
+|診断コードの例|確認する箇所|
+|---|---|
+|generation_not_stop / empty_response / candidate_count|終了理由、候補の有無・数|
+|json_syntax|JSON 文書としての構文|
+|missing_field / field_type / extra_field / schema_validation|必須キー、型、余分なキー、列挙値や長さなど|
+|non_japanese_summary / identity_mismatch|日本語本文、入力との ID・版・件数の対応|
+|unknown_math_token / damaged_math_token|対象論文の数式識別子|
+|evidence_not_in_abstract|results 内の原文引用|
+|missing_properness_qualification / missing_coefficients_result / missing_unknowns|不要な仮定、係数付き結果、未確認事項|
+
+再検証は **Japanese abstract summaries → Run workflow** で paper を選び、argument に 1905.08229v1 を指定します。失敗診断をダウンロードしたいときだけ diagnostics をオンにします。生成後の検証失敗時は gemini-paper-diagnostic に診断 JSON を1日保存します。原文のモデル応答、例外本文、不正フィールドの値は含めません。成功時の Artifact は従来どおりです。SDK による内部再送や自動修復の追加呼び出しはありません。手動再実行は新しい予約を消費します。offline では Gemini に接続しません。

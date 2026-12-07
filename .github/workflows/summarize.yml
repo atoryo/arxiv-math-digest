@@ -7,6 +7,10 @@ on:
         type: choice
         default: offline
         options: [offline, plan, reservations, recover, unlock, smoke, preview, paper, persist]
+      diagnostics:
+        description: paper が失敗した場合に診断コード・項目位置・終了理由を1日保存
+        type: boolean
+        default: false
       argument:
         description: paper は arXiv ID、recover/unlock は対象の予約キー
         type: string
@@ -71,6 +75,7 @@ jobs:
           MODE: ${{ inputs.mode }}
           REQUEST: ${{ inputs.argument }}
           MAX_PAPERS: ${{ inputs.max_papers }}
+          GEMINI_PAPER_DIAGNOSTICS: ${{ inputs.diagnostics }}
           MAX_SECONDS: ${{ inputs.max_seconds }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_BILLING_DISABLED: ${{ vars.GEMINI_BILLING_DISABLED }}
@@ -81,4 +86,10 @@ jobs:
         with:
           name: japanese-summary-preview
           path: gemini-preview.json
+          retention-days: 1
+      - if: failure() && inputs.mode == 'paper' && inputs.diagnostics && hashFiles('gemini-diagnostic.json') != ''
+        uses: actions/upload-artifact@v6
+        with:
+          name: gemini-paper-diagnostic
+          path: gemini-diagnostic.json
           retention-days: 1

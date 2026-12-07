@@ -46,7 +46,7 @@ class FormulaTests(unittest.TestCase):
         payload, tables = prepare([paper])
         tokens = list(tables[ID])
         self.assertEqual(len(tokens), 5)
-        self.assertNotIn("\\", json.dumps(payload, ensure_ascii=False))
+        self.assertNotIn("\\", payload[0]["abstract"] + payload[0]["title"])
         text = f"{tokens[2]} 上の {tokens[1]}-加群。比較条件は {tokens[4]}。再び {tokens[1]}。"
         result = checked(paper, summary=text, japanese_title=tokens[0])
         self.assertEqual(result["summary"], f"{FIELD} 上の {PHI}-加群。比較条件は {ELL}。再び {PHI}。")

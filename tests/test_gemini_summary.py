@@ -279,6 +279,6 @@ class SummaryTests(unittest.TestCase):
         send = Mock(return_value=("not json", {"prompt_token_count": 8}))
         self.assertEqual(execute("persist", self.cfg, self.root, self.transaction, send), 1)
         entry = read(self.path)["versions"]["1"]
-        self.assertEqual(entry["summary_failure"], "invalid_output")
+        self.assertEqual(entry["summary_failure"], "json_syntax")
         self.assertEqual(entry["summary_status"], "failed")
         self.assertEqual(entry["summary_result"]["request_tokens"]["prompt_token_count"], 8)

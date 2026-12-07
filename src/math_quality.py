@@ -14,6 +14,10 @@ BAD_TERMS = ("積分的コホモロジー", "动机的コホモロジー", "形�
 class QualityError(ValueError):
     """例外本文はユーザーデータを含まない固定の診断コード。"""
 
+    def __init__(self, code, path=()):
+        super().__init__(code)
+        self.path = path
+
 
 def protect(text, number, formulas, field):
     start = None
@@ -66,6 +70,7 @@ def prepare(inputs):
             for term, ja in glossary.items()
             if re.search(r"(?<!\w)" + re.escape(term) + r"s?(?!\w)", prose, re.I)
         }
+        copy["formula_reference"] = {token: info["latex"] for token, info in formulas.items()}
         protected.append(copy)
         tables[source["arxiv_id"]] = formulas
     return protected, tables
@@ -78,28 +83,28 @@ def restore(content, source, formulas):
         prose = prose.replace(info["latex"], "")
     original_greek = set(re.findall(r"[Α-Ωα-ωϕϖϱ]", prose))
 
-    def visit(value, evidence=False):
+    def visit(value, evidence=False, path=()):
         if isinstance(value, dict):
-            return {k: visit(v, evidence or k == "evidence") for k, v in value.items()}
+            return {k: visit(v, evidence or k == "evidence", (*path, k)) for k, v in value.items()}
         if isinstance(value, list):
-            return [visit(v, evidence) for v in value]
+            return [visit(v, evidence, (*path, i)) for i, v in enumerate(value)]
         if not isinstance(value, str):
             return value
         bare = MARK.sub("", value)
         if DAMAGED.search(bare) or "[[" in bare or "]]" in bare:
-            raise QualityError("damaged_math_token")
+            raise QualityError("damaged_math_token", path)
         checked = bare.replace("\n", " ") if evidence else bare
         if re.search(r"[\x00-\x1f\x7f]|\\[a-zA-Z]|\$", checked):
-            raise QualityError("suspect_latex_or_control")
+            raise QualityError("suspect_latex_or_control", path)
         if formulas and set(re.findall(r"[Α-Ωα-ωϕϖϱ]", bare)) - original_greek:
-            raise QualityError("suspect_symbol_substitution")
+            raise QualityError("suspect_symbol_substitution", path)
         if not evidence and any(term in bare for term in BAD_TERMS):
-            raise QualityError("suspect_terminology")
+            raise QualityError("suspect_terminology", path)
 
         def substitute(m):
             token = m.group()
             if token not in formulas:
-                raise QualityError("unknown_math_token")
+                raise QualityError("unknown_math_token", path)
             if not evidence:
                 used.add(token)
             return formulas[token]["latex"]
@@ -108,9 +113,9 @@ def restore(content, source, formulas):
 
     result = visit(content)
     abstract = source.get("abstract", "")
-    for claim in result["results"]:
+    for i, claim in enumerate(result["results"]):
         if not claim["evidence"].strip() or claim["evidence"] not in abstract:
-            raise QualityError("evidence_not_in_abstract")
+            raise QualityError("evidence_not_in_abstract", ("results", i, "evidence"))
         start = abstract.index(claim["evidence"])
         claim["evidence_span"] = [start, start + len(claim["evidence"])]
     proper = re.compile(r"not necessarily proper", re.I)
@@ -119,18 +124,18 @@ def restore(content, source, formulas):
         and any(re.search(r"固有|proper", v, re.I) for v in c["unnecessary_assumptions"])
         for c in result["results"]
     ):
-        raise QualityError("missing_properness_qualification")
+        raise QualityError("missing_properness_qualification", ("results",))
     if re.search(r"with coefficients", abstract, re.I) and not any(
         re.search(r"with coefficients", c["evidence"], re.I)
         and re.search(r"係数|coefficients", str(c["object"]) + str(c["conclusion"]), re.I)
         for c in result["results"]
     ):
-        raise QualityError("missing_coefficients_result")
+        raise QualityError("missing_coefficients_result", ("results",))
     if result["main_results"] and not result["results"]:
-        raise QualityError("missing_result_evidence")
+        raise QualityError("missing_result_evidence", ("results",))
     if not result["unknowns"] and any(
         result[k] is None for k in ("methods", "assumptions", "prior_work")
     ):
-        raise QualityError("missing_unknowns")
+        raise QualityError("missing_unknowns", ("unknowns",))
     result["quality"] = {"formulas": formulas, "unused_in_summary": sorted(formulas.keys() - used)}
     return result
