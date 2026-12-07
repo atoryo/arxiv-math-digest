@@ -45,6 +45,23 @@
     },
     "ba8ea11438a645529403292ec762672e": {
       "day": "2026-12-07",
+      "diagnostic": {
+        "finish_reason": "STOP",
+        "issues": [
+          {
+            "code": "non_japanese_summary",
+            "path": [
+              "papers",
+              0,
+              "rationale"
+            ]
+          }
+        ],
+        "reason": "non_japanese_summary",
+        "request_id": "ba8ea11438a645529403292ec762672e",
+        "retry_of": null
+      },
+      "finished_at": "2026-12-07T13:31:34.111306+00:00",
       "ids": [
         "2612.06709v1",
         "2612.06389v1",
@@ -54,10 +71,17 @@
       ],
       "mode": "research_review",
       "model": "gemini-3.5-flash-lite",
+      "reason": "non_japanese_summary",
       "reserved_input": 11085,
       "retry_of": null,
-      "status": "reserved",
-      "timestamp": 1796650284.910635
+      "status": "failed",
+      "timestamp": 1796650284.910635,
+      "tokens": {
+        "candidates_token_count": 963,
+        "prompt_token_count": 2253,
+        "thoughts_token_count": null,
+        "total_token_count": 3216
+      }
     },
     "c8c052f7f09f4b2b8428d49ec7dba94f": {
       "day": "2026-12-07",
