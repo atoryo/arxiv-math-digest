@@ -1,0 +1,38 @@
+name: Preview research selection
+on:
+  workflow_dispatch:
+    inputs:
+      data_ref:
+        description: digest-data のブランチ名または検証するコミット SHA
+        type: string
+        default: digest-data
+        required: true
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ inputs.data_ref }}
+          path: observed-data
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: 一次選別のオフラインテスト
+        run: python -m unittest discover -s tests -p test_research_screen.py -v
+      - name: 保存済み履歴を読み取り、全判定と集計を生成
+        run: |
+          python src/research_screen.py observed-data --output research-screen.json \
+            --summary "$GITHUB_STEP_SUMMARY" --data-commit "$(git -C observed-data rev-parse HEAD)"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: research-selection-preview
+          path: research-screen.json
+          retention-days: 1
