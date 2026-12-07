@@ -184,3 +184,9 @@ paper モードの argument は例として `0704.0002v1` の形式です（数�
 |missing_properness_qualification / missing_coefficients_result / missing_unknowns|不要な仮定、係数付き結果、未確認事項|
 
 再検証は **Japanese abstract summaries → Run workflow** で paper を選び、argument に 1905.08229v1 を指定します。失敗診断をダウンロードしたいときだけ diagnostics をオンにします。生成後の検証失敗時は gemini-paper-diagnostic に診断 JSON を1日保存します。原文のモデル応答、例外本文、不正フィールドの値は含めません。成功時の Artifact は従来どおりです。SDK による内部再送や自動修復の追加呼び出しはありません。手動再実行は新しい予約を消費します。offline では Gemini に接続しません。
+
+### 第7.6.2段階：生成項目と参照範囲
+
+abstract-ja-5 では Gemini が各主要結果の仮定・結論・根拠引用を生成し、Python が実際に提供した資料の範囲を付与します。モデルの生成スキーマに scope は含まれません。ID・版、数式、Abstract 内の引用などを検証した後、各結果を従来と同じ scope="abstract"、保存スキーマ2で記録します。モデルが独自に scope を返した場合は余分なフィールドとして拒否します。ID と版は論文の対応付けに必要なため引き続き照合します。
+
+1905.08229v1 の旧診断では生成終了理由が STOP で、4件の results すべての scope に検証エラーがありました。具体的な応答値は未確認です。再検証には paper モードで同じ版を指定し、Artifact の prompt_version と各 results の scope・evidence_span を確認してください。

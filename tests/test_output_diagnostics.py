@@ -146,13 +146,13 @@ class DiagnosticsTests(unittest.TestCase):
             conclusion="比較する。",
             evidence=sent["abstract"],
             unknowns=[],
-            scope="abstract",
         )
         row = response(source["arxiv_id"]) | {"results": [result], "summary": "条件は" + pairs[1][0]}
 
         def check():
             return validate(json.dumps({"papers": [row]}), inputs)[source["arxiv_id"]]
 
+        self.assertEqual(check()["results"][0]["scope"], "abstract")
         self.assertEqual(check()["summary"], r"条件は$\ell\neq p$")
         self.assertEqual(check()["results"][0]["evidence"], source["abstract"])
         result["unnecessary_assumptions"] = []
@@ -163,3 +163,48 @@ class DiagnosticsTests(unittest.TestCase):
         with self.assertRaisesRegex(QualityError, "evidence_not") as caught:
             check()
         self.assertEqual(caught.exception.path, ("papers", 0, "results", 0, "evidence"))
+
+    def test_generation_schema_has_no_scope(self):
+        self.assertNotIn('"scope"', json.dumps(Output.model_json_schema()))
+
+    def test_prisms_multiple_results_receive_verified_source_scope(self):
+        # 1905.08229v1 の定義・サイト構成・比較に由来する縮約例。
+        statements = [
+            ("We introduce prisms.", "プリズムを導入する。"),
+            (
+                "We attach a ringed site to a p-adic formal scheme.",
+                "形式スキームに環付きサイトを付随させる。",
+            ),
+            ("The cohomology specializes to other cohomology theories.", "他の理論への特殊化を与える。"),
+        ]
+        source = PRISMS | {"abstract": " ".join(text for text, _ in statements)}
+        results = [
+            dict(
+                name=None,
+                object=None,
+                assumptions=[],
+                unnecessary_assumptions=[],
+                conclusion=ja,
+                methods=[],
+                evidence=text,
+                unknowns=[],
+            )
+            for text, ja in statements
+        ]
+        row = response(source["arxiv_id"]) | {"results": results}
+        content = validate(json.dumps({"papers": [row]}), [source])[source["arxiv_id"]]
+        self.assertEqual(content["prompt_version"], "abstract-ja-5")
+        self.assertEqual(content["summary_schema_version"], 2)
+        self.assertEqual(len(content["results"]), len(results))
+        for stored, generated in zip(content["results"], results, strict=True):
+            start, end = stored["evidence_span"]
+            self.assertEqual(source["abstract"][start:end], generated["evidence"])
+            self.assertEqual(stored, generated | {"scope": "abstract", "evidence_span": [start, end]})
+
+    def test_unsolicited_scope_is_rejected(self):
+        from test_math_quality import claim
+
+        result = claim("Prismatic cohomology") | {"scope": "abstract"}
+        row = response(PRISMS["arxiv_id"]) | {"results": [result]}
+        with self.assertRaisesRegex(OutputError, "extra_field"):
+            validate(json.dumps({"papers": [row]}), [PRISMS])

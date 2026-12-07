@@ -31,7 +31,6 @@ def claim(evidence):
         methods=[],
         evidence=evidence,
         unknowns=["証明の詳細"],
-        scope="abstract",
     )
 
 
