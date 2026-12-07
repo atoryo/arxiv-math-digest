@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2511.04424",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This manuscript presents an efficient boundary integral equation technique for solving two-dimensional Helmholtz problems defined in the half-plane bounded by an infinite, periodic curve with Neumann boundary conditions and with an aperiodic point source. The technique is designed for boundaries where one period does not require a large number of discretization points to achieve high accuracy. The inverse Floquet--Bloch transform turns the problem into evaluating a contour integral where the integrand is the solution of quasiperiodic boundary value problems. To approximate the integral, one must solve a collection of these problems. This manuscript uses a variant of the periodizing scheme by Cho and Barnett which avoids using the quasiperiodic Green's function in the integral representation and is amenable to a large amount of precomputation that can be reused for all the necessary solves. The solution technique is accelerated using low rank linear algebra and corner compression. The performance of the method is measured on a range of simple and complex boundary geometries, including in the presence of one or more corners with straight or curved edges present in the unit cell. The numerical results illustrate that the presented method is competitive with techniques using the quasiperiodic Green's function kernel for smooth boundaries, and up to 20--30 faster when corner compression and high accuracy is required.",
+        "abstract_url": "https://arxiv.org/abs/2511.04424v3",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "replace",
+        "arxiv_id": "2511.04424",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2511.04424v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Riley Fisher, Fruzsina Agocs, Adrianna Gillman",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An efficient boundary integral equation solution technique for solving aperiodic scattering problems from two-dimensional, periodic boundaries",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2611.38734",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Wi-Fi receivers require accurate channel estimates in a few microseconds, imposing a tight latency budget on learning-based channel estimation. We present a reliability-gated binary residual network (RG-BRN) and a co-designed FPGA accelerator for Wi-Fi channel estimation. In RG-BRN, a 1-bit convolutional backbone is combined with a closed-form, phase-invariant signal-to-noise-ratio (SNR) proxy that gates the residual correction. At low SNR, RG-BRN achieves up to 6.8 dB lower normalized mean-square error (NMSE) compared to openwifi implementation. It also removes 20.2% of the openwifi receiver's packet errors at 9-11 dB SNR with modulation and coding scheme (MCS) 3 and at 20-22 dB with MCS 7. To meet the real-time requirement with low hardware overhead, the accelerator combines a channel-first memory layout that enables all feature channels of a subcarrier to be read in a single clock cycle. All weights and feature maps are stored on-chip, eliminating off-chip memory accesses during inference. The accelerator achieves an isolated inference latency of 7.09 microseconds and a saturated output interval of 3.37 microseconds, meeting the openwifi receiver's real-time requirement. Implemented on a ZCU102 FPGA, the complete baseband-replay receiver achieves an average measured programmable-logic power of 2.67 W.",
+        "abstract_url": "https://arxiv.org/abs/2611.38734v2",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.38734",
+        "authors": null,
+        "categories": [
+          "cs.AR",
+          "cs.AI",
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.38734v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Jixing Zhou, Xinming Huang",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "FPGA-Based Wi-Fi Channel Estimation with a Reliability-Gated Binary Residual Network",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

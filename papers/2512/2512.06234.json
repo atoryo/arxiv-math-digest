@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2512.06234",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Beamspace dimensionality reduction, a classical tool in array processing, is based on the observation that, for uniformly spaced arrays, application of a spatial FFT concentrates the energy of any path into a small number of spatial frequency bins. Recent work indicates its potential for reducing computational complexity and training overhead in massive multiuser MIMO. For example, for sparse multipath propagation, adaptive linear minimum mean squared error (LMMSE) detection performed in parallel for each user using a small, fixed-size beamspace window around its dominant path has been found to yield excellent performance, even under imperfect power control, in a linear scaling regime where the number of simultaneous users $K$ grows in proportion to the number of antennas $N$. Observing that this architecture is interference-limited, we develop in this paper a fundamental geometric understanding of its ``unreasonable effectiveness,'' showing that linear scaling is enabled by (a) signal concentration: a fixed-size beamspace window captures most of the signal energy for a path even as $N \\rightarrow \\infty$; (b) interference concentration: interfering paths separated from a desired path by a minimum spatial frequency separation (scaling as $1/N$) concentrate into a small number of eigenmodes which can be nulled without excessive loss of desired path energy. These, together with a lower bound on expected signal-to-interference-and-noise ratio (SINR), provide design guidelines for simplified dominant-path channel models. For wideband multipath channels, we extend the beamspace architecture to dimension-reduced MIMO-OFDM, parallelized across subcarriers and users. Simulations over measurement-derived and ray-traced channels, along with analytical insights, show that linear scaling remains possible despite the additional interference due to unscheduled secondary paths.",
+        "abstract_url": "https://arxiv.org/abs/2512.06234v2",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2512.06234",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2512.06234v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Canan Cebeci, Oveys Delafrooz Noroozi, Upamanyu Madhow",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Beamspace Dimensionality Reduction for Massive MU-MIMO: The Geometry of Linear Scaling",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

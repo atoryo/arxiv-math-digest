@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.07448",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "An additive answer-level tendency to be judged equivalent, which leaves the verdict probability of a pair given its two meanings unchanged, changes how accurately semantic entropy can be estimated from pairwise verdicts. Semantic entropy is the Shannon entropy of the distribution of meanings among the answers of a language model, estimated from the verdicts of a judge on pairs of $n$ sampled answers. Existing minimax theory assumes that the verdicts are independent given the meanings, although each answer takes part in $n-1$ comparisons. We study at most three meanings and a judge whose verdict probability is a known baseline $q$ plus a known signal $\\Delta$ times the sum of the indicator of equal meanings and the propensities of both answers. The propensity law is unknown, bounded by $B$ and of conditional mean zero, and estimators observe the verdict matrix alone. For every fixed $B>0$ and $q$ bounded away from zero and one, we prove two results. On polynomially weak signals $n\\Delta^2\\le n^{-\\kappa}$ with fixed $0<\\kappa<1$, the minimax squared risk is of order $\\min\\{1,N_4^{-1/2}\\}+\\min\\{1,N_5^{-1}\\log^2(e+N_5)\\}$ with $N_v=n^v\\Delta^{2v-2}$. Without any window, whenever all verdict probabilities of the class are valid, consistent estimation is possible exactly when $N_5\\to\\infty$, so that for $\\Delta=n^{-\\beta}$ the threshold moves from $\\beta<3/4$ for the homogeneous judge to $\\beta<5/8$. An explicit estimator built from path statistics on at most five answers attains the rate without knowing the propensity law or its bound, and two families of laws that hide the entropy from low-order tree statistics give the matching lower bound.",
+        "abstract_url": "https://arxiv.org/abs/2612.07448v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.07448",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07448v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Jiamiao Liu, Dewen Qiao, Yu Zhang, Xuetao Chen",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimax Estimation of Semantic Entropy Under Additive Answer-Level Judge Propensities",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

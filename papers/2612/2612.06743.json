@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.06743",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Semantic communication transmits task-relevant representations for image reconstruction, yet wireless impair- ments, including noise, fading, and burst erasures, as well as low-precision quantization, substantially degrade reconstruction quality. While existing studies leverage diffusion models to denoise received semantic representations, most rely on multistep denoising tailored to additive Gaussian noise, limiting their gen- eralization to burst erasures and quantization. To address these limitations, we propose a simple yet effective approach based on randomized Hadamard precoding. Applying this orthogonal transform at the transmitter and its inverse at the receiver spreads each symbol error across the components of its transform block. Under fading, burst erasures, and quantization, this redis- tribution brings the measured component-wise error distribution closer to the Gaussian distribution assumed in diffusion training. The receiver then uses the estimated residual noise level to select the corresponding starting step on the diffusion schedule. Consequently, reconstruction quality improves without retraining the denoiser or the codec, even for a codec trained in the absence of simulated channel noise. In experiments at equal transmit power and rate (0 dB SNR), our method outperforms the default diffusion baseline in mean peak signal-to-noise ratio (PSNR) over both Gaussian and Rayleigh block-fading channels, using only 4 denoising steps instead of 93 (4.3% of the baseline budget). At this four-step budget, it reduces mean Learned Perceptual Image Patch Similarity (LPIPS) by 6.1% under Gaussian noise, 12.1% under Rayleigh block fading, and 6.3% under one-bit quantization. Under 25% burst erasures, a single denoising step (1.1% of the baseline budget) reduces LPIPS by 18.0%",
+        "abstract_url": "https://arxiv.org/abs/2612.06743v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.06743",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.NI",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06743v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Zhiyuan Xi, Kun Zhu, Yuanyuan Xu",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Training-Free Channel Denoising for Semantic Communication via Orthogonal Precoding",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

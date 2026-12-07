@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.06340",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "An unmanned aerial vehicle (UAV) can communicate even without transmitting a data-bearing radio signal. By deliberately choosing between two positions, it can convey a bit that a remote camera or radar reads simply by observing its location. This is the principle of embodied communication: information is carried by an agent's physical actions and recovered through sensing, offering an alternative when active wireless transmission is unavailable or undesirable. However, an agent cannot freely devote its actions to communication, as they must also fulfill its primary control task. This paper develops task-preserving embodied communication through multirotor actuation, exploiting the fact that different rotor-speed allocations can produce the same commanded thrust and body torques while altering their micro-Doppler signatures in reflected radio signals. Yet, decoding these messages is challenging because the receiver cannot associate observed rotor frequencies with individual rotors, and these frequencies also vary with unknown, time-varying flight-control commands. Consequently, each message corresponds to a family of possible sensing signatures rather than a unique one. We develop a control-profiled set-matching receiver that decodes messages from unlabeled blade-pass-frequency sets without identifying individual rotors or estimating the control trajectory. We establish finite-observation identifiability and robust detection guarantees, and formulate a codebook optimization that maximizes worst-case sensing distinguishability under actuator and switching constraints. Numerical results reveal that greater actuation redundancy does not necessarily improve communication reliability, highlighting the importance of both physical feasibility and sensing distinguishability.",
+        "abstract_url": "https://arxiv.org/abs/2612.06340v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.06340",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06340v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Yewen Cao, Zheyan Qu, Yulin Shao",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Task-Preserving Embodied Communication through Multirotor Actuation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

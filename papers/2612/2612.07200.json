@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.07200",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Computing interior eigenvalues of Many-Body Localization (MBL) systems is crucial for understanding their spectral and dynamical properties, but challenging due to the high eigenvalue density in the middle of the spectrum and the exponential growth of the Hilbert space with system size. However, since MBL eigenstates exhibit low entanglement even in the middle of the spectrum, they are well approximated by low-rank matrices or Matrix Product States (MPSs). Full-vector methods such as Polynomially Filtered Exact Diagonalization (POLFED) operate on the entire Hilbert space and recover the low-rank structure a posteriori by truncation, causing higher computational costs than necessary. MPS-based methods are usually more efficient, but require truncation to preserve the low rank of the eigenstates, which can degrade the eigenvalue accuracy needed to resolve the dense interior spectrum. We address both issues with a Polynomially Filtered Riemannian Conjugate Gradient (PRCG) method, building on Krumnow, Pfeffer, and Uschmajew (2021), that optimizes directly on the fixed-rank manifold, yielding more accurate eigenvalues at a given rank. In numerical experiments on a one-dimensional disordered spin chain with an MBL Hamiltonian, we study the convergence of the PRCG method as a function of rank and compare it with the truncated eigenspace method, which applies the truncation after the fact. With an informed initialization, the PRCG method is up to an order of magnitude more accurate at the same rank, particularly for small disorder strengths or large numbers of eigenvalues.",
+        "abstract_url": "https://arxiv.org/abs/2612.07200v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.07200",
+        "authors": null,
+        "categories": [
+          "cond-mat.dis-nn",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07200v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Konrad H. B\\\"ottger, J\\\"urgen D\\\"olz, David J. Luitz",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Computational Assessment of the Polynomially Filtered Riemannian CG Method for Many-Body Localization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

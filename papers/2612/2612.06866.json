@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.06866",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Hayes et al. (Nature Genetics, 2024) proposed assembling \"ultimate genotypes\" by stacking, through crossing and selection, the best haplotype segments present in a breeding population. We formalise the resource question as a stochastic control problem: given phased founder haplotypes, a recombination law and a target haplotype, how many offspring B and generations T does an arbitrary adaptive breeding strategy need to produce the target homozygote with probability at least s? For arbitrary founders and non-uniform maps we prove strategy-free finite-budget bounds via interior-disjoint missing fragments; the largest such family has s_c-1 members, where s_c is the minimum founder-segment cover. Under arbitrary crossover interference we prove a second-moment bound using only marginal and pairwise switch probabilities, and show that marginal maps alone cannot give an Omega(m log m) bound. For the Gamma model, budgets for m<=10^4 markers are certified by interval arithmetic. For two complementary founders we find the exact threshold lambda B/m = ln m + x (limit success exp(-e^{-x})) and an explicit unlimited-generation construction. On the generation axis we determine the minimax recombination bottleneck of depth-T pedigrees, the fixed-T law log B*/(m log m) -> 2/(2^{T-1}-1), and the budget exponent for T = floor(c log_2 m), c>1; at T = floor(log_2 m) no exponent exists. For C chromosomes the minimal number of generations is 1+ceil(log_2 K), with K a minimum founder cover of recombination blocks; stacking C finished chromosomes in T_min+Delta generations costs exp Theta(log C + C/(Delta+1)) births, and an explicit schedule needs 2C-1 generations and O(C^2) births. We also give exact polynomial algorithms for founder-panel design problems.",
+        "abstract_url": "https://arxiv.org/abs/2612.06866v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.06866",
+        "authors": null,
+        "categories": [
+          "q-bio.PE",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06866v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Sibo Peng, Shijiang He",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "How many offspring does it take to assemble an ultimate genotype? Finite-budget, interference-robust and asymptotic bounds for target assembly by meiotic recombination",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

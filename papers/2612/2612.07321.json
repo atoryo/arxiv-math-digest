@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.07321",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We derive a continuous-time limit of a long short-term memory network (LSTM) with a residual connection in its hidden-state update. A logarithmic scaling of the forget- and input-gate biases, together with an explicit step size in the residual update, renders the residual LSTM a first-order convergent discretisation of coupled ordinary differential equations for the hidden and cell states. Eliminating the cell states of a residual LSTM by variation of constants produces an exact nonlinear memory equation of Volterra type for the hidden state, whereas the standard LSTM yields Markovian hidden-state dynamics in the same limit. This establishes a structural relationship between the architecture of an LSTM and its induced memory operator. Near equilibrium, the memory kernel can be written as a finite sum of exponentials, of the form arising from a linear Mori-Zwanzig reduction, and each hidden variable receives its memory through a single relaxation rate set by its forget gate. The memory arises from a projection of a finite-dimensional Markovian system; we characterise the type of kernels this allows and distinguish them from intrinsically infinite-dimensional memory. For the particular purpose of learning the one-step map of a dynamical system, our continuous-time limit suggests a particular type of transfer learning: a trained surrogate map can be transferred between sampling intervals by a well-defined rescaling of its gate biases and residual step. We corroborate our findings with numerical simulations for the chaotic Lorenz 1963 system. Moreover, we show that a network trained on partial observations of a system with an exponential Mori-Zwanzig memory kernel learns memory dynamics close to those of the underlying dynamical system.",
+        "abstract_url": "https://arxiv.org/abs/2612.07321v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.07321",
+        "authors": null,
+        "categories": [
+          "nlin.CD",
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07321v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Georg A. Gottwald",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "From residual long short-term memory networks to continuous-time dynamics with memory",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

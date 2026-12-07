@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.07103",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Reed-Solomon (RS) codes are widely used for error and erasure correction in communication and storage systems. The Lin-Chung-Han fast Fourier transform (LCH-FFT) reduces RS encoding and decoding complexity through fast polynomial evaluation and interpolation. However, butterfly coefficients of LCH-FFT varying across cosets require costly general-purpose finite-field multipliers or replicated constant-multiplication networks in parallel implementations. This overhead limits the resource savings from LCH-FFT's low computational complexity. To address this problem, we derive a matrix factorization that separates coefficient translation from fixed FFT and IFFT kernels. We develop a modified recursive multiplication transform (MRMT) that reuses intermediate results to reduce the arithmetic cost of translation. The proposed architectures eliminate general-purpose multipliers and reduce constant-multiplication hardware by sharing one MRMT unit across parallel kernels. We develop parallel architectures for systematic encoding, syndrome computation, and Chien search. We present field-programmable gate array (FPGA) and application-specific integrated circuit (ASIC) implementations of $(256,240)$ RS encoders over $\\mathbb{F}_{2^8}$ with 32- and 64-symbol parallelism. Compared with FFT-based encoders and encoders based on matrix decomposition at equal parallelism, the proposed FPGA encoders use 15.21%-40.41% fewer lookup tables (LUTs) after routing. The 64-symbol-parallel ASIC encoder reduces post-route cell area by 43.46%-60.14% and estimated power by 47.02%-55.43% relative to these baselines.",
+        "abstract_url": "https://arxiv.org/abs/2612.07103v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.07103",
+        "authors": null,
+        "categories": [
+          "cs.AR",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07103v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Gefeng Deng, Zhengyi Jiang, Anqi Wang, Zheng Peng, Yusha Liu, Zhendong Jia, Hanxu Hou",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Low-Complexity Partially Parallel LCH-FFT Architectures for Reed-Solomon Coding",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

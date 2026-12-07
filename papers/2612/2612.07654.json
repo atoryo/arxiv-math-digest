@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.07654",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The adapted Wasserstein distance between two scenario trees is a large linear program whose dynamic programming principle decomposes it into small optimal transport (OT) problems, one for each pair of nodes at the same stage. Since the sizes of scenario trees grow exponentially with the number of stages, so does the number of node pairs, and existing methods based on this principle solve OT problems at all of them. We propose Lazy-DPP, a certified lazy dynamic programming method that solves OT problems only at the node pairs used by the current optimal transition plans and uses lower bounds elsewhere. We prove that Lazy-DPP returns the optimal value and an optimal solution for any valid lower bounds. When the lower bounds are sufficiently accurate, it solves OT problems only at the node pairs with positive mass in an optimal solution, at most twice at each. We design an OT solver that combines closed-form solutions, Bregman ADMM and the transportation simplex method, and extend Lazy-DPP to adapted Wasserstein barycenters. In our experiments, Lazy-DPP is more than 9000 times faster than existing methods on some instances and up to 184 times faster than the full recursion with the same solver when the latter finishes and over 460 times when it exceeds the time limit. On trees built from 3x10^6 paths, it solves OT problems with at least two rows and two columns at about 5.9x10^3 distinct node pairs instead of 7.1x10^9, and computes barycenters with about 1.1x10^9 leaves of four trees within three minutes.",
+        "abstract_url": "https://arxiv.org/abs/2612.07654v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.07654",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07654v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Di Hou, Kim-Chuan Toh",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.07839",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present Stochastic-LegONet, a rank-adaptive, structure-preserving method for time-dependent partial differential equations with random inputs. The equation is assembled from reusable blocks: scalar generators, learned once and then frozen, act through coefficient ports that carry the random input, so that the same generators serve different equations and probability laws without retraining. All blocks advance one low-rank factorization of the weighted ensemble, whose physical and stochastic bases adapt within every block action. Paired enrichment adds the directions that are new in both bases, which one-sided basis updates miss within a splitting substep. Dissipative and Hamiltonian blocks keep the decay or conservation of their generators after recompression, up to explicit tolerances. For Hamiltonian blocks, cotangent enrichment and a minimum-norm skew correction reduce the mismatch between the reduced and Galerkin fields. We prove a first-order finite-horizon error bound that separates the block approximation, closure, mismatch, integration, and recompression errors. On Allen-Cahn, Burgers, and advection-diffusion-reaction problems with up to $60$ random dimensions, two frozen generators give terminal state errors below $0.9\\%$ relative to the full ensemble in the three rollout comparisons, lower terminal errors than Fourier neural operator and DeepONet time-steppers trained for each problem, and speedups of $5.04$-$19.2\\times$. In the Allen-Cahn sample-size study, peak GPU memory is reduced by factors of $4.14$-$6.30$.",
+        "abstract_url": "https://arxiv.org/abs/2612.07839v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.07839",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07839v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Cindy Xiangrui Kong, Yueqi Wang, Guang Lin",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

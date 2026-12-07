@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.07710",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Frequency-domain ultrasound and electrical impedance tomography require the gradient of a misfit summed over many experiments at each iteration, yet standard adjoint methods form forward and adjoint volume fields per experiment. Because sources and receivers occupy only a few grid unknowns, the ports, measurements depend on the medium solely through the port Schur complement. We present PORTER, which reduces interior unknowns to the ports along a nested-dissection tree and propagates a port-sized seed down that tree. Contracting the experiment outer products once at the root avoids volume fields and removes the experiment count from dense front work. We prove exact equivalence to the discrete adjoint, model where to take the experiment sum, and derive rounding bounds motivating selective factor routing through about 1% of fronts at about 4% extra core solver time. On 512-source clinical ultrasound (801-by-801 grid, 180 updates), PORTER runs 19.7 times faster in core time than a GPU sparse direct adjoint, finishing in about 25 s on an A100 versus 43 min for public block-LU code. On simulated cases, raising sources eightfold (128 to 1024) adds only 1.4% to core time and widens the speedup over the direct adjoint from 4.8 to 32.7 times; impedance tomography runs up to 2.2 times faster. Port-preserving tree differentiation thus offers a practical exact-gradient solver for two-dimensional multi-experiment inversion.",
+        "abstract_url": "https://arxiv.org/abs/2612.07710v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.07710",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07710v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Dalong Wu",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Reverse-Mode Differentiation through Port-Preserving Elimination Trees for Multi-Experiment Inverse Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

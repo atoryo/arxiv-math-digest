@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.07630",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A minimum is linearly stable for gradient descent with step size $\\eta$ only if its sharpness, the largest Hessian eigenvalue, is at most $2/\\eta$. For linear networks with input covariance $\\Sigma_x\\succ0$, least-squares solution $M_\\star\\ne0$ and hidden widths at least its rank, we prove at every depth $L$ the conjecture of Mulayoff and Michaeli (2020) that the least sharpness $S_{\\min}$ over the global minima equals their lower bound: $S_{\\min}=2L\\max_{\\|x\\|=1}\\|\\Sigma_x^{1/2}x\\|^{2/L}\\|M_\\star\\Sigma_x^{1/2}x\\|^{2(L-1)/L}$, attained at an explicit global minimum. Moreover, $2/S_{\\min}$ is the supremum of the step sizes at which gradient descent converges to a global minimum from a positive-measure set of initializations. Every flattest minimum amplifies the input $\\Sigma_x^{1/2}x$ of a maximizing $x$ equally in each layer, and unequal layer gains make a global minimum strictly sharper than the flattest ones. Gradient flow preserves the balance of the layers, and the balanced minima share one sharpness $S_{\\mathrm{bal}}$, which we compute. Over input covariances of condition number $\\kappa$ and all targets, the largest ratio $S_{\\mathrm{bal}}/S_{\\min}$ is explicit: $\\sqrt\\kappa$ for two layers, increasing with depth to $(\\kappa-1)/\\ln\\kappa$. For step sizes between $2/S_{\\mathrm{bal}}$ and $2/S_{\\min}$, gradient descent almost never converges to a global minimum near the balanced ones. We also describe all flattest minima for two layers and for one output.",
+        "abstract_url": "https://arxiv.org/abs/2612.07630v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.07630",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07630v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Yinghao Fang, Vince D Calhoun, Yuda Bi",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimal Sharpness of Linear Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

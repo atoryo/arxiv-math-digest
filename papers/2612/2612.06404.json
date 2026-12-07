@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.06404",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The ring of disagrees, or MaxCut on a cycle, is a minimal setting for studying optimisation with limited local information. The optimal expected cut fraction of the quantum approximate optimisation algorithm (QAOA) at level $p$ was recently shown to be $(2p+1)/(2p+2)$ on cycles of length $n\\ge2p+2$. Can a classical local algorithm, in which every vertex applies the same rule to independent random seeds within radius $p$, exceed this value? For independent uniform seeds in $[-1,1]$, we prove that the answer is no if the rule is spin-flip odd, meaning that its output reverses almost surely when all input seeds are negated. The optimum among such rules is exactly the QAOA value, attained both by a cosine-weighted linear rule and by a nonlinear rule using the seed of largest magnitude. Relaxing oddness permits better cuts at every radius. At radius one, a four-symbol rule achieves $97/128>3/4$. For every $p\\ge2$, a translation-equivariant, reflection-invariant rule based on the positions of the three largest seeds cuts a larger expected fraction of edges than QAOA, by $\\Theta(p^{-2})$ as $p$ grows. Consulting further ranks of the window raises the expected cut fraction for $p\\ge3$, and a correction based on the signs of the seeds adds a further $1/(4^p((p+1)!)^2)$ for every $p\\ge2$. These rules are explicit and require no parameter optimisation. Moreover, a finite-label version of the top-three rule beats QAOA using $O(\\log p)$ independent fair bits per vertex. A universal upper bound of $(2p+2)/(2p+3)$ places the top-three rule within $O(p^{-4})$ of the optimum over all measurable local rules in this model. Consequently, this optimum exceeds the level-$p$ QAOA value by $1/(4p^2)-5/(8p^3)+O(p^{-4})$ as $p\\to\\infty$.",
+        "abstract_url": "https://arxiv.org/abs/2612.06404v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.06404",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.DC",
+          "cs.DS",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06404v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "V Vijendran, Dax Enshan Koh, Syed M Assad",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.06876",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Neural networks hold great promise as nonlinear approximations for partial differential equations, but still lag behind traditional linear discretisations. A major bottleneck is training, a non-convex and highly ill-conditioned optimisation problem. Gauss--Newton and natural gradient methods are accurate, but solve at every iteration a symmetric positive semidefinite system, severely ill-conditioned on its range and dense for a single network. We address this bottleneck with domain decomposition, for weak-form losses like Ritz energies and residual dual norms. A sum of local networks on overlapping subdomains, weighted by a partition of unity, makes the Gauss--Newton matrix block-sparse. Conjugate gradients solve this system with a two-level preconditioner in parameter space, its coarse space spanned by preimages of the partition of unity. For symmetric coercive problems, we bound the preconditioned condition number independently of the number of subdomains and parameters, up to two local tangent-space constants. Weak scalability tests with finite element interpolated neural networks on 2D Poisson and convection--diffusion--reaction problems reach 3072 processes on the Gadi supercomputer, 4.9 million degrees of freedom and 125,952 parameters (463,872 with two hidden layers). About 20 conjugate gradient iterations suffice for any number of subdomains, mesh resolution and depth, and a Gauss--Newton iteration takes 0.15 seconds on the Poisson problem with one hidden layer. With at most two hidden layers of 10 neurons, the $H^{1}$ error decays approximately as $h^{2}$, against $h$ for bilinear finite elements, a thousandfold reduction on the largest problem. The method outperforms the quasi-Newton methods BFGS and SSBroyden in accuracy, cost and scalability.",
+        "abstract_url": "https://arxiv.org/abs/2612.06876v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.06876",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06876v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Santiago Badia, Alberto F. Mart\\'in",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

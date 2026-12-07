@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.07691",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The feasibility pump (FP) alternates integer rounding with linear programming (LP) projections onto the continuous relaxation. Exploring multiple trajectories from one root relaxation diversifies integer targets within a time budget, but separate per-trajectory projection LPs create a throughput bottleneck. For binary and mixed-binary programs, these LPs share the constraint matrix $A$ and bounds across trajectories and pump rounds, differing only in their objectives. Exploiting this property, we propose MT-FP, a primal heuristic combining multi-trajectory FP, shared-matrix batched PDLP (the Primal-Dual Hybrid Gradient method for LP), and sparse matrix-dense matrix multiplication (SpMM). Batched PDLP lets each trajectory adapt its own step size and primal weight and make its own restart and termination decisions, while stacking all iterates into dense matrices multiplied by $A$ and $A^\\top$. We implement MT-FP on an Ascend neural processing unit (NPU) and test it on 159 MIPLIB 2017 instances over three seeds (477 runs each, 600-second limit). Eight SpMM trajectories raise feasible runs from 136 to 148 over a single-trajectory sparse matrix-vector multiplication (SpMV) baseline and, on 132 joint successes, improve incumbents in 112 runs and cut mean time to first feasibility by 14.73 seconds. An ablation with eight trajectories isolates each mechanism: repeated SpMV improves incumbents but slows mean first-feasible time by 3.32 seconds, whereas SpMM raises median LP iterations $2.80\\times$, doubles completed pump rounds, and cuts mean first-feasible time by 23.99 seconds. Trajectory width and block multiplication are therefore jointly necessary: width diversifies the search; SpMM turns it into faster, higher-quality solutions.",
+        "abstract_url": "https://arxiv.org/abs/2612.07691v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.07691",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07691v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Longfei Wang, Junyan Liu, Fan Zhang, Xianfei Jin, Zhuo Liu, Yuan Wang, Jie Sun, Xiaodong Luo",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A multi-trajectory feasibility pump with shared-matrix batched PDLP on Ascend neural processing units",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

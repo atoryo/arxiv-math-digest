@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.06590",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Physics-informed neural networks (PINNs) minimise the residuals of partial differential equations and are known to struggle with stiff problems, such as the weakly compressible regime of the Euler equations at small Mach number $\\varepsilon$. We propose an asymptotic-preserving PINN (AP-PINN) for the barotropic Euler equations, built on the low Mach number expansion $(\\rho, \\mathbf{u}) = (\\rho_0, \\mathbf{u}_0) + \\varepsilon^2(\\rho_2, \\mathbf{u}_2) + \\mathcal{O}(\\varepsilon^3)$. The leading-order velocity is a neural network followed by an exact discrete Leray projection; the pressure and density corrections and the curl-free part of $\\mathbf{u}_2$ follow from spectral elliptic solves; and only the solenoidal part of $\\mathbf{u}_2$ is learned, from a vorticity closure which we derive. Hence, one trained network serves every $\\varepsilon$, and $\\operatorname{div}_x\\mathbf{u}/\\varepsilon^2$ is independent of $\\varepsilon$ by construction. On the Taylor--Green vortex, the AP-PINN has velocity errors below $2\\%$ and reproduces the divergence of the compressible correction within about $1\\%$, uniformly for $\\varepsilon$ from $10^{-3}$ to $10^{-1}$, whereas vanilla PINNs of the compressible equations deteriorate as $\\varepsilon$ decreases. On the Kelvin--Helmholtz instability, neither the AP-PINN nor a vanilla PINN reproduces the roll-up from the residuals alone. With four reference snapshots per Mach number as data, the AP-PINN is the most accurate method tested between the snapshots, with errors up to three times smaller than vanilla PINNs with the same data and two to six times smaller than a data-only network. No method extrapolates reliably beyond the last snapshot, although larger networks reduce the error of the AP-PINN there, unlike that of the vanilla PINNs.",
+        "abstract_url": "https://arxiv.org/abs/2612.06590v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.06590",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "cs.LG",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06590v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Megala Anandan",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

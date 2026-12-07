@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.05605",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "High order and weighted essentially non oscillatory (WENO) discretizations are widely used to resolve sharp features in hyperbolic conservation laws, yet their behavior across elliptic and parabolic free boundaries where solutions are $C^{1,1}$ rather than discontinuous is governed by fundamentally different mechanisms. In this paper, we establish a rigorous analytical and numerical framework identifying when nonlinear WENO weights and high order stencils succeed or fail in obstacle-type variational inequalities.Focusing first on a gradient tuned symmetric WENO3 Laplacian coupled with a differentiable $C^1$ squared penalty, we prove three structural barriers (i) its linear limit reduces to a wide $2h$ stencil with an undamped checkerboard null mode and four times the truncation error of the standard five-point Laplacian, (ii) nonlinear and gradient-tuned weights violate monotonicity, precluding $M$ matrix and Barles Souganidis convergence guarantees, and (iii) gradient mismatch sensors fail to detect free boundaries where $\\nabla u$ is continuous, while projection renders the squared penalty identically zero. To overcome these barriers, we prove uniform viscosity-solution convergence as $h\\to0$ for standard projected schemes, penalty only schemes ($\\varepsilon=h^4$), monotone restricted WENO variants, and an abstract filtered scheme that blends a monotone operator with a fourth order central stencil. Extensive benchmarks across 1D/2D obstacle problems, the Signorini thin-obstacle problem ($C^{1,1/2}$ regularity), and American option pricing under Black Scholes and Merton jump-diffusion dynamics confirm that filtered fourth-order schemes guarantee stability and achieve true fourth-order accuracy whenever the free boundary aligns with a grid node, while remaining second-order on unaligned grids.",
+        "abstract_url": "https://arxiv.org/abs/2612.05605v2",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.05605",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.05605v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Peeyush Singh",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "High-Order and WENO Discretizations for Elliptic Obstacle and Free-Boundary Problems: Monotonicity Barriers, Filtered Schemes, and IMEX Acceleration",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

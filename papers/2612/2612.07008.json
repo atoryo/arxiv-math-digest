@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.07008",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Bundle adjustment is a nonlinear least-squares problem for jointly refining camera parameters and 3D point coordinates from observations in multiple images. We develop preconditioned Krylov methods for the sparse linear least-squares subproblems arising in its iterative solution. Structured QR factorization eliminates point variables, yielding a reduced least-squares problem involving only camera variables. Block-Jacobi preconditioning is augmented with a coarse space constructed from the seven geometric gauge directions. We study both an explicit deflation correction and a deflated CGNR (DCGNR) formulation. Experiments on all 98 problems in the BAL collection compare the methods at a common normal-residual tolerance. Gauge deflation reduces iterations and measured total linear-solver time throughout four dataset families, while larger Ladybug problems exhibit mixed gains. Compared with explicit deflation, DCGNR generally requires similar numbers of iterations and less setup time. The results support gauge-based coarse-space construction and motivate local enrichment for future multilevel methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.07008v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.07008",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07008v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Saaya Fukuoka, Rui Peng Li",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Preconditioned Krylov Subspace Methods for Least-Squares Problems in Bundle Adjustment",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

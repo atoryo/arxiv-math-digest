@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.06873",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study a thresholding scheme of Merriman-Bence-Osher type for the half-harmonic map heat flow from the flat torus $\\mathbb{T}^d$ into the unit sphere $\\mathbb{S}^m$. For $d=1$ this flow, also called the Plateau flow, is a nonlocal, conformally invariant analogue of the Plateau problem. Whether it develops singularities in finite time is open. Each time step of the scheme consists of an exact time step (of size $h$) of the fractional heat equation, i.e. convolution with the periodic heat kernel, followed by pointwise normalization. Based on FFT this scheme allows an extremely efficient implementation. The main topic of this paper is a detailed stability and error analysis of this method. For the semi-discrete scheme we prove stability in the Lipschitz seminorm and first-order in $h$ convergence in $L^2$. The time discretization is combined with a Fourier-Galerkin discretization in space. For this fully discrete scheme we prove stability and an error bound of order $h+N^{-(p-1)}$, where $N$ is the maximal frequency in the discrete Fourier space and $p \\geq 2$ relates to the smoothness of the solution $u$. For proving this error bound we need the condition $N\\gtrsim|\\ln h|/h$ to be satisfied. We discuss the role of this condition in our analysis. Numerical experiments confirm first-order convergence in time and exponential convergence in space (for sufficiently smooth solutions).",
+        "abstract_url": "https://arxiv.org/abs/2612.06873v1",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "new",
+        "arxiv_id": "2612.06873",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.AP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06873v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Kilian Koch, Christof Melcher, Nam Anh Nguyen, Arnold Reusken",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Numerical analysis of a Fourier-spectral thresholding scheme for the half-harmonic map heat flow",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

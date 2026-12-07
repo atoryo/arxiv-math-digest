@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2608.01003",
+  "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-07T05:59:00.468743+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-07T00:00:00-05:00",
+          "item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The computation of the action of a matrix function on a vector, $f(A)b$, is a major computational bottleneck for large, sparse matrices when unfavorable spectral distributions cause standard Krylov subspace methods to stagnate. We propose a framework for preconditioning $f(A)b$ based on its Cauchy integral representation. By exploiting the shift-invariance of Krylov subspaces, we generate a single preconditioned Krylov basis for the entire contour and decouple the shift-dependent preconditioner from the contour integral, leading to two complementary methods. First, for rational shift-and-invert preconditioning, we analyze the conditioning trade-off governed by the shift parameter and derive a closed form stabilized by Double Modified Gram-Schmidt reorthogonalization. Second, we use matrix-free polynomial preconditioning in the Newton basis; to ensure computational efficiency and numerical stability along large integration contours and near singularities of $f$, we combine a Schur decomposition of the Hessenberg matrix with a dual-regime quadrature scaling and deflation of the preconditioned operator. Unlike algebraic polynomial transformations for $A^{-1/2}$, the contour-based formulation avoids sign ambiguities. Numerical experiments on the 2D Laplacian with $f(A) = \\exp(-cA)$ and on a Hermitian positive definite operator arising from Lattice Quantum Chromodynamics with $f(A) = A^{-1/2}$ (required for the matrix sign function), demonstrate substantial reductions in Krylov subspace dimension and, in stiff or deflated regimes, in matrix-vector multiplication cost; because the preconditioner and deflated subspace depend only on $A$, the approach would be particularly advantageous when evaluating $f(A)b_i$ for multiple right-hand sides $b_i$.",
+        "abstract_url": "https://arxiv.org/abs/2608.01003v2",
+        "announcement_date": "2026-12-07",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.01003",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "hep-lat"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-07T05:59:00.468743+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.01003v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-07T05:59:00.514988+00:00",
+        "rss_creator": "Gustavo Ramirez-Hidalgo",
+        "rss_item_pub_date": "Mon, 07 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Integral-Based Framework for Preconditioning $f(A)b$",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
