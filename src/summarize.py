@@ -13,6 +13,7 @@ from digest_history import paper_path, read, write
 from gemini_summary import (
     CONFIG,
     PROMPT_VERSION,
+    INPUT_SCOPE,
     SCHEMA_VERSION,
     SYSTEM,
     Output,
@@ -128,7 +129,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
             reasons.append(model + ": 無料利用未確認")
             continue
         options = cfg["models"][model] | cfg["priority_options"].get(grade, {})
-        if options["scope"] != "abstract":
+        if options["scope"] != INPUT_SCOPE:
             raise Blocked("対応する入力範囲は abstract のみ")
         # トークナイザによる追加 API 呼び出しを避け、UTF-8 長と構造化指定の余裕分で事前検査。
         budget = (
@@ -168,7 +169,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
             "ids": [p["arxiv_id"] for p in inputs],
             "prompt_version": PROMPT_VERSION,
             "summary_schema_version": SCHEMA_VERSION,
-            "scope": "abstract",
+            "scope": INPUT_SCOPE,
             "options": options,
         }
         put(root, day(now), key, event)
@@ -223,7 +224,7 @@ def finish(root, key, event, summaries, reason, tokens, now, diagnostic=None):
             "model": event["model"],
             "prompt_version": PROMPT_VERSION,
             "summary_schema_version": SCHEMA_VERSION,
-            "input_scope": "abstract",
+            "input_scope": INPUT_SCOPE,
             "generated_at": None if reason else now.isoformat(),
             "request_id": key,
             "request_tokens": tokens,
