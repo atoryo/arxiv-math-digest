@@ -27,6 +27,7 @@ from gemini_summary import (
 from history_branch import update
 from math_quality import QualityError, prepare
 from summary_budget import day, events, available_in, prior, put
+from summary_retry import Attempt, FIXES
 from summary_recovery import list_open, manage
 from arxiv_sources import verification_paper
 
@@ -67,17 +68,27 @@ class ShortLimit(Blocked):
         self.delay = delay
 
 
-def plan(root, cfg, mode, verified, now, key, paper=None):
+def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None):
     control = root / "gemini-usage" / "control.json"
     if control.exists() and read(control)["stop"]:
         raise Blocked("停止中。reservations でキーを確認してください")
     persist = mode == "persist"
-    if mode in {"smoke", "paper"}:
+    if retry:
+        (meta,) = retry.inputs
+        if persist:
+            entry = read(paper_path(root, meta["arxiv_id"]))["versions"]["1"]
+            if entry.get("summary_request") != retry.request_id or entry["summary_status"] != "failed":
+                raise Blocked("再生成元の確定状態が変更されました")
+            if entry["summary_attempts"] >= cfg["max_attempts"] + entry.get("manual_retry_credits", 0):
+                raise Blocked("再生成の累積試行上限")
+        grade, _ = classify(meta, cfg["rules"])
+        queue = [(0, "", meta["arxiv_id"], grade, meta)]
+    elif mode in {"smoke", "paper"}:
         meta = SMOKE if mode == "smoke" else paper
         grade, _ = classify(meta, cfg["rules"])
         queue = [(0, "", meta["arxiv_id"], grade, meta)]
     else:
-        queue = select(root, cfg, now, persist)
+        queue = [r for r in select(root, cfg, now, persist) if r[2] not in skip]
     if not queue:
         return None
     if mode != "smoke":
@@ -116,7 +127,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
                 summary_attempts=entry.get("summary_attempts", 0) + 1,
             )
             write(path, doc)
-        return inputs, None, {"input_error": str(error)}
+        return inputs, None, {"input_error": str(error), "ids": [error.paper_id]}
     payload = json.dumps(protected, ensure_ascii=False)
     history = prior(root, now)
     if any(e.get("reason") == "http_429" and e["day"] == str(day(now)) for e in history):
@@ -129,6 +140,8 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
             reasons.append(model + ": 無料利用未確認")
             continue
         options = cfg["models"][model] | cfg["priority_options"].get(grade, {})
+        if retry:
+            options["detail"] = options.get("detail", "") + retry.instruction()
         if options["scope"] != INPUT_SCOPE:
             raise Blocked("対応する入力範囲は abstract のみ")
         # トークナイザによる追加 API 呼び出しを避け、UTF-8 長と構造化指定の余裕分で事前検査。
@@ -156,6 +169,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
             reasons.append(model + ": 短期上限")
             continue
         event = {
+            "retry_of": retry.request_id if retry else None,
             "day": str(day(now)),
             "timestamp": now.timestamp(),
             "status": "reserved",
@@ -172,7 +186,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
             "scope": INPUT_SCOPE,
             "options": options,
         }
-        put(root, day(now), key, event)
+        retry_allowed = not retry and len(inputs) == 1
         if persist:
             for p in inputs:
                 path = paper_path(root, p["arxiv_id"])
@@ -183,7 +197,12 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
                     summary_request=key,
                     summary_attempts=entry.get("summary_attempts", 0) + 1,
                 )
+                retry_allowed &= entry["summary_attempts"] < cfg["max_attempts"] + entry.get(
+                    "manual_retry_credits", 0
+                )
                 write(path, doc)
+        event["retry_allowed"] = retry_allowed
+        put(root, day(now), key, event)
         return inputs, payload, event
     if delays:
         raise ShortLimit(min(delays))
@@ -284,28 +303,89 @@ def execute(
     deadline = monotonic() + seconds
     paper = verification_paper(argument) if mode == "paper" else None
     remaining = maximum if mode == "persist" else 1
-    while remaining and monotonic() < deadline:
-        settings = dict(cfg, batch_size=min(remaining, cfg["batch_size"]))
-        try:
-            count, failed = one(mode, settings, code, transaction, send, paper, deadline, monotonic)
-        except ShortLimit as limit:
-            if limit.delay >= deadline - monotonic():
-                print("短期上限の解除が期限外のため終了")
+    regenerations = cfg.get("max_regenerations", 0)
+    if regenerations not in (0, 1):
+        raise Blocked("再生成上限は0または1")
+    retry_enabled = regenerations == 1 and mode in {"paper", "persist"}
+    seen, failed = set(), set()
+    retry = None
+    report = dict(
+        success=0,
+        failed=0,
+        regenerations=0,
+        reservations=0,
+        reserved_input=0,
+        reported_tokens={},
+        unconfirmed=0,
+        stop="deadline",
+    )
+    try:
+        while (remaining or retry) and monotonic() < deadline:
+            settings = dict(cfg, batch_size=1 if retry_enabled else min(remaining, cfg["batch_size"]))
+            try:
+                result = one(
+                    mode,
+                    settings,
+                    code,
+                    transaction,
+                    send,
+                    paper,
+                    deadline,
+                    monotonic,
+                    seen,
+                    retry,
+                    report,
+                )
+            except ShortLimit as limit:
+                if limit.delay >= deadline - monotonic():
+                    report["stop"] = "short_limit_deadline"
+                    break
+                sleep(limit.delay)
+                continue
+            except DailyLimit:
+                report["stop"] = "quota_limit"
                 break
-            sleep(limit.delay)
-            continue
-        except DailyLimit as limit:
-            print(limit)
-            break
-        if failed:
-            return 1
-        if not count:
-            break
-        remaining -= count
-    return 0
+            if not result:
+                report["stop"] = "no_candidates"
+                break
+            if not retry:
+                remaining -= len(result.ids)
+            seen.update(result.ids)
+            if result.reason:
+                failed.update(result.ids)
+                if retry_enabled and result.retry_allowed and not retry and result.reason in FIXES:
+                    retry = result
+                    continue
+                local = result.reason in FIXES or result.reason in {
+                    "generation_not_stop",
+                    "candidate_count",
+                    "source_token_collision",
+                    "latex_extraction_failed",
+                    "unsupported_undelimited_latex",
+                }
+                if not local or mode != "persist":
+                    report["stop"] = result.reason
+                    break
+            else:
+                failed.difference_update(result.ids)
+                report["success"] += len(result.ids)
+            retry = None
+            if remaining <= 0:
+                report["stop"] = "max_papers"
+                break
+    except KeyboardInterrupt:
+        report["stop"] = "interrupted"
+        raise
+    except Exception:
+        report["stop"] = "reservation_or_processing_error"
+        raise
+    finally:
+        report["failed"] = len(failed)
+        print("実行集計", json.dumps(report, ensure_ascii=False))
+    return int(bool(failed) or (mode == "paper" and report["success"] == 0))
 
 
-def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
+def one(mode, cfg, code, transaction, send, paper, deadline, monotonic, seen, retry, report):
     verified = set(os.environ.get("GEMINI_VERIFIED_FREE_MODELS", "").split(","))
     if os.environ.get("GEMINI_BILLING_DISABLED") != "true" or not os.environ.get("GEMINI_API_KEY"):
         raise Blocked("未課金設定の確認と API キーが必要")
@@ -314,15 +394,18 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
     def reserve(root):
         # 新しい履歴形式であることを検証。履歴ブランチの初期化は観測処理が担当。
         read(root / "cursor.json")
-        return plan(root, cfg, mode, verified, datetime.now(UTC), key, paper)
+        return plan(root, cfg, mode, verified, datetime.now(UTC), key, paper, skip=seen, retry=retry)
 
     planned = transaction(code, False, reserve)
     if not planned:
         print("要約候補 0 件")
-        return 0, False
+        return None
     inputs, payload, event = planned
     if payload is None:
-        return 0, True
+        return Attempt(event["ids"], event["input_error"])
+    report["reservations"] += 1
+    report["reserved_input"] += event["reserved_input"]
+    report["unconfirmed"] += 1
     summaries, tokens, reason = {}, {}, None
     diagnostic = {"finish_reason": None, "issues": []}
     now = datetime.now(UTC)
@@ -334,6 +417,8 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
         reason = "reservation_expired"
     else:
         try:
+            if retry:
+                report["regenerations"] += 1
             text, tokens = send(
                 event["model"],
                 payload,
@@ -355,18 +440,24 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
         except OutputError as error:
             reason = str(error)
             diagnostic["issues"] = error.issues
+            if hasattr(error, "statistics"):
+                diagnostic["statistics"] = error.statistics
         except QualityError as error:
             reason = str(error)
             diagnostic["issues"] = [{"code": reason, "path": list(error.path)}]
         except Exception as exc:  # noqa: BLE001 -- SDK の例外詳細には秘密情報が含まれ得る。
             # SDK 例外・モデル出力・キーをログに含めない。失敗時も予約は消さない。
             reason = api_failure(exc)
-    diagnostic["reason"] = reason
+    diagnostic.update(reason=reason, request_id=key, retry_of=event["retry_of"])
+    for name, value in tokens.items():
+        if isinstance(value, int):
+            report["reported_tokens"][name] = report["reported_tokens"].get(name, 0) + value
     transaction(
         code,
         False,
         lambda root: finish(root, key, event, summaries, reason, tokens, datetime.now(UTC), diagnostic),
     )
+    report["unconfirmed"] -= 1
     print(f"{mode}: {len(inputs)} 件、{event['model']}、{reason or 'success'}")
     if reason:
         print("生成診断:", json.dumps(diagnostic, ensure_ascii=False))
@@ -385,7 +476,14 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
         Path("gemini-preview.json").write_text(
             json.dumps(summaries, ensure_ascii=False, indent=2), encoding="utf-8"
         )
-    return len(inputs), bool(reason)
+    return Attempt(
+        event["ids"],
+        reason,
+        key,
+        inputs,
+        diagnostic["issues"],
+        event["retry_allowed"] and diagnostic["finish_reason"] == "STOP",
+    )
 
 
 if __name__ == "__main__":
@@ -397,12 +495,16 @@ if __name__ == "__main__":
     parser.add_argument("--argument", default="")
     parser.add_argument("--max-papers", type=int)
     parser.add_argument("--max-seconds", type=int)
+    parser.add_argument("--max-regenerations", type=int, choices=[0, 1])
     args = parser.parse_args()
+    cfg = json.loads(CONFIG.read_text())
+    if args.max_regenerations is not None:
+        cfg["max_regenerations"] = args.max_regenerations
     try:
         raise SystemExit(
             execute(
                 args.mode,
-                json.loads(CONFIG.read_text()),
+                cfg,
                 Path.cwd(),
                 argument=args.argument,
                 max_papers=args.max_papers,

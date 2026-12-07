@@ -7,6 +7,10 @@ on:
         type: choice
         default: offline
         options: [offline, plan, reservations, recover, unlock, smoke, preview, paper, persist]
+      regenerate:
+        description: paper / persist で個別の検証失敗時に追加の1リクエストを許可する
+        type: boolean
+        default: false
       diagnostics:
         description: paper が失敗した場合に診断コード・項目位置・終了理由を1日保存
         type: boolean
@@ -76,11 +80,12 @@ jobs:
           REQUEST: ${{ inputs.argument }}
           MAX_PAPERS: ${{ inputs.max_papers }}
           GEMINI_PAPER_DIAGNOSTICS: ${{ inputs.diagnostics }}
+          MAX_REGENERATIONS: ${{ inputs.regenerate && 1 || 0 }}
           MAX_SECONDS: ${{ inputs.max_seconds }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_BILLING_DISABLED: ${{ vars.GEMINI_BILLING_DISABLED }}
           GEMINI_VERIFIED_FREE_MODELS: ${{ vars.GEMINI_VERIFIED_FREE_MODELS }}
-        run: python src/summarize.py "$MODE" --argument="$REQUEST" --max-papers="$MAX_PAPERS" --max-seconds="$MAX_SECONDS"
+        run: python src/summarize.py "$MODE" --argument="$REQUEST" --max-papers="$MAX_PAPERS" --max-seconds="$MAX_SECONDS" --max-regenerations="$MAX_REGENERATIONS"
       - if: (inputs.mode == 'smoke' || inputs.mode == 'preview' || inputs.mode == 'paper') && hashFiles('gemini-preview.json') != ''
         uses: actions/upload-artifact@v6
         with:
