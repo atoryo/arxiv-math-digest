@@ -108,7 +108,7 @@ def parse_item(item):
                 pdf_url=f"https://arxiv.org/pdf/{paper_id}v{version}")
 
 
-def enrich(client, records):
+def enrich(client, records, *, fill_abstract=False):
     """既知の版付き ID を分割し、短いページでも受領件数だけ進める。"""
     by_id = {f"{p['arxiv_id']}v{p['version']}": p for p in records}
     ids = list(by_id)
@@ -126,11 +126,14 @@ def enrich(client, records):
                     raise SourceError("API の版付き ID が不一致または重複")
                 primary = entry.find(X + "primary_category")
                 categories = [c.get("term") for c in entry.findall(A + "category") if c.get("term")]
-                by_id[key].update(
+                paper = by_id[key]
+                paper.update(
                     authors=[field(a, A + "name") for a in entry.findall(A + "author")] or None,
                     primary_category=primary.get("term") if primary is not None else None,
-                    categories=list(dict.fromkeys(by_id[key]["categories"] + categories)),
+                    categories=list(dict.fromkeys(paper["categories"] + categories)),
                     submitted_at=field(entry, A + "published"), updated_at=field(entry, A + "updated"))
+                if fill_abstract and not paper["abstract"]:
+                    paper["abstract"] = (entry.findtext(A + "summary") or "").strip() or None
                 seen.add(key)
 
 

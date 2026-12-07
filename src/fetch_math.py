@@ -77,6 +77,7 @@ def collect(day, revisions=False, client=None, *, mode="period", xml_dir=None, o
             if len(items) < 2000:
                 add_items(items, info)
             else:
+                aggregate = info
                 for suffix in MATH:
                     try:
                         other_batch, subset, info = feed(client, "math." + suffix, diagnostics, xml_dir)
@@ -85,10 +86,15 @@ def collect(day, revisions=False, client=None, *, mode="period", xml_dir=None, o
                         add_items(subset, info)
                     except SOURCE_ERRORS as error:
                         report["errors"].append(f"math.{suffix}: {error}")
+                if observation_only and report["errors"]:
+                    # カテゴリ別取得が部分失敗でも、受信済みの全体 RSS を保持する。
+                    add_items(items, aggregate)
             if records:
                 status = "success" if mode == "latest" else "coverage_unknown"
                 if not observation_only:
                     enrich(client, records.values())
+            elif observation_only and items:
+                status = "success"
     except SOURCE_ERRORS as error:
         report["errors"].append(str(error))
     if report["errors"]:

@@ -49,9 +49,18 @@ period_coverage は period では常に unknown、latest では not_applicable �
 
 ワークフローがデフォルトブランチに入った後、Actions → **Fetch arXiv mathematics** → **Run workflow** から実行します。最新 RSS を確認するときは latest を選び、日付欄を空欄にします。期間照合は period を選びます。標準 Ubuntu ランナーで単体テストと取得を実行し、ログに件数とエラー、Artifact **arxiv-math** に JSON と受信した RSS XML を保存します。保存期間は1日です。取得用ジョブは手動起動のみで、Secrets は不要です。プライベートリポジトリではアカウントの無料利用枠が適用されます。
 
-## 観測履歴の保存（第6.3段階）
+## arXiv の定期観測とメタデータ補完（第6.5段階）
 
-**Observe arXiv history** は latest で数学全体を観測します。改訂・クロスリストを含む受信項目を先に取り込み、後段で版ごとの Atom メタデータを補完します。配信対象の選別は将来の処理です。
+**Observe arXiv history** は、arXiv の公式数学全体 RSS（`https://rss.arxiv.org/rss/math`）を観測します。改訂・クロスリストを含む受信項目を版ごとに保存し、後段で Atom メタデータを補完します。既存のオフライン一次選別は保存済みメタデータを参照できます。観測ワークフローから Gemini API や Discord への通信は発生しません。重要論文の日次通知は今後の配信段階で扱います。
+
+### 定期観測の有効化
+
+GitHub Actions の cron は `13,43 * * * *` です。UTC・日本時間とも毎時13分と43分が起動予定で、定期観測の保存ジョブはデフォルトブランチでのみ実行されます。
+
+1. 既定では無効です。有効にするには、GitHub の **Settings → Secrets and variables → Actions → Variables → New repository variable** で `ARXIV_OBSERVE_ENABLED` を作り、値を `true` にします。
+2. 無効にするには変数を削除するか `false` に変更します。すでに開始した実行は Actions 画面で確認できます。手動実行はこの変数と独立しています。
+
+GitHub の負荷により、定期起動は遅延または欠落することがあります。公開リポジトリでは、リポジトリのアクティビティが60日間ないと定期ワークフローが無効になります。必要に応じて Actions 画面でワークフローを再有効化してください。標準の Ubuntu ランナーと既存の GitHub・arXiv の機能を使用し、追加の有料サービスは不要です。Actions の課金条件はリポジトリの公開設定とアカウントの無料利用枠に従います。[GitHub Actions の定期実行](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
 ### 保存先と読み方
 
@@ -61,17 +70,19 @@ period_coverage は period では常に unknown、latest では not_applicable �
 |---|---|
 |papers/YYMM/ID.json|版なし ID ごとに1ファイル。旧形式 ID のスラッシュはアンダースコアに変換。versions に各版の metadata、告知種別・バッチ・出典と3種類の処理状態を保存|
 |pending/IDvN.json|Atom 補完を待つ版と最終試行日時。成功した版はキューから取り除く|
-|runs/YYYY-MM/UTC時刻.json|実行ごとの RSS 成否、フィード別 HTTP・項目数・内容ハッシュ、観測件数、前回バッチ、疑わしい期間、補完試行結果|
+|runs/YYYY-MM/UTC時刻.json|実行ごとの RSS 成否、フィード別 HTTP・項目数・内容ハッシュ、バッチ状態、観測件数、前回バッチ、疑わしい期間、補完試行・成功・失敗・残件数|
 |cursor.json|最後の正常な RSS 観測、バッチ識別子、内容ハッシュ、未確認期間・一覧再照合の状態|
 |listing-candidates/YYMM/ID.json|公式 recent 一覧で見つかった、当時 RSS 履歴にない ID と出典。後で RSS に現れたかは papers と照合できる|
 
 履歴から要約候補を読むには、各版の `metadata_status == "complete"` と `summary_status == "pending"` を調べます。`delivery_status` は独立しています。初回・最終観測時刻は RSS 受信時の UTC です。告知日の深夜、API の初回投稿時刻、一覧での発見時刻を実公開時刻には使用しません。last_absent_at と public_at は null です。以前のバッチに不在だった証拠は最新フィードから作れません。[RSS 仕様](https://info.arxiv.org/help/rss_specifications.html)・[公開スケジュール](https://info.arxiv.org/help/availability.html)・[Atom API](https://info.arxiv.org/help/api/user-manual.html)
 
-同じ版・同じ告知の再観測では既存レコードを使い、初回観測と将来の処理状態を保持します。各回の観測履歴と最終観測時刻は新しいデータです。Atom は未補完の版のみを1回最大50件、未試行・最終試行が古いものから取得します。RSS から消えた後も再試行できます。
+同じ版・同じ告知の再観測では既存レコードを使い、初回観測と既存の処理状態を保持します。RSS の ID・版・タイトル・カテゴリ・入手できた概要は受信時に保存します。著者一覧・主カテゴリ・初回投稿日時・更新日時は Atom で補完し、概要が RSS から得られなかった場合も Atom から補います。補完済みの版は再投入されません。正常な空フィード、再観測、RSS 取得失敗でも、未補完の版があれば処理します。
+
+Atom は未試行または最終試行が古い順に、1回最大50版を既存のバッチリクエストで取得します。649件がすべて未補完の別々の版なら、各回が上限まで正常に進む場合に13回、初回からおよそ6時間を要します。短い応答や一部失敗、実行欠落がある場合は後続回に繰り越します。上限は既存の50版を維持し、HTTP リクエストは単一クライアントが直列に3.1秒以上の間隔で送ります。一時障害には既存の待機・再試行を適用します。[arXiv API 利用条件](https://info.arxiv.org/help/api/tou.html)
 
 ### 取得漏れの扱い
 
-RSS 失敗・部分取得、正常観測の間隔が24時間超、告知日の飛びや逆行、失敗後の再開を「網羅性不明」として履歴に残します。初回より前は観測履歴がありません。失敗開始時に直前の正常観測がなければ疑わしい期間の開始は null です。正常な空フィードも観測として記録します。同じ告知日でも項目が変化したかを内容ハッシュで比較できます。
+RSS 失敗・部分取得、正常観測の間隔が24時間超（定期実行時は90分超）、告知日の飛びや逆行、失敗後の再開を「網羅性不明」として履歴に残します。初回より前は観測履歴がありません。失敗開始時に直前の正常観測がなければ疑わしい期間の開始は null です。正常な空フィードも観測として記録します。RSS チャンネルの `pubDate` を前回の正常観測と比較して新しいバッチを判定し、同一告知日時の内容変化をハッシュで区別します。
 
 ギャップ検出後に RSS が読めた時は、数学の recent 一覧をページ送りし、RSS 履歴にない ID を照合候補として保存します。一覧取得の失敗は次回も再試行します。recent は直近5掲載日が対象です。月別一覧もありますが、当時の RSS の全項目、版、告知種別、受信時刻を再現できません。候補が見つかってもギャップを解消済みにはしません。障害中に開始できなかった実行や、正常観測の間で起きた短時間の変更をすべて検出することもできません。[公式一覧の実装](https://github.com/arXiv/arxiv-browse/blob/53ca6ddec994142b4e0bfaca3092252aca7e2a05/browse/controllers/list_page/__init__.py)・[公式 RSS のルート](https://github.com/arXiv/arxiv-rss/blob/869694596189ed1a8f55da591d13a02ef789fe05/feed/routes.py)
 
@@ -79,11 +90,11 @@ RSS 失敗・部分取得、正常観測の間隔が24時間超、告知日の�
 
 1. デフォルトブランチへのマージ後、Actions → **Observe arXiv history** → **Run workflow**。初回は既定の dry-run で、取得・補完・JSON 生成・ローカルコミットを一時ディレクトリで検証します。
 2. 保存する場合はデフォルトブランチで dry-run のチェックを外します。実行後に GitHub のブランチ選択から **digest-data** を開き、最新の runs と papers を確認します。取得・補完・一覧照合に失敗した場合も保存可能な履歴を先にコミットし、ジョブは失敗を返します。
-3. もう一度実行すると、同じ版に対する補完の attempted 件数、前回バッチ、最終観測時刻を確認できます。データ保存自体が失敗した場合、その実行の証拠は Actions ログに残ります。
+3. **Job Summary** で観測日時・告知バッチ・RSS 状態・件数・補完進捗・網羅性の注記・保存結果を確認します。観測・初回・既知は版なし ID で数えます。改訂は改訂告知があった ID の件数で、初回・既知と重複し得ます。補完は版単位です。保存実行後に再観測すると、前回までに補完済みの版が再試行されないことを確認できます。永続保存に失敗すると、Job Summary とログに失敗が出ます。
 
 標準 Ubuntu ランナーを使い、dry-run ジョブは contents: read、保存ジョブだけ contents: write を要求します。GitHub の権限はブランチ単位ではないため、コード側で書込先を固定し、保存ジョブの実行元をデフォルトブランチに限定します。環境変数、認証ヘッダー、例外の生テキスト、実行者情報は履歴に保存しません。論文著者名・タイトル・概要は arXiv の公開書誌情報です。費用はアカウントの Actions 無料枠に依存します。
 
-concurrency で実行を直列化し、さらに Git の読み取り時点の先端を条件として更新します。競合時には保存を中断します。データに差分がなければコミットを作成しません。通常の再観測は新しい runs 履歴があるためコミットが生じます。
+既存の `digest-data-writer` グループで、要約処理と観測ジョブを直列化します。無効な定期観測はグループに入りません。実行中の処理は後続ジョブによってキャンセルされませんが、GitHub Actions の既定の待機枠は1件で、後続ジョブが先に待機していた実行を置き換えることがあります。実行順と全回の完走は保証されません。保存時は Git の読み取り時点の先端を条件として更新し、先端が変わっていれば保存を中断します。通常の再観測でも runs 履歴が追加されます。[GitHub Actions の排他制御](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency)
 
 ## 第7段階：Abstract の日本語要約
 
