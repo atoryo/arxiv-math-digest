@@ -191,9 +191,9 @@ class DiagnosticsTests(unittest.TestCase):
             )
             for text, ja in statements
         ]
-        row = response(source["arxiv_id"]) | {"results": results}
+        row = response(source["arxiv_id"]) | {"results": results, "unknowns": []}
         content = validate(json.dumps({"papers": [row]}), [source])[source["arxiv_id"]]
-        self.assertEqual(content["prompt_version"], "abstract-ja-5")
+        self.assertEqual(content["prompt_version"], "abstract-ja-6")
         self.assertEqual(content["summary_schema_version"], 2)
         self.assertEqual(len(content["results"]), len(results))
         for stored, generated in zip(content["results"], results, strict=True):

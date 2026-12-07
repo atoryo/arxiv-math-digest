@@ -126,8 +126,7 @@ class FormulaTests(unittest.TestCase):
             self.assertNotIn("proper morphism", payload[0]["recommended_terms"])
             with self.assertRaisesRegex(QualityError, "terminology"):
                 checked(paper, summary=bad)
-            with self.assertRaisesRegex(QualityError, "unknowns"):
-                checked(paper, unknowns=[])
+            self.assertTrue(checked(paper, unknowns=[])["unknowns"])
 
     def test_completed_legacy_entry_stays_excluded(self):
         old = dict(
@@ -176,3 +175,59 @@ class FormulaTests(unittest.TestCase):
             self.assertEqual(event["input_error"], "latex_extraction_failed")
             self.assertEqual(read(path)["versions"]["1"]["summary_failure"], event["input_error"])
             self.assertFalse((root / "gemini-usage").exists())
+
+
+class UnknownsTests(unittest.TestCase):
+    def test_prisms_empty_unknowns_and_only_methods_null(self):
+        # 1905.08229v1 の診断に合う縮約例。実際に null だった欄は不明。
+        paper = source("We introduce prisms.", "Prisms and Prismatic Cohomology", "1905.08229")
+        item = claim(paper["abstract"]) | {"unknowns": [], "assumptions": []}
+        content = checked(
+            paper, methods=None, assumptions="条件", prior_work="比較", unknowns=[], results=[item]
+        )
+        self.assertEqual(
+            content["unknowns"], ["Abstract に基づく生成結果では、具体的な研究方法は未確認です。"]
+        )
+        self.assertEqual(content["quality"]["unknowns"], {"model_count": 0, "added": {"methods": 0}})
+        self.assertEqual(content["results"][0]["unknowns"], [])
+        self.assertEqual(content["results"][0]["assumptions"], [])
+        self.assertIsNone(content["methods"])
+
+    def test_multiple_nulls_preserve_model_notes_and_provenance_on_repetition(self):
+        from math_quality import complete_unknowns
+
+        existing = [
+            "証明の適用範囲は未確認。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+        ]
+        content = checked(source("Example"), unknowns=existing)
+        self.assertEqual(content["unknowns"][:2], existing)
+        self.assertEqual(len(content["unknowns"]), 4)
+        self.assertEqual(
+            content["quality"]["unknowns"], {"model_count": 2, "added": {"methods": 2, "prior_work": 3}}
+        )
+        snapshot = json.loads(json.dumps(content))
+        complete_unknowns(content)
+        self.assertEqual(content, snapshot)
+        for key in ("assumptions", "methods", "prior_work", "conclusions"):
+            self.assertIsNone(content[key])
+
+    def test_nonnull_fields_and_empty_lists(self):
+        content = checked(
+            source("Example"), assumptions="条件", methods="方法", prior_work="比較", unknowns=[]
+        )
+        self.assertEqual(content["unknowns"], [])
+        self.assertEqual(content["quality"]["unknowns"], {"model_count": 0, "added": {}})
+
+    def test_schema_errors_precede_completion(self):
+        from gemini_summary import OutputError
+
+        for updates, code in [
+            ({}, "missing_field"),
+            ({"unknowns": None}, "field_type"),
+            ({"unknowns": [3]}, "field_type"),
+        ]:
+            row = response(ID)
+            del row["unknowns"]
+            with self.subTest(updates=updates), self.assertRaisesRegex(OutputError, code):
+                validate(json.dumps({"papers": [row | updates]}), [source("Example")])
