@@ -3,7 +3,9 @@
 import argparse
 import json
 import os
+import time
 import uuid
+import subprocess
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
@@ -13,15 +15,26 @@ from gemini_summary import (
     PROMPT_VERSION,
     SYSTEM,
     Output,
+    IdentityMismatch,
+    classify,
     generate,
     select,
     validate,
 )
 from history_branch import update
-from summary_budget import day, events, fits, prior, put
+from summary_budget import day, events, available_in, prior, put
+from summary_recovery import list_open, manage
+from arxiv_sources import verification_paper
 
 SMOKE_MODEL = "gemini-3.5-flash-lite"
-SMOKE = (0, "", "test-fixture", "C", "We count the elements of a finite set of cardinality two.")
+SMOKE = dict(
+    arxiv_id="test-fixture",
+    version=1,
+    title="Counting a finite set",
+    abstract="We count the elements of a finite set of cardinality two.",
+    primary_category="math.CO",
+    categories=["math.CO"],
+)
 # 表示名ではなく Google のモデル資料で識別した候補のみ。料金・契約確認はさらに別途必要。
 CANDIDATES = frozenset(
     {
@@ -40,9 +53,27 @@ class Blocked(ValueError):
     pass
 
 
-def plan(root, cfg, mode, verified, now, key):
+class DailyLimit(Blocked):
+    pass
+
+
+class ShortLimit(Blocked):
+    def __init__(self, delay):
+        super().__init__("短期利用上限")
+        self.delay = delay
+
+
+def plan(root, cfg, mode, verified, now, key, paper=None):
+    control = root / "gemini-usage" / "control.json"
+    if control.exists() and read(control)["stop"]:
+        raise Blocked("停止中。reservations でキーを確認してください")
     persist = mode == "persist"
-    queue = [SMOKE] if mode == "smoke" else select(root, cfg, now, persist)
+    if mode in {"smoke", "paper"}:
+        meta = SMOKE if mode == "smoke" else paper
+        grade, _ = classify(meta, cfg["rules"])
+        queue = [(0, "", meta["arxiv_id"], grade, meta)]
+    else:
+        queue = select(root, cfg, now, persist)
     if not queue:
         return None
     if mode != "smoke":
@@ -50,34 +81,60 @@ def plan(root, cfg, mode, verified, now, key):
         if not queue:
             raise Blocked("要約候補に利用できる確認済み無料モデルがありません")
     grade = queue[0][3]
-    size = 1 if mode == "smoke" else cfg["batch_size"]
+    size = 1 if mode in {"smoke", "paper"} else cfg["batch_size"]
     if not 1 <= size <= 10:
         raise Blocked("batch_size は1〜10")
-    inputs = [{"arxiv_id": i, "version": 1, "abstract": a} for _, _, i, g, a in queue if g == grade][
-        :size
-    ]
+    inputs = []
+    for _, _, identifier, candidate_grade, metadata in queue:
+        if grade != candidate_grade:
+            continue
+        item = {
+            k: metadata.get(k)
+            for k in ("version", "abstract", "title", "categories", "primary_category")
+        }
+        item["arxiv_id"] = identifier
+        if cfg.get("include_authors"):
+            item["authors"] = metadata.get("authors")
+        inputs.append(item)
+        if len(inputs) == size:
+            break
     payload = json.dumps(inputs, ensure_ascii=False)
     history = prior(root, now)
     if any(e.get("reason") == "http_429" and e["day"] == str(day(now)) for e in history):
         raise Blocked("429 受信済み。次の太平洋暦日まで停止")
     routes = [SMOKE_MODEL] if mode == "smoke" else cfg["routes"][grade]
     reasons = []
+    delays = []
     for model in routes:
         if model not in CANDIDATES or model not in verified:
-            reasons.append("無料利用未確認")
+            reasons.append(model + ": 無料利用未確認")
             continue
         options = cfg["models"][model] | cfg["priority_options"].get(grade, {})
         if options["scope"] != "abstract":
             raise Blocked("対応する入力範囲は abstract のみ")
         # トークナイザによる追加 API 呼び出しを避け、UTF-8 長と構造化指定の余裕分で事前検査。
-        bound = len((SYSTEM + payload + json.dumps(Output.model_json_schema())).encode()) + 512
-        budget = options["input_limit"]
-        if bound > budget or options["output_limit"] <= 0:
+        budget = (
+            len(
+                (
+                    SYSTEM + options.get("detail", "") + payload + json.dumps(Output.model_json_schema())
+                ).encode()
+            )
+            + 512
+        )
+        if budget > options["input_limit"] or options["output_limit"] <= 0:
             raise Blocked("入力または出力設定が上限外")
-        if not fits(history, cfg["project_limits"], now, budget):
-            raise Blocked("プロジェクト自主上限")
-        if not fits([e for e in history if e["model"] == model], cfg["models"][model], now, budget):
-            reasons.append("モデル自主上限")
+        project_wait = available_in(history, cfg["project_limits"], now, budget)
+        if project_wait is None:
+            raise DailyLimit("プロジェクトの日次または単発上限")
+        model_wait = available_in(
+            [e for e in history if e["model"] == model], cfg["models"][model], now, budget
+        )
+        if model_wait is None:
+            reasons.append(model + ": モデル自主上限")
+            continue
+        if max(project_wait, model_wait):
+            delays.append(max(project_wait, model_wait))
+            reasons.append(model + ": 短期上限")
             continue
         event = {
             "day": str(day(now)),
@@ -86,6 +143,7 @@ def plan(root, cfg, mode, verified, now, key):
             "mode": mode,
             "model": model,
             "switch_reasons": reasons,
+            "selection_reason": "確認済み無料モデル・優先順・利用枠を照合",
             "quality_may_differ": bool(reasons),
             "priority": grade,
             "reserved_input": budget,
@@ -107,6 +165,10 @@ def plan(root, cfg, mode, verified, now, key):
                 )
                 write(path, doc)
         return inputs, payload, event
+    if delays:
+        raise ShortLimit(min(delays))
+    if any("自主上限" in r for r in reasons):
+        raise DailyLimit("モデルの日次または単発上限")
     raise Blocked("利用可能な確認済み無料モデルがありません")
 
 
@@ -122,6 +184,11 @@ def finish(root, key, event, summaries, reason, tokens, now):
         finished_at=now.isoformat(),
     )
     put(root, day(when), key, stored)
+    if reason in {"authentication", "billing_permission", "http_429"}:
+        path = root / "gemini-usage" / "control.json"
+        control = read(path) if path.exists() else {}
+        control["stop"] = dict(request=key, reason=reason, stopped_at=now.isoformat())
+        write(path, control)
     if event["mode"] != "persist":
         return
     for identifier in event["ids"]:
@@ -144,7 +211,35 @@ def finish(root, key, event, summaries, reason, tokens, now):
         write(path, doc)
 
 
-def execute(mode, cfg, code, transaction=update, send=generate):
+def api_failure(exc):
+    code = getattr(exc, "code", None)
+    # 認証・課金の理由コードだけを照合する。例外本文は出力しない。
+    details = getattr(exc, "details", {})
+    markers = str(details).upper()
+    if code == 401 or "API_KEY_INVALID" in markers or "API_KEY_EXPIRED" in markers:
+        return "authentication"
+    if code in (402, 403) or "BILLING" in markers or "PERMISSION_DENIED" in markers:
+        return "billing_permission"
+    if code == 429:
+        return "http_429"
+    if type(code) is int:
+        return f"http_{code}" if 400 <= code <= 599 else "api_error"
+    return "transport_error"
+
+
+def execute(
+    mode,
+    cfg,
+    code,
+    transaction=update,
+    send=generate,
+    *,
+    max_papers=None,
+    max_seconds=None,
+    argument="",
+    monotonic=time.monotonic,
+    sleep=time.sleep,
+):
     now = datetime.now(UTC)
     if mode == "plan":
 
@@ -154,6 +249,41 @@ def execute(mode, cfg, code, transaction=update, send=generate):
 
         transaction(code, True, inspect)
         return 0
+    if mode in {"reservations", "recover", "unlock"}:
+        if mode == "reservations":
+            transaction(code, True, list_open)
+        else:
+            transaction(code, False, lambda root: manage(root, mode, argument, now))
+        return 0
+    maximum = cfg.get("max_papers", 1) if max_papers is None else max_papers
+    seconds = cfg.get("max_seconds", 300) if max_seconds is None else max_seconds
+    if not 1 <= maximum <= 400 or not 1 <= seconds <= 3000:
+        raise Blocked("件数は1〜400、秒数は1〜3000")
+    deadline = monotonic() + seconds
+    paper = verification_paper(argument) if mode == "paper" else None
+    remaining = maximum if mode == "persist" else 1
+    while remaining and monotonic() < deadline:
+        settings = dict(cfg, batch_size=min(remaining, cfg["batch_size"]))
+        try:
+            count, failed = one(mode, settings, code, transaction, send, paper, deadline, monotonic)
+        except ShortLimit as limit:
+            if limit.delay >= deadline - monotonic():
+                print("短期上限の解除が期限外のため終了")
+                break
+            sleep(limit.delay)
+            continue
+        except DailyLimit as limit:
+            print(limit)
+            break
+        if failed:
+            return 1
+        if not count:
+            break
+        remaining -= count
+    return 0
+
+
+def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
     verified = set(os.environ.get("GEMINI_VERIFIED_FREE_MODELS", "").split(","))
     if os.environ.get("GEMINI_BILLING_DISABLED") != "true" or not os.environ.get("GEMINI_API_KEY"):
         raise Blocked("未課金設定の確認と API キーが必要")
@@ -162,49 +292,82 @@ def execute(mode, cfg, code, transaction=update, send=generate):
     def reserve(root):
         # 新しい履歴形式であることを検証。履歴ブランチの初期化は観測処理が担当。
         read(root / "cursor.json")
-        return plan(root, cfg, mode, verified, datetime.now(UTC), key)
+        return plan(root, cfg, mode, verified, datetime.now(UTC), key, paper)
 
     planned = transaction(code, False, reserve)
     if not planned:
         print("要約候補 0 件")
-        return 0
+        return 0, False
     inputs, payload, event = planned
     summaries, tokens, reason = {}, {}, None
     now = datetime.now(UTC)
     if (
-        not 0 <= now.timestamp() - event["timestamp"] < 30
+        monotonic() >= deadline
+        or not 0 <= now.timestamp() - event["timestamp"] < 30
         or str(day(now + timedelta(seconds=30))) != event["day"]
     ):
         reason = "reservation_expired"
     else:
         try:
-            text, tokens = send(event["model"], payload, event["options"])
+            text, tokens = send(
+                event["model"],
+                payload,
+                dict(
+                    event["options"], timeout_ms=max(1, min(60000, int((deadline - monotonic()) * 1000)))
+                ),
+            )
             try:
                 if isinstance(text, str) and os.environ["GEMINI_API_KEY"] in text:
                     raise ValueError("保存できない応答")
                 summaries = validate(text, inputs)
+            except IdentityMismatch:
+                reason = "identity_mismatch"
             except (ValueError, TypeError):
                 reason = "invalid_output"
         except Exception as exc:  # noqa: BLE001 -- SDK の例外詳細には秘密情報が含まれ得る。
             # SDK 例外・モデル出力・キーをログに含めない。失敗時も予約は消さない。
-            status = getattr(exc, "code", None)
-            reason = f"http_{status}" if type(status) is int and 400 <= status <= 599 else "api_error"
+            reason = api_failure(exc)
     transaction(
         code, False, lambda root: finish(root, key, event, summaries, reason, tokens, datetime.now(UTC))
     )
     print(f"{mode}: {len(inputs)} 件、{event['model']}、{reason or 'success'}")
-    if mode in {"preview", "smoke"} and not reason:
+    if mode in {"preview", "smoke", "paper"} and not reason:
+        if mode == "paper":
+            summaries = {
+                "source": inputs[0],
+                "summary": summaries[inputs[0]["arxiv_id"]],
+                "model": event["model"],
+                "tokens": tokens,
+            }
         Path("gemini-preview.json").write_text(
             json.dumps(summaries, ensure_ascii=False, indent=2), encoding="utf-8"
         )
-    return int(bool(reason))
+    return len(inputs), bool(reason)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["plan", "smoke", "preview", "persist"])
+    parser.add_argument(
+        "mode",
+        choices=["plan", "smoke", "preview", "persist", "paper", "reservations", "recover", "unlock"],
+    )
+    parser.add_argument("--argument", default="")
+    parser.add_argument("--max-papers", type=int)
+    parser.add_argument("--max-seconds", type=int)
     args = parser.parse_args()
     try:
-        raise SystemExit(execute(args.mode, json.loads(CONFIG.read_text()), Path.cwd()))
+        raise SystemExit(
+            execute(
+                args.mode,
+                json.loads(CONFIG.read_text()),
+                Path.cwd(),
+                argument=args.argument,
+                max_papers=args.max_papers,
+                max_seconds=args.max_seconds,
+            )
+        )
     except Blocked as error:
         raise SystemExit(str(error))
+
+    except (OSError, subprocess.CalledProcessError):
+        raise SystemExit("データの読み書きまたは Git 保存に失敗。予約状況を確認してください") from None

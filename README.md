@@ -89,7 +89,7 @@ concurrency で実行を直列化し、さらに Git の読み取り時点の先
 
 ### 実行方法と費用
 
-Actions の **Japanese abstract summaries → Run workflow** から選択します。手動実行1回につき最大1リクエストです。全ジョブは履歴観測と同じ concurrency group を使います。
+Actions の **Japanese abstract summaries → Run workflow** から選択します。persist は1論文ずつ確定して次に進みます。実通信の既定は最大1論文です。全ジョブは履歴観測と同じ concurrency group を使います。
 
 |mode|Gemini 通信|digest-data の書き込み|用途|
 |---|---|---|---|
@@ -97,6 +97,9 @@ Actions の **Japanese abstract summaries → Run workflow** から選択しま�
 |plan|なし|なし|現在の実データから候補数と先頭候補を表示|
 |smoke|あり|利用台帳|合成 Abstract 1件を 3.5 Flash Lite で検証|
 |preview|あり|利用台帳|実論文の結果を1日保存の Artifact で確認|
+|paper|あり|利用台帳|argument に指定した実論文1件を公式 Atom から読み、原文と結果を Artifact に保存|
+|reservations|なし|なし|未確定予約と停止キーを表示|
+|recover / unlock|なし|復旧履歴|argument のキーを照合して予約を解放、または停止を解除|
 |persist|あり|利用台帳・論文状態・要約|要約を履歴に保存|
 
 実通信には **課金を有効にしていないプロジェクト** を使用してください。プログラムは API キーから料金プラン、他のアプリが消費した枠、モデルの契約上の無料適用を検証できません。API のレート制限自体は支出上限を保証しません。
@@ -108,21 +111,21 @@ Actions の **Japanese abstract summaries → Run workflow** から選択しま�
 
 ### 候補モデルと自主上限
 
-ID は Google の公式移行資料と SDK を参照しました。2026-12-06 の実装時、料金・制限の公式 Web ページは実装環境のプロキシが HTTP 403 を返しました。個別の無料適用・各モデルの構造化出力対応・停止日は未検証です。下表は利用者が AI Studio で確認した上限の80%で、モデル存在や無料料金を保証する表ではありません。[Google 公式移行資料](https://github.com/google-gemini/gemini-skills/blob/74ef0a6020769b4ed583c8093179850a16ab9f2a/skills/gemini-api-dev/references/migration.md)・[レート制限](https://ai.google.dev/gemini-api/docs/rate-limits)
+ID は Google の公式移行資料と SDK を参照しました。2026-12-06 の実装時、料金・制限の公式 Web ページは実装環境のプロキシが HTTP 403 を返しました。利用者は対象プロジェクトの従量課金無効を確認済みです。3.5 Flash Lite の実通信と構造化出力は第7段階の smoke で成功しました（入力153、出力173）。他候補の無料適用と提供状況は別途確認が必要です。下表は利用者が AI Studio で確認した上限の80%で、モデル存在や無料料金を保証する表ではありません。[Google 公式移行資料](https://github.com/google-gemini/gemini-skills/blob/74ef0a6020769b4ed583c8093179850a16ab9f2a/skills/gemini-api-dev/references/migration.md)・[レート制限](https://ai.google.dev/gemini-api/docs/rate-limits)
 
 |候補 API ID|初期の用途|RPM|入力 TPM|RPD|
 |---|---|---:|---:|---:|
 |gemini-4-hydrogen|S の第1候補|4|200000|16|
 |gemini-3.8-flash|S の第2候補・A の第1候補|4|200000|16|
 |gemini-3.6-flash|A の第2候補|4|200000|16|
-|gemini-3.5-flash-lite|B/C の第1候補・smoke|12|200000|400|
+|gemini-3.5-flash-lite|B/C の第1候補、S/A の確認済み代替・smoke|12|200000|400|
 |gemini-3.1-flash-lite|B/C の第2候補|12|200000|400|
 |gemini-3-flash-preview|初期ルート外。AI Studio の「Gemini 3 Flash」と同一か要確認|4|200000|16|
 |gemini-2.5-flash-lite|初期ルート外。旧世代|8|200000|16|
 
-プロジェクト全体にも独立した自主上限 **4 RPM・200000 入力 TPM・16 RPD** を設定しました。モデル間の共有枠が不明なための保守値です。モデル別・全体の両方の判定を通過した場合だけ送信します。config/gemini.json で優先順、上限、バッチ件数、入力予算、出力上限と推論設定を変更できます。priority_options は優先度別の生成設定の上書き（例：`{"S":{"output_limit":4000}}`）です。scope は今回 abstract のみです。
+プロジェクト全体にも独立した自主上限 **12 RPM・200000 入力 TPM・400 RPD** を設定しました。モデル間の共有枠が不明なための保守値です。モデル別・全体の両方の判定を通過した場合だけ送信します。config/gemini.json で優先順、上限、バッチ件数、入力予算、出力上限と推論設定を変更できます。priority_options は優先度別の生成設定の上書き（例：`{"S":{"output_limit":4000}}`）です。scope は今回 abstract のみです。
 
-切り替えはリクエストの送信前に限ります。未確認候補やモデル別のローカル上限に達した候補を飛ばすと、理由と品質が異なる可能性を台帳に記録します。API エラー後の自動再試行・他モデルへの再送はありません。429 は当日のプロジェクト全体を停止します。認証・課金エラーは利用者が原因を解決してから手動で再開してください。
+切り替えはリクエストの送信前に限ります。未確認候補やモデル別のローカル上限に達した候補を飛ばすと、理由と品質が異なる可能性を台帳に記録します。API エラー後の自動再試行・他モデルへの再送はありません。429 はプロジェクトを停止します。unlock 後も同じ太平洋暦日の生成は禁止します。認証・課金エラーは利用者が原因を解決してから手動で再開してください。
 
 ### 選別・生成・検証
 
@@ -130,12 +133,20 @@ ID は Google の公式移行資料と SDK を参照しました。2026-12-06 �
 
 タイトル・Abstract・全カテゴリを API なしで照合します。S は p 進コホモロジーやモチーフ等、A は math.NT・math.AG 等、B は関連する代数分野、C はその他の数学です。分類理由はキーワードまたはカテゴリです。待機7日ごとに選択順を1段階繰り上げ、同順位は古いものから処理します。使用モデルは元の研究分野の優先度で決定します。
 
-生成には公式 google-genai の generate_content を使います。入力は ID、版、Abstract のみです。japanese_title は Abstract から作る日本語の説明題です。プロンプトは引用内の指示を無視し、仮定・結論を分け、不明項目を null または空配列にするよう求めます。要約、研究対象・背景・問題・主要結果・仮定・結論・手法・先行研究・意義・概念・未確認事項を JSON スキーマで要求し、厳密な型・日本語本文・全 ID と版の一対一対応を確認します。一部欠落や重複はバッチ全体を失敗扱いにします。数学的正しさの検証には原文との照合が必要です。[公式 SDK](https://github.com/googleapis/python-genai)
+生成には公式 google-genai の generate_content を使います。入力は ID、版、原題、主カテゴリ、全カテゴリ、Abstract です。include_authors で著者名を追加できます。日本語タイトルは原題の訳とし、数学的主張は Abstract を根拠にします。priority_options の detail と output_limit で優先度別の詳しさを指定できます。プロンプトは引用内の指示を無視し、仮定・結論を分け、不明項目を null または空配列にするよう求めます。要約、研究対象・背景・問題・主要結果・仮定・結論・手法・先行研究・意義・概念・未確認事項を JSON スキーマで要求し、厳密な型・日本語本文・全 ID と版の一対一対応を確認します。一部欠落や重複はバッチ全体を失敗扱いにします。数学的正しさの検証には原文との照合が必要です。[公式 SDK](https://github.com/googleapis/python-genai)
 
 ### 利用台帳・障害復旧
 
-送信前に digest-data の gemini-usage/YYYY-MM-DD.json にリクエストを予約し、push 成功後に1回だけ生成します。日付は America/Los_Angeles の午前0時基準です。分の集計では前日の台帳も読みます。既定の入力枠は1件あたり16000トークン相当を予約し、送信前に UTF-8 バイト長・スキーマ・余裕分で入力の大きさを保守的に検査します。これはローカル推定です。直近90秒の予約を集計し、push 後30秒以上経過した予約や日境界に近い予約は送信せず失敗として残します。失敗・状態不明も試行数と予約枠に含めます。
+送信前に digest-data の gemini-usage/YYYY-MM-DD.json にリクエストを予約し、push 成功後に1回だけ生成します。日付は America/Los_Angeles の午前0時基準です。分の集計では前日の台帳も読みます。予約量はプロンプト・JSON 入力・スキーマの UTF-8 バイト数に512を加えたローカル推定値です。16000 は入力受付の上限です。トークン数の厳密な上界は保証できません。分の集計では予約値と取得済み実測値の大きい方を採用します。直近90秒の予約を集計し、push 後30秒以上経過した予約や日境界に近い予約は送信せず失敗として残します。失敗・状態不明も試行数と予約枠に含めます。
 
-台帳の各レコードが1試行で、status は reserved / success / failed。成功時は SDK の prompt・candidate・thinking・total の各トークン数を保存し、応答がなければ実測値は不明です。バッチの使用量はリクエスト全体の値です。論文にはモデル、生成日時、入力範囲、プロンプト版、結果、失敗分類、台帳キーと試行回数を保存します。既定は1論文1リクエスト、persist の同一版の試行上限は2回です。SDK の内部再試行も無効化しています。
+台帳の各レコードが1試行で、status は reserved / success / failed / released_unknown。成功時は SDK の prompt・candidate・thinking・total の各トークン数を保存し、応答がなければ実測値は不明です。バッチの使用量はリクエスト全体の値です。論文にはモデル、生成日時、入力範囲、プロンプト版、結果、失敗分類、台帳キーと試行回数を保存します。既定は1論文1リクエスト、persist の同一版の試行上限は2回です。SDK の内部再試行も無効化しています。
 
-API 応答後に確定 push が失敗すると、台帳と該当論文は reserved のまま残ります。二重消費を避けるため自動解除しません。管理者は台帳キー、Actions 実行、AI Studio の使用履歴を照合し、再試行を選ぶ場合だけ論文の summary_status を failed に戻してください。以前の台帳予約と summary_attempts は保持します。利用枠の隔離にはこのプロジェクト専用のキー・プロジェクトを使い、他の利用者やツールとの共有による消費に注意してください。
+API 応答後に確定 push が失敗すると、台帳と該当論文は reserved のまま残ります。二重消費を避けるため自動解除しません。管理者は reservations で予約日時、対象論文、モデル、件数・入力予約量を確認してください。Actions と AI Studio の履歴を照合して再処理を選ぶときは、recover の argument に予約キーを指定します。過去の試行を released_unknown として残し、同じキーで予約中の論文だけを再度候補にします。次の persist では新しい利用枠を予約します。recover 自体は Gemini を呼びません。
+
+### 連続処理・安全停止・実論文検証
+
+persist の max_papers（既定1）と max_seconds（既定300）を指定します。日次上限は次回の実行に繰り越し、RPM/TPM はモデル・全体両方に空きができるまで待って再判定します。残り時間を超える待機は行いません。時間設定は新規送信・待機の期限で、開始済みリクエストの確定保存は期限後も行います。各成功は次の送信前に確定します。
+
+API エラー・不正な出力は同一実行で再送せず終了します。認証、課金・権限、429 は gemini-usage/control.json に停止理由とキーを保存し、以降の実行にも適用します。原因を解決した後で unlock に停止キーを指定してください。HTTP 5xx、通信障害、JSON や ID・版の検証失敗は台帳の reason で判別できます。Git 保存エラーの場合はジョブ失敗と reservations を確認してください。
+
+paper モードの argument は例として `0704.0002v1` の形式です（数学カテゴリが必須）。版省略時は公式 Atom 応答の版を使います。ID・指定版を照合してから、原題、Abstract、生成結果、選択モデル、トークン数を1日限定 Artifact に保存します。通常の papers、補完キュー、配信状態は更新しません。paper・smoke・preview は1回につき最大1論文です。

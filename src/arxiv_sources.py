@@ -132,3 +132,26 @@ def enrich(client, records):
                     categories=list(dict.fromkeys(by_id[key]["categories"] + categories)),
                     submitted_at=field(entry, A + "published"), updated_at=field(entry, A + "updated"))
                 seen.add(key)
+
+
+def verification_paper(identifier, client=None):
+    """入力された ID と版に一致する公式 Atom エントリを1件だけ読み取る。"""
+    pattern = r"(\d{4}\.\d{4,5}|[A-Za-z.-]+/\d{7})(?:v([1-9]\d*))?"
+    requested = re.fullmatch(pattern, identifier)
+    if not requested:
+        raise SourceError("不正な arXiv ID")
+    entries = (client or Client()).get(API, {"id_list": identifier, "max_results": 1}).findall(A + "entry")
+    if len(entries) != 1:
+        raise SourceError("指定論文を確認できません")
+    entry = entries[0]
+    actual = re.fullmatch(pattern, field(entry,A+"id").partition("/abs/")[2])
+    if not actual or not actual[2] or actual[1]!=requested[1] or requested[2] not in (None, actual[2]):
+        raise SourceError("指定 ID と Atom 応答が不一致")
+    cats = [node.get("term","") for node in entry.findall(A+"category")]
+    if not any(c.startswith("math.") for c in cats):
+        raise SourceError("数学カテゴリ外")
+    primary = entry.find(X+"primary_category")
+    return dict(arxiv_id=actual[1], version=int(actual[2]), title=field(entry,A+"title"),
+                abstract=field(entry,A+"summary"), categories=cats,
+                primary_category=primary.get("term") if primary is not None else None,
+                authors=[field(a,A+"name") for a in entry.findall(A+"author")])
