@@ -1,0 +1,275 @@
+"""固定コミットの照合と、模擬モデル・一時台帳を使った評価経路の検証。"""
+
+import json
+import os
+import sys
+import unittest
+from copy import deepcopy
+from datetime import UTC, datetime
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch, Mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from evaluate_research import run
+from secondary_review import CONFIG, candidates, Output, OutputError, packet, validate, batches
+from research_screen import PROFILE
+from digest_history import write, paper_path, read
+from summarize import SMOKE_MODEL
+from gemini_summary import CONFIG as GEMINI
+from summary_budget import day, events, put
+
+
+class ReviewTests(unittest.TestCase):
+    def setUp(self):
+        temp = TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.cfg = json.loads(CONFIG.read_text())
+        self.profile = json.loads(PROFILE.read_text())
+        self.limits = json.loads(GEMINI.read_text())
+        self.env = patch.dict(
+            os.environ,
+            GEMINI_API_KEY="secret-test-token",
+            GEMINI_BILLING_DISABLED="true",
+            GEMINI_VERIFIED_FREE_MODELS=SMOKE_MODEL,
+        )
+        self.env.start()
+        self.addCleanup(self.env.stop)
+        write(self.root / "cursor.json", {})
+        for i, cat in enumerate(
+            ["math.NT", "math.AG", "math.CO", "math.CT", "math.AT", "math.NT", "math.AG"]
+        ):
+            identifier = f"2612.0000{i}"
+            metadata = dict(
+                arxiv_id=identifier,
+                version=1,
+                title="Motives" if i == 0 else "Other",
+                abstract="We study curves." if i != 6 else None,
+                categories=[cat],
+                primary_category=cat,
+            )
+            write(
+                paper_path(self.root, identifier),
+                dict(
+                    arxiv_id=identifier,
+                    first_seen_at="2026-12-07T00:00:00+00:00",
+                    versions={"1": dict(metadata=metadata, announcements=[dict(type="new")])},
+                ),
+            )
+        self.cfg["sample_size"] = 2
+        self.sender = Mock(side_effect=self.generate)
+
+    def generate(self, model, payload, options, instruction, schema):
+        self.assertIs(schema, Output)
+        self.assertNotIn("primary_pass", payload)
+        results = []
+        for p in json.loads(payload)["papers"]:
+            results.append(
+                dict(
+                    arxiv_id=p["arxiv_id"],
+                    version=p["version"],
+                    direct=40,
+                    foundation=20,
+                    potential=20,
+                    usefulness=15,
+                    urgency=5,
+                    fields=["数論"],
+                    role="main",
+                    rationale="直接関連する。",
+                    evidence="We study curves.",
+                    uncertainty="証明は未検証。",
+                    unknowns=[],
+                )
+            )
+        return json.dumps(dict(papers=results)), {"total_token_count": 100}
+
+    def execute(self, mode="evaluate", **kwargs):
+        return run(
+            mode,
+            self.root,
+            "abc",
+            self.profile,
+            self.cfg,
+            self.limits,
+            self.root,
+            lambda fn: fn(self.root),
+            self.sender,
+            **kwargs,
+        )
+
+    def test_plan_union_and_audit(self):
+        r, code = self.execute("plan")
+        self.assertEqual(code, 0)
+        self.assertEqual(r["reasons"]["audit_sample"], 2)
+        keys = [p["key"] for p in r["papers"]]
+        self.assertEqual(len(keys), len(set(keys)))
+        self.assertTrue(
+            all(p["reasons"] == ["audit_sample"] for p in r["papers"] if "audit_sample" in p["reasons"])
+        )
+        self.assertEqual(keys, [p["key"] for p in self.execute("plan")[0]["papers"]])
+        self.assertEqual(r["status"]["insufficient"], 1)
+        self.assertEqual(r["ranks"], {})
+        self.sender.assert_not_called()
+
+    def test_cache_reuse_limits_carryover_and_change(self):
+        self.cfg["delivery_limit"] = 2
+        initial = {p: p.read_bytes() for p in self.root.glob("papers/*/*.json")}
+        r, code = self.execute()
+        self.assertEqual(code, 0)
+        self.assertEqual(r["ranks"], {"S+": 5})
+        self.assertEqual((len(r["delivery"]), len(r["carryover"])), (2, 3))
+        self.assertTrue(r["promoted"])
+        self.assertEqual(self.sender.call_count, 1)
+        self.assertEqual(self.execute()[0]["usage"]["requests"], 0)
+        self.profile["version"] = "revised"
+        self.assertEqual(self.execute()[0]["usage"]["requests"], 1)
+        self.assertEqual(initial, {p: p.read_bytes() for p in initial})
+
+    def test_strict_validation(self):
+        rows, sources = candidates(self.root, self.profile, self.cfg, "abc", SMOKE_MODEL)
+        batch = [p for p in rows if p["key"] in sources][:2]
+        text, _ = self.generate("", packet(batch, sources, self.profile), {}, None, Output)
+        valid = json.loads(text)["papers"]
+        for change in ("id", "version", "duplicate", "missing", "range", "bool", "total", "quote"):
+            with self.subTest(change=change):
+                values = deepcopy(valid)
+                if change == "id":
+                    values[0]["arxiv_id"] = "other"
+                if change == "version":
+                    values[0]["version"] = 2
+                if change == "duplicate":
+                    values[1] = values[0]
+                if change == "missing":
+                    values.pop()
+                if change == "range":
+                    values[0]["urgency"] = 6
+                if change == "bool":
+                    values[0]["direct"] = True
+                if change == "total":
+                    values[0]["total"] = 100
+                if change == "quote":
+                    values[0]["evidence"] = "Other paper"
+                with self.assertRaises(OutputError):
+                    validate(json.dumps({"papers": values}), batch, sources, self.cfg)
+        valid[0].update(direct=0, foundation=0, potential=0, usefulness=0, urgency=0)
+        result = validate(json.dumps({"papers": valid}), batch, sources, self.cfg)[batch[0]["key"]]
+        self.assertEqual((result["total"], result["rank"]), (0, "C"))
+
+    def test_retry_is_separately_reserved(self):
+        def send(*args):
+            if self.sender.call_count == 1:
+                return "{", {}
+            self.assertIn("json_syntax", args[2]["detail"])
+            return self.generate(*args)
+
+        self.sender.side_effect = send
+        r, code = self.execute(regenerate=True)
+        self.assertEqual((code, r["usage"]["requests"]), (0, 2))
+        records = events(self.root, day(datetime.now(UTC)))
+        second = next(e for e in records.values() if e["retry_of"])
+        first = records[second["retry_of"]]
+        self.assertEqual(first["reason"], "json_syntax")
+        self.assertGreater(second["reserved_input"], first["reserved_input"])
+
+    def test_bad_batch_and_system_stop(self):
+        self.cfg["batch_size"] = 2
+
+        def send(*args):
+            if self.sender.call_count == 1:
+                return "{", {}
+            err = RuntimeError("private")
+            err.code = 429
+            raise err
+
+        self.sender.side_effect = send
+        r, code = self.execute()
+        self.assertEqual((code, r["usage"]["requests"]), (1, 2))
+        self.assertEqual(r["status"]["failed"], 2)
+        self.assertFalse(r["ranks"])
+        self.assertEqual(read(self.root / "gemini-usage/control.json")["stop"]["reason"], "http_429")
+        self.assertEqual(self.execute()[0]["usage"]["requests"], 0)
+
+    def test_shared_quota_and_output_splitting(self):
+        now = datetime.now(UTC)
+        put(
+            self.root,
+            day(now),
+            "summary",
+            dict(
+                mode="persist",
+                model=SMOKE_MODEL,
+                day=str(day(now)),
+                timestamp=now.timestamp(),
+                reserved_input=500,
+            ),
+        )
+        self.limits["project_limits"]["rpd"] = 1
+        self.limits["models"][SMOKE_MODEL]["output_limit"] = self.cfg["output_tokens_per_paper"] * 2
+        r, code = self.execute()
+        self.assertEqual((code, r["planned_requests"], r["usage"]["requests"]), (1, 3, 0))
+        self.sender.assert_not_called()
+
+    @unittest.skipUnless(os.environ.get("REVIEW_FIXED_DATA"), "固定データを指定した検証で実行")
+    def test_fixed_snapshot(self):
+        rows, _ = candidates(
+            Path(os.environ["REVIEW_FIXED_DATA"]),
+            self.profile,
+            json.loads(CONFIG.read_text()),
+            "fixed",
+            SMOKE_MODEL,
+        )
+        union = [r for r in rows if "audit_sample" not in r["reasons"]]
+        self.assertEqual(
+            (len(rows), len(union), sum(r["primary"]["passed"] for r in union)), (70, 60, 18)
+        )
+        self.assertEqual(len({r["key"] for r in rows}), 70)
+        examples = {r["key"]: r["primary"]["passed"] for r in rows if r["regression_example"]}
+        self.assertEqual(len(examples), 9)
+        self.assertEqual(sum(examples.values()), 3)
+
+    def test_decoded_secret_is_never_saved(self):
+        def send(*args):
+            text, tokens = self.generate(*args)
+            return text.replace('"unknowns": []', '"unknowns": ["\\u0073ecret-test-token"]'), tokens
+
+        self.sender.side_effect = send
+        report, code = self.execute(regenerate=True)
+        self.assertEqual((code, report["stop"], self.sender.call_count), (1, "unsafe_response", 1))
+        self.assertNotIn("secret-test-token", json.dumps(report))
+        for path in self.root.rglob("*.json"):
+            self.assertNotIn("secret-test-token", path.read_text())
+
+    def test_finalize_failure_blocks_repeat_and_preserves_reservation(self):
+        calls = 0
+
+        def transaction(fn):
+            nonlocal calls
+            calls += 1
+            if calls == 2:
+                raise RuntimeError("conflict")
+            return fn(self.root)
+
+        r, code = run(
+            "evaluate",
+            self.root,
+            "abc",
+            self.profile,
+            self.cfg,
+            self.limits,
+            self.root,
+            transaction,
+            self.sender,
+        )
+        self.assertEqual(code, 1)
+        self.assertEqual(r["status"]["reserved"], 5)
+        self.assertEqual(self.execute()[0]["usage"]["requests"], 0)
+
+    def test_daily_cap_is_separate_for_each_jst_window(self):
+        path = paper_path(self.root, "2612.00000")
+        doc = read(path)
+        doc["first_seen_at"] = "2026-12-06T23:59:59+00:00"
+        write(path, doc)
+        self.cfg["delivery_limit"] = 1
+        r, code = self.execute()
+        self.assertEqual((code, len(r["delivery"]), len(r["carryover"])), (0, 2, 3))
