@@ -188,6 +188,7 @@
     },
     "f22eea51ef674bf69385b3cfd9dbce41": {
       "day": "2026-12-06",
+      "finished_at": "2026-12-07T01:46:58.175582+00:00",
       "ids": [
         "1905.08229"
       ],
@@ -206,16 +207,23 @@
       "priority": "S",
       "prompt_version": "abstract-ja-3",
       "quality_may_differ": true,
+      "reason": "invalid_output",
       "reserved_input": 6069,
       "scope": "abstract",
       "selection_reason": "確認済み無料モデル・優先順・利用枠を照合",
-      "status": "reserved",
+      "status": "failed",
       "summary_schema_version": 2,
       "switch_reasons": [
         "gemini-4-hydrogen: 無料利用未確認",
         "gemini-3.8-flash: 無料利用未確認"
       ],
-      "timestamp": 1796608012.62215
+      "timestamp": 1796608012.62215,
+      "tokens": {
+        "candidates_token_count": 1248,
+        "prompt_token_count": 668,
+        "thoughts_token_count": null,
+        "total_token_count": 1916
+      }
     }
   },
   "schema_version": 1
