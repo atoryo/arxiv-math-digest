@@ -133,9 +133,21 @@ def restore(content, source, formulas):
         raise QualityError("missing_coefficients_result", ("results",))
     if result["main_results"] and not result["results"]:
         raise QualityError("missing_result_evidence", ("results",))
-    if not result["unknowns"] and any(
-        result[k] is None for k in ("methods", "assumptions", "prior_work")
-    ):
-        raise QualityError("missing_unknowns", ("unknowns",))
     result["quality"] = {"formulas": formulas, "unused_in_summary": sorted(formulas.keys() - used)}
+    complete_unknowns(result)
     return result
+
+
+def complete_unknowns(result):
+    """検証済みの論文全体の未確認事項に追記し、追加した位置と根拠の欄を残す。"""
+    notes = result["unknowns"]
+    provenance = result["quality"].setdefault("unknowns", {"model_count": len(notes), "added": {}})
+    for field, topic in (
+        ("methods", "具体的な研究方法"),
+        ("assumptions", "数学的な仮定"),
+        ("prior_work", "先行研究との関係"),
+    ):
+        note = f"Abstract に基づく生成結果では、{topic}は未確認です。"
+        if result[field] is None and note not in notes:
+            provenance["added"][field] = len(notes)
+            notes.append(note)
