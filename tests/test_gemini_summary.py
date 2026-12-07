@@ -28,7 +28,8 @@ def response(identifier=ID):
         "version": 1,
         "summary": "有限集合を数える。",
         "concepts": [],
-        "unknowns": [],
+        "unknowns": ["証明手法は不明。"],
+        "results": [],
     }
 
 
