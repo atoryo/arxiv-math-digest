@@ -16,7 +16,8 @@ from gemini_summary import (
     SCHEMA_VERSION,
     SYSTEM,
     Output,
-    IdentityMismatch,
+    GenerationError,
+    OutputError,
     classify,
     generate,
     select,
@@ -190,7 +191,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None):
     raise Blocked("利用可能な確認済み無料モデルがありません")
 
 
-def finish(root, key, event, summaries, reason, tokens, now):
+def finish(root, key, event, summaries, reason, tokens, now, diagnostic=None):
     when = datetime.fromtimestamp(event["timestamp"], UTC)
     stored = events(root, day(when))[key]
     if stored["status"] != "reserved":
@@ -200,6 +201,7 @@ def finish(root, key, event, summaries, reason, tokens, now):
         reason=reason,
         tokens=tokens,
         finished_at=now.isoformat(),
+        diagnostic=diagnostic,
     )
     put(root, day(when), key, stored)
     if reason in {"authentication", "billing_permission", "http_429"}:
@@ -321,6 +323,7 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
     if payload is None:
         return 0, True
     summaries, tokens, reason = {}, {}, None
+    diagnostic = {"finish_reason": None, "issues": []}
     now = datetime.now(UTC)
     if (
         monotonic() >= deadline
@@ -337,23 +340,37 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic):
                     event["options"], timeout_ms=max(1, min(60000, int((deadline - monotonic()) * 1000)))
                 ),
             )
-            try:
-                if isinstance(text, str) and os.environ["GEMINI_API_KEY"] in text:
-                    raise ValueError("保存できない応答")
-                summaries = validate(text, inputs)
-            except QualityError as error:
-                reason = str(error)
-            except IdentityMismatch:
-                reason = "identity_mismatch"
-            except (ValueError, TypeError):
-                reason = "invalid_output"
+            diagnostic["finish_reason"] = "STOP"
+            if isinstance(text, str) and os.environ["GEMINI_API_KEY"] in text:
+                raise OutputError("unsafe_response")
+            checked = validate(text, inputs)
+            if os.environ["GEMINI_API_KEY"] in json.dumps(checked, ensure_ascii=False):
+                raise OutputError("unsafe_response")
+            summaries = checked
+        except GenerationError as error:
+            reason = str(error)
+            tokens = error.tokens
+            diagnostic.update(finish_reason=error.finish_reason, issues=error.issues)
+        except OutputError as error:
+            reason = str(error)
+            diagnostic["issues"] = error.issues
+        except QualityError as error:
+            reason = str(error)
+            diagnostic["issues"] = [{"code": reason, "path": list(error.path)}]
         except Exception as exc:  # noqa: BLE001 -- SDK の例外詳細には秘密情報が含まれ得る。
             # SDK 例外・モデル出力・キーをログに含めない。失敗時も予約は消さない。
             reason = api_failure(exc)
+    diagnostic["reason"] = reason
     transaction(
-        code, False, lambda root: finish(root, key, event, summaries, reason, tokens, datetime.now(UTC))
+        code,
+        False,
+        lambda root: finish(root, key, event, summaries, reason, tokens, datetime.now(UTC), diagnostic),
     )
     print(f"{mode}: {len(inputs)} 件、{event['model']}、{reason or 'success'}")
+    if reason:
+        print("生成診断:", json.dumps(diagnostic, ensure_ascii=False))
+        if mode == "paper" and os.environ.get("GEMINI_PAPER_DIAGNOSTICS") == "true":
+            Path("gemini-diagnostic.json").write_text(json.dumps(diagnostic, indent=2), encoding="utf-8")
     if mode in {"preview", "smoke", "paper"} and not reason:
         if mode == "paper":
             summaries = {
