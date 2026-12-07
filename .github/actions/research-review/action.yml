@@ -1,0 +1,52 @@
+name: Research review
+description: 手動の論文評価・オフライン検証
+inputs:
+  mode: {description: 実行モード, required: true}
+  data_ref: {description: 対象コミット, required: true}
+  maximum: {description: 最大論文数, required: true}
+  regenerate: {description: 再生成許可, default: 'false'}
+  api_key: {description: 評価用認証情報, required: false}
+  billing_disabled: {description: 課金無効の確認, required: false}
+  models: {description: 確認済み無料モデル, required: false}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: '3.12'
+    - shell: bash
+      run: python -m pip install -r requirements.txt -r requirements-summary.txt
+    - if: inputs.mode == 'offline'
+      shell: bash
+      run: python -m unittest discover -s tests -v
+    - if: inputs.mode != 'offline'
+      uses: actions/checkout@v6
+      with:
+        ref: ${{ inputs.data_ref }}
+        path: observed-data
+        persist-credentials: false
+    - if: inputs.mode != 'offline'
+      uses: actions/checkout@v6
+      with:
+        ref: digest-data
+        path: review-history
+        persist-credentials: false
+    - if: inputs.mode != 'offline'
+      shell: bash
+      env:
+        MODE: ${{ inputs.mode }}
+        MAXIMUM: ${{ inputs.maximum }}
+        REGENERATE: ${{ inputs.regenerate }}
+        GEMINI_API_KEY: ${{ inputs.api_key }}
+        GEMINI_BILLING_DISABLED: ${{ inputs.billing_disabled }}
+        GEMINI_VERIFIED_FREE_MODELS: ${{ inputs.models }}
+      run: |
+        args=()
+        if [[ "$REGENERATE" == true ]]; then args+=(--regenerate); fi
+        python src/evaluate_research.py "$MODE" observed-data review-history --maximum "$MAXIMUM" "${args[@]}"
+    - if: always() && inputs.mode != 'offline' && hashFiles('secondary-review.json') != ''
+      uses: actions/upload-artifact@v6
+      with:
+        name: secondary-research-review
+        path: secondary-review.json
+        retention-days: 1

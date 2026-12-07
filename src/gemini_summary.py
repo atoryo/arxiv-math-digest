@@ -209,13 +209,17 @@ def select(root, cfg, now, persist):
 
 
 def generate(model, payload, options):
+    return generate_structured(model, payload, options, SYSTEM, Output)
+
+
+def generate_structured(model, payload, options, instruction, schema):
     from google import genai
     from google.genai import types
 
     config = {
-        "system_instruction": SYSTEM + options.get("detail", ""),
+        "system_instruction": instruction + options.get("detail", ""),
         "response_mime_type": "application/json",
-        "response_json_schema": Output.model_json_schema(),
+        "response_json_schema": schema.model_json_schema(),
         "max_output_tokens": options["output_limit"],
     }
     if options["thinking"]:

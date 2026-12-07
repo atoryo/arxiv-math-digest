@@ -68,10 +68,21 @@ class ShortLimit(Blocked):
         self.delay = delay
 
 
-def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None):
+def require_running(root):
     control = root / "gemini-usage" / "control.json"
     if control.exists() and read(control)["stop"]:
         raise Blocked("停止中。reservations でキーを確認してください")
+
+
+def checked_history(root, now):
+    history = prior(root, now)
+    if any(e.get("reason") == "http_429" and e["day"] == str(day(now)) for e in history):
+        raise Blocked("429 受信済み。次の太平洋暦日まで停止")
+    return history
+
+
+def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None):
+    require_running(root)
     persist = mode == "persist"
     if retry:
         (meta,) = retry.inputs
@@ -129,9 +140,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
             write(path, doc)
         return inputs, None, {"input_error": str(error), "ids": [error.paper_id]}
     payload = json.dumps(protected, ensure_ascii=False)
-    history = prior(root, now)
-    if any(e.get("reason") == "http_429" and e["day"] == str(day(now)) for e in history):
-        raise Blocked("429 受信済み。次の太平洋暦日まで停止")
+    history = checked_history(root, now)
     routes = [SMOKE_MODEL] if mode == "smoke" else cfg["routes"][grade]
     reasons = []
     delays = []
