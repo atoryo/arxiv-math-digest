@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.08714",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this work, we develop and analyse two structure-preserving numerical schemes for the Frank-Kamenetskii equation, a semilinear heat equation with an exponential source term arising in thermal ignition models and whose solutions may blow up in finite time. The first is a Strang splitting scheme in which the value of the reaction term at zero is incorporated into the diffusion subproblem, so that both subflows can be integrated exactly and the reaction flow is compatible with homogeneous Dirichlet boundary conditions. We prove that the scheme preserves positivity and satisfies a discrete comparison principle for every mesh ratio, provided the reaction substeps remain well defined. Moreover, it satisfies a discrete a priori bound that closely approximates the reaction-based bound, and converges at second order in the maximum norm, uniformly with respect to the mesh ratio. The second is a compact nonstandard finite difference scheme that combines the exact integration of the reaction equation with a fourth-order compact discretisation of the diffusion operator. It requires only one tridiagonal solve per time step, exactly reproduces spatially homogeneous solutions, and has discrete equilibria independent of the time step. Under parabolic mesh scaling, it achieves fourth-order convergence in space, while positivity is guaranteed only within a suitable mesh-ratio window. Both schemes provide computable stopping criteria and estimates of the numerical blow-up time. Numerical experiments illustrate their convergence and structure-preserving properties.",
+        "abstract_url": "https://arxiv.org/abs/2612.08714v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.08714",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08714v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Mario Pezzella, Yusuf Olatunji Tijani",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Structure-preserving approximations of a combustion model with finite-time blow-up",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.09711",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We systematically compare four staggered semi-implicit continuous-discontinuous Galerkin (CG-DG) schemes of arbitrary order in space on unstructured triangular meshes for the incompressible Euler and Navier-Stokes equations, the weakly compressible Euler equations, incompressible magnetohydrodynamics (MHD) and the incompressible Godunov-Peshkov-Romenski (GPR) model of continuum mechanics. In variants V1 and V2 the staggering lies in the ansatz spaces on the same mesh: the pressure is continuous of degree $N+1$, and the velocity is a discontinuous Galerkin (DG) function of degree $N$ (V1), or it is represented twice, by a continuous state velocity of degree $N+1$ that carries momentum and kinetic energy and a DG flux velocity of degree $N$ that carries the mass fluxes (V2). In variants V3 and V4 the staggering lies in the mesh: the velocity is a DG function on an edge-based dual mesh, continuous inside each dual cell, combined with a continuous pressure of degree $N+1$ (V3) or a DG pressure of degree $N$ (V4) on the primary mesh. V4, the staggered semi-implicit DG scheme of Tavelli and Dumbser, serves as reference. In all schemes the pressure system is derived at the fully discrete level, so that the velocity is exactly divergence-free in the discrete sense and the weakly compressible schemes are asymptotic preserving, even for a fixed mesh and time step. Compatible discrete nabla operators make the magnetic field exactly divergence-free and, in the solid limit, the distortion field exactly curl-free. We prove discrete energy estimates: the skew-symmetric convective operator of V2 conserves kinetic energy on periodic meshes, while that of V1, V3 and V4 is provably energy stable only in the EMAC form, which is necessary for V3 in several test problems. All schemes are implemented in the same code and compared in terms of accuracy, structure preservation and computational efficiency.",
+        "abstract_url": "https://arxiv.org/abs/2612.09711v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.09711",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09711v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Michael Dumbser",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A comparison of four variants of staggered semi-implicit CG-DG schemes for incompressible and weakly compressible flows",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

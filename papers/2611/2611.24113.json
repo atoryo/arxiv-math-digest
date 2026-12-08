@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2611.24113",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quasi-Newton methods are among the most effective approaches for large-scale optimization, relying on iterative learning of second-order information through Hessian inverse approximations. In 2018, Gower et al. introduced accelerated matrix inversion schemes and demonstrated their potential for constructing accelerated quasi-Newton updates. However, while convergence guarantees were established for the underlying matrix inversion process, the accelerated optimization dynamics themselves remained largely unsupported by theoretical analyses, with evidence of stable acceleration based primarily on numerical experiments. In this work, we build upon and extend the results of Gower et al. (2018) by providing a rigorous theoretical analysis of accelerated quasi-Newton learning. We investigate the incorporation of inertia directly into the evolution of the quasi-Newton metric, introducing acceleration not only in the optimization trajectory but also in the evolution of the local geometry itself. By introducing momentum into the learning of Hessian inverse approximations within the BFGS framework, we derive explicit stability conditions, establish admissible parameter regions that preserve positive definiteness, and prove analytical convergence rates for the accelerated updates. Our analysis reveals how the acceleration parameters interact with the geometry-learning dynamics and provides a rigorous theoretical characterization of accelerated quasi-Newton learning in this setting. Numerical experiments on a set of logistic regression problems support the theoretical findings and demonstrate that appropriate parameter choices consistently yield improvements over the corresponding non-accelerated schemes while maintaining numerical stability.",
+        "abstract_url": "https://arxiv.org/abs/2611.24113v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.24113",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "cs.NA",
+          "cs.NE",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.24113v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Regina Carla Sousa, Denis Vargas, Elizabeth Wanner, Joshua Knowles",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "AG-BFGS: Foundations for Accelerated Geometry Learning",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

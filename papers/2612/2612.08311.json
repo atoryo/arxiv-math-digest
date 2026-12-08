@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.08311",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Engineering decisions often involve many coupled objectives that represent different aspects of system performance and real-world impacts. As the number of objectives increases, the resulting Pareto frontier becomes significantly more challenging to rigorously generate and interpret. Objective reduction can alleviate these difficulties, but most existing approaches identify redundancy only after a representative solution set has been generated. Nonlinear models pose an additional challenge because objective relationships vary with location and are shaped by constraint geometry. This work introduces the Objective Reduction Community Algorithm (ORCA) for reducing objective dimensionality in nonlinear many-objective optimization without first constructing a Pareto approximation. The method combines principles from mixed integer nonlinear optimization with network theory to identify correlating objective groups directly from the optimization formulation. A projected-gradient sampling procedure generates feasible points, where objective orientations are evaluated relative to linearized constraint surfaces. The resulting pairwise interactions are aggregated into an objective correlation graph, whose communities guide objective grouping and subsequent reduction. By strategically sampling areas of feasible space most likely to be active in the Pareto frontier, the method captures nonlinear objective relationships that comparisons of unconstrained gradients can overlook. Benchmark studies with up to 20 objectives demonstrate recovery of prescribed groups and improved optimization performance after reduction. A carbon capture, utilization, and storage application shows how objective groupings change with operating and economic parameters, with conditional information-loss analysis supporting the selected groups.",
+        "abstract_url": "https://arxiv.org/abs/2612.08311v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.08311",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08311v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Hongxuan Wang, Andrew Allman",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "ORCA: The Objective Reduction Community Algorithm for nonlinear many-objective optimization problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.10436",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Accurate, low-latency decoding is essential for fault-tolerant computing with quantum low-density parity-check codes. Parallel ensembles of belief propagation (BP) decoders can avoid the accumulated latency of sequential decoders, but require diverse branches. We introduce WideBP, an ensemble in which each branch prunes a different set of degenerate faults without losing any logical class. The pruning changes which degenerate errors a branch keeps, turning degeneracy from an obstacle to BP into the source of this diversity. As the ensemble widens with more branches, WideBP becomes both more accurate and faster. On the $[[144,12,12]]$ bivariate-bicycle code at $p=0.1\\%$, it is more accurate than Relay-BP and decodes $29\\times$ faster on average and $464\\times$ faster in the worst case. Designed as a 28-nm ASIC decoder, WideBP reaches a logical error rate per round of $2.5\\times10^{-8}$ at a mean latency of $0.24\\,\\mu$s per round, below the $1\\,\\mu$s error-correction cycle of superconducting processors. On an ultra-high-rate $[[472,122,16]]$ code, WideBP also outperforms Relay-BP in both latency and logical error rate. These results establish ensemble width as a route to more accurate, lower-latency quantum decoding.",
+        "abstract_url": "https://arxiv.org/abs/2612.10436v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.10436",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10436v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Hee-Youl Kwak, Sangbu Yun, Jaehee Kim, Youngjoo Lee, Young-Ik Sohn, Jong Yeon Lee, Dae-Young Yun",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Wider, not deeper: Low-latency decoding of quantum LDPC codes by pruning degenerate faults",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

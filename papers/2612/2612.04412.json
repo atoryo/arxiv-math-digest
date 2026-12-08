@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.04412",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a Lean 4 development, built on Mathlib, that proves the small two-colour Ramsey numbers $R(3,3)=6$, $R(3,4)=9$, $R(3,5)=14$, $R(4,4)=18$ and $R(3,3,3)=17$ from the definition, together with $R(3,6)=18$, which to our knowledge had not been formalized before - its upper bound is proved without any computer search, by a variant of Cariolaro's argument. We formalize the Graver-Yackel edge-counting method, which yields 131 non-trivial minimum-edge bounds for triangle-free graphs automatically, show that counting alone cannot prove $R(3,7) \\le 23$, and formalize Graver and Yackel's proof of $R(3,7)=23$ except for its two long parts, which enter as explicit hypotheses. For lower bounds, a clique search with a machine-checked soundness proof lets the Lean kernel, using only Lean's three standard axioms, check seven published witness graphs on up to 58 vertices; compiled evaluation checks eleven more, on up to 173 vertices, including recent graphs found by AlphaEvolve. Finally, we record a series of inexpensive experiments aimed at improving published lower bounds, from sweeps of Cayley graphs to random geometric and Hermitian unital graphs. Although none succeeded, we report their scale and limits so that they need not be repeated blindly. All code and data are public.",
+        "abstract_url": "https://arxiv.org/abs/2612.04412v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.04412",
+        "authors": null,
+        "categories": [
+          "cs.DM",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.04412v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Mayank Kejriwal",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Small Ramsey numbers in Lean",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

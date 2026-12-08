@@ -1,0 +1,54 @@
+{
+  "arxiv_id": "2601.06514",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Inference-time alignment for diffusion models aims to adapt a pre-trained reference diffusion model toward a target distribution without retraining the reference score network, thereby preserving the generative capacity of the reference model while enforcing desired properties at inference time. A central mechanism for achieving such alignment is guidance, which modifies the sampling dynamics through an additional drift term. In this work, we introduce Variationally Stable Doob's Matching, a novel framework for provable guidance estimation grounded in Doob's $h$-transform. Our approach formulates guidance as the gradient of the logarithm of an underlying Doob's $h$-function and employs gradient-regularized regression to simultaneously estimate both the $h$-function and its gradient, resulting in a consistent estimator of the guidance. Theoretically, we establish non-asymptotic convergence rates for the estimated guidance. Moreover, we analyze the resulting controllable diffusion processes and prove non-asymptotic convergence guarantees for the generated distributions in the Wasserstein-2 distance. Furthermore, under a low-dimensional linear subspace assumption, we show that variationally stable guidance estimators adapt to the unknown subspace and achieve convergence rates governed by the intrinsic dimension, effectively mitigating the curse of dimensionality. Numerical experiments demonstrate the effectiveness of our proposed method and show the advantages compared to the baselines.",
+        "abstract_url": "https://arxiv.org/abs/2601.06514v4",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2601.06514",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "cs.NA",
+          "math.NA",
+          "math.OC",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2601.06514v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jinyuan Chang, Chenguang Duan, Yuling Jiao, Ruoxuan Li, Yi Xu, Jerry Zhijian Yang",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inference-time alignment for diffusion models via variationally stable Doob's matching",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

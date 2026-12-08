@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.08261",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Inverse problems are commonly formulated and solved for estimating and calibrating model parameters. The Ensemble Kalman Inversion (EKI) is a Bayesian method widely utilized for solving inverse problems due to its derivative-free nature. While EKI has theoretical guarantees for parameter recovery with linear forward models, it may not always capture the true parameters when the forward model exhibits strong nonlinear behavior or when the underlying parameter distribution is non-Gaussian. To address these limitations, we formulate a novel iterative ensemble inversion framework which uses measure transport tools to generalize EKI to non-Gaussian settings. The resulting continuous-time Ensemble Conjugate Transform Inversion (ECTI) constructs adaptive transformations between a potentially complex parameter space and a latent Gaussian space. The method aims to better capture the posterior distributions given non-Gaussian priors and likelihoods while maintaining an ensemble-based, derivative-free framework. We demonstrate existence, uniqueness, and convergence properties of the proposed method in the noise-free setting. Numerical examples show that ECTI recovers the standard EKI formulation under linear-Gaussian assumptions, improve algorithm performance against EKI in non-Gaussian regimes, and validate the algorithm's analytical properties from the developed noiseless theory.",
+        "abstract_url": "https://arxiv.org/abs/2612.08261v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.08261",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08261v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jonathan Valyou, Hristo G. Chipilski, Elizabeth Carlson, Ricardo Baptista, Sanghyun Lee",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Iterative Ensemble Conjugate Transform Inversion (ECTI): Noise-Free Analysis and Application to Non-Gaussian Parameter Estimation Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.11299",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Motivated by recent progress in average-case hardness amplification and PCPs, we initiate the study of concentration of measure for pseudorandom hypergraphs. Let $X$ be a $d$-partite simplicial complex. Generalizing Hoeffding's bound for U-statistics (JASA '63), Dikstein and Hopkins (FOCS '24) Dikstein and Hopkins (FOCS '24) proved that for any $F \\subset X(k)$ of a sufficiently strong local-spectral expander $X$, the probability a random $s \\sim X(d)$ over-samples $F$ is at most\n  \\[ \\Pr_{s \\sim X(d)}[\\mathbb{E}_{t \\subset s}[t \\in F] > \\mu(F) + \\alpha ] \\leq \\exp\\left(-\\Omega\\left(\\alpha^2 \\frac{d}{k}\\right)\\right), \\] and that this is tight for worst-case $F$ despite the sum $\\mathbb{E}_{t \\subset s}[t \\in F]$ involving ${d \\choose k}$ indicators.\n  In this work, we prove this barrier may be side-stepped if $F$ is \\emph{pseudorandom}: if every intersection of co-dimension two links of $F$ has no significant density bump over rectangles of exponentially small measure, the tail instead decays as \\[ \\Pr_{s \\sim X(d)}[\\mathbb{E}_{t \\subset s}[t \\in F] > \\mu(F) + \\alpha ] \\leq \\exp\\left(-\\Omega\\left(\\alpha^2 {d \\choose k}\\right)\\right). \\]\n  We show a link-intersection condition of this type is necessary to achieve such a bound.\n  The technical core of our bound is a new \\emph{counting lemma} for pseudorandom $F$ in the spirit of the classic theory of quasirandom graphs of Chung, Graham, and Wilson (Combinatorica '89) and recent hypergraph analogs. In particular, for any sufficiently strong partite local-spectral expander $X(d) \\subseteq [N]^d$, family $H \\subset {[d] \\choose k}$, and pseudorandom $F \\subseteq X(k)$, the probability a random $s \\in X(d)$ is homomorphic to $H$ is at most \\[ \\Pr_{s \\sim X(d)}[\\forall I \\in H: s_I \\in F] \\leq (1+o(1))\\prod\\limits_{I \\in H} \\mu(F_I), \\] approaching the independent product of its (coordinate-wise) densities.",
+        "abstract_url": "https://arxiv.org/abs/2612.11299v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.11299",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "cs.CC",
+          "cs.DM"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11299v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Arpon Basu, Max Hopkins",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Counting and Concentration on Pseudorandom Hypergraphs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2612.09582",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Lattice Boltzmann schemes for equations outside fluid dynamics are usually found by proposing a kinetic model and checking which equation it approximates. We take the opposite direction and ask what a target equation of second order fixes in such a scheme, and what remains to be imposed or chosen. The tool is the expansion of the lattice Boltzmann equation in half-step form, written as a dimension-independent recursion in raw moments with the equilibrium coefficients and the relaxation rates as unknowns. We carry the construction out for the wave l equation. For relaxation rates in $(0,2)$ we prove that the slow dynamics of such a scheme is of first order in time for its conserved moments, so that a Cauchy problem with two initial data needs two conserved moments. The recursion fixes the solution $u$ and its flux as conserved moments, the acoustic scaling, the second equilibrium moments and the non-dissipative relaxation rate $\\omega = 2$. Completed by an equilibrium that is an orthogonal projection in a weighted inner product, the result is the known family of linear acoustic schemes on $D_1Q_3$, $D_2Q_5$, $D_2Q_9$, $D_3Q_{19}$ and $D_3Q_{27}$; what we add is their analysis. We prove stability in a weighted norm, conserved at $\\omega = 2$, and the bounds $3/5$, $9/19$ and $1/2$ on the squared Courant number $\\theta = c^{2}\\triangle t^{2}/\\triangle x^{2}$ for weights with an isotropic leading error. At $\\omega = 2$ these bounds are sharp, by proof on $D_1Q_3$ and $D_2Q_5$ and by numerical evidence on the other lattices. An exact reduction along a lattice axis shows that no scheme of the family with positive weights exceeds second order in two and three dimensions. A symbolic implementation performs the construction and emits the schemes for the open-source library OpenLB. Computations on graphics processing units confirm the second order of convergence and the stability limits.",
+        "abstract_url": "https://arxiv.org/abs/2612.09582v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.09582",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "cs.SC",
+          "math-ph",
+          "math.MP",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09582v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Stephan Simonis, Mathias J. Krause",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Top-down construction of lattice Boltzmann schemes for partial differential equations of second order: derivation, analysis and comparison of wave-equation schemes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

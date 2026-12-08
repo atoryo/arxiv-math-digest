@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2608.02624",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider the iterates of scalar binary refinement operators with finitely supported masks. For every compactly supported continuous piecewise linear function, its refinement iterates are known to admit exact ReLU network realizations of fixed width and depth growing linearly with the number of refinement steps. We give a different construction in which all weights and biases can also be bounded independently of the refinement depth.\n  The usual matrix representation of refinement involves discontinuous choices determined by the binary digits of the input. We represent doubling modulo one by a piecewise linear map on a polygonal loop and use two overlapping coordinate charts to evaluate the product of matrices by an adjoint recursion. The network stores coordinate representations in both charts, each required to be correct on a closed subarc away from its chart discontinuity. The two subarcs cover the circle. On their overlaps the two descriptions give the same update when expressed in a common chart valid at the doubled point. This permits exact switching over transition regions of fixed width. Clipping bounds the stored vectors while preserving the values required to be exact. A fixed scalar normalization of the mask, followed by a linear-depth sequence of fixed-coefficient scaling layers, yields the uniform bound on all weights and biases.",
+        "abstract_url": "https://arxiv.org/abs/2608.02624v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.02624",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.02624v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Tsogtgerel Gantumur",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Neural network realization of binary refinement iterates via a two-chart atlas selector",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

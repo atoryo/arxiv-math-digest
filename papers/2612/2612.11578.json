@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.11578",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We prove the symmetric $q$-stability conjecture for Boolean functions at both critical endpoints $q = 1/2$ and $q = 9$ for all correlations $\\rho \\in [-1, 1]$, with exact characterization of extremizers. For all $n \\ge 1$, $\\rho \\in [-1, 1]$, and balanced Boolean functions $g : \\{-1,1\\}^n \\to \\{0,1\\}$ ($\\mathbb{E}[g] = 1/2$), we prove $\\mathbb{E}[\\sqrt{T_\\rho g} + \\sqrt{1 - T_\\rho g}] \\ge \\sqrt{(1-\\rho)/2} + \\sqrt{(1+\\rho)/2}$ and $\\mathbb{E}[(T_\\rho g)^9 + (1 - T_\\rho g)^9] \\le ((1-\\rho)/2)^9 + ((1+\\rho)/2)^9$, where $T_\\rho$ is the Bonami-Beckner noise operator. For $0 < |\\rho| < 1$, equality holds in either inequality if and only if $g$ is a dictator or anti-dictator; both inequalities extend to balanced $g : \\{-1,1\\}^n \\to [0,1]$, strictly on non-Boolean inputs when $\\rho \\ne 0$. Via $[a,b]$ interval interpolation, these endpoints resolve the symmetric $q$-stability conjecture (Yu, 2026) for all $q \\in [1/2, 1) \\cup (1, 9]$ and $\\rho \\in [-1, 1]$, recovering the balanced Courtade-Kumar inequality as $q \\to 1$. Both endpoints are sharp: odd Majority violates dictator optimality for every $0 < q < 1/2$, while in the integer-order Mossel-O'Donnell correlation distillation problem (previously known up to $q = 5$; Yu, 2023), three-bit majority beats dictators at $q = 10$ (Mossel and O'Donnell, 2005), making $q = 9$ the sharp integer ceiling. We also prove the unbalanced order-$1/2$ Tsallis mutual information inequality for $|\\rho| \\in [9/10, 1]$. All $q = 1/2$ and $q = 9$ theorems, balanced consequences on $[1/2, 9]$, and numerical certificates are formally verified in Lean 4 (no sorry, no native_decide, standard axioms only; available at the GitHub repository), with $q = 9$ certificates independently cross-checked in exact rational and flint.arb arithmetic.",
+        "abstract_url": "https://arxiv.org/abs/2612.11578v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.11578",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11578v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Adel Javanmard, Vahab Mirrokni, David P. Woodruff",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Proof of the Symmetric q-Stability Conjecture for Boolean Functions on [1/2,9]",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

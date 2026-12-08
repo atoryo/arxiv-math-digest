@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.08015",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Bilevel traffic network design-optimizing tolls or capacities over a lower-level user equilibrium-is nonconvex and NP-hard. Every practical method needs, at each outer step, an equilibrium solve plus an equilibrium sensitivity; the sensitivity has been near-linear in the number of design variables since Tobin and Friesz (1988), but computing it requires factorizing the equilibrium Jacobian, which grows superlinearly, capping exact design near a hundred links versus metropolitan-scale forward assignment. We remove that bottleneck. The directed user equilibrium with separable costs is a source-form nonlinear Laplacian flow (NLF) $B\\rho(B^\\top\\phi-\\tau)=d$ whose Newton Jacobian, despite the one-sided rectified edge law, remains a symmetric weighted graph Laplacian on the active subgraph. Both the forward equilibrium and the adjoint design gradient reduce to near-linear-time Laplacian solves via a smoothing homotopy. On Sioux Falls, NLF matches Frank-Wolfe and finite-difference sensitivities, and toll design matches the best marginal-cost toll. Confirmed on $96$ real irregular graphs up to $6\\times10^6$ arcs, NLF's wall-clock scales near-linearly while direct factorization scales superlinearly and exhausts memory at scale; NLF wins beyond about $10{,}000$ arcs. The advantage is specific to poorly-separable networks; on near-planar road networks, nested dissection is already near-optimal. We extend the framework to multicommodity logit stochastic user equilibrium, solved by a block-diagonal preconditioner in single- to low-double-digit iterations, with the adjoint returning all toll gradients in one solve; on Sioux Falls and Anaheim, destination-bundled design cuts total system travel time by $7.7$-$13.1\\%$.",
+        "abstract_url": "https://arxiv.org/abs/2612.08015v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.08015",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08015v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Oren E. Livne",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Near-Linear-Time Solver for Bilevel Congestion Network Design via Directed Nonlinear Laplacian Flow",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

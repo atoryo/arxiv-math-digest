@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2611.38448",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Balancing exploration and exploitation is a central challenge in reinforcement learning. Adding the policy's Shannon entropy to the objective encourages exploration. With continuous actions, the resulting Gibbs density can be costly to normalize and sample. Choosing a Gaussian or Beta family in advance simplifies computation but may exclude the optimal policy. For finite-horizon diffusions with Markov regime switching, we identify the action domains and Hamiltonian forms that yield eight families of optimal policies, including Beta policies on bounded intervals and Dirichlet policies on simplices. We use their explicit log densities to parameterize the policy and the q-function jointly in continuous-time q-learning. Normalization then holds at every update, and the learner estimates only the parameters left undetermined by the model. In a log-utility model, the optimal policy factors into a Gamma density for consumption and a Gaussian density for the risky asset share. Across ten paired runs, fixing the known Gamma shape reduced the mean number of updates needed to reach a prescribed policy-error threshold by 12.6%, with comparable final accuracy.",
+        "abstract_url": "https://arxiv.org/abs/2611.38448v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.38448",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.38448v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Congde Hu, Danping Li, Xun Li, Yijie Zeng",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Entropy-Regularized Reinforcement Learning for Regime-Switching Stochastic Control: A Study on Distributional Classes",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

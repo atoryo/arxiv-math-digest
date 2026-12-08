@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.10976",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "deblais is an exact solver for optimal transport between discrete measures: a C++17 library with a Python interface that solves the balanced, unregularized linear program between two clouds of weighted sites and returns a sparse plan with dual potentials. The widely used network simplex of Bonneel et al. stores a cost for every pair of sites. The network simplex of deblais computes costs from the coordinates, discards blocks of targets with a geometric bound, and keeps only a spanning tree and bounded candidate pools: at fixed dimension, its memory is linear in the number of sites. A coarse plan along a Hilbert curve gives a warm start, a separable transform prices Cartesian grids with squared distances, and a verifier bounds the error of returned plans. On independent clouds of 100,000 sites each, uniform in a square, with exactly balanced masses, deblais took a median of 3.25 s on one thread of an AMD EPYC 9655 and 0.662 s on sixteen over three instances; the simplex phase alone of Bonneel's solver took 1,298 s and 770 s, 399 and 1,164 times as long, and its process peaked at 170 GB against at most 332 MB. POT's lazy solver took 2,500 s on one thread and peaked at 2.65 GB. deblais was the fastest on each of the 42 instances, from 1,000 sites up. With $10^8$ sites per cloud in the plane, where the cost table would fill 80 petabytes, single solves on 192 threads took 64.6 minutes with random real masses and 17.4 hours with equal masses. On DOTmark images of side 512, where Bonneel's solver returned no plan under our limits, deblais solved all 450 pairs with medians of 15.4 s on one core and 3.30 s on sixteen. GridOT, an exact solver for grids, was often faster below side 128; at side 256 its one-core median on ten pairs was 12.2 s against 2.59 s. The approximate BSP-OT had the lowest median times from side 64, with single couplings costing 27 to 55% more than exact plans in the median.",
+        "abstract_url": "https://arxiv.org/abs/2612.10976v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.10976",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.DS",
+          "cs.MS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10976v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jean-Baptiste Keck",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "deblais: A Network Simplex for Exact Optimal Transport in Linear Memory",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

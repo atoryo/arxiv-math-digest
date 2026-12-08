@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2601.20345",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper studies consensus-based decentralized stochastic optimization for minimizing possibly non-convex expected objectives with convex non-smooth regularizers and nonlinear functional inequality constraints. We reformulate the constrained problem using the exact-penalty model and develop two algorithms that require only local stochastic gradients and first-order constraint information. The first method, \\textbf{D}ecentralized-\\textbf{S}tochastic \\textbf{M}omentum-based \\textbf{P}rox-\\textbf{L}inear Algorithm (D-SMPL) combines constraint linearization with a prox-linear step, resulting in a linearly constrained subproblem per iteration. Building on this approach, we propose a successive convex approximation (SCA) variant, \\textbf{D}ecentralized \\textbf{SCA} \\textbf{M}omentum-based \\textbf{P}rox-\\textbf{L}inear (D-SCAMPL), which handles additional objective structure through strongly convex surrogate subproblems while still allowing infeasible initialization. Both methods incorporate recursive momentum-based gradient estimators and a consensus mechanism requiring only two communication rounds per iteration. Under standard smoothness and regularity assumptions, both algorithms achieve an oracle complexity of $\\O(\\epsilon^{-3/2})$, matching the optimal rate known for unconstrained centralized stochastic non-convex optimization. Numerical experiments on synthetic and energy-optimal ocean trajectory planning corroborate the theory and demonstrate improved performance over existing decentralized baselines.",
+        "abstract_url": "https://arxiv.org/abs/2601.20345v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2601.20345",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "eess.SP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2601.20345v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Shivangi Dubey Sharma, Basil M. Idrees, Lavish Arora, Ketan Rajawat",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Decentralized Stochastic Constrained Optimization via Prox-Linearization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

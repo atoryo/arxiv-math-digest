@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2610.38686",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Streaming federated learning (SFL) allows clients to train a shared model from continuously arriving data without retaining large local datasets. Such streams often exhibit temporal dependence, yet its effect on generalization remains poorly understood. In this paper, we study the expected generalization gap of the aggregated model when client data follow Markov processes whose dynamics may differ across clients. Using information-theoretic and rate-distortion techniques, we establish general bounds under cross-entropy loss and specialize them to linear next-token prediction (LNTP) and self-attention next-token prediction (SANTP). The resulting bounds depend logarithmically on vocabulary size at fixed context length and account for temporal dependence through the mixing time of each client's history-state chain. At a fixed per-client data budget, nonexpansive local updates yield bounds that grow at most as the square root of the number of communication rounds. The bounds also suggest a potential advantage of distributed over centralized training at the same total data budget. We further derive margin-based bounds for both predictors and examine how the cross-entropy bounds change with trajectory reuse across rounds, operator-norm constraints on the local models, and additional attention layers. Experiments on GPT-style language model pretraining with TinyStories and on real-world time series forecasting illustrate how collaboration and communication frequency influence generalization under temporal dependence",
+        "abstract_url": "https://arxiv.org/abs/2610.38686v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.38686",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.38686v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Masoud Kavian, Milad Sefidgaran, Youssef Attia El Hili, Malik Tiomoko, Abdellatif Zaidi",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On the Generalization Gap of Streaming Federated Learning with Markovian Data",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2612.07512",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are more accessible, but provide only an approximate description of the geometry and do not fully specify how surfaces interact with radio waves. We introduce Vision2Radio, which learns to predict radio responses from posed multi-view RGB images without explicitly estimating electromagnetic material parameters. Our central idea is to connect scene-wide propagation modeling with receiver-centered directional reasoning. Photo-derived geometry and visual features form a reusable representation conditioned on a transmitter (TX). Receiver (RX) queries combine this global context with geometric support organized by direction and distance to predict path gain (PG) and normalized power angular spectra (PAS). Cross-scene training enables prediction in held-out indoor scenes without target-scene RF measurements or parameter updates. Reusing the representation across RX locations supports dense three-dimensional radio mapping without explicit propagation-path tracing at inference. On held-out simulated scenes, Vision2Radio reduces PG MAE by approximately 42% relative to ray tracing operating on the same visual reconstruction. Experiments with real-world RF measurements further evaluate scene-specific adaptation of the pretrained propagation model.",
+        "abstract_url": "https://arxiv.org/abs/2612.07512v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.07512",
+        "authors": null,
+        "categories": [
+          "cs.CV",
+          "cs.IT",
+          "cs.LG",
+          "cs.NI",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07512v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Chaozheng Wen, Chenghong Bian, Hongze Chen, Yumeng Zhang, Jiajia Guo, Jun Zhang",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

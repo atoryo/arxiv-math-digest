@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.09460",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We determine the optimal asymptotic minimax round rates of smooth monotone variational inequalities when every first-order response is delayed by a fixed number \\(\\tau\\) of rounds. The algorithm class allows arbitrary randomized adaptive transcript computation, at most one real query per round, idling, blind queries, and queries outside the feasible set. On a closed convex domain of Euclidean diameter \\(D\\), with an \\(L\\)-Lipschitz monotone operator, we prove that every \\(N\\)-round method satisfies \\[ \\mathbb E[\\operatorname{res}_C(\\widehat x)]\\ge \\frac{\\tau LD}{64(N+2\\tau)},\\qquad \\mathbb E[\\operatorname{gap}_C(\\widehat x)]\\ge \\frac{\\tau LD^2}{4096(N+2\\tau)} \\] on an algorithm-independent high-dimensional distribution of instances. Spaced extragradient and composite-FEG give order-matching upper bounds, with exact finite-horizon query accounting. Hence the optimal asymptotic rates are \\(\\Theta(\\tau LD^2/N)\\) for the Minty gap and \\(\\Theta(\\tau LD/N)\\) for the normal-cone residual as \\(N/\\tau\\to\\infty\\). A \\(\\tau\\)-lane round-robin method attains the same explicit bounds without idling. The lower bound combines exactly flat gated operators with a new response-time depth coupling: a depth cap is governed by earliest possible response arrivals rather than by the number of issued queries. The argument requires no span, coordinate, or zero-respecting restriction. As implementation verification, round-by-round simulations on affine skew and nonlinear gated instances check the causal schedule accounting and illustrate the predicted inverse-iteration scaling on the tested runs; they are not used as independent evidence for the minimax lower bound.",
+        "abstract_url": "https://arxiv.org/abs/2612.09460v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.09460",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.NA",
+          "math.FA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09460v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Yair Censor, Yekini Shehu",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimax Round Complexity of Delayed First-Order Methods for Monotone Variational Inequalities",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

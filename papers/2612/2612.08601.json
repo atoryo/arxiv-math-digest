@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.08601",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Conventional periodic spectral boundary integral equation methods (SBIEMs) for fully dynamic simulations of sequences of earthquakes and aseismic slip (SEAS) require enlarged Fourier domains to suppress fault-replica interactions and typically truncate the histories of infinite-support kernels. Building on Cochard and Rice (1997), we implement and verify a three-dimensional non-periodic SBIEM for finite planar faults and clarify its link to the periodic formulation. The method eliminates replica interactions while preserving Fourier-space diagonalization. Its auxiliary Fourier domain is twice the physical fault dimensions in each in-plane direction, and its modal kernels have exact, mode-independent finite temporal support. Analytical limits and Taylor expansions enable robust evaluation and pre-integration of the mode-II and mode-III kernels. During slow deformation, when the adaptive time step spans the memory window, convolutions are evaluated using pre-summed modal kernels; during rapidly accelerating and coseismic slip, full finite-memory convolutions are retained. Both operations are performed on the GPU at every Runge-Kutta stage. To our knowledge, this is the first GPU acceleration of the elastodynamic history operator in a three-dimensional fully dynamic SEAS framework. Circular-asperity simulations recover slip regimes predicted by linear and nonlinear stability analyses. The SCEC SEAS BP7-FD-A benchmark shows close agreement with independent solutions for on-fault slip rate and shear stress. For the tested CPU and GPU configurations, the ten-year benchmark shows a roughly 14.7-fold reduction in time-marching wall-clock time, excluding kernel pre-integration. A supershear rupture simulation illustrates off-fault wavefield reconstruction, with a shear-wave Mach-front orientation consistent with a kinematic estimate based on the apparent rupture-front speed.",
+        "abstract_url": "https://arxiv.org/abs/2612.08601v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.08601",
+        "authors": null,
+        "categories": [
+          "physics.geo-ph",
+          "cs.NA",
+          "math-ph",
+          "math.MP",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08601v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Anubhav Roy, Federico Ciardo, Pierre Romanet",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A GPU-Accelerated Non-Periodic Spectral Boundary Integral Equation Method for Three-Dimensional Earthquake-Cycle Simulations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

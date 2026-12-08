@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.10111",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the minimization of a convex $(L_0,L_1)$-smooth function on $\\mathbb{R}^d$ using unbiased stochastic gradients, each computed from a fresh independent sample. We assume only an upper bound $R$ on the distance from the starting point to a minimizer, so the initial optimality gap can be exponentially large in $L_1R$. The goal is to find a point with optimality gap at most $\\varepsilon$ with probability at least $1-\\delta$. We show that if the norm of the stochastic gradient error has a sub-Gaussian tail with parameter $\\sigma$, the optimal number of oracle calls, up to absolute constants, is $\\sqrt{\\frac{L_0R^2}{\\varepsilon}}+L_1R+\\frac{\\sigma^2R^2}{\\varepsilon^2}\\log\\frac1\\delta$ with no extra logarithmic factors. A two-stage method attains the upper bound. It takes constant-length steps along the normalized stochastic gradient and then switches to an accelerated stochastic similar triangles method. The lower bound holds for arbitrary randomized methods. The geometric terms carry over from Part I of the series, and a one-dimensional family of problems yields the statistical term. For noise with a finite central moment of order $p\\in(1,2]$, when the failure probability is not too small, the statistical term becomes $(\\sigma_pR/\\varepsilon)^{p/(p-1)}\\log(1/\\delta)$. For noise with a symmetric density whose expectation may be undefined, we obtain an upper bound of the same form by taking the coordinatewise median of several oracle responses.",
+        "abstract_url": "https://arxiv.org/abs/2612.10111v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.10111",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10111v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Mikhail Rudomanov, Ivan Fomin, Alexander V. Gasnikov, Fedor S. Stonyakin",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Descending Everest, Part IV: Oracle Complexity of Convex Stochastic Optimization under $(L_0,L_1)$-Smoothness",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

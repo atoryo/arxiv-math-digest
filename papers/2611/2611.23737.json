@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2611.23737",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For more than thirty years, particle mesh Ewald (PME) methods have dominated the computation of electrostatic interactions in molecular dynamics simulations. A PME method uses a splitting kernel, which divides the interaction into a local part and a smooth part, and a spreading and interpolation (SI) kernel, which couples the particles to the grid on which the smooth part is computed. We present a framework for designing both kernels to meet two needs of molecular dynamics: an energy that is a smooth function of the positions of the particles, and SI kernels of low order that are accurate on coarse grids and gain accuracy as the grid is refined. Our splittings make the local parts of the inverse power functions, from the Coulomb interaction to the dispersion interaction, smooth at the cutoff to any prescribed order. We show that, with analytic differentiation, the force error of a continuous, piecewise smooth SI kernel of fixed shape tends to zero under grid refinement if and only if spreading conserves charge and dipole moment for a particle at every position. Our SI kernels, which have these properties and two continuous derivatives, are designed to reach a given accuracy on the coarsest grid possible for such kernels of their order. For the same accuracy, the B-spline SI kernels of the same order need up to about five times as many grid points as ours. On coarse grids, the prolate spheroidal wave function (PSWF) kernel of a recent method needs a higher order than ours to meet most requested accuracies. In simulations of liquid water over 100 million time steps, the drift of the energy is about three orders of magnitude smaller with the new kernels than with the Gaussian splitting and B-splines or with the PSWF kernels. An important practical advantage is that existing PME codes can adopt the new kernels simply by replacing their two kernels and their Fourier multiplier.",
+        "abstract_url": "https://arxiv.org/abs/2611.23737v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.23737",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.chem-ph",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.23737v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Shidong Jiang, Jiuyang Liang, Libin Lu",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Kernel Design in Particle Mesh Ewald Methods: Splitting, Interpolation, and Upsampling",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

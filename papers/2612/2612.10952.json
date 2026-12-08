@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.10952",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the maximum absolute-determinant problem (MADP): given $C\\in\\mathbb{R}^{m\\times n}$ of rank $r$ and $s\\le r$, find an $s\\times s$ submatrix $C[S,T]$ maximizing its volume $|\\det C[S,T]|$; and its symmetric variant MADP-sym, where $C$ is symmetric (possibly indefinite) and $S=T$. For positive-semidefinite (PSD) $C$, MADP-sym is the maximum-entropy sampling problem (MESP). Applications: local-search algorithms for sparse (1-norm-minimizing) (symmetric) reflexive generalized inverses locally maximize the volume ($s=r$); in cross approximation, a maximum-volume $s\\times s$ submatrix yields a quasi-optimal rank-$s$ approximation ($s<r$); and volume maximization serves rating elicitation in recommender systems.\n  For $s=r$, we show that MADP decomposes into two MESP instances (in fact, of \"pure 0/1 D-optimality\"), and MADP-sym into one; so the generalized-inverse local searches are MESP local searches. For general $s$, we show that the MESP linx relaxation extends to MADP-sym and MADP with no definiteness assumption, leading for MADP to a convex family of mixing bounds; and, via Cauchy-Binet, that every MESP upper bound yields upper bounds for MADP and MADP-sym, through the PSD matrices $(CC^\\top)^{1/2}$, $(C^\\top C)^{1/2}$ and $|C|$, with equality when $s=r$. Hence a maximum-volume submatrix of a PSD matrix can be chosen principal. We show that the Cauchy-Binet inequality is tight for each fixed $(S,T)$ under a suitable factorization, that MADP, MADP-sym and MESP are hard to approximate within $c^s$ even when $s=r$, and that MADP admits a polynomial-time approximation algorithm with an explicit guarantee. Experiments show that global optimization improves generalized inverses on dense matrices, that in cross approximation larger volume tends to give smaller error, and that a branch-and bound based on our bounds solves sparse random and some kernel instances with $s<r$ to optimality.",
+        "abstract_url": "https://arxiv.org/abs/2612.10952v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.10952",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10952v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Kurt Anstreicher, Marcia Fampa, Jon Lee, Yongchun Li, Gabriel Ponte",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Maximizing absolute subdeterminants: reductions to maximum-entropy sampling and the linx bound",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

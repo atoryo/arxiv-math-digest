@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2606.24212",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A Bayesian investor learns an unknown asset drift from prices, but the price model itself may be wrong. The investor minimizes the squared distance between terminal wealth and a target, and an adversary may change the probability measure on observed price paths at a relative-entropy cost. The higher the ambiguity level, the cheaper this change is for the adversary. Since trading returns and the drift estimate depend on the same prices, one distortion affects both. In a complete market without trading constraints, any terminal wealth the investor can afford can be reached by trading, so the investor chooses terminal wealth first. The optimal terminal wealth is explicit up to one scalar equation, and the optimal strategy is the portfolio that replicates it. We then compare this robust investor with a non-robust one, who learns from the same prices but ignores the adversary. Our first result is that the robust investor trades less, both under Gaussian learning and for all priors that fix the sign of the drift. In these cases, the robust position has the same sign as the non-robust one and a smaller size, but for other priors it can be larger or have the opposite sign. Our second result is that the non-robust investor's strategy can have an infinite worst-case cost. This happens at every ambiguity level when the drift is known and nonzero, and whether learning prevents it depends on the prior. Under a Gaussian prior with positive variance the cost is finite, but under a prior that fixes the sign of the drift, it may be infinite above a critical ambiguity level. Our third result is for the precommitment mean--variance problem with Gaussian learning, where the investor also chooses the target. For a fixed weight on expected return, a higher ambiguity level leads to a lower target.",
+        "abstract_url": "https://arxiv.org/abs/2606.24212v3",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2606.24212",
+        "authors": null,
+        "categories": [
+          "q-fin.MF",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.24212v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Andy Au",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Path-Space Robust Bayesian Portfolio Selection",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

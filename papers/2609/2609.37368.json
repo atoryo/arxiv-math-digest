@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2609.37368",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Optimal ancilla-free Clifford+$T$ synthesis of a $z$-rotation, as in the Ross-Selinger algorithm, starts from a known angle. We ask what it costs to start before the angle is known. When the angle of each of $m$ rotations reaches a one-pass compiler as a sum of shares that arrive in successive rounds, the compiler can hold the shares as classical bits, which is cheap, or synthesize them on arrival and commit $T$ gates that cannot be revised. We show that, when each rotation is synthesized on its own qubit without ancillas, bits not held have a price in committed $T$ gates. For zero-error compilers whose committed pieces lie within $\\varepsilon$ of Clifford-framed $z$-rotations, as in per-rotation pipelines, every such bit costs at least $3-o(1)$ committed $T$ gates in expectation, beyond a lower-order allowance per coordinate; synthesizing each share on arrival attains this rate if single-rotation synthesis costs $(3+o(1))\\log_2(1/\\varepsilon)$ on average over the precision-dependent input grid. For general coordinatewise compilers we prove the rate two with explicit constants and every rate below $106/41\\approx2.585$; an equidistribution conjecture gives the rate three. These lower bounds hold even when the shares cancel and the final unitary is the identity. The proofs combine Fano-type information bounds with counts of Clifford+$T$ words near rotation cosets. The same counting shows that almost every $z$-rotation needs $(3-o(1))\\log_2(1/\\varepsilon)$ $T$ gates; at $\\varepsilon=10^{-10}$, all but 1% of angles need at least 75. Near arbitrary cosets we count words below the square root of their total number, at scales where the Ramanujan bound gives only the square root. Batching rotations across many coordinates with clean ancillas and a phase-gradient catalyst evades the constant-rate tradeoff.",
+        "abstract_url": "https://arxiv.org/abs/2609.37368v3",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.37368",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.IT",
+          "math.IT",
+          "math.NT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.37368v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jinze Yang, Haotong Luan, Yangyang Li, Xiu-Hao Deng",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Memory-Magic Exchange Law in Streaming Clifford+T Compilation",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.10711",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this work, we present a non-intrusive Reduced Order Model (ROM) based on Operator Inference for two-phase Volume-of-Fluid simulations of water waves. Since the density and the viscosity are affine in the volume fraction, the continuous equations are polynomial, at most cubic, in the volume fraction and the velocity, and the structure of the reduced model is derived directly from them. This leads to a coupled reduced model for these two fields, with linear, quadratic and cubic terms, whose operators are inferred from projected snapshots by regularised least squares. Because of the cubic term, the number of unknown coefficients largely exceeds the number of training samples; the inference problems are therefore solved in their dual form, whose size only depends on the number of snapshots. The ROM is trained with snapshots computed by the finite volume solver olaFlow, and assessed on a parametric 2D wave flume and on a 3D wave tank with a pile, considering interpolation in the wave height and extrapolation in time. In the interpolation regime, the ROM yields small relative errors, with speed-ups of two to four orders of magnitude with respect to the full order model.",
+        "abstract_url": "https://arxiv.org/abs/2612.10711v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.10711",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10711v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Cyrille Allery, Carlos N\\'u\\~nez Fern\\'andez, Erwan Liberge",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Operator inference reduced order model for two-phase free-surface flows",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

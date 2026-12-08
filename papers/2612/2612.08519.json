@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.08519",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Multi-query engineering problems often require solving an elliptic equation on a fixed domain for many load distributions or source locations. We introduce the kaleidoscopic Green's network (KGNet), which generalizes the method of images to construct a Green's function for repeated solves. The domain is enclosed in a box divided into cells extending outward by a fixed number of layers. Deterministic rules place image points in cells outside the domain, forming a lattice. As a source moves within the domain, its images move as well. For each cell intersecting the domain, we fit a set of image weights by linear least squares using the boundary-correction criterion, without any solution data. For constant coefficients, the learned Green's function satisfies the differential equation exactly in the interior and directly gives the response to point loads. For a distributed load, the design enables evaluation of the volume integral with a single fast Fourier transform convolution on a padded grid. We bound the approximation error and test the method in two and three dimensions. On the constant-coefficient benchmarks, the selected KGNet models took significantly less time to build than the learned alternatives and often reduced the error by an order of magnitude or more. For sources well inside the domain, the main loss of accuracy comes from using the same weights throughout a cell. Near a boundary that cuts across the lattice, image placement can be the limiting factor. We reuse the fitted kernel across various heterogeneous coefficient fields by iteratively solving an integral equation.",
+        "abstract_url": "https://arxiv.org/abs/2612.08519v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.08519",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08519v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Zexuan Xu, Rami M. Younis",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "KGNet: a kaleidoscopic Green's network for elliptic problems on fixed domains",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

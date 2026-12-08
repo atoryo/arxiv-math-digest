@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.11217",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Finding a descent direction for a bilevel program is very difficult, because its feasible set depends on the optimality of the lower-level problem. A popular way to overcome this challenge is the Approximate Implicit Differentiation (AID) approach: the lower-level problem is first solved inexactly, and the hypergradient is then computed via the implicit function theorem. AID has good theoretical convergence rates and is well suited to parallelisation. However, it has typically been developed only for bilevel programs with unconstrained lower-level problems whose optimal solution mappings are differentiable. We drop both assumptions. Without differentiability, the hypergradient may not exist. We therefore introduce a mechanism for computing a generalised gradient within AID, together with a framework guaranteeing that it lies in the Clarke subdifferential of the implicit objective. We then derive a necessary and sufficient condition on the generalised Jacobians involved, along with an algorithmic procedure for selecting Jacobians that satisfy it. Together, these results extend AID to constrained lower-level problems with nonsmooth optimal solution mappings. Under a strong semismoothness assumption, we establish a gradient descent convergence rate to Clarke stationarity of the same order as in the unconstrained case. We also prove that our assumptions hold for four well-known machine learning applications. Numerical experiments compare our approach with the Karush--Kuhn--Tucker and value function reformulations, and other algorithms from the literature. Our method is competitive on small- and medium-scale problems, but significantly outperforms them once the lower-level problem is scaled up to tens of thousands of variables.",
+        "abstract_url": "https://arxiv.org/abs/2612.11217v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.11217",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11217v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Samuel J. Ward, Alain B. Zemkoho, Selin D. Ahipa\\c{s}ao\\u{g}lu",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Gradient descent algorithm for lower-level constrained bilevel optimisation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

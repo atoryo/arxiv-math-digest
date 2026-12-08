@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2512.24552",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Numerical optimization algorithms for deep neural networks must balance convergence speed, generalization, and computational cost. We propose OCPGN, a second-order algorithm for deep learning distinguished by its use of the optimal control principle (OCP) method. The OCP method is a second-order optimization algorithm derived from the optimal control principle and offers fast convergence and broad applicability. To reduce the computational cost of using the Hessian in neural network training, OCPGN draws on the Gauss,Newton,Bartlett (GNB) method and constructs a diagonal Hessian approximation from the element-wise square of the stochastic mini-batch gradient computed using the dataset labels. This approximation reuses the standard training gradient, eliminating the additional backward pass for sampled labels and improving computational efficiency. Under stated assumptions, we derive an explicit linear convergence rate for the idealized deterministic OCP update underlying OCPGN. Experiments on CIFAR10 and CIFAR100 with ResNet34 and Vision Transformer show that OCPGN makes faster progress during training and achieves higher test accuracy than AdamW. These results motivate further evaluation of OCPGN on largerscale training tasks.",
+        "abstract_url": "https://arxiv.org/abs/2512.24552v3",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2512.24552",
+        "authors": null,
+        "categories": [
+          "cs.CV",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2512.24552v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jindi Zhong, Congyaohui Yin, Zhaorong Zhang, Hongxia Wang, Huanshui Zhang",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "OCP-GN: A Novel Second-order Optimizer for Deep Learning",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

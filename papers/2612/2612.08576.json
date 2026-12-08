@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.08576",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Stochastic dual dynamic programming (SDDP) is the method of choice for multi-stage stochastic programs with many stages, but realistically sized problems often require long runtimes for convergence. In this paper, we present fast_sddp, an open-source SDDP library for linear problems with Markovian uncertainty represented by scenario lattices. Its core is written in C++ and uses the free LP solver Clp, and a modeling language in Python hides the complexities of decomposition from the user. The library is designed for speed and a small memory footprint, and it is numerically robust. Furthermore, we propose a framework that guarantees valid statistical convergence certificates, even when testing for convergence several times, and a control variate that reduces the variance of the estimated policy value by several orders of magnitude. In a comparison with SDDP.jl, MSPPy, and StOpt on eight test problems, fast_sddp is the fastest library in every case and requires a fraction of the memory of SDDP.jl and MSPPy. To reach a bound within 0.1% of the converged value, SDDP.jl needs 7.0 to 96.5 times as long, StOpt requires 9.6 to 49.1 times as long, and serial MSPPy needs 4.5 to 9.7 times as long as fast_sddp on a single thread. On a well-known hydro planning problem with 120 stages, fast_sddp certifies an optimality gap of 1% within about three hours, which, to the best of our knowledge, has not been achieved before.",
+        "abstract_url": "https://arxiv.org/abs/2612.08576v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.08576",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.MS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08576v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "David Wozabal",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "fast_sddp: A Fast and Reliable Open-Source SDDP Library for Markovian Stochastic Programs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

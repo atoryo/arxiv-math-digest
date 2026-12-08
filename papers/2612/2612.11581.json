@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.11581",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We address the inverse problem of reconstructing a spatial seismic source $\\boldsymbol{f}(\\boldsymbol{x})$ from boundary measurements of the displacement velocity, in the framework of linear elasticity in homogeneous isotropic media, under the separability assumption $s(\\boldsymbol{x},t) = \\boldsymbol{f}(\\boldsymbol{x})g(t)$ with known temporal profile $g$. Following the Source Time Reversal (STR) methodology, the reconstruction reduces to solving a Volterra integral equation of the first kind that links the measured boundary data to the boundary trace of an auxiliary source-free problem. This deconvolution step is severely ill-posed and dictates the quality of the final reconstruction. We propose a new regularization strategy based on variational mollification, which reconstructs a convolution-smoothed version of the unknown by minimizing a quadratic functional with a frequency-dependent penalty. The mollifier width controls the frequency scale at which attenuation becomes appreciable. We prove that the regularized problem is well posed, establish an explicit error bound for exact data, and show that the method is consistent as $\\beta\\to0^{+}$ for square-integrable traces under the stated kernel assumptions, and convergent for noisy data under an a priori choice of the mollifier width $\\beta$. The forward and backward problems are discretized by continuous Lagrange finite elements with an explicit central-difference time scheme and a first-order absorbing boundary condition. In two-dimensional experiments with three temporal profiles, the methods perform comparably on noise-free data. Under additive Gaussian noise at nominal levels of $15\\%$ to $40\\%$, the ratio of the mean Tikhonov error to the mean mollification error ranges from $1.5$ to $3.4$ across the nine tested configurations. Mollification also gives a lower error in each of the $45$ paired noise realizations.",
+        "abstract_url": "https://arxiv.org/abs/2612.11581v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.11581",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11581v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Pierre Mar\\'echal, Jaime H. Ortega, Javier Ram\\'irez-Ganga, Victor Ramos",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Source Time Reversal Method in Elasticity with Regularization by Mollifiers",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

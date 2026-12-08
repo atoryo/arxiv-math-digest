@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.10032",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We cast deep generative modeling as a functional minimization problem in the space of coupling distributions pairing a tractable source $\\mu_0$ to a targeted data distribution $\\mu_1$. Our generic functional objective is the sum of a concave functional $F$ measuring, for a given coupling $\\pi$, the best regression cost achievable by a selected class of approximation models, and a convex term $G$ constraining the coupling, typically through its target marginal. We minimize this objective by iteratively constructing a Bregman divergence of $-F$ anchored at the current approximated coupling (Majorization), allowing to decrease the functional cost by solving a tractable convex problem (Minimization). The same formulation relates learning update proposed in \\textit{drifting models} or \\textit{WGANs} and motivates coupling updates for \\textit{flow matching} and \\textit{rectified flow}. For a hard marginal constraint, the exact update is an optimal transport projection of the model output onto the data, for which we prove monotone descent, characterize fixed points, and show that the smallest frozen-model gap over $K$ iterations decays as $O(1/K)$ up to controlled accumulated errors of jointly inexact MM steps (mini-batch or approximate transport, nonconvex regression). At finite batch size, we implement this projection with a debiased estimator: its expected update vanishes at the target for every batch size, it reduces to the projection as the batch grows. On ImageNet $256\\times256$, post-training a pretrained denoiser with our method lowers its FID to $\\textbf{1.03}$. In offline reinforcement learning, we train one-step policies reaching an average success rate of $\\textbf{90.2\\%}$ over 20 tasks of OGBench, without any iterative sampler at training or test time. Code repository: https://github.com/mathieuchal/majorization-minimization-couplings",
+        "abstract_url": "https://arxiv.org/abs/2612.10032v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.10032",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10032v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Mathieu Chalvidal, Eric Vanden-Eijnden",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Generative Couplings via Majorization-Minimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

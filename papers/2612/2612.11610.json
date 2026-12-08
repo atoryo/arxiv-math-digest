@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.11610",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Deterministic global optimization (DGO) of hybrid mechanistic/data-driven models requires tight relaxations of both the mechanistic and data-driven model parts to be computationally feasible. Thus, methods to tighten relaxations of trained artificial neural networks (ANNs) and modifications to the training procedure to obtain ANNs with tight relaxations have been proposed. However, ANN training uses local optimization methods. As a consequence, different training runs can result in ANNs that have a similar prediction accuracy, but differ vastly in relaxation tightness, even when the ANN structure and training data are identical. We first demonstrate this fact via illustrative examples and investigate its effect on the DGO of these trained ANNs. We propose a relaxation-aware training procedure in which we repeatedly train small ANNs using a second-order training algorithm and compute a score representing the relaxation tightness for each trained ANN. It then selects the ANNs to be used in the optimization formulation based on this score. We apply the procedure to reduced-space hybrid models from literature and solve them to global optimality with our in-house open-source solver MAiNGO, demonstrating an average reduction in wall time required for the DGO by a factor of 3.3.",
+        "abstract_url": "https://arxiv.org/abs/2612.11610v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.11610",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11610v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jannik T. L\\\"uthje, Alexander Mitsos",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Relaxation-Aware Artificial Neural Network Training for Deterministic Global Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

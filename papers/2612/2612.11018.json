@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.11018",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Micromechanical damage in ductile metals raises their electrical resistance, a signal measurable \\textit{in situ} and without interrupting the loading during testing. Turning it into a quantitative statement about the material requires the constitutive link between damage and conduction, an effective-conductivity law, which is neither directly measurable nor universal across materials. This work presents a differentiable finite element model updating (FEMU) framework for the coupled electro-thermo-mechanical problem that identifies the effective conductivity as a function of the void volume fraction, and, when unknown, the initial porosity and the intact conductivity, from a global resistance history. The unknown law is parameterized by classical analytical forms or by neural networks, whose parameters are updated by backpropagating the resistance misfit through the coupled finite element solve. Since the observable is a single global scalar per load increment, we first address the question of identifiability: A closed-form sensitivity shows that the resistance informs the law only at porosities that carry Joule dissipation and that the relative resistance rise is insensitive to the intact conductivity, with the Cram\\'er--Rao bound predicting the precision of a single identification. Synthetic experiments on standard specimens establish that a known functional form is recovered with the predicted noise-proportional scatter, that an unknown form is identified only over the dissipation interval of the specimen, and that the initial porosity offsets with the remaining degrees of freedom during optimization. The framework is finally deployed onto printed circuit boards under thermal cycling, for which experimental data are available, where the identified laws are recovered fully within the experimental scatter.",
+        "abstract_url": "https://arxiv.org/abs/2612.11018v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.11018",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11018v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Rui Barreira, Nils Koltzenburg, Selcuk Mentese, Robin Wieland, Uwe Kramer, Aathuran Rajeswaran, Bekim Berisha",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Identifying Void-Driven Conductivity Degradation via Differentiable Electro-Thermo-Mechanical Model Updating",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

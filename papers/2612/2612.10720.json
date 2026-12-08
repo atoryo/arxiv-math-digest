@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.10720",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Gradient boosting is tuned with rules of thumb found by trial and error: use a small learning rate, fit each tree on a random subsample of the data, and stop early. We explain these rules when the number of features grows in proportion to the number of samples. With linear base learners, boosting acts on the data only through the eigenvalues and eigenvectors of the sample covariance matrix, and we derive its exact test accuracy with random matrix theory. The formula shows that the learning rate is not a regularizer: it only scales the noise added by a randomized base learner. Hence subsampling helps at small learning rates and hurts at large ones, and averaging $M$ randomized trees per round is equivalent to dividing the learning rate by $M$. We confirm this equivalence for XGBoost, LightGBM and CatBoost on 13 datasets. Averaging $M$ trees per round needs $M$ times fewer rounds, which speeds up distributed training, where every round requires synchronizing the machines: in a simulation with 10 machines and 100\\,ms of latency, training is up to 7.7 times faster. We extend the theory to logistic boosting, AdaBoost, greedy feature selection and trees on real data.",
+        "abstract_url": "https://arxiv.org/abs/2612.10720v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.10720",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10720v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Malik Tiomoko",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Small Steps or Many Trees? An Exact Theory of Boosting in High Dimensions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

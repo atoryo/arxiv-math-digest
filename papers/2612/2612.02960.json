@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.02960",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Uniform error protection can allocate redundancy inefficiently across image tokens with unequal reconstruction importance, while context-agnostic decoding leaves inter-token dependencies unexploited. This paper proposes IC-TokComm, a wireless image token communication framework that coordinates importance-aware token protection at the transmitter with context-aware reception. An importance-ordered token representation provides a common sequence for differentiated protection, autoregressive conditioning, and reconstruction. For token transmission, we formulate token grouping to minimize the total coded-bit length under importance-dependent protection requirements. A finite-blocklength-based coded-length model guides adaptive grouping and the assignment of different low-density parity-check (LDPC) code rates. For token reception, an autoregressive model extracts token-level contextual priors, which are incorporated into LDPC belief propagation through extrinsic message exchange. Groupwise cyclic redundancy checks govern acceptance of decoded groups, prior updates for failed groups, and selection of the tokens retained for reconstruction. Stronger protection of more important tokens can preserve reconstruction information and improve the reliability of the context used for recovering other tokens, while contextual decoding can increase the number of reliably retained tokens. Simulations on the ImageNet-1k validation set demonstrate that the proposed IC-TokComm framework achieves lower reconstruction Frechet inception distance and token error rate than the considered baselines while transmitting fewer coded bits.",
+        "abstract_url": "https://arxiv.org/abs/2612.02960v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.02960",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.AI",
+          "eess.IV",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.02960v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Junyong Shin, Jinsung Park, Seung-Woo Ko, Jihong Park, Yo-Seb Jeon",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "IC-TokComm: Coordinating Importance and Context for Wireless Image Token Communication",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

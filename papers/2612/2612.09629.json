@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.09629",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Breast cancer (BC) remains one of the leading causes of cancer-related mortality among women. Breast tumors that grow quickly are more likely to metastasize to other organs of the body, highlighting the urgent need for precise tumor growth prediction to enable earlier diagnosis and timely intervention. Predicting tumor growth dynamics can improve the chances of detecting this spread before it progresses. This study investigates breast tumor growth through computational modeling based on the Fisher--KPP reaction diffusion (R-D) equation, parameterized by the tumor cell proliferation rate ($\\rho$) and the diffusion coefficient ($D$). We propose a simulation-driven deep learning framework in which the Fisher-KPP reaction diffusion equation is used to generate the breast tumor concentration maps and then these maps are used to train and evaluate a modified Attention U-Net for predicting spatiotemporal breast tumor growth based on specified model parameters and temporal information. We also employed layer class activation mapping (LayerCAM) to visualize the decision making process of the proposed deep learning model, identifying the specific image regions that contributed most to its predictions. A comparative analysis between these LayerCAM derived regions and the ground truth confirmed that the model attends to relevant areas, providing interpretable evidence to support clinical decision making process. The findings indicate that precise modeling of tumor dynamics enhances the prediction of tumor progression and therapeutic response, advancing personalized treatment approaches and improving clinical outcomes.",
+        "abstract_url": "https://arxiv.org/abs/2612.09629v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.09629",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09629v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Sobia Dastgeer, Askold Vilkha, Povilas Treigys, El\\'ias Car\\'u Acevedo, Judit Mu\\~noz-Matute, Maciej Paszy\\'nski",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Simulation-Driven Attention U-Net Framework for Spatiotemporal Breast Tumor Growth Prediction Using CBIS-DDSM Dataset",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

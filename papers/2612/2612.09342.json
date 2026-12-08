@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.09342",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a fast conservative stochastic particle method for the spatially homogeneous Coulomb Landau equation. The method builds on the stochastic particle formulation of Fu et al. (Phys. Rev. E, 111, 02521, 2025) and retains all particle-pair contributions to the drift and covariance matrix. By exploiting the dense block graph-Laplacian structure of the covariance matrix and the potential representations of the drift and the diffusion tensor, we construct a free-space tensor Ewald--PPPM evaluator for both terms, as well as an efficient covariance matrix--vector product action that further enables matrix-free, preconditioned range-start Lanczos sampling of the correlated noise. A curvature-corrected rank-two Cayley update preserves total momentum and kinetic energy pathwise. With O(N) grid points and bounded Lanczos iteration and neighboring particle number, the method achieves O(N\\log N) cost per step. The weak-error estimate yields first-order temporal accuracy under proper regularity assumptions and consistent sampling tolerances. Numerical experiments of non-equilibrium relaxation processes show the computational efficiency and accuracy of the present method.",
+        "abstract_url": "https://arxiv.org/abs/2612.09342v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.09342",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.comp-ph",
+          "physics.plasm-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09342v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Yue Zhao, Shilin Dou, Huan Lei",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Fast Conservative Stochastic Particle Method for the Free-Space Landau Equation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

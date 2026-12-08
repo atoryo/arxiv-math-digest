@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2602.10363",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In transonic flow, shock--boundary-layer interactions can give rise to transonic buffet, degrading maneuverability through unsteady aerodynamic loads. Two-dimensional buffet represents a canonical example of a global instability for which reduced-order modeling remains challenging due to nonlinearity, sharp spatial gradients, and the coexistence of an unstable equilibrium with an attracting limit cycle. Commonly, reduced-order models of such phenomena capture nonlinear dynamics only in aerodynamic observables, such as lift and drag forces, while prediction of the full flow state is achieved through linear representations valid only near the unstable equilibrium or on the limit cycle.\n  In this work, we model the nonlinear evolution of the full flow field by extending established data-driven spectral-submanifold (SSM) approaches for nonlinear model reduction. The extension introduces a hybrid manifold parameterization combining polynomial and radial-basis-function representations, retaining modal interpretability near the equilibrium while improving the accuracy and robustness of the manifold approximation. In the proposed algorithm, the manifold coefficients are obtained from a linear least-squares problem, making the approach scalable to large-scale CFD data. The approach is effective even when the available samples are sparse on the manifold, including the case of a single training trajectory. This is practically important in settings where generating high-fidelity data is costly or otherwise limited.\n  The reduced-order model is identified using data from unsteady RANS simulations of transonic buffet over the OAT15A supercritical airfoil. Validation against independent simulations demonstrates accurate prediction of nonlinear behavior, together with reliable reconstruction of the full flow field.",
+        "abstract_url": "https://arxiv.org/abs/2602.10363v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2602.10363",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "math.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2602.10363v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Tea Vojkovi\\'c, David Quero, Rahul Jayaraj, Christoph Kaiser, Dimitris Boskos, Abel-John Buchner",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Transonic Buffet Modeling via Invariant Manifolds",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

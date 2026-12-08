@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.10059",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a reusable C++17 framework for constructing and evaluating mixed complementarity problem (MCP) benchmarks from scalarized GAMS model files, without requiring a commercial GAMS license at evaluation time or supporting general indexed model generation. A shared parser and reverse-mode differentiation core is exposed through MATLAB and a portable shared library providing native compressed sparse row Jacobians and interfaces for Python, Julia, and GNU Octave. Of 598 examined source files, 597 yielded supported scalarized MCP instances, and 333 admitted a same-dimension nonlinear complementarity problem (NCP) reformulation. Excluding five large instances with at least 10,000 variables per our resource policy, 589 of the remaining 592 MCPs evaluate finitely at their supplied starting points, while the other three become finite after a small interior perturbation. For the 333 eligible NCPs, 332 evaluate finitely at bound-projected starts and all 333 at interior diagnostic points, with automated Python workflows generating full tabular and document reports. Against 528 independent GAMS references, all 528 mapping evaluations and 527 classical Jacobians satisfied the declared scaled tolerances, with one nonfinite Jacobian case reported separately. Native sparse library, MATLAB/Octave bridge, Python, and Julia tests passed in the reported Linux environment, though solver performance and comprehensive cross-language parity remain outside this evaluation-focused scope.",
+        "abstract_url": "https://arxiv.org/abs/2612.10059v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.10059",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.MS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10059v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Morteza Kimiaei, Vyacheslav Kungurtsev, Claudia Sagastiz\\'abal, Mikhail Solodov",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Portable C++17 Framework for Evaluating Scalarized GAMS Mixed Complementarity Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

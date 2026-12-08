@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2312.00011",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Owen's T function is presented in four new ways, one of them as a series similar to Euler's arctangent series divided by $2\\pi$, which is its majorant series. All possibilities enable numerically stable and rapidly convergent computation of the bivariate normal integral with simple recursion. When testing the computation of $\\Phi_\\varrho^2(x,y)$ on a random sample of one million parameter triplets with uniformly distributed components using double-precision arithmetic, the maximum absolute error was $3.45\\cdot 10^{-16}$. In additional testing, focusing on cases with correlation coefficients close to one in absolute value, when the computation can be very sensitive to small rounding errors, the accuracy was retained. In rare potentially critical cases, a simple adjustment to the computation procedure was performed --- one potentially critical computation was replaced with two equivalent non-critical ones. All new series are suitable for vector and high-precision computation, assuming they are supplemented with appropriate efficient and accurate computation of the arctangent and standard normal cumulative distribution functions. They are implemented in the R package Phi2rho, available on CRAN. Its functions accept vector arguments and support both the Rmpfr package and a Julia backend for fast arbitrary-precision arithmetic in addition to standard double-precision arithmetic. A special test with up to 1024-bit precision computation is also presented.",
+        "abstract_url": "https://arxiv.org/abs/2312.00011v3",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2312.00011",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2312.00011v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Janez Komelj",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Bivariate Normal Integral via Owen's T Function as a Modified Euler's Arctangent Series",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

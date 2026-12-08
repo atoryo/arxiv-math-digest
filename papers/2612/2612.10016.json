@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.10016",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Last-mile drivers tend to stay within operator-defined zones, while electric routes must respect battery range. We propose a closed-form zone coherence penalty with a single weight that counts zone transitions and re-entries: it prices transitions within a route and rewards cuts at zone boundaries across routes. We embed it in an electric vehicle routing problem with soft time windows (E-VRPTW) and nonlinear partial recharging, solved by a memetic algorithm whose Split decoder evaluates penalty, battery and charging together.\n  On 2021 Amazon Last Mile Routing Research Challenge (ALMRRC) routes, with synthetic charging stations and energy parameters and with time windows inactive, the penalty and the battery both act on route length, so splitting a route and recharging it are substitutes. On one route, and without battery constraints, moderate weights reorder stops without splitting and close $61\\%$ of the gap to the penalty's single-route lower bound at under $4\\%$ extra travel. Across 25 routes, at a deliberately high stress-test weight where splitting partly reflects incomplete search and vehicles are cheap, a single partial recharge before the first customer cuts vehicle use from 3.72 to 3.05 routes relative to a depletion-only model. The penalty lowers zone transitions from 34.5 to 22.6 per solution, against 20.6 in executed driver tours; under a travel-plus-transition objective, the drivers' choices imply at least 79 s of travel per avoided transition.\n  Against MILP optima ($6$-$10$ customers) and incumbents ($12$ customers), the algorithm matches vehicle, charging and transition counts on nine of twelve small synthetic instances within $0.41\\%$ of cost, and solves $76$ of $92$ Schneider benchmark instances feasibly.",
+        "abstract_url": "https://arxiv.org/abs/2612.10016v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.10016",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10016v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Catalina J. Villalba",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A closed-form zone coherence penalty for electric last-mile routing with nonlinear partial recharging",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

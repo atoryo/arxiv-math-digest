@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2604.00178",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "There is emerging evidence that trust-region (TR) algorithms are very effective at solving derivative-free nonconvex stochastic optimization problems in which the objective function is a Monte Carlo (MC) estimate. A recent strand of methodologies adaptively adjusts the sample size of the MC estimates by keeping the estimation error below a measure of stationarity induced from the TR radius. In this work we explore stratified adaptive sampling strategies to equip the TR framework with accurate estimates of the objective function, thus optimizing the required number of MC samples to reach a given \\emph{$\\epsilon$-accuracy} of the solution. For a $q$-dimensional random input, when the sampled objective is a Lipschitz function of the stratified uniform variates, we prove that stratification lowers the almost sure sample complexity bound from $\\tilde{\\mathcal{O}}(\\epsilon^{-6})$ to $\\tilde{\\mathcal{O}}(\\epsilon^{-(6q+4)/(q+2)})$, that is, $\\tilde{\\mathcal{O}}(\\epsilon^{-10/3})$ for $q=1$ and $\\tilde{\\mathcal{O}}(\\epsilon^{-4})$ for $q=2$. When common random numbers can also be used and a mixed Lipschitz condition holds, the two variance reductions combine and the bound becomes $\\tilde{\\mathcal{O}}(\\epsilon^{-(4q+4)/(q+2)})$, that is, $\\tilde{\\mathcal{O}}(\\epsilon^{-8/3})$ for $q=1$ and $\\tilde{\\mathcal{O}}(\\epsilon^{-3})$ for $q=2$, against $\\tilde{\\mathcal{O}}(\\epsilon^{-4})$ for common random numbers alone. For polynomial and exponential objective functions, we also obtain improvements over finite-variance sampling bounds for Gaussian and exponential inputs and for broader classes satisfying suitable Lipschitz transport conditions. Numerical experiments illustrate the benefits of stratification, including in an inexpensive data-driven implementation for high-dimensional inputs.",
+        "abstract_url": "https://arxiv.org/abs/2604.00178v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2604.00178",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "q-fin.MF"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2604.00178v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Giovanni Amici, Sara Shashaani, Pranav Jain",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stratified adaptive sampling for derivative-free stochastic trust-region optimization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

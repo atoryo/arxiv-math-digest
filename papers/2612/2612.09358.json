@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.09358",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The least squares estimator (LSE) and its regularized version have a long history in statistics and machine learning. The $L_2$ convergence theory of LSEs has been well developed. Recently, in several safety-critical application areas of statistics and machine learning, there has been an urgent need to assess the performance of LSEs beyond the usual $L_2$ loss. In particular, sup-norm convergence has recently seen a resurgence of interest, as it has been shown to be closely related to robustness under covariate shift and adversarial attacks. However, existing sup-norm convergence results mainly focus on several specific LSEs for which an explicit expression is required. It remains unknown what common mechanism drives the sup-norm convergence of LSEs, especially in nonparametric settings such as neural network classes, where the LSEs typically do not have a closed form.\n  In this paper, we develop a unified convergence theory for nonparametric LSEs. Our theory is inspired by a recent work of Schmidt-Hieber and Zamolodtchikov (2024), which proves the convergence rate through a contradiction argument based on local perturbation. We generalize this idea substantially beyond the setting considered therein, showing that convergences under different performance metrics indeed share the same mechanism. Under the sup-norm loss, constructing the local perturbation via a minimum-norm optimization yields optimal rates for linear sieve LSEs, a unified bound for kernel ridge regression, and optimal bounds for Lipschitz LSEs in multivariate and misspecified settings. We further examine the effects of regularization and overparameterization on the sup-norm convergence of ReLU neural network LSEs. An interesting yet counterintuitive phenomenon, the blessing of overparameterization for sup-norm loss, has been revealed and explained for ReLU network LSEs under the proposed local perturbation framework.",
+        "abstract_url": "https://arxiv.org/abs/2612.09358v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.09358",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.LG",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09358v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jingfu Peng",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sup-norm convergence rates of nonparametric least squares estimators via local perturbations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

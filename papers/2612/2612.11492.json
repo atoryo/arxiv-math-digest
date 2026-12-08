@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.11492",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The friction available to a braking wheel peaks at a slip value that depends on the road surface and is not known in advance. For a laboratory two-wheel rig, studied in simulation, we propose a two-loop anti-lock braking controller that searches for this peak in real time. The outer loop is an extremum seeking scheme in which the slope of the friction curve is estimated by least-squares regression of the reconstructed friction on the measured slip over one perturbation period, so that the slip excursions left by the inner loop act as excitation rather than as disturbance. The inner loop is a sliding-mode controller that uses only the two admissible commands of a unilateral, lagged brake actuator. The main analytical result is an exact identity: for any slip trajectory, the regression estimate is a scaled weighted average of the true slope over the slip values visited, plus a reconstruction-error term. From it we derive signal-conditioned, non-local results on finite-time entry and confinement of the estimate, without averaging or ideal sliding. They are sufficient conditions stated on measured signals, not a stability proof of the implemented loop: on the simulated signals they are met only in part, and the control-authority condition of the sliding-mode result is violated during substantial portions of the manoeuvre. In simulations with representative encoder errors, actuator delay, parameter mismatch and friction fluctuations on five friction characteristics, replacing demodulation by the regression, all else equal, reduces the mean stopping-distance gap to an oracle from $4.3\\%$ to $2.4\\%$; the proposed design attains $2.4\\%$ (worst surface $4.1\\%$), against $4.7\\%$ ($8.8\\%$) for the best fixed set-point and $4.4\\%$ ($7.9\\%$) for a classical extremum seeking law.",
+        "abstract_url": "https://arxiv.org/abs/2612.11492v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.11492",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11492v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Victor Hugo Pereira Rodrigues, Tiago Roux Oliveira",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Real-time optimization of wheel slip in anti-lock braking: extremum seeking with a unilateral sliding-mode slip loop",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.10799",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a stable construction of nodal bases for polynomial spaces enriched by successive harmonic pairs, the spaces that resolve oscillatory fields with few degrees of freedom and form the local spaces of Tchebycheffian B-splines. In double precision their advantage is often lost, because the directions added by the harmonics lie nearly inside the polynomial space and forming the basis cancels most of their significant digits. Our B-spline--Fourier construction (BSPF) computes the Legendre remainders of the harmonics analytically and orthogonalizes them before forming the nodal basis; in exact arithmetic it yields the same space and the same Galerkin solution as the standard construction. We prove that, for a fundamental period longer than the reference interval, the nodal values determine the field uniquely, and that this field differs from the polynomial interpolant of the same values by a correction of rank exactly $2m$ for $m$ harmonic pairs, spanning the directions the computation must resolve. With the space, nodes, quadrature and solver held fixed, the standard construction loses agreement with a high-precision reference as harmonics are added, whereas BSPF stays near machine precision. This loss, not the space, limits the standard construction: normalizing its endpoint equations does not remove it, and restricting the enrichment to one harmonic pair removes it only at the price of polynomial accuracy. In Poisson, Helmholtz and Vlasov--Poisson computations, BSPF reaches errors of $10^{-10}$ and below with fewer degrees of freedom than polynomial spectral elements, saving a fifth to a third of the time to solution at this accuracy. Harmonic enrichment thus becomes a reliable route to high accuracy, no longer limited by how its basis is computed.",
+        "abstract_url": "https://arxiv.org/abs/2612.10799v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.10799",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10799v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Mou Lin, Dongan Li, Shengli Chen",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stable nodal bases for harmonically enriched polynomial spaces via orthogonalized Legendre remainders",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

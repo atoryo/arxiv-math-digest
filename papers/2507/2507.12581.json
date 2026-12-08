@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2507.12581",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "While average treatment effects (ATE) and conditional average treatment effects (CATE) provide valuable population- and subgroup-level summaries, they fail to capture uncertainty at the individual level. For high-stakes decision-making, individual treatment effect (ITE) estimates must be accompanied by valid prediction intervals that reflect heterogeneity and unit-specific uncertainty. However, the fundamental unidentifiability of ITEs limits the ability to derive precise and reliable individual-level uncertainty estimates. To address this challenge, we investigate the role of a cross-world correlation parameter, $ \\rho(x) = \\text{cor}\\big(Y(1), Y(0) \\mid X = x\\big) $, which describes the dependence between potential outcomes, given covariates, in the Neyman-Rubin super-population model with i.i.d. units. Although $ \\rho $ is fundamentally unidentifiable, in many real-world applications it can still be bounded or approximately estimated using auxiliary covariates or domain knowledge. Moreover, evidence from more than 30 real-world datasets suggests that $ \\rho $ is typically greater than $1/2$. Given $\\rho$, we design prediction intervals for ITE, achieving theoretically and empirically more stable and accurate coverage with substantially shorter widths; often half of those from competing methods. We establish conditions under which our intervals are asymptotically sharp and quantify their finite-sample deviations from the nominal conditional coverage target $P\\big(Y(1)-Y(0)\\in C_{ITE}(X)\\mid X=x\\big)\\ge 1-\\alpha.$ We believe that we provide strong theoretical and empirical arguments that cross-world assumptions can make individual uncertainty quantification both practically informative and statistically valid.",
+        "abstract_url": "https://arxiv.org/abs/2507.12581v3",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2507.12581",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2507.12581v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Juraj Bodik, Yaxuan Huang, Bin Yu",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Cross-World Assumption and Refining Prediction Intervals for Individual Treatment Effects",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

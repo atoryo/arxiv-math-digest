@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.11162",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The analysis of coupled multidisciplinary systems arises frequently in engineering and requires determining an equilibrium state in which component-level coupling variables are consistent across disciplines. This is commonly achieved using fixed-point iteration (FPI), wherein disciplines are repeatedly evaluated until consistency is reached. However, the computational cost of FPI accumulates across repeated analyses and can become prohibitive when discipline evaluations are expensive. To mitigate this cost, we introduce a novel surrogate modeling approach that employs a multitask Gaussian process (GP) to map combined system inputs and coupling variables to disciplinary residuals. These residuals vanish at equilibrium, and the intersection of their zero level sets represents the coupling response surface of the system, which we seek to learn. Drawing on established contour estimation methods, we employ an active learning strategy with an entropy-based acquisition function to efficiently improve the surrogate approximation of this surface. For a given system input, consistent coupling variables are obtained by finding the intersection of the residual zero level sets using only evaluations of the inexpensive surrogate. Through three numerical examples, we demonstrate that the proposed method yields accurate predictions across the entire input space of a coupled system. Because the trained surrogate predicts equilibrium states for previously unobserved inputs without additional discipline evaluations, the cost of training is amortized as the number of analyses increases, yielding substantial computational benefits over the state of the art.",
+        "abstract_url": "https://arxiv.org/abs/2612.11162v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.11162",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11162v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Kail Yuan, Ashwin Renganathan",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Actively Learned Residual Manifold Surrogates of Coupled Multidisciplinary Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

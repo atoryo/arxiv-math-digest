@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.09308",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Entropy-regularized Wasserstein distributionally robust optimization (DRO), also known as Sinkhorn DRO, minimizes the worst-case expected loss over distributions in a transport neighborhood of a reference law. We propose to use Schr\\\"odinger bridge matching to learn the drift of a diffusion that generates samples from the least favorable distribution (LFD). For a fixed loss and quadratic transport cost, the LFD is the terminal marginal of a Schr\\\"odinger bridge. Because the terminal marginal is free, the optimal coupling has an explicit conditional endpoint density, and its Brownian-bridge lift is already Markov. As a result, a single population regression on bridge states sampled from this lift recovers the optimal drift, the optimal coupling, and the worst-case marginal. This regression is simulation-free and requires no transport plan, Sinkhorn iterations, or iterative Markovian fitting. An exact time-temperature rescaling represents the optimal drifts for all reward and entropy parameters by a single drift field. We learn this field with one neural network and use the resulting diffusion to generate worst-case samples at new parameter pairs without retraining. To train the network, we pool source-endpoint pairs from all temperatures of a replica-exchange MCMC teacher. When the teacher has not reached equilibrium, we propose an iterative scheme in which the learned diffusion generates endpoints to initialize the next round of conditional MCMC. Under suitable conditions, the population iterates converge to the optimal coupling at an explicit geometric rate in Kullback-Leibler (KL) divergence. We also bound the KL error in the generated coupling and terminal marginal in terms of the student's matching error and the teacher's deviation from equilibrium. We illustrate the single-round method on two- and sixteen-dimensional examples and in the latent space of an image autoencoder.",
+        "abstract_url": "https://arxiv.org/abs/2612.09308v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.09308",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09308v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Xiuyuan Cheng, Yao Xie",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sinkhorn Distributionally Robust Optimization via Schr\\\"odinger bridge matching",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

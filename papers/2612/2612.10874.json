@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.10874",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present algorithmic and implementation advances for sampling uniformly from the boundary of a convex polytope. The problem is fundamental, with roots in optimization, where it was used to identify nonredundant constraints. It has recently found new applications in genome-scale metabolic modelling, where boundary points are flux states at which at least one reaction operates at a bound. These applications require polytopes of high dimension and complexity, which are beyond the reach of existing tools. The established method, Shake-and-Bake, moves along a single chord per step, so consecutive samples remain strongly correlated in high dimension. We introduce Billiard Shake-and-Bake (BSB), which replaces the single chord with a billiard trajectory that reflects off the facets a random number of times. We prove that BSB is reversible with respect to the uniform boundary measure and converges to it in total variation from every regular starting point. We provide efficient open-source implementations of BSB and of Shake-and-Bake. On 16 genome-scale metabolic models spanning dimensions 24 to 635, BSB reaches the target on every model in under 40 seconds of sampling time, while even our improved Shake-and-Bake reaches the same target on only 9 of 16 within one hour; where both succeed, BSB is 9.5-459x faster. This enables us to sample, to our knowledge for the first time, the boundaries of the human metabolic reconstructions Recon1, Recon2 and Recon3D (up to d = 4861).",
+        "abstract_url": "https://arxiv.org/abs/2612.10874v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.10874",
+        "authors": null,
+        "categories": [
+          "stat.CO",
+          "cs.CG",
+          "math.OC",
+          "q-bio.QM"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10874v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Iva Jankovi\\'c, Apostolos Chalkis, Elias Tsigaridas, Vissarion Fisikopoulos",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Billiard Shake-and-Bake Algorithm for Uniform Sampling on the Boundary of Convex Polytopes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

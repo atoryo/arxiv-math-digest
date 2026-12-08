@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2606.13457",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Approximate quantum algorithms for nonlinear differential equations (NDEs) introduce errors through mean-field approximations, truncation of linear reformulations, or variational learning, while existing exact approaches use multiple copies of the evolving state and incur costs that grow exponentially with the number of timesteps. We introduce a hybrid quantum-classical reduced basis algorithm (RBA) for NDEs with polynomial nonlinearities. To our knowledge, it is the first such algorithm to treat the discrete nonlinearity exactly within the linear framework of quantum computation without requiring multiple copies of the evolving state. During classical preprocessing, we compose the discrete update over $m$ timesteps. The resulting monomials form a reduced basis, and their coefficients define a linear operator. The quantum algorithm encodes the monomial values at the initial state and applies a block-encoding of this operator, reproducing the $m$-timestep update. For spatially discretized partial differential equations, the position register selects the local block-encoding for each grid point. For a fixed spatial discretization stencil and spatial dimension, the position qubit count grows logarithmically with the number of grid points, and the local basis qubit count grows at most polynomially with the number of timesteps. We demonstrate the RBA for the Lorenz system and viscous Burgers' equation and analyze its classical and quantum resource requirements.",
+        "abstract_url": "https://arxiv.org/abs/2606.13457v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2606.13457",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "quant-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.13457v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Monica L\\u{a}c\\u{a}tu\\c{s}, Sauro Succi, Matthias M\\\"oller",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Reduced basis algorithm for solving nonlinear differential equations on quantum computers",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

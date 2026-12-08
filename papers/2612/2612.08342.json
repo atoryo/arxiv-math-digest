@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.08342",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Ensemble-based methods for inverse problems are computationally efficient, but their estimates remain in the span of the prior ensemble and depend on the ensemble statistics, which limits their transferability to new geologic settings. We propose Ensemble Incremental Online Learning (EnsIOL), which adapts a prior ensemble to a new setting by augmenting a catalog of models and their simulated responses. For each observation, the ensemble conditional Gaussian process (EnsCGP) conditions the nearest catalog members on the data, and members of the resulting ensemble that the catalog represents poorly are simulated with the true forward operator and added to the catalog, without gradients or retraining. On 100 synthetic magnetotelluric (MT) cases from a setting whose statistics differ from the prior's, about 1{,}500 additional forward model calls per case reduce the typical multiplicative error in resistivity from a factor of 7.9 to 3.2 and normalized data misfit from 3.65 to 0.99. Iterative ensemble inversion (ES-MDA) with the same number of calls reaches an error factor of 4.3 and a misfit of 1.09, and models added to the catalog by Markov chain Monte Carlo (MCMC) with 20{,}000 calls reach 4.6 and 1.75. On field MT data from Kilauea Volcano, Hawaii, augmenting a catalog derived from Gabbs Valley, Nevada, lowers the data misfit at all stations, from a mean of 3.10 to 1.41. At a station near a borehole with an induction resistivity log, the estimate follows the induction log's depth trend and indicates a conductive layer at about 1.2~km depth, consistent with a published 3D inversion.",
+        "abstract_url": "https://arxiv.org/abs/2612.08342v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.08342",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "physics.geo-ph",
+          "stat.AP",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08342v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jae Deok Kim, Sai Ravela, Rob. L. Evans",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Ensemble Incremental Online Learning for Transferring Data-Driven Magnetotelluric Inversion to New Geologic Settings",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

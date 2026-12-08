@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2609.24332",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In recent years, Autoencoders (AEs) have become widely used in data driven reduced order modelling (ROM) overshadowing nonlinear manifold learning methods based on classical numerical analysis. We revisit this alternative using Parsimonious Diffusion Maps (PDMs) and their landmark based implementation ROSELAND, designed for large datasets. We compare these methods with several convolutional AE architectures for Navier Stokes flows. We study two cases. The first is two dimensional incompressible flow past a rotating cylinder, with Reynolds number (Re) and rotation rate (alpha) as parameters. It exhibits rich dynamics, including a codimension two Bogdanov Takens point and associated Hopf, saddle node, and homoclinic bifurcations. The second is three dimensional flow past a sphere at Re=300. The cylinder case tests how well ROMs learn multiple regimes and scale with the number of spatiotemporal snapshots. The sphere case tests scalability with state dimension. Our method has three stages. First, PDMs/ROSELAND identify a parsimonious and interpretable set of intrinsic latent coordinates and estimate their dimension directly from data. Second, Gaussian Process Regression learns the latent dynamics. Third, convex K-nearest-neighbor interpolation in PDMs space maps the latent coordinates to the original high dimensional state. We also prove pointwise consistency of this decoding method. For both cases, the resulting ROMs based on nonlinear manifold learning achieve reconstruction and prediction accuracy comparable to AE based ROMs, while substantially outperforming Proper POD-based ROMs used as a baseline reference. PDMs/ROSELAND are about three orders of magnitude faster than AE training for the two dimensional case and about two orders faster for the three dimensional case.",
+        "abstract_url": "https://arxiv.org/abs/2609.24332v2",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.24332",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.24332v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Alessandro Della Pia, Lucia Russo, Ioannis Kevrekidis, Constantinos Siettos",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Autoencoders vs. Numerical Analysis--Informed Manifold Learning for Navier--Stokes Flows",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

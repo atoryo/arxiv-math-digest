@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.10213",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the equation $A(x)=0$ for a monotone operator $A$ on Euclidean space with a globally Lipschitz continuous second derivative. We show that operator values and full Jacobians suffice to attain the accelerated residual rate of third-order methods. For a prescribed number $T$ of outer iterations, our method returns a point $u_{T-1}$ satisfying $\\|A(u_{T-1})\\|=O(T^{-4})$. The total number of operator evaluations is $O(T\\log(2+\\kappa T))$, where $\\kappa$ depends only on the initial problem data. The same bound holds separately for Jacobian evaluations and nonsymmetric linear-system solves, including all inner iterations and unsuccessful trials. The method combines an accelerated Halpern iteration with an inexact proximal solver that follows a path of anchored, regularized equations. At each local step, averaging operator values at two reflected points approximates the quadratic Taylor term to cubic accuracy and yields a model that supports local cubic convergence. We solve the model equation by Newton continuation using the full nonsymmetric Jacobian. A curvature estimate derived from monotonicity gives a logarithmic work bound for this inner solve. We give explicit constants, select the inner regularization parameters jointly, and provide a residual-based restart procedure for use when the initial distance to a solution is unknown.",
+        "abstract_url": "https://arxiv.org/abs/2612.10213v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.10213",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10213v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Kimon Antonakopoulos, Stephen J. Wright",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Accelerated Second-Order Methods for Monotone Equations under Higher-Order Smoothness",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

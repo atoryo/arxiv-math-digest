@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.10145",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study local analyticity of the Gaussian denoising function to derive rates for distribution estimation with diffusion models. For any target distribution, the conditional noise mean is jointly analytic in the noisy observation and the positive noise scale. At each scale, we give explicit lower bounds on the radii of analyticity that hold with high probability under the noisy law, with constants independent of the target. Under sub-Gaussian tails, we use these bounds to approximate the denoising function across scales by a deep ReLU network of controlled size. We analyze empirical denoising risk minimization with sampled noise scale for diffusion models. For sub-Gaussian distributions on $\\mathbb{R}^d$ with Gaussian smoothing bias $O(\\sigma^\\beta)$ in total variation, $\\beta\\in(0,2]$, the Euler-Maruyama diffusion sampler attains expected total variation error $\\widetilde{O}(n^{-\\beta/(2\\beta+d)})$ from $n$ observations. For densities bounded away from zero on the support $[0,1]^d$ and H\\\"older smooth of order $s>2$ up to the boundary, a coarser spatial grid for density approximation at small noise scales yields $\\widetilde{O}(n^{-s/(2s+d)})$. These exponents are minimax optimal when the tail and bias bounds are sufficiently large in the first class and the second class contains a H\\\"older neighborhood of the uniform density.",
+        "abstract_url": "https://arxiv.org/abs/2612.10145v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.10145",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.LG",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10145v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Yuan Gao, Yuling Jiao",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Local Analyticity and Optimal Statistical Rates for Diffusion Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.09571",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Reconstructing trajectories of stochastic partial differential equations (SPDEs) requires capturing how stochastic forcing shapes each realization. While existing neural operators primarily focus on solution approximation, relatively little attention has been devoted to identifying which stochastic information is relevant to the solution dynamics. Here, we propose a tangent-aware noise compression and operator learning (TANCO) framework for goal-oriented trajectory reconstruction under prescribed observation budgets. TANCO exploits the tangent dynamics of a learned evolution operator to identify informative noise directions and integrates the resulting observations with a structure-informed neural operator. Theoretically, we establish linearized observation optimality, perturbation bounds for learned observations, and end-to-end reconstruction error bounds, and characterize the optimal reconstruction risk in the Gaussian small-noise regime. Across six SPDE benchmark configurations, TANCO consistently achieves superior trajectory reconstruction accuracy compared with six neural operator baselines, despite receiving only a reduced representation of the stochastic forcing. Further experiments demonstrate its observation efficiency and cross-operator transferability and support the underlying theoretical analysis. More broadly, this work advances a perspective in scientific machine learning where learned operators serve not only to approximate complex dynamics but also to determine what information is most valuable for their reconstruction.",
+        "abstract_url": "https://arxiv.org/abs/2612.09571v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.09571",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09571v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Bingcheng Hu, Zhaoxiang Li",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning Dynamics to Observe Noise: Goal-Oriented Reconstruction of Stochastic PDEs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

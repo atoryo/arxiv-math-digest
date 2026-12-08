@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.09475",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Exact mixed-integer linear programming (MILP) formulations can provide globally optimal scheduling and resource-binding solutions in high-level synthesis (HLS), but their branch-and-bound (B&B) search is irregular. Subtree cost is not known in advance, incumbent timing changes pruning, and a fixed distributed partition can develop a long completion tail. We introduce Runtime Frontier Redistribution (RFR), a coordinator-mediated protocol for distributed B&B. RFR preserves exact search semantics while reassigning live, unexplored frontier nodes when compute workers become idle. Each worker maintains a persistent best-bound search session and can donate unexplored frontier work together with its inherited lower bound. The coordinator manages global incumbent propagation, work redistribution, and exact termination without performing LP solves. We evaluate RFR on ten HLS MILP configurations derived from six MediaBench data-flow graphs across six MPI process counts. RFR certifies optimality in 59 of 60 configurations, compared with 48 of 60 for a fixed-ownership MPI baseline, and achieves an 8.08$\\times$ geometric-mean same-process-count runtime advantage on configurations solved by both methods. Additional analysis links these gains to reduced long-tail imbalance and changes in search effort, while a six-method ablation shows that incumbent sharing and pre-generated task pooling do not reproduce the benefit of live frontier redistribution.",
+        "abstract_url": "https://arxiv.org/abs/2612.09475v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.09475",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "cs.AR",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09475v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Mahmood Fazlali, Mahdi Movahedian Moghaddam",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Runtime Frontier Node Redistribution for Parallel Branch-and-Bound in MILP-Based Behavioral Synthesis",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

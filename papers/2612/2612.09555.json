@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.09555",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Progressive lossless coding lets one bitstream of a triangle mesh be decoded into successively finer levels of detail while recovering the quantized mesh exactly, but the octree coder of Peng and Kuo, a representative geometry-driven progressive coder, is markedly less compact than current single-rate codecs. We trace this gap to its probability model: symbols are coded with hand-designed pseudo-probabilities, and the correlated symbols of an octree cell are treated as independent. Keeping the octree subdivision, and with it bit-identical reconstructions, we replace these pseudo-probabilities with two Transformer predictors whose inputs are computed solely from the vertex-adjacency graph that the decoder rebuilds. A joint entropy model codes all symbols of a cell together: one distribution over the 255 non-empty child patterns for geometry and an autoregressive model over per-neighbor split symbols for connectivity. On 1,000 test meshes quantized to 12 bits, our codec reaches a mean per-mesh rate of 9.36 bits per vertex against 22.89 for the original octree codec (without side information), and 9.98 including side information against 17.26 for Draco and 12.96 for AOMedia PMC; it is smaller than PMC on 82% of the test meshes, and the two are on par above 20,000 vertices. Over bit depths 6 to 12, where all three codecs reconstruct the same quantized mesh, our codec needs a median of 28.9% fewer bits than PMC and 43.9% fewer than Draco (Bjontegaard delta rate). Coding the symbols of a cell jointly reduces the total coded size by 18.0% relative to the best independent coding mode, whereas fine-tuning the independent model for the same number of steps gains less than 1%. The price is GPU-bound per-node inference, which suits archival and progressive streaming rather than real-time use.",
+        "abstract_url": "https://arxiv.org/abs/2612.09555v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.09555",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.CV",
+          "cs.GR",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09555v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Jieun Kim, Jiwon Lee, Taejung Park",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Transformer-Based Joint Entropy Modeling for Progressive Lossless Triangle-Mesh Compression",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

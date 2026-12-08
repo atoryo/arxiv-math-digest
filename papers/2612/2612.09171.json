@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.09171",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We seek a universal formula for the mean thrust of a heaving and pitching foil that holds for data from many laboratories. Symbolic regression (SR) returns a different approximate formula on every run, cannot impose physical constraints and does not recognize exact constants. We present a framework in which SR only proposes the ingredients of a law, a quantum-inspired evolutionary algorithm (QIEA) selects the terms under a cross-laboratory score and physical constraints, and a quadratic unconstrained binary optimization (QUBO) fixes the constants exactly. The data are 1,776 mean-thrust values from eleven studies of incompressible flow ($Re=500$-$4\\times10^4$). Starting from Garrick's potential-flow thrust, verified with a vortex-lattice code, the framework builds a hierarchy of laws that adds viscous losses, dynamic stall and a Strouhal-number term. On designed data, QIEA and QUBO recover the formulas of Garrick and Gordillo exactly, whereas SR alone does not. On the literature data, QIEA finds a law within one standard error of the exhaustive optimum in 20 of 20 runs while evaluating 0.27% of the candidates. The one-constant law $C_T=s\\,C_T^G-C_{D0}-2\\langle\\sin^2\\theta\\rangle$ with $s=0.75$ is the most robust on three blind data sets. Two-dimensional Navier-Stokes simulations with Nektar++, changing one parameter at a time, confirm $s=0.72\\pm0.03$, and each term selected by QIEA improves the prediction, with $R^2$ rising from 0.81 to 0.91 and 0.975. The simulations also show that $s$ grows with the Reynolds number, from 0.44 at $Re=500$ to 0.83 at $Re=32,000$, which confirms the discovered viscous factor $g(\\alpha_e,Re)$. Three-dimensional simulations at $Re=32,000$ show that for spans of one and four chords the mean thrust differs from the two-dimensional value by less than 0.4%.",
+        "abstract_url": "https://arxiv.org/abs/2612.09171v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.09171",
+        "authors": null,
+        "categories": [
+          "physics.comp-ph",
+          "math-ph",
+          "math.MP",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09171v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Khemraj Shukla, George Em Karniadakis",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Quantum-inspired symbolic regression of flapping-foil thrust",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

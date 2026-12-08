@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.08984",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Computational molecular design often requires candidate compounds to satisfy multiple molecular properties simultaneously, making multi-property inverse design an important but still under-explored problem. The few existing multi-property approaches are largely heuristic or generative and therefore do not provide mathematical guarantees of the optimality and exactness of the inferred compounds under the prescribed constraints and the learned model. In this work, we propose a framework for simultaneous multi-property inverse molecular design that exploits the shared structural information of multiple molecular properties. The framework represents the target properties through a compact set of shared graph-theoretic descriptors and uses a single multi-output artificial neural network (ANN) for joint property prediction. The trained predictor is then embedded into a single mixed-integer linear programming (MILP) formulation to infer molecular graphs satisfying multiple target-property constraints with guaranteed optimality and exactness under the learned model. On 10,000 QM9 molecules spanning 17 properties and 157 property combinations of size up to 15, the approach yields compact shared representations of 15--50 descriptors and multi-output ANNs with an average coefficient of determination of 0.9172, close to 0.9404 obtained by independently trained single-property models. The MILP inverse-design formulation inferred molecular graphs satisfying the prescribed constraints for up to 15 target properties, with stable formulation size and practical computation times. These findings show that compact shared representations enable mathematically guaranteed inverse molecular design with multiple properties under the learned model, offering a practical route toward constraint-driven multi-property molecular design.",
+        "abstract_url": "https://arxiv.org/abs/2612.08984v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.08984",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08984v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Raveena Rai, Naveed Ahmed Azam, Jianshen Zhu, Kazuya Haraguchi, Liang Zhao, Tatsuya Akutsu",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Mathematically Guaranteed Multi-Property Inverse Molecular Design via Shared Representation and Mixed-Integer Linear Programming",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

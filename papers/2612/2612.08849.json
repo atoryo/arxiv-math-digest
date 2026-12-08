@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.08849",
+  "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-08T09:51:00.673172+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-08T00:00:00-05:00",
+          "item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We investigate the sequential competitive facility location problem (SCFLP) where two companies, called the leader and the follower, attempt to maximize their market share in a competitive market by sequentially opening a limited number of new facilities, assuming customers patronize all open facilities in proportion to their attractiveness. The SCFLP is a bilevel mixed integer nonlinear programming (MINLP) problem and can be reformulated as a max-min problem. We propose an efficient delayed variable-and-constraint generation (DV&CG) algorithm to solve the problem where exponential numbers of variables and constraints are dynamically added. The proposed DV&CG algorithm iteratively solves the master and separation problems, and refines the master problem by adding new variables and constraints (corresponding to the solution of the separation problem), until an optimal solution of the SCFLP is found. Both the master and separation problems are MINLP problems but can be solved by linear programming-based branch-and-cut algorithms, where outer approximation cuts are used to approximate the nonlinear constraints and are separated on the fly. One key advantage of the proposed DV&CG algorithm is that the nonlinear constraints in the underlying formulation are much simpler than those in the underlying formulation of a state-of-the-art branch-and-cut algorithm, which makes the overall procedure able to converge much more quickly. By extensive computational experiments, we show that the DV&CG algorithm significantly outperforms two state-of-the-art algorithms in the literature. In particular, using the proposed DV&CG algorithm, we are able to prove optimality for many instances and find better feasible solutions than those in the literature.",
+        "abstract_url": "https://arxiv.org/abs/2612.08849v1",
+        "announcement_date": "2026-12-08",
+        "announcement_type": "new",
+        "arxiv_id": "2612.08849",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-08T09:51:00.673172+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08849v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-08T09:51:00.759307+00:00",
+        "rss_creator": "Zhou Xiao, Wei Lv, Wei-Kun Chen, Yu-Hong Dai",
+        "rss_item_pub_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An efficient delayed variable-and-constraint generation framework for the sequential competitive facility location problem",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
