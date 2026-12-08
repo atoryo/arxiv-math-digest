@@ -58,6 +58,7 @@ class ReviewTests(unittest.TestCase):
                 ),
             )
         self.cfg["sample_size"] = 2
+        self.cfg["batch_size"] = 5  # 既存の5件一括の検証条件
         self.sender = Mock(side_effect=self.generate)
 
     def generate(self, model, payload, options, instruction, schema):
@@ -150,10 +151,15 @@ class ReviewTests(unittest.TestCase):
                     values[0]["total"] = 100
                 if change == "quote":
                     values[0]["evidence"] = "Other paper"
-                with self.assertRaises(OutputError):
-                    validate(json.dumps({"papers": values}), batch, sources, self.cfg)
+                text = json.dumps({"papers": values})
+                if change in ("id", "version"):
+                    with self.assertRaises(OutputError):
+                        validate(text, batch, sources, self.cfg)
+                else:
+                    good, bad = validate(text, batch, sources, self.cfg)
+                    self.assertEqual((len(good), len(bad)), (0, 2) if change == "duplicate" else (1, 1))
         valid[0].update(direct=0, foundation=0, potential=0, usefulness=0, urgency=0)
-        result = validate(json.dumps({"papers": valid}), batch, sources, self.cfg)[batch[0]["key"]]
+        result = validate(json.dumps({"papers": valid}), batch, sources, self.cfg)[0][batch[0]["key"]]
         self.assertEqual((result["total"], result["rank"]), (0, "C"))
 
     def test_retry_is_separately_reserved(self):
@@ -273,3 +279,117 @@ class ReviewTests(unittest.TestCase):
         self.cfg["delivery_limit"] = 1
         r, code = self.execute()
         self.assertEqual((code, len(r["delivery"]), len(r["carryover"])), (0, 2, 3))
+
+    def mixed(self, *args):
+        text, tokens = self.generate(*args)
+        doc = json.loads(text)
+        doc["papers"].reverse()
+        doc["papers"][0]["rationale"] = "   "
+        return json.dumps(doc), tokens
+
+    def test_reordered_partial_and_targeted_manual_retry(self):
+        self.sender.side_effect = self.mixed
+        r, code = self.execute(maximum=2)
+        self.assertEqual((code, r["stop"]), (1, "completed_with_failures"))
+        self.assertEqual(r["status"]["evaluated"], 1)
+        (bad,) = [x for x in r["papers"] if x["status"] == "failed"]
+        self.assertEqual(bad["key"], r["run_ids"][1])
+        self.assertIsNone(bad["result"])
+        self.assertEqual(
+            bad["issues"],
+            [
+                dict(
+                    code="non_japanese_summary",
+                    path=["papers", 0, "rationale"],
+                    characters=3,
+                    japanese_characters=0,
+                    whitespace_only=True,
+                )
+            ],
+        )
+        first_key = bad["request_id"]
+        event = events(self.root, day(datetime.now(UTC)))[first_key]
+        self.assertEqual(event["status"], "partial")
+        self.assertEqual(event["tokens"], {"total_token_count": 100})
+        self.sender.side_effect = self.generate
+        report, code = self.execute(retry_failed=r["run_ids"])
+        self.assertEqual((code, report["run_ids"]), (0, [bad["key"]]))
+        self.assertEqual(
+            len(list((self.root / "research-review-attempts" / bad["cache_key"]).glob("*.json"))), 2
+        )
+        self.assertEqual(events(self.root, day(datetime.now(UTC)))[first_key], event)
+
+    def test_retry_sends_only_failed_and_caps_requests(self):
+        def send(*args):
+            return self.mixed(*args) if self.sender.call_count == 1 else self.generate(*args)
+
+        self.sender.side_effect = send
+        r, code = self.execute(maximum=2, regenerate=True)
+        self.assertEqual((code, r["usage"]["requests"], r["usage"]["regenerations"]), (0, 2, 1))
+        first, second = r["usage"]["history"]
+        self.assertEqual(second["retry_of"], first["request_id"])
+        self.assertEqual(list(second["outcomes"]), [r["run_ids"][1]])
+        self.assertEqual(len(events(self.root, day(datetime.now(UTC)))), 2)
+        self.cfg["max_requests"] = 1
+        self.sender.side_effect = self.mixed
+        r, code = self.execute(maximum=2, regenerate=True)
+        self.assertEqual((code, r["stop"], r["usage"]["requests"]), (1, "実行リクエスト上限", 1))
+
+    def test_per_input_cap_and_commit_reuse(self):
+        self.cfg["max_attempts_per_input"] = 1
+        self.sender.side_effect = self.mixed
+        r, code = self.execute(maximum=2, regenerate=True)
+        self.assertEqual((code, r["stop"], r["usage"]["requests"]), (1, "論文別の累積予約上限", 1))
+        self.sender.side_effect = self.generate
+        changed, _ = run(
+            "plan",
+            self.root,
+            "another-commit",
+            self.profile,
+            self.cfg,
+            self.limits,
+            self.root,
+            lambda fn: fn(self.root),
+            self.sender,
+        )
+        (good,) = [x for x in changed["papers"] if x["status"] == "evaluated"]
+        self.assertEqual(good["evaluation_data_commit"], "abc")
+        path = paper_path(self.root, good["arxiv_id"])
+        doc = read(path)
+        doc["versions"]["1"]["metadata"]["abstract"] += " New input."
+        write(path, doc)
+        plan, _ = self.execute("plan")
+        updated = next(x for x in plan["papers"] if x["key"] == good["key"])
+        self.assertNotEqual(updated["cache_key"], good["cache_key"])
+        self.assertEqual(updated["status"], "unevaluated")
+
+    def test_wait_and_deadline(self):
+        self.cfg["max_seconds"] = 5
+        sleeper = Mock()
+        with patch("evaluate_research.available_in", side_effect=[2, 0, 0, 0]):
+            r, code = self.execute(maximum=1, clock=lambda: 0, sleep=sleeper)
+        sleeper.assert_called_once_with(2)
+        self.assertEqual((code, r["usage"]["requests"]), (0, 1))
+        with patch("evaluate_research.available_in", return_value=6):
+            r, code = self.execute(maximum=1, clock=lambda: 0, sleep=sleeper)
+        self.assertEqual((code, r["stop"], r["usage"]["requests"]), (1, "短期上限の解除が期限外", 0))
+        sleeper.assert_called_once()
+
+    def test_auth_billing_and_partial_save_stop(self):
+        for http in (401, 402, 403):
+            err = RuntimeError("secret")
+            err.code = http
+            self.sender.side_effect = err
+            r, code = self.execute(regenerate=True)
+            self.assertEqual((code, r["usage"]["requests"]), (1, 1))
+            self.assertIn(r["stop"], ("authentication", "billing_permission"))
+            from summary_recovery import manage
+
+            key = read(self.root / "gemini-usage/control.json")["stop"]["request"]
+            manage(self.root, "unlock", key, datetime.now(UTC))
+
+    def test_malformed_envelope_and_duplicate_keys(self):
+        rows, sources = candidates(self.root, self.profile, self.cfg, "abc", SMOKE_MODEL)
+        for text in ('{"papers":', '{"papers":[],"papers":[]}', '{"papers":[NaN]}'):
+            with self.assertRaisesRegex(OutputError, "json_syntax"):
+                validate(text, rows, sources, self.cfg)

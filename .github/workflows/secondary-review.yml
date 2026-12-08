@@ -16,6 +16,10 @@ on:
         type: number
         description: 1回の実行で評価する最大論文数
         default: 5
+      retry_failed:
+        type: string
+        description: 指定した失敗論文だけを再評価（版付きIDをカンマ区切り）
+        default: ''
       regenerate:
         type: boolean
         description: バッチの検証失敗時に追加の1リクエストを許可
@@ -36,6 +40,7 @@ jobs:
           mode: ${{ inputs.mode }}
           data_ref: ${{ inputs.data_ref }}
           maximum: ${{ inputs.maximum }}
+          retry_failed: ${{ inputs.retry_failed }}
   evaluate:
     if: inputs.mode == 'evaluate' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
@@ -52,6 +57,7 @@ jobs:
           mode: evaluate
           data_ref: ${{ inputs.data_ref }}
           maximum: ${{ inputs.maximum }}
+          retry_failed: ${{ inputs.retry_failed }}
           regenerate: ${{ inputs.regenerate }}
           api_key: ${{ secrets.GEMINI_API_KEY }}
           billing_disabled: ${{ vars.GEMINI_BILLING_DISABLED }}

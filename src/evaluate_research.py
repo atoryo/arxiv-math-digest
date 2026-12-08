@@ -4,6 +4,7 @@ import argparse
 import json
 import os
 import subprocess
+import time
 import uuid
 from collections import Counter
 from datetime import UTC, datetime, timedelta
@@ -26,7 +27,15 @@ from secondary_review import (
     rank,
     validate,
 )
-from summarize import SMOKE_MODEL, Blocked, api_failure, checked_history, finish, require_running
+from summarize import (
+    SMOKE_MODEL,
+    Blocked,
+    ShortLimit,
+    api_failure,
+    checked_history,
+    finish,
+    require_running,
+)
 from summary_budget import available_in, day, events, put
 from summary_retry import Attempt, FIXES
 
@@ -43,28 +52,50 @@ def load_history(root, row):
     if record["status"] == "reserved":
         event = events(root, record["day"])[record["request_id"]]
         if event["status"] == "released_unknown":
-            return {}
+            return record | {"status": "released_unknown"}
     return record
 
 
-def reserve(root, batch, model, budget, limits, key, parent):
+def legacy_failure(root, row):
+    legacy = load_history(root, dict(row, cache_key=row["legacy_key"]))
+    return legacy if legacy.get("status") == "failed" else {}
+
+
+def reserve(root, batch, model, budget, limits, key, parent, cfg):
     now = datetime.now(UTC)
     require_running(root)
     history = checked_history(root, now)
+    ids = {r["key"] for r in batch}
+    for ledger in (root / "gemini-usage").glob("????-??-??.json"):
+        if any(
+            e["status"] == "reserved" and e["mode"] == "research_review" and ids.intersection(e["ids"])
+            for e in read(ledger)["requests"].values()
+        ):
+            raise Blocked("未確定予約があります。reservations を確認してください")
+    attempts = {}
     for row in batch:
         saved = load_history(root, row)
-        if parent:
-            if saved.get("request_id") != parent or saved["status"] != "failed":
-                raise Blocked("再生成対象が更新されています")
+        previous = parent or row.get("manual_from")
+        if previous:
+            old = saved or legacy_failure(root, row)
+            if old.get("request_id") != previous or old.get("status") != "failed":
+                raise Blocked("再評価対象の状態が変更されました")
         elif saved.get("status") in ("evaluated", "reserved", "failed"):
             raise Blocked("評価履歴が更新されています")
+        attempts[row["key"]] = saved.get("attempts", 0) + 1
+        if attempts[row["key"]] > cfg["max_attempts_per_input"]:
+            raise Blocked("論文別の累積予約上限")
+    waits = []
     for records, cap in (
         (history, limits["project_limits"]),
         ([e for e in history if e["model"] == model], limits["models"][model]),
     ):
         wait = available_in(records, cap, now, budget)
-        if wait is None or wait > 0:
-            raise Blocked("自主利用上限。次の手動実行で再開してください")
+        if wait is None:
+            raise Blocked("日次または単発利用上限")
+        waits.append(wait)
+    if max(waits) > 0:
+        raise ShortLimit(max(waits))
     event = dict(
         day=str(day(now)),
         timestamp=now.timestamp(),
@@ -74,24 +105,43 @@ def reserve(root, batch, model, budget, limits, key, parent):
         ids=[r["key"] for r in batch],
         reserved_input=budget,
         retry_of=parent,
+        manual_from={r["key"]: r["manual_from"] for r in batch if r.get("manual_from")},
     )
     put(root, event["day"], key, event)
     for r in batch:
-        write(path_for(root, r), dict(status="reserved", request_id=key, day=event["day"]))
+        write(
+            path_for(root, r),
+            dict(status="reserved", request_id=key, day=event["day"], attempts=attempts[r["key"]]),
+        )
     return event
 
 
-def process(batch, sources, profile, cfg, limits, transaction, send, regenerate, usage):
+def process(
+    batch, sources, profile, cfg, limits, transaction, send, regenerate, usage, deadline, clock, sleep
+):
     model = batch[0]["model"]
-    payload = packet(batch, sources, profile)
     detail = ""
     parent = None
     for attempt in range(1 + int(regenerate)):
+        payload = packet(batch, sources, profile)
         budget = estimate(payload, detail)
         if budget > limits["models"][model]["input_limit"]:
             raise Blocked("修正指示を含む入力上限")
+        if usage["requests"] >= cfg["max_requests"]:
+            raise Blocked("実行リクエスト上限")
         key = uuid.uuid4().hex
-        event = transaction(lambda root: reserve(root, batch, model, budget, limits, key, parent))
+        while True:
+            if clock() >= deadline:
+                raise Blocked("実行期限")
+            try:
+                event = transaction(
+                    lambda root: reserve(root, batch, model, budget, limits, key, parent, cfg)
+                )
+                break
+            except ShortLimit as limit:
+                if limit.delay >= deadline - clock():
+                    raise Blocked("短期上限の解除が期限外") from None
+                sleep(limit.delay)
         for row in batch:
             row.update(status="reserved", request_id=key)
         usage["requests"] += 1
@@ -101,10 +151,13 @@ def process(batch, sources, profile, cfg, limits, transaction, send, regenerate,
         issues = []
         tokens = {}
         results = {}
+        failures = {}
         stop = None
         now = datetime.now(UTC)
+        remaining = deadline - clock()
         if (
-            not 0 <= now.timestamp() - event["timestamp"] < 30
+            remaining <= 0
+            or not 0 <= now.timestamp() - event["timestamp"] < 30
             or str(day(now + timedelta(seconds=30))) != event["day"]
         ):
             reason = "reservation_expired"
@@ -115,6 +168,7 @@ def process(batch, sources, profile, cfg, limits, transaction, send, regenerate,
                     payload,
                     dict(
                         detail=detail,
+                        timeout_ms=max(1, min(60000, int(remaining * 1000))),
                         output_limit=len(batch) * cfg["output_tokens_per_paper"],
                         thinking=None,
                     ),
@@ -133,56 +187,84 @@ def process(batch, sources, profile, cfg, limits, transaction, send, regenerate,
                 reason = api_failure(error)
             if not reason:
                 try:
-                    secret = os.environ["GEMINI_API_KEY"]
-                    if isinstance(text, str) and secret in text:
-                        raise OutputError("unsafe_response")
-                    results = validate(text, batch, sources, cfg)
-                    if secret in json.dumps(results, ensure_ascii=False):
-                        raise OutputError("unsafe_response")
+                    results, failures = validate(
+                        text, batch, sources, cfg, secret=os.environ["GEMINI_API_KEY"]
+                    )
                 except OutputError as error:
-                    results = {}
                     reason, issues = str(error), error.issues
-        usage["tokens"].update({k: v for k, v in tokens.items() if isinstance(v, int)})
-        local = reason in FIXES or reason in ("generation_not_stop", "candidate_count")
-        status = "evaluated" if not reason else "failed" if local else "system_error"
+        system_failure = (
+            reason and reason not in FIXES and reason not in ("generation_not_stop", "candidate_count")
+        )
         timestamp = datetime.now(UTC)
+        outcomes = {}
+        for r in batch:
+            problems = failures.get(r["key"], issues)
+            failure = reason or (problems[0]["code"] if problems else None)
+            outcomes[r["key"]] = dict(
+                status="system_error" if system_failure else "failed" if failure else "evaluated",
+                reason=failure,
+                issues=problems,
+                attributed=r["key"] in failures,
+                regenerated=bool(parent),
+            )
+        request_reason = reason
+        if failures:
+            request_reason = (
+                "partial_validation" if results else next(iter(failures.values()))[0]["code"]
+            )
         diagnostic = dict(
-            reason=reason, issues=issues, finish_reason=stop, request_id=key, retry_of=parent
+            reason=request_reason,
+            issues=issues,
+            finish_reason=stop,
+            request_id=key,
+            retry_of=parent,
+            outcomes=outcomes,
         )
 
         def finalize(root):
-            finish(root, key, event, {}, reason, tokens, timestamp, diagnostic)
+            finish(root, key, event, {}, request_reason, tokens, timestamp, diagnostic)
+            if results and failures:
+                record = events(root, event["day"])[key]
+                put(root, event["day"], key, record | {"status": "partial"})
             for r in batch:
                 path = path_for(root, r)
-                if read(path)["request_id"] != key:
+                reservation = read(path)
+                if reservation["request_id"] != key:
                     raise Blocked("評価予約の競合")
-                record = dict(
-                    r,
-                    status=status,
-                    request_id=key,
-                    day=event["day"],
-                    reason=reason,
-                    evaluated_at=timestamp.isoformat(),
-                    result=results.get(r["key"]),
+                record = (
+                    dict(r)
+                    | outcomes[r["key"]]
+                    | dict(
+                        request_id=key,
+                        day=event["day"],
+                        attempts=reservation["attempts"],
+                        evaluated_at=timestamp.isoformat(),
+                        result=results.get(r["key"]),
+                    )
                 )
                 write(path, record)
+                write(root / "research-review-attempts" / r["cache_key"] / (key + ".json"), record)
 
+        usage["tokens"].update({k: v for k, v in tokens.items() if isinstance(v, int)})
         transaction(finalize)
+        usage["history"].append(
+            dict(
+                request_id=key, retry_of=parent, reason=request_reason, outcomes=outcomes, tokens=tokens
+            )
+        )
         for r in batch:
             r.update(
-                status=status,
-                reason=reason,
-                request_id=key,
-                evaluated_at=timestamp.isoformat(),
-                result=results.get(r["key"]),
+                outcomes[r["key"]], evaluated_at=timestamp.isoformat(), result=results.get(r["key"])
             )
-        if reason and not local:
+        if system_failure:
             raise Blocked(reason)
-        if not (regenerate and attempt == 0 and reason in FIXES and stop == "STOP"):
+        batch = [r for r in batch if r["reason"] in FIXES]
+        if not batch or attempt or not regenerate or stop != "STOP":
             return
         parent = key
+        guidance = [dict(issue, paper=r["key"]) for r in batch for issue in r["issues"]]
         detail = (
-            Attempt([], reason, issues=issues)
+            Attempt([], batch[0]["reason"], issues=guidance)
             .instruction()
             .replace("要約", "評価")
             .replace("summary を", "選定理由を")
@@ -201,24 +283,54 @@ def run(
     send=generate_structured,
     maximum=5,
     regenerate=False,
+    retry_failed=(),
+    clock=time.monotonic,
+    sleep=time.sleep,
 ):
     if not 1 <= maximum <= 500:
         raise ValueError("実行上限は1〜500件")
+    if not (
+        1 <= cfg["max_seconds"] <= 2400
+        and cfg["max_requests"] >= 1
+        and cfg["max_attempts_per_input"] >= 1
+    ):
+        raise ValueError("期限・利用上限が不正です")
+    deadline = clock() + cfg["max_seconds"]
     model = SMOKE_MODEL
     rows, sources = candidates(data, profile, cfg, commit, model)
+    requested = set(retry_failed)
+    if requested - {r["key"] for r in rows}:
+        raise ValueError("指定された版付きIDは対象外です")
     todo = []
     for r in rows:
         if r["status"] == "insufficient":
             continue
         saved = load_history(lookup, r)
-        if saved.get("status") in ("evaluated", "reserved", "failed"):
+        old_failure = (saved or legacy_failure(lookup, r)) if r["key"] in requested else {}
+        if old_failure.get("status") == "failed":
+            r["manual_from"] = old_failure["request_id"]
+            todo.append(r)
+        elif saved.get("status") in ("evaluated", "reserved", "failed"):
             r.update(
-                {k: saved.get(k) for k in ("status", "request_id", "result", "reason", "evaluated_at")}
+                {
+                    k: saved.get(k)
+                    for k in (
+                        "status",
+                        "request_id",
+                        "result",
+                        "reason",
+                        "evaluated_at",
+                        "issues",
+                        "regenerated",
+                        "attributed",
+                    )
+                }
             )
             if r["status"] == "evaluated":
                 r["result"]["rank"] = rank(r["result"]["total"], cfg)
             r["reused"] = True
-        else:
+            r["evaluation_data_commit"] = saved.get("data_commit")
+        elif not requested:
             todo.append(r)
     examples = cfg["review_examples"]
     todo.sort(key=lambda r: examples.index(r["key"]) if r["key"] in examples else len(examples))
@@ -227,7 +339,7 @@ def run(
         r["reason"] = "size_limit"
     upcoming = [r for group in groups for r in group][:maximum]
     selected, _ = batches(upcoming, sources, profile, cfg, limits["models"][model])
-    usage = dict(requests=0, regenerations=0, reserved_input=0, tokens=Counter())
+    usage = dict(requests=0, regenerations=0, reserved_input=0, tokens=Counter(), history=[])
     stop = "plan"
     if mode == "evaluate":
         stop = "completed"
@@ -239,11 +351,26 @@ def run(
             ):
                 raise Blocked("無料利用設定を確認してください")
             for group in selected:
-                process(group, sources, profile, cfg, limits, transaction, send, regenerate, usage)
+                process(
+                    group,
+                    sources,
+                    profile,
+                    cfg,
+                    limits,
+                    transaction,
+                    send,
+                    regenerate,
+                    usage,
+                    deadline,
+                    clock,
+                    sleep,
+                )
         except Blocked as exc:
             stop = str(exc)
         except (OSError, RuntimeError, ValueError, KeyError, subprocess.CalledProcessError):
             stop = "履歴の予約・保存・読み取りに失敗。台帳を確認してください"
+    if stop == "completed" and any(r["status"] in ("failed", "system_error", "reserved") for r in rows):
+        stop = "completed_with_failures"
     report = dict(
         **preview(rows, cfg),
         data_commit=commit,
@@ -255,6 +382,8 @@ def run(
         planned_reserved_input=sum(estimate(packet(g, sources, profile)) for g in groups),
         run_requests=len(selected),
         run_ids=[r["key"] for r in upcoming],
+        retry_failed_requested=sorted(requested),
+        retry_failed_ineligible=sorted(requested - {r["key"] for r in todo}),
     )
     return report, int(
         mode == "evaluate"
@@ -274,6 +403,8 @@ def markdown(report):
         "planned_requests",
         "planned_reserved_input",
         "run_requests",
+        "run_ids",
+        "retry_failed_ineligible",
         "status",
         "ranks",
         "rescued_for_review",
@@ -297,6 +428,11 @@ def markdown(report):
             lines.append(
                 f"| {row['key']} | {' / '.join(str(result[k]) for k in AXES)} | {result['total']} | {result['rank']} |"
             )
+    lines += ["", "| 論文 | 状態 | 理由・位置 | 再生成 |", "|---|---|---|---|"]
+    for row in report["papers"]:
+        lines.append(
+            f"| {row['key']} | {row['status']} | {row.get('reason') or ''} {json.dumps(row.get('issues') or [], ensure_ascii=False)} | {bool(row.get('regenerated'))} |"
+        )
     return "\n".join(lines) + "\n"
 
 
@@ -307,7 +443,11 @@ if __name__ == "__main__":
     p.add_argument("history", type=Path)
     p.add_argument("--maximum", type=int, default=5)
     p.add_argument("--regenerate", action="store_true")
+    p.add_argument("--retry-failed", default="", help="失敗済みの版付きID（カンマ区切り）")
     args = p.parse_args()
+    ids = [s.strip() for s in args.retry_failed.split(",")] if args.retry_failed else []
+    if "" in ids:
+        p.error("retry-failed に空のIDが含まれています")
 
     def load(path):
         return json.loads(path.read_text(encoding="utf-8"))
@@ -322,6 +462,7 @@ if __name__ == "__main__":
         args.history,
         lambda fn: update(Path.cwd(), False, fn),
         maximum=args.maximum,
+        retry_failed=ids,
         regenerate=args.regenerate,
     )
     Path("secondary-review.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
