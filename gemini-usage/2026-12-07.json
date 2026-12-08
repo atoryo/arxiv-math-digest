@@ -339,6 +339,48 @@
     },
     "e94b6de89e3c4788aaa175f5ac3f152a": {
       "day": "2026-12-07",
+      "diagnostic": {
+        "finish_reason": "STOP",
+        "issues": [],
+        "outcomes": {
+          "2612.06389v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "code": "evidence_not_in_abstract",
+                "path": [
+                  "papers",
+                  1,
+                  "evidence"
+                ]
+              }
+            ],
+            "reason": "evidence_not_in_abstract",
+            "regenerated": false,
+            "status": "failed"
+          },
+          "2612.06709v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "code": "evidence_not_in_abstract",
+                "path": [
+                  "papers",
+                  0,
+                  "evidence"
+                ]
+              }
+            ],
+            "reason": "evidence_not_in_abstract",
+            "regenerated": false,
+            "status": "failed"
+          }
+        },
+        "reason": "evidence_not_in_abstract",
+        "request_id": "e94b6de89e3c4788aaa175f5ac3f152a",
+        "retry_of": null
+      },
+      "finished_at": "2026-12-08T05:29:29.707856+00:00",
       "ids": [
         "2612.06709v1",
         "2612.06389v1"
@@ -349,10 +391,17 @@
       },
       "mode": "research_review",
       "model": "gemini-3.5-flash-lite",
+      "reason": "evidence_not_in_abstract",
       "reserved_input": 9517,
       "retry_of": null,
-      "status": "reserved",
-      "timestamp": 1796707765.570197
+      "status": "failed",
+      "timestamp": 1796707765.570197,
+      "tokens": {
+        "candidates_token_count": 524,
+        "prompt_token_count": 1746,
+        "thoughts_token_count": null,
+        "total_token_count": 2270
+      }
     }
   },
   "schema_version": 1
