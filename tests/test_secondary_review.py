@@ -78,7 +78,7 @@ class ReviewTests(unittest.TestCase):
                     fields=["数論"],
                     role="main",
                     rationale="直接関連する。",
-                    evidence="We study curves.",
+                    evidence_ids=[1],
                     uncertainty="証明は未検証。",
                     unknowns=[],
                 )
@@ -150,7 +150,7 @@ class ReviewTests(unittest.TestCase):
                 if change == "total":
                     values[0]["total"] = 100
                 if change == "quote":
-                    values[0]["evidence"] = "Other paper"
+                    values[0]["evidence_ids"] = [999]
                 text = json.dumps({"papers": values})
                 if change in ("id", "version"):
                     with self.assertRaises(OutputError):
@@ -393,3 +393,148 @@ class ReviewTests(unittest.TestCase):
         for text in ('{"papers":', '{"papers":[],"papers":[]}', '{"papers":[NaN]}'):
             with self.assertRaisesRegex(OutputError, "json_syntax"):
                 validate(text, rows, sources, self.cfg)
+
+    def test_segments_preserve_original(self):
+        from abstract_segments import segments
+
+        pieces = [
+            r"See e.g. Smith et al. and Fig. 3.14 in \cite[Prop. A]{x.y}. " + "\r\n",
+            r"Inside $x. Y$ and \[z. W\] the symbols remain. ",
+            r"Compare \begin{align}a. B\end{align} and naïve café. ",
+            "最後の文。",
+            "次の文。",
+        ]
+        # 英語文の後に日本語が続く位置は保守的に結合してもよい。
+        text = "".join(pieces)
+        spans = segments(text)
+        self.assertEqual(spans, segments(text))
+        self.assertEqual("".join(s["text"] for s in spans), text)
+        self.assertEqual(spans[0]["text"], pieces[0])
+        self.assertEqual(spans[1]["text"], pieces[1])
+        self.assertIn(pieces[2], spans[2]["text"])
+        self.assertEqual(segments("Short"), [dict(id=1, start=0, end=5, text="Short")])
+        self.assertEqual(segments(""), [])
+        for i, span in enumerate(spans, 1):
+            self.assertEqual(span["id"], i)
+            self.assertEqual(span["text"], text[span["start"] : span["end"]])
+
+    def test_evidence_selection_contract_and_diagnostics(self):
+        rows, sources = candidates(self.root, self.profile, self.cfg, "abc", SMOKE_MODEL)
+        batch = [p for p in rows if p["key"] in sources][:2]
+        text, _ = self.generate("", packet(batch, sources, self.profile), {}, None, Output)
+        papers = json.loads(text)["papers"][::-1]
+        for selection, code in [
+            ([2], "unknown_segment_id"),
+            ([1, 1], "duplicate_segment_id"),
+            ([], "selection_count"),
+            ([1, 1, 1, 1], "selection_count"),
+            (["1"], "selection_type"),
+            ([True], "selection_type"),
+            ([1.0], "selection_type"),
+            (1, "selection_type"),
+        ]:
+            with self.subTest(selection=selection):
+                papers[0]["evidence_ids"] = selection
+                good, bad = validate(json.dumps({"papers": papers}), batch, sources, self.cfg)
+                self.assertEqual(list(good), [batch[0]["key"]])
+                issue = bad[batch[1]["key"]][0]
+                self.assertEqual(issue["code"], code)
+                self.assertEqual(issue["path"][:3], ["papers", 0, "evidence_ids"])
+                self.assertEqual(issue["available_count"], 1)
+                self.assertEqual(
+                    issue["selected_count"], len(selection) if isinstance(selection, list) else None
+                )
+        papers[0].pop("evidence_ids")
+        papers[0]["evidence"] = "Old quotation"
+        _, bad = validate(json.dumps({"papers": papers}), batch, sources, self.cfg)
+        self.assertIn("missing_field", [e["code"] for e in bad[batch[1]["key"]]])
+
+    def test_explicit_legacy_selection_keeps_old_records(self):
+        from evaluate_research import path_for
+
+        rows, sources = candidates(self.root, self.profile, self.cfg, "abc", SMOKE_MODEL)
+        batch = [p for p in rows if p["key"] in sources][:2]
+        old_files = {}
+        for i, row in enumerate(batch):
+            old = dict(
+                row,
+                cache_key=str(i) * 64,
+                input_hash=row["legacy_input_hash"],
+                method_version="secondary-2",
+                prompt_version="research-review-ja-2",
+                request_id=f"old-{i}",
+                status="failed" if i == 0 else "evaluated",
+            )
+            path = path_for(self.root, old)
+            write(path, old)
+            old_files[path] = path.read_bytes()
+        ids = [r["key"] for r in batch]
+        plan, code = self.execute("plan", retry_failed=ids)
+        self.assertEqual((code, plan["run_ids"], plan["usage"]["requests"]), (0, ids[:1], 0))
+        result, code = self.execute(retry_failed=ids)
+        self.assertEqual((code, result["usage"]["requests"]), (0, 1))
+        self.assertEqual(self.execute(retry_failed=ids)[0]["usage"]["requests"], 0)
+        self.assertEqual({p: p.read_bytes() for p in old_files}, old_files)
+
+    @unittest.skipUnless(os.environ.get("REVIEW_FIXED_DATA"), "固定データを指定した検証で実行")
+    def test_fixed_four_source_spans_and_request_budget(self):
+        from secondary_review import estimate, digest, SYSTEM
+        from abstract_segments import VERSION
+
+        data = Path(os.environ["REVIEW_FIXED_DATA"])
+        rows, sources = candidates(data, self.profile, self.cfg, "fixed", SMOKE_MODEL)
+        ids = {"2612.06709v1", "2612.06389v1", "2612.07621v1", "2612.07205v1"}
+        batch = [r for r in rows if r["key"] in ids]
+        self.assertEqual(len(batch), 4)
+        payload = packet(batch, sources, self.profile)
+        budget = estimate(payload)
+        self.assertEqual(
+            budget, 512 + len((SYSTEM + payload + json.dumps(Output.model_json_schema())).encode())
+        )
+        limits = {"input_limit": budget - 1, "output_limit": 4 * self.cfg["output_tokens_per_paper"]}
+        groups, oversized = batches(batch, sources, self.profile, self.cfg, limits)
+        self.assertGreater(len(groups), 1)
+        self.assertFalse(oversized)
+        limits.update(input_limit=budget, output_limit=self.cfg["output_tokens_per_paper"])
+        self.assertEqual(len(batches(batch, sources, self.profile, self.cfg, limits)[0]), 4)
+        generated = json.loads(self.generate("", payload, {}, None, Output)[0])["papers"]
+        for r, p, reply in zip(batch, json.loads(payload)["papers"], generated, strict=True):
+            self.assertNotIn("abstract", p)
+            self.assertEqual(digest(p), r["input_hash"])
+            self.assertEqual(r["segment_version"], VERSION)
+            spans = p["abstract_segments"]
+            source = read(paper_path(data, r["arxiv_id"]))["versions"]["1"]["metadata"]["abstract"]
+            self.assertEqual("".join(s["text"] for s in spans), source)
+            for s in spans:
+                self.assertEqual(s["text"], source[s["start"] : s["end"]])
+            reply["evidence_ids"] = [1, len(spans)] if len(spans) >= 3 else [1]
+        found, bad = validate(json.dumps({"papers": generated[::-1]}), batch, sources, self.cfg)
+        self.assertFalse(bad)
+        self.assertTrue(any(len(result["evidence_ids"]) == 2 for result in found.values()))
+        for k, result in found.items():
+            self.assertEqual(result["review_schema_version"], 2)
+            self.assertNotIn("evidence", result)
+            self.assertEqual(
+                result["evidence_spans"],
+                [sources[k]["abstract_segments"][i - 1] for i in result["evidence_ids"]],
+            )
+
+    def test_segment_selection_retry_only_resends_invalid_paper(self):
+        def send(*args):
+            text, tokens = self.generate(*args)
+            if self.sender.call_count == 1:
+                doc = json.loads(text)
+                doc["papers"][1]["evidence_ids"] = [17]
+                return json.dumps(doc), tokens
+            self.assertEqual(len(json.loads(args[1])["papers"]), 1)
+            self.assertIn("unknown_segment_id", args[2]["detail"])
+            return text, tokens
+
+        self.sender.side_effect = send
+        report, code = self.execute(maximum=2, regenerate=True)
+        self.assertEqual(
+            (code, report["usage"]["requests"], report["usage"]["regenerations"]), (0, 2, 1)
+        )
+        first, second = report["usage"]["history"]
+        self.assertEqual(list(second["outcomes"]), [report["run_ids"][1]])
+        self.assertEqual(second["retry_of"], first["request_id"])
