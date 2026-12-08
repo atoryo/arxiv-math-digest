@@ -1,7 +1,102 @@
 {
+  "arxiv_id": "2612.07205",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "0d718de018894b62084c1f608984ed5b24165dcf2220b7f31715592d09a32f3b",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
   "day": "2026-12-07",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-08T05:29:35.773336+00:00",
+  "input_hash": "cc199539fcac30f3db6ad500f552d7233382747648679c13286499b66d66e988",
+  "issues": [],
+  "key": "2612.07205v1",
+  "legacy_key": "3e46e1605aade928fed70f0b8a3a209dd291e6559a0cce2820ec4223435c8060",
+  "manual_from": "ba8ea11438a645529403292ec762672e",
+  "method_version": "secondary-2",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07205",
+    "categories": [
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-08T05:29:24.027745+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry",
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Homological actions of anti-symplectic involutions on toric del Pezzo surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-2",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "ec207b477f314d75958adf9eb5b3263e",
+  "result": {
+    "arxiv_id": "2612.07205",
+    "direct": 10,
+    "evidence": "Our main result is a full classification of their possible actions on homology and of the diffeomorphism type of their fixed point set, completing the study started by the authors in \\cite{BrKiMo23}.",
+    "fields": [
+      "シンプレクティック幾何学 (math.SG)",
+      "代数幾何学 (algebraic geometry)"
+    ],
+    "foundation": 5,
+    "potential": 5,
+    "rank": "C",
+    "rationale": "toric del Pezzo surfacesのホモロジー的アクションに関する研究であり、代数幾何学の文脈も含まれるが、主に関心のあるp進コホモロジーや数論的側面からは外れる。",
+    "role": "mention",
+    "total": 24,
+    "uncertainty": "シンプレクティック幾何学とJ正則曲線論が中心であり、算術幾何学やコホモロジー比較定理への直接的寄与は薄い。",
+    "unknowns": [
+      "代数的サイクルとの具体的関連性"
+    ],
+    "urgency": 1,
+    "usefulness": 3,
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "status": "evaluated",
+  "version": 1
 }
