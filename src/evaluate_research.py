@@ -41,9 +41,16 @@ from summarize import (
 from summary_budget import available_in, day, events, put
 from summary_retry import FIXES
 
-REVIEW_FIXES = FIXES | dict.fromkeys(
-    ("selection_count", "selection_type", "unknown_segment_id", "duplicate_segment_id"),
-    "当該論文の abstract_segments の id を1〜3個の異なる整数として選ぶ。",
+REVIEW_FIXES = (
+    FIXES
+    | dict.fromkeys(
+        ("selection_count", "selection_type", "unknown_segment_id", "duplicate_segment_id"),
+        "当該論文の abstract_segments の id を1〜3個の異なる整数として選ぶ。",
+    )
+    | {
+        "non_japanese_summary": "指定された位置の説明を簡潔な日本語で記す。任意欄に情報がなければnullとする。",
+        "duplicate_interest": "各登録関心に対するroleを最大1件にする。",
+    }
 )
 
 
@@ -298,9 +305,7 @@ def process(
         guidance = [dict(issue, paper=r["key"]) for r in batch for issue in r["issues"]]
         detail = "\n評価を再生成する。前回の検証位置と修正指示 " + json.dumps(
             [
-                dict(
-                    issue, instruction=REVIEW_FIXES[issue["code"]].replace("summary を", "選定理由を")
-                )
+                dict(issue, instruction=REVIEW_FIXES[issue["code"]])
                 for issue in guidance
                 if issue["code"] in REVIEW_FIXES
             ],
@@ -503,7 +508,10 @@ def markdown(report):
                 if row.get("result")
                 else "未評価"
             )
-            states = ", ".join(f"{k}: {v['state']}" for k, v in report["routes"][key].items())
+            states = ", ".join(
+                f"{k}: {v['state']} {v.get('reason', '')} {v.get('notice', '')}".rstrip()
+                for k, v in report["routes"][key].items()
+            )
             lines.append(f"| {key} | {old['old_total']} {old['old_rank']} | {scores} | {states} |")
     else:
         lines += [

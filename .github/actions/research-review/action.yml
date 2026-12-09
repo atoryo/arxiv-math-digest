@@ -77,14 +77,19 @@ runs:
       shell: bash
       env:
         HOLDOUT: ${{ inputs.holdout_date }}
-        MAXIMUM: ${{ inputs.maximum }}
       run: |
         args=()
-        if [[ -n "$HOLDOUT" ]]; then args+=(--holdout-date "$HOLDOUT" --maximum "$MAXIMUM"); fi
+        if [[ -n "$HOLDOUT" ]]; then args+=(--holdout-date "$HOLDOUT"); fi
         python src/review_sample.py observed-data "${args[@]}"
     - if: inputs.mode == 'sample'
       uses: actions/upload-artifact@v6
       with:
         name: independent-review-sample
         path: independent-sample.json
+        retention-days: 1
+    - if: inputs.mode == 'sample' && inputs.holdout_date != ''
+      uses: actions/upload-artifact@v6
+      with:
+        name: holdout-sampling-audit
+        path: sample-audit.json
         retention-days: 1

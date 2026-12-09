@@ -5,7 +5,7 @@ import sys
 import unittest
 from copy import deepcopy
 from pathlib import Path
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import test_secondary_review as legacy
@@ -76,6 +76,44 @@ class IndependentContract(unittest.TestCase):
         self.assertEqual(result["R"]["score"], 0)
         self.assertNotIn("total", result)
 
+    def test_japanese_and_unique_roles_are_checked_per_paper(self):
+        rows, sources = self.configure()
+        batch = [r for r in rows if r["key"] in sources][:2]
+        papers = [scored(r["arxiv_id"]) for r in batch]
+        interest = self.cfg["registered_interests"][0]
+        papers[1].update(
+            inference="Frobenius の作用を推論。",
+            uncertainty=None,
+            unknowns=["Gal(K/k) の詳細"],
+            roles=[dict(interest=interest, role="main")],
+        )
+        for field in ("rationale", "inference", "uncertainty", "unknowns", "roles"):
+            for invalid in ("", "　 ", "Frobenius"):
+                with self.subTest(field=field, invalid=invalid):
+                    entry = dict(papers[0])
+                    entry[field] = invalid
+                    if field == "unknowns":
+                        entry[field] = [invalid]
+                    elif field == "roles":
+                        entry[field] = [
+                            dict(interest=interest, role=role) for role in ("main", "mention")
+                        ]
+                    good, bad = validate(
+                        json.dumps({"papers": [entry, papers[1]]}), batch, sources, self.cfg
+                    )
+                    self.assertEqual(set(good), {batch[1]["key"]})
+                    self.assertIsNone(good[batch[1]["key"]]["uncertainty"])
+                    self.assertIn(field, bad[batch[0]["key"]][0]["path"])
+
+    def test_validation_version_is_part_of_new_cache_only(self):
+        rows, _ = self.configure()
+        with patch.object(independent, "VALIDATION", "test"):
+            changed, _ = candidates(self.root, self.profile, self.cfg, "abc", SMOKE_MODEL)
+        for old, new in zip(rows, changed, strict=True):
+            if "cache_key" in old:
+                self.assertNotEqual(old["cache_key"], new["cache_key"])
+                self.assertEqual(old["comparison_key"], new["comparison_key"])
+
     def test_partial_retry_comparison_and_rule_change(self):
         old, _ = self.execute(maximum=2)
         rows, sources = self.configure()
@@ -138,6 +176,7 @@ class RouteTests(unittest.TestCase):
             [states[n]["state"] for n in ("direct", "related", "important", "learning")],
             ["below_threshold", "needs_review", "eligible", "needs_review"],
         )
+        self.assertIn("証明の正当性・新規性は未確認", states["important"]["notice"])
         for q, reason in [(60, "low_Q"), (None, "missing_Q")]:
             row["result"]["Q"]["score"] = q
             report = review_routes.preview([row])
@@ -146,12 +185,17 @@ class RouteTests(unittest.TestCase):
         for status, expected in [
             ("failed", "failed"),
             ("unevaluated", "unevaluated"),
-            ("insufficient", "unevaluated"),
+            ("insufficient", "needs_review"),
         ]:
             row["status"] = status
             self.assertEqual(
                 review_routes.preview([row])["routes"][row["key"]]["direct"]["state"], expected
             )
+
+        self.assertEqual(
+            review_routes.preview([row])["routes"][row["key"]]["direct"]["reason"],
+            "insufficient_source",
+        )
 
     def test_allocations_and_determinism(self):
         rows = [self.row(i) for i in range(13)]
@@ -175,6 +219,47 @@ class RouteTests(unittest.TestCase):
 
 
 class RegressionSample(unittest.TestCase):
+    def test_strata_and_residual_shortfall(self):
+        from review_sample import stratify
+
+        pool = {str(i): "passed" if i < 3 else "nt_ag" if i < 11 else "other" for i in range(19)}
+        keys, audit = stratify(pool, "fixed", 6)
+        self.assertEqual((keys, audit), stratify(dict(reversed(pool.items())), "fixed", 6))
+        self.assertEqual([g["population"] for g in audit], [3, 8, 8, 4])
+        self.assertEqual([g["shortfall"] for g in audit], [3, 0, 0, 2])
+        chosen = [k for g in audit for k in g["ids"]]
+        self.assertEqual(len(set(chosen)), len(chosen))
+        self.assertEqual(keys, sorted(chosen))
+
+    def test_holdout_base_id_exclusion_and_blinding(self):
+        from datetime import date
+        from review_sample import holdout, REGRESSION, sample
+
+        regular = {
+            "arxiv_id": "2612.11111",
+            "version": 1,
+            "passed": False,
+            "missing": [],
+            "categories": ["math.AT", "math.AG"],
+        }
+        regression = dict(regular, arxiv_id=REGRESSION[0].split("v")[0], version=2)
+        meta = dict(regular, title="A", abstract="A.", primary_category="math.AT")
+        doc = {"first_seen_at": "2026-12-07T16:00:00+00:00", "versions": {"1": {"metadata": meta}}}
+        with (
+            patch(
+                "review_sample.screen", return_value=dict(papers=[regular, regression], excluded=[])
+            ),
+            patch("review_sample.read", return_value=doc),
+        ):
+            keys, audit = holdout(Path("."), {}, "ref", date(2026, 12, 8), 6, "seed")
+            blind = sample(Path("."), {}, "ref", keys)
+        self.assertEqual(keys, ["2612.11111v1"])
+        self.assertEqual(audit["layers"][1]["ids"], keys)
+        self.assertEqual(audit["exclusions"]["regression_base_id"], 1)
+        self.assertNotIn("layers", blind)
+        self.assertNotIn("passed", blind["papers"][0])
+        self.assertNotIn("layer", blind["papers"][0])
+
     def test_fixed_twelve(self):
         import os
 

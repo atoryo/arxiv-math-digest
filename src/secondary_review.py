@@ -2,7 +2,6 @@
 
 import hashlib
 import json
-import re
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -150,7 +149,11 @@ def candidates(root, profile, cfg, commit, model, target_ids=()):
             cfg["output_tokens_per_paper"],
         ]
     )
+    if method == independent.METHOD:
+        contract_hash = digest([contract_hash, independent.VALIDATION])
     for row in rows:
+        if method == independent.METHOD:
+            row["validation_version"] = independent.VALIDATION
         if row["status"] != "insufficient":
             document = read(paper_path(root, row["arxiv_id"]))
             meta = document["versions"][str(row["version"])]["metadata"]
@@ -328,7 +331,7 @@ def validate(text, batch, sources, cfg, secret=None):
                     issues.append(dict(code="schema_validation", path=prefix + loc))
             failures[key] = issues
             continue
-        if not re.search("[ぁ-んァ-ヶ一-龯]", p.rationale):
+        if not independent.JAPANESE.search(p.rationale):
             failures[key] = [
                 dict(
                     code="non_japanese_summary",

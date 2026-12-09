@@ -10,6 +10,8 @@ CONFIG = Path(__file__).resolve().parents[1] / "config/review-routes.json"
 def decision(row, rule):
     status = row["status"]
     if status != "evaluated":
+        if status == "insufficient":
+            return {"state": "needs_review", "reason": "insufficient_source"}
         if status in ("failed", "system_error"):
             return {"state": "failed", "reason": row.get("reason")}
         return {"state": "unevaluated", "reason": row.get("reason") or status}
@@ -50,6 +52,9 @@ def preview(rows, policy=None):
     for row in rows:
         key = row["key"]
         states[key] = {name: decision(row, rule) for name, rule in rules.items()}
+        important = states[key].get("important", {})
+        if important.get("state") == "eligible":
+            important["notice"] = "著者の主張が正しい場合の重要性。証明の正当性・新規性は未確認。"
         if any(item["state"] == "eligible" for item in states[key].values()):
             if row.get("digest_date"):
                 by_day[row["digest_date"]].append(row)
