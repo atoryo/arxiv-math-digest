@@ -5,6 +5,9 @@ inputs:
   data_ref: {description: 対象コミット, required: true}
   maximum: {description: 最大論文数, required: true}
   retry_failed: {description: 失敗済みの版付きID, default: ''}
+  method: {description: 採点契約, default: secondary-4}
+  ids: {description: 対象の版付きID, default: ''}
+  holdout_date: {description: 別の標本の初回観測日, default: ''}
   regenerate: {description: 再生成許可, default: 'false'}
   api_key: {description: 評価用認証情報, required: false}
   billing_disabled: {description: 課金無効の確認, required: false}
@@ -18,7 +21,22 @@ runs:
     - shell: bash
       run: python -m pip install -r requirements.txt -r requirements-summary.txt
     - if: inputs.mode == 'offline'
+      uses: actions/checkout@v6
+      with:
+        ref: bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd
+        path: regression-data
+        persist-credentials: false
+    - if: inputs.mode == 'offline'
+      uses: actions/checkout@v6
+      with:
+        ref: e6988828f8663bf2eab74d718f7237cfe4fa636f
+        path: regression-history
+        persist-credentials: false
+    - if: inputs.mode == 'offline'
       shell: bash
+      env:
+        REVIEW_FIXED_DATA: regression-data
+        REVIEW_FIXED_HISTORY: regression-history
       run: python -m unittest discover -s tests -v
     - if: inputs.mode != 'offline'
       uses: actions/checkout@v6
@@ -26,15 +44,17 @@ runs:
         ref: ${{ inputs.data_ref }}
         path: observed-data
         persist-credentials: false
-    - if: inputs.mode != 'offline'
+    - if: (inputs.mode == 'plan' || inputs.mode == 'evaluate')
       uses: actions/checkout@v6
       with:
         ref: digest-data
         path: review-history
         persist-credentials: false
-    - if: inputs.mode != 'offline'
+    - if: (inputs.mode == 'plan' || inputs.mode == 'evaluate')
       shell: bash
       env:
+        METHOD: ${{ inputs.method }}
+        IDS: ${{ inputs.ids }}
         MODE: ${{ inputs.mode }}
         MAXIMUM: ${{ inputs.maximum }}
         FAILED_IDS: ${{ inputs.retry_failed }}
@@ -45,10 +65,26 @@ runs:
       run: |
         args=()
         if [[ "$REGENERATE" == true ]]; then args+=(--regenerate); fi
-        python src/evaluate_research.py "$MODE" observed-data review-history --maximum "$MAXIMUM" --retry-failed="$FAILED_IDS" "${args[@]}"
-    - if: always() && inputs.mode != 'offline' && hashFiles('secondary-review.json') != ''
+        python src/evaluate_research.py "$MODE" observed-data review-history --method "$METHOD" --ids="$IDS" --maximum "$MAXIMUM" --retry-failed="$FAILED_IDS" "${args[@]}"
+    - if: always() && (inputs.mode == 'plan' || inputs.mode == 'evaluate') && hashFiles('secondary-review.json') != ''
       uses: actions/upload-artifact@v6
       with:
         name: secondary-research-review
         path: secondary-review.json
+        retention-days: 1
+
+    - if: inputs.mode == 'sample'
+      shell: bash
+      env:
+        HOLDOUT: ${{ inputs.holdout_date }}
+        MAXIMUM: ${{ inputs.maximum }}
+      run: |
+        args=()
+        if [[ -n "$HOLDOUT" ]]; then args+=(--holdout-date "$HOLDOUT" --maximum "$MAXIMUM"); fi
+        python src/review_sample.py observed-data "${args[@]}"
+    - if: inputs.mode == 'sample'
+      uses: actions/upload-artifact@v6
+      with:
+        name: independent-review-sample
+        path: independent-sample.json
         retention-days: 1
