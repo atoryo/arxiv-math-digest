@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.12396",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In decentralized stochastic optimization over networks, each node has access only to a local stochastic objective function, and the nodes collectively minimize the global objective through local computations and information exchange (communication) with their neighbors. Specifically, we consider problems in which the local objective functions are expectations of stochastic functions. Gradient tracking methods have emerged as a popular class of algorithms for solving decentralized optimization problems due to their strong theoretical guarantees and robust empirical performance. While their efficiency depends critically on balancing the costs of computation and communication, existing stochastic gradient tracking methods typically offer limited flexibility in managing this trade-off and either converge only to a neighborhood of the solution or converge to the solution at a slower rate than their deterministic counterparts. In this work, we propose a stochastic randomized gradient tracking framework that introduces flexibility through randomized communication and incorporates novel adaptive sampling conditions based on gradient tracking vectors to control the accuracy of local stochastic gradient estimates. For strongly convex objectives, we establish linear convergence in expectation to the solution. Furthermore, we show that the proposed framework achieves an optimal computational complexity of $O(1/\\varepsilon)$ in terms of stochastic gradient evaluations and an optimal expected communication complexity of $O(\\log(1/\\varepsilon))$ for obtaining an $\\varepsilon$-accurate solution. Finally, numerical experiments on quadratic and binary classification logistic regression problems demonstrate the efficiency and effectiveness of the proposed framework.",
+        "abstract_url": "https://arxiv.org/abs/2612.12396v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12396",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12396v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Albert S. Berahas, Raghu Bollapragada, Wei Wang",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive Sampling Gradient Tracking Algorithms for Decentralized Stochastic Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

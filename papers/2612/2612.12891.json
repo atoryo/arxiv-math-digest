@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.12891",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Optimization algorithms are often tailored to the geometric regularity assumed for the objective. However, the most favorable geometry for a problem may be unknown a priori. In this work, we design an accelerated optimization method for convex smooth objectives that adapts to the best of $k$ candidate geometries, up to logarithmic factors, while using only one gradient per iteration. We first design a comparator-adaptive optimistic online linear optimization algorithm for each geometry, of independent interest, that only requires the difference between the loss and a hint to be bounded, as opposed to previous methods requiring both to be bounded. Then, we design an accelerated optimization algorithm that takes $k$ such methods and combines their predictions, along with an accelerated scheme, and matches the fastest accelerated convergence in each geometry, up to a small overhead, a phenomenon that we call \\emph{radiant dissent}. For $k=1$, our method is novel and solves an open question in (Orabona, 2023) about obtaining accelerated rates using comparator-adaptive online learning techniques. We further provide an algorithm that adapts to the best among $k$ convergence rates of unaccelerated steepest-descent methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.12891v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12891",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12891v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "David Mart\\'inez-Rubio, Francesco Orabona",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Radiant Dissent of Gradient Descent Methods",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

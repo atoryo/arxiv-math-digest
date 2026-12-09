@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.12415",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study one-pass submodular maximization in which the elements arrive in uniformly random order and the feasible sets form a $p$-system, a down-closed family in which any two maximal feasible subsets of a set differ in size by at most a factor $p$. Approximation factors for these constraints grow linearly in $p$, and we ask for the smallest leading constant $c$ in a factor $cp+o(p)$ that polynomial-time algorithms with memory near-linear in the rank can achieve. For general $p$-systems the previous polynomial-time guarantees have $c=2$, and $c=1$ was known only with running time exponential in the rank and $p$. For every $p$-system we obtain $c=e/(e-1)$ in polynomial time for linear, monotone, and nonnegative submodular objectives. The algorithm keeps the acceptance rule of every sampled greedy solution active until the end of the pass, so that a single recurrence charges all samples, and we show that this recurrence cannot give a smaller constant. With running time exponential in the rank and $p$, exact optimization over the retained elements gives factors $p+1/(e-1)$ and $p+1+1/(e-1)$ for linear and monotone objectives. When every element of a feasible set can enter another feasible set after at most $p$ deletions, and each element is deleted for at most $p$ insertions, we obtain $c=1$ for all three objective classes in polynomial time for fixed $p$. This applies to matroid $p$-parity and $p$-exchange systems, and the parity formulation includes $p$-matchoids and intersections of $p$ matroids. For monotone objectives on $p$-matchoids, Shadravan obtained the same factor using constituent matroid oracles, whereas our algorithms use one membership oracle and also handle nonmonotone objectives. With this oracle, the constant one is optimal. For every fixed $p\\ge2$, every fixed factor below $p$ requires memory linear in the stream length, even for intersections of $p$ partition matroids.",
+        "abstract_url": "https://arxiv.org/abs/2612.12415v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.12415",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12415v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Vaneet Aggarwal",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Leading Constants for Random-Order Submodular Maximization over $p$-Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

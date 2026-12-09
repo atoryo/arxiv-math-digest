@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2610.12991",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study stochastic dynamic matching with abandonment, a fundamental model in which agents of different types arrive over time, may abandon the market while waiting, and can be matched in pairs, generating rewards that depend on their types. We develop algorithms that guarantee half of the reward of the omniscient benchmark, which knows all arrival and departure times in advance. Our guarantee of one half improves upon the previous best guarantee of 0.192 (Li et al. 2026, Collina et al. 2020), and is optimal: no online policy can guarantee more than half of the omniscient benchmark. We achieve this guarantee using a simple static priority policy, which always performs the highest priority acceptable match according to a pre-computed ranking of matches. This ranking can be found in polynomial time. Our result connects the theory and practice of dynamic matching by establishing that such simple and interpretable class of policies---often used in practical applications of dynamic matching such as in housing and organ allocations---achieves the optimal theoretical performance guarantee in terms of competitive ratio.\n  Our analysis relies on a new lower bound on the probability that an agent from a given set of types is available. We use this bound to develop two optimally competitive algorithms: a \"primal'\" algorithm that determines priorities from an optimal solution of a linear program, and a dual algorithm that solves a fixed-point equation to assign each type a value, and ranks matches by their \"surplus\" (reward minus agents' values). We show that both algorithms are special cases of a larger, unifying class of optimally competitive policies.",
+        "abstract_url": "https://arxiv.org/abs/2610.12991v2",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.12991",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.CC",
+          "cs.GT",
+          "econ.TH",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.12991v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Nick Arnosti, Rad Niazadeh, Pranav Nuti, Felipe Simon",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Dynamic Matching with Abandonment: Optimal Guarantees via Static Priority Policies",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

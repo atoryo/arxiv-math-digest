@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.12043",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A cluster graph is a disjoint union of cliques, or equivalently, a graph containing no induced copy of the three-vertex path $P_3$. For a graph $G$ on $n$ vertices, let $\\tau(G)$ denote the minimum number of edge additions and deletions required to transform $G$ into a cluster graph, and let $P(G)$ denote the number of induced copies of $P_3$ in $G$. The induced graph removal lemma of Alon, Fischer, Krivelevich, and Szegedy~[\\emph{Combinatorica} \\textbf{20} (2000), 451--476] implies that if $\\tau(G)\\ge\\varepsilon n^2$, then $P(G)\\ge c(\\varepsilon)n^3$ for some $c(\\varepsilon)>0$ depending only on $\\varepsilon$. Goldreich and Ron~[\\emph{SIAM Journal on Computing} \\textbf{40} (2011), 534--566] subsequently showed that one can take $c(\\varepsilon)=\\Omega(\\varepsilon^2)$, establishing that $\\tau(G)^2\\le CnP(G)$ for an absolute constant $C$. In this paper, we prove that $\\tau(G)^2\\le nP(G)$ for every $n$-vertex graph $G$ and that the constant $1$ is best possible. Moreover, although computing $\\tau(G)$ is NP-hard, we give a deterministic algorithm that, in time $O(n^5)$, turns $G$ into a cluster graph using at most $\\sqrt{nP(G)}$ edge modifications. Both results follow from an identity that holds for every vertex partition of $G$ and is based on four local operations.\n  Furthermore, by developing a graphon analogue of these operations, we completely characterize the asymptotic equality cases of $\\tau(G)^2\\le nP(G)$ when $\\tau(G)/n^2$ tends to a positive limit. Specifically, let $G$ be a graph on $n$ vertices with $\\tau(G)/n^2=\\delta+o(1)$ for some constant $\\delta>0$. We prove that $\\tau(G)^2=(1+o(1))nP(G)$ if and only if $\\delta=1/(4k)$ for some integer $k\\ge1$ and, after deleting $o(n^2)$ edges, $G$ is a disjoint union of $k$ quasirandom graphs of density $1/2$, each on $(1/k+o(1))n$ vertices.",
+        "abstract_url": "https://arxiv.org/abs/2612.12043v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12043",
+        "authors": null,
+        "categories": [
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12043v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Yongchun Lu, Ao Fan, Liying Kang",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Making Every Graph Clustered",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

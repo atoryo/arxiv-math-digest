@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.13151",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The exclusive Lasso is a sparsity-inducing method that promotes coordinatewise sparsity within groups, rather than sparsity in the number of active groups. We develop a graph-diffusion formulation of the exclusive Lasso for structured predictors, in which the groups arise as the connected components of a weighted predictor graph. By diffusing coefficient magnitudes and suitably normalizing the resulting heat-kernel averages, we construct a convex penalty that interpolates between Euclidean-norm regularization and the exclusive Lasso, recovering the latter in the long-time limit. This formulation incorporates the geometry of the graph Laplacian directly into the penalty, allowing relationships among predictors within each group to influence regularization at finite diffusion times.\n  For general convex and differentiable loss functions, we derive estimation and prediction guarantees by combining objective approximation with a localized curvature analysis. Our analysis also extends the existing statistical theory for the ordinary exclusive Lasso by establishing high-probability bounds under independent sub-Gaussian designs, allowing for unbounded predictors and improving upon the earlier error bounds. To give concrete examples, we specialize our general results to linear regression with Gaussian noise and to logistic regression. We further consider several notions of recovery, including signed-support recovery, active-group identification, and within-group representative selection, and establish sufficient conditions under which each can be achieved through thresholding and ranking. These results quantify the statistical effects of finite diffusion and provide a unified framework for analyzing exclusive regularization across a broad class of loss functions.",
+        "abstract_url": "https://arxiv.org/abs/2612.13151v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13151",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.ME",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13151v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Clarence Chew, Subhro Ghosh, Samriddha Lahiry, Soumendu Sundar Mukherjee, Kin Aun Tan",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Exclusive Lasso: A network diffusion perspective",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

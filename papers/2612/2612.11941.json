@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.11941",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We extend the stochastic control framework of arXiv:2605.11263 for the Ethena delta-neutral yield-generating strategy along two directions. First, we introduce a \\textit{crowding effect}: as the protocol's position size $N_t^\\gamma$ grows, its own order flow compresses the perpetual-spot basis $D_t^\\gamma$, reducing the equilibrium funding rate toward which the basis mean-reverts. This is modeled by replacing the constant long-run basis level $m$ with the endogenous level $m - \\beta N_t^\\gamma$, where $\\beta > 0$ is a crowding parameter. Second, we incorporate the protocol's operational obligation to remain \\textit{fully invested} in response to continuous investor minting and redemption of its stablecoin USDe. The target position $Z_t^\\gamma$ --- the number of stETH units needed to fully deploy investor collateral --- evolves as a diffusion driven by the current basis level, $\\mathrm{d} Z_t^\\gamma = (\\nu + \\delta D_t^\\gamma) \\mathrm{d} t + \\sigma \\mathrm{d} B_t$, capturing a constant organic inflow $\\nu \\geq 0$ together with the empirical tendency for investors to mint (redeem) USDe when funding rates are high (low). The three-dimensional state $(D_t^\\gamma, N_t^\\gamma, Z_t^\\gamma)$ yields a linear-quadratic control problem whose value function is solved explicitly via a ten-coefficient quadratic ansatz for the Hamilton--Jacobi--Bellman equation. The optimal trading rate $\\gamma_t^*$ is linear in the state, decomposing into four additive terms: a baseline term, a basis-chasing term, an inventory brake, and a target-tracking term. The crowding parameter $\\beta$ enters all four feedback coefficients and induces a natural capacity limit on the protocol's equilibrium position size.",
+        "abstract_url": "https://arxiv.org/abs/2612.11941v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.11941",
+        "authors": null,
+        "categories": [
+          "q-fin.MF",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11941v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Matthew Lorig",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

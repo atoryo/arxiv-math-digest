@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.12421",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In an erasure-coded storage system, a failed node can be repaired using data read from surviving nodes. A key challenge in designing efficient distributed storage systems is minimizing the skip cost when repairing failed nodes, which measures the contiguity of the packets accessed at helper nodes during the repair process.\n  We study the read patterns used by repair schemes with constant repair matrices in several existing MDS array codes. We consider the largest per-helper skip cost across all systematic-node repairs and give a lower bound on its minimum over all common packet orderings. For these read patterns, the bounds show that even the best common packet ordering leaves a substantial worst-case per-helper skip cost. For Construction A of Zhang et al., we also determine the minimum average total skip cost over all common orderings, summing over helpers for each repair and averaging over systematic-node failures. Moreover, inspired by the zigzag construction of Zhang et al., we develop a grouping framework and use it to construct a family of MDS array codes with optimal rebuilding and zero skip cost for systematic-node repair at asymptotic rate $3/4$, though our method requires a characteristic-two field of size exponential in the code length. For $M=4$, this asymptotic rate is proven to be optimal in our $(k+1)$-helper repair model with constant repair matrices.",
+        "abstract_url": "https://arxiv.org/abs/2612.12421v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12421",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.CO",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12421v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Zhiyu Yuan, Gennian Ge",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Skip Cost in MDS Array Codes: Lower Bounds and High-Rate Zero-Skip-Cost Repair",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.12550",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In frequency-division duplexing (FDD) multi-user multiple-input multiple-output (MIMO) downlink systems, channel state information (CSI) acquisition relies on downlink CSI-reference signal (CSI-RS) transmission and finite-rate user equipment (UE) feedback. The 3rd Generation Partnership Project (3GPP) specifies Type I and Type II codebooks to enable structured finite-rate CSI feedback. In this paper, rather than explicitly reconstructing the channels at the BS, we investigate a task-oriented approach in which the limited UE feedback is optimized directly for the subsequent multi-user precoding decision. Specifically, we jointly design the CSI-RS, distributed feedback policies at the UEs, and a codebook-constrained multi-user precoding policy at the BS to maximize the downlink sum rate. Each UE maps its received CSI-RS observations to finite-rate feedback using a neural network followed by finite scalar quantization (FSQ), while the BS jointly maps the feedback from all UEs to transmit precoding directions drawn from the 3GPP Type I or Type II codebook. We refer to the resulting framework as end-to-end codebook-based precoding (eCoPrec), whose components are jointly trained under the sum-rate maximization objective. Numerical results demonstrate that eCoPrec outperforms learning-based baselines under the same CSI-RS overhead and feedback payload, despite constraining the final data precoding directions to the Type I/II codebooks.",
+        "abstract_url": "https://arxiv.org/abs/2612.12550v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12550",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.SY",
+          "eess.SY",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12550v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Yongqiang Zhang, Qurrat-Ul-Ain Nadeem",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Task-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

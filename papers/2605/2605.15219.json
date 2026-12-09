@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2605.15219",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "How far can AI systems expand knowledge through recursive discovery, what limits this process, and at what cost? We introduce NOVA, a mathematical framework for recursive AI-driven knowledge discovery that models the ``generate, verify, accumulate, retrain'' loop as adaptive sampling over a knowledge space. We give sufficient conditions for accumulated genuine knowledge to cover a finite knowledge domain and show how failures can arise through forgetting, loss of exploration, rejection of valid artifacts, or contamination. We then study a distribution-level model in which accepted artifacts shape the next generator and identify a recursive-feedback transition. Unanchored feedback can lock generation onto early discoveries and leave a reachable valid artifact undiscovered with positive probability. Anchoring retraining to a persistent base distribution prevents unbounded distortion and preserves continued exposure. Continued exposure alone, however, is insufficient when verification is imperfect. We identify a contamination trap: as easy knowledge is exhausted, even small false-positive rates can cause invalid artifacts to accumulate faster than genuine discoveries. Under a Zipf cumulative accepted-valid exposure profile with exponent $\\alpha>1$, with valid mass and acceptance probability bounded below, the generation cost to achieve $D$ expected distinct genuine discoveries is $R_{\\rm cum}(D)=\\Theta(c_{\\rm gen}D^\\alpha),$ where $c_{\\rm gen}$ is the cost per generated candidate. The same scaling extends to anchored retraining when the valid portion of its persistent base distribution has the same tail. Finally, we show how human guidance, generation, and verification can redirect or expand discovery when autonomous sampling stalls because of repetition, vanishing exposure, or unreliable verification.",
+        "abstract_url": "https://arxiv.org/abs/2605.15219v4",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2605.15219",
+        "authors": null,
+        "categories": [
+          "cs.AI",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.15219v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Salman Avestimehr, Ken Duffy, Muriel M\\'edard",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "NOVA: Fundamental Limits and Dynamics of Recursive AI-Driven Knowledge Discovery",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2605.11929",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Efficient methods for nonconvex black-box optimization often rely on sampling. A recent approach constructs an approximation of the proximity operator by replacing the variational minimization defining the classical proximal map with an average based on function evaluations. At the population level, this mapping defines the soft proximal operator (s-PO), whose fixed-point iteration we call the soft proximal point algorithm (s-PPA). Replacing the defining integrals by Monte Carlo averages yields $0$-PPA, a zeroth-order method requiring only function evaluations. Understanding s-PPA is therefore the natural first step toward analyzing its sampled implementation. Under suitable uniqueness assumptions on the proximal subproblem, s-PO converges to the classical proximal point as the temperature tends to zero. This property is exploited by existing analyses through the framework of inexact proximal methods. However, the low-temperature regime is difficult to realize computationally through Monte Carlo sampling, since the corresponding estimators suffer from severe variance and weight-degeneracy issues. We therefore analyze s-PO at any fixed positive temperature. By interpreting s-PPA as an exact proximal point method applied to an auxiliary objective, we prove that its iterates converge to a stationary point of the soft Moreau envelope. Importantly, we further derive explicit guarantees connecting this smoothed problem to the original objective. For the sampled algorithm $0$-PPA, we prove almost-sure convergence under polynomial batch growth. We also derive explicit oracle complexity bounds. Numerical experiments show that, on a stiff penalty problem, $0$-PPA remains stable at larger step sizes than finite-difference gradient descent. They also illustrate the effect of temperature on sampling accuracy and the benefits of gradually decreasing the proximal parameter during optimization.",
+        "abstract_url": "https://arxiv.org/abs/2605.11929v2",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace",
+        "arxiv_id": "2605.11929",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.11929v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Emanuele Naldi, Hippolyte Labarri\\`ere, Cesare Molinari, Silvia Villa",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Convergence of zeroth-order proximal point algorithms in the high-temperature regime",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

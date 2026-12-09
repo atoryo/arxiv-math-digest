@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.13689",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Cr\\\"onert and Minner (2024, Operations Research) propose the exhaustive sample generation method (eSGM), a column-and-row generation algorithm for finite games. They claim that it returns all Nash equilibria upon termination, and their equilibrium selection procedure relies on this claim. We show that the claim fails already for the class of knapsack games used in their computational study. In a nondegenerate two-player knapsack game with three items, the eSGM, started from their initialization, returns only a pure equilibrium and misses two mixed equilibria, one of which is better for both players. A pure equilibrium can also be missed, and on larger games from their generator the eSGM misses equilibria too. We identify where the proof fails, replace the candidate subproblem by a pricing problem over beliefs, and prove that the corrected eSGM returns exactly the set of Nash equilibria. The pricing problems are infeasible exactly when the sample contains every strategy that is not strictly dominated; for the knapsack games, a compact mixed-integer linear relaxation certifies this. Since deciding whether a sample contains the supports of all equilibria is coNP-hard, any polynomial-time termination test that never accepts an incomplete sample must, unless P = NP, sample more strategies than necessary on some games.",
+        "abstract_url": "https://arxiv.org/abs/2612.13689v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13689",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.GT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13689v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Hyunwoo Lee, Robert Hildebrand",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Note on \"Equilibrium Identification and Selection in Finite Games\": Counterexamples to Completeness and a Corrected Termination Certificate",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

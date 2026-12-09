@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.13600",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Voxel-based fast Fourier transform (FFT) methods enable efficient simulations of complex microstructures on structured grids, but conventional formulations cannot readily accommodate discontinuous interface jumps requiring independent one-sided traces. We address this limitation through an FFT-accelerated finite-volume Shifted Interface Method (FFT-Woodbury SIM) for scalar conduction problems on unfitted Cartesian grids. To preserve second-order local flux accuracy under interface shifting, a two-stage, one-sided quadratic patch recovery reconstructs independent field traces and true-normal fluxes at the physical interface, combines them into a weighted shared Robin flux, and transfers the resulting one-sided fluxes to Cartesian surrogate facets through a flux-constrained fit. This couples the two grains through a consistent weighted Robin relation without boundary-fitted meshing or variational gap integrals. The nodal finite-volume discretization yields a structured Cartesian Laplacian plus a correction supported only on interface-adjacent rows. A fast discrete sine transform inverts the base operator, while GMRES solves the resulting reduced capacitance system, whose size scales with interface-adjacent rather than bulk unknowns. In manufactured-solution tests on oblique bicrystals, Voronoi networks with triple junctions, and 3D interfaces, the volume-normalized nodal $L^2$ error decreases at approximately second order under grid refinement. A 15-grain polycrystal further demonstrates applicability to complex microstructures, validated against an independent interface-fitted finite element method (IFM) reference using continuous linear grainwise basis functions. Across all 2D and 3D benchmarks considered, FFT-Woodbury SIM achieves smaller errors or reference-relative discrepancies at lower serial assembly-plus-solve cost than the tested IFM discretizations.",
+        "abstract_url": "https://arxiv.org/abs/2612.13600v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13600",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.CE",
+          "cs.NA",
+          "math.AP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13600v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Cheng-Hau Yang, Mark C. Messner, Tianchen Hu",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Efficient FFT--Woodbury Shifted Interface Method for Robin Interfaces on Unfitted Cartesian Grids",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.12628",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We describe a method that allows wildlife tracking tags to emit a cyclic sequence of short coded pings, optimized for localization performance, which allows receivers to identify tags. All the tags emit the same set of $\\ell$ different codes, which we refer to as symbols. Each tag transmits a different unique sequence of $m$ symbols. The sequence is transmitted in pings equally-spaced in time, cyclically. Receivers can identify tags from essentially any short subsequence, which does not need to be contiguous. Receivers can easily detect identification errors using slightly longer subsequences. Receivers can also disambiguate transmissions from two tags that transmit almost simultaneously, without relying on the timing of pings, which might not be very precise. In addition, tags can transmit using several inter-ping intervals (appropriate for different species), and receivers can automatically determine the inter-ping times. Our method uses a Cartesian code, in which the low-order bit allows receivers to identify the phase of a subsequence (that is, when an instance of the cyclic sequence started) and to disambiguate some of the pings when two tags transmit almost concurrently. The other bits implement a fountain code that encodes the tag's identifier. We have implemented the method in the ATLAS wildlife tracking system and we have verified that it behaves according to our predictions. The testing includes both a simulator that emits simulated pings from several tags into a receiver and collects statistics about the receiver's identification performance, and using a real hardware tag that a physical receiver is able to identify.",
+        "abstract_url": "https://arxiv.org/abs/2612.12628v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12628",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12628v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Sivan Toledo, Yuval Birman",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Self Identification of Time-of-Arrival Tracking Transmitters",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

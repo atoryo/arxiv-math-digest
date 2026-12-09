@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.13183",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The derivative-free loss method (DFLM) solves partial differential equations by training a neural network against stochastic martingale targets without explicitly differentiating the network in space. Standard DFLM, however, resamples its collocation points uniformly over the domain, so localized solution features may receive only a small share of a finite collocation budget. We propose screened residual diffusion (SRD), an adaptive collocation strategy that uses the empirical martingale residual already available during DFLM training. SRD balances residual-guided exploitation with domain-wide exploration through three mechanisms. First, the residual at a collocation point controls the scale of an unbiased candidate move, producing local refinement around high-residual regions while allowing broader exploration from low-residual locations. Second, the residual is reevaluated at each proposed location before the adaptive portion of the next collocation set is assigned, so allocation is based on the learning priority of the candidate rather than that of its departure point. Third, the remaining collocation budget is allocated to uniform resampling to ensure residual-independent exploration. Numerical experiments on a sharp-peak Poisson problem and an elliptic interface problem show that SRD consistently achieves lower mean relative $L^{2}$ errors than the other tested sampling settings.",
+        "abstract_url": "https://arxiv.org/abs/2612.13183v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13183",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13183v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Jeongsik Yoon, Youngsik Hwang, Jihun Han, Yoonsang Lee, Dong-Young Lim",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Residual-Guided Adaptive Collocation Sampling for Solving PDEs Using the Derivative-Free Loss Method",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

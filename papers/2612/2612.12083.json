@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.12083",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Finite-horizon tracking arises in two closely related settings: state-reference tracking, in which only a desired state trajectory is prescribed, and feasible nominal tracking, in which a dynamically feasible nominal state--input reference trajectory is given. Under quadratic costs, both admit explicit solutions, but with different structures: the first yields the classical linear quadratic tracking (LQT) controller, namely a state-feedback law augmented by a preview term computed offline from the full reference by a backward recursion, while the second reduces in deviation coordinates to linear quadratic regulation (LQR). Many applications, however, require nonquadratic convex penalties which encode desired properties, for which this tractability is generally lost. In this paper, we study a class of Bregman divergence (BD) based tracking objectives that extends both settings while preserving a tractable dynamic programming recursion. For state-reference tracking under deterministic dynamics, we construct a BD objective that separates the state from the state reference and yields an explicit nonlinear state-feedback law augmented by a preview term analogous to that in LQT. For state-reference tracking under stochastic dynamics, we show that a direct extension of the deterministic formulation induces a shifted effective reference, and we introduce a formulation with reference--noise coupling that removes this shift, recovers deterministic tracking and stochastic regulation as limiting cases, and yields exact certainty equivalence under symmetric zero-mean disturbances when the cost-to-go gap is quadratic. For feasible nominal tracking under stochastic dynamics, we show that the problem reduces to the BD regulation problem of [1], and thus also admits an explicit controller.",
+        "abstract_url": "https://arxiv.org/abs/2612.12083v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.12083",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12083v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Joudi Hajar, Soon-Jo Chung, Fred Y. Hadaegh, Babak Hassibi",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Bregman Divergence Approach for Tracking of Linear Systems with Convex Costs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

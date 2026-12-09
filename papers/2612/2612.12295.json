@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.12295",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Dynamical parametric methods approximate solutions of evolutionary PDEs by trajectories on parametric manifolds, with dynamics governed by the Dirac-Frenkel variational principle. Advancing the resulting projected equations raises three computational questions: how to solve the Gram systems efficiently, how to initialize the parameters, and how to evaluate nonlocal terms in separated form. We address these questions within a common framework for tensor-parametric evolution. (i) We introduce the canonical tensorial model and prove a dimension-independent low-rank theorem for the off-diagonal blocks of its tangent Gram matrix. Guided by this structure, we develop block-structured sketches for SVD-free Nystr\\\"om preconditioning of the Gram system. (ii) We use the Dirac-Frenkel projection defect to guide initialization, which reduces the short-time relative $L^2$ error from $5.2\\times10^{-4}$ to $1.1\\times10^{-7}$ at comparable initial fitting accuracy in the Burgers test. (iii) We construct rank-controlled, variable-separated approximations of inverse elliptic operators and apply this approach to the Vlasov--Poisson system. Numerical experiments, including Gram solver benchmarks, the 2D Burgers equation, and the 2D2V Vlasov-Poisson system, demonstrate the efficiency and robustness of the proposed framework. In the 2D2V weak Landau damping test, the method reproduces the main peaks and decay trend of the electric-field energy and the terminal velocity profile of a semi-Lagrangian discontinuous Galerkin reference, with maximum relative drifts in mass and total energy of $1.13\\times10^{-6}$ and $1.87\\times10^{-5}$, respectively.",
+        "abstract_url": "https://arxiv.org/abs/2612.12295v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12295",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12295v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Tunan Kao, He Zhang, Lei Zhang, Shixue Zhang",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Structure-exploiting dynamical tensor-parametric methods for evolutionary PDEs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

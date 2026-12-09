@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.12354",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a new family of arbitrary high-order ADER active flux (ADER-AF) schemes in space and time for the compressible Euler equations on general unstructured triangular meshes. Following Roe's active flux approach, this fully-discrete one-step method maintains a continuous discrete solution across elements via shared edge point values. These point values evolve in time alongside cell averages and higher-order inner moments, with a local space-time ADER predictor providing high-order time accuracy in a single step. Upwinding is applied solely to the point value evolution, eliminating the need for Riemann solvers at element interfaces when updating cell averages and inner moments. We introduce two multidimensional upwinding techniques for shared point values: splitting flux Jacobians along edge and corner normals, and splitting transport from acoustics. Additionally, we extend the method to curvilinear isoparametric triangular elements using the same piecewise polynomial space for both geometry and solution. To handle shocks and discontinuities, we incorporate a convex, oscillation-eliminating, bound-preserving subcell limiter with a shock sensor, ensuring positive density and pressure across cell averages, subcell averages, and point values. Numerical tests, ranging from low-Mach flows to strong shocks in the Sedov and Noh problems, and flows around a NACA 0012 airfoil, confirm high-order convergence and strong agreement with exact and reference solutions.",
+        "abstract_url": "https://arxiv.org/abs/2612.12354v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12354",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12354v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Remi Abgrall, Michael Dumbser, Yongle Liu",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An ADER active flux scheme on unstructured triangular meshes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

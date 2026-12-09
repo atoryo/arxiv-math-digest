@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.12654",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper considers nonconvex composite optimization problems, where the objective is the sum of two proper lower semicontinuous functions. While the inertial proximal alternating direction method of multipliers (ADMM) has been extensively studied in the convex setting, its nonconvex counterpart is less developed. Existing nonconvex inertial ADMM methods typically only apply extrapolation to the primal variables, and their convergence guarantees often rely on smoothness assumptions. We propose an adaptive inertial proximal ADMM (AIP-ADMM) that applies inertial extrapolation to both the primal and dual variables. This method updates the multiplier in a discounted manner and incorporates projections. The nonexpansiveness of the projections allows the dual difference to be bounded under minimal continuity assumptions. We introduce a trajectory-driven momentum mechanism into the dual update to amplify favorable momentum for acceleration and invert unfavorable momentum for alignment with the gradient. We prove that the AIP-ADMM algorithm converges to an $\\epsilon$-stationary solution in $\\mathcal{O}(\\epsilon^{-3})$ iterations. Numerical experiments on sparse quantile regression and phase retrieval demonstrate the effectiveness of our proposed method. To our knowledge, this is the first nonconvex ADMM-based method that explicitly attempts dual extrapolation with a theoretical guarantee.",
+        "abstract_url": "https://arxiv.org/abs/2612.12654v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12654",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12654v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Jiachen Jin, Kangkang Deng, Hongxia Wang",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An adaptive inertial proximal ADMM for nonconvex composite optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

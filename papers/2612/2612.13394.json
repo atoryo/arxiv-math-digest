@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.13394",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Recovering functions on curved surfaces and unstructured meshes from indirect measurements requires suitable regularization to obtain accurate reconstructions. Classical regularizers rely on general assumptions about the solution, while most learned priors are designed for images on regular pixel grids. This work presents a learned variational regularizer for functions on curved surfaces and planar domains that keeps the physical forward model and learns only the prior from data. The regularizer is defined directly on the continuous domain and discretized with finite elements, so that it applies to different meshes without resampling. It combines geodesic steerable filters, which capture the local structure of the unknown, with weakly convex potential functions, which smooth small variations but preserve sharp changes. Reconstructions are computed by graduated nonconvexity, and the parameters are learned by bilevel optimization with implicit differentiation. Our main application is electrocardiographic imaging (ECGI), the severely ill-posed reconstruction of the electrical potential on the heart surface from body-surface measurements. Numerical experiments across different heart--torso geometries demonstrate that the learned regularizer improves the reconstruction of epicardial potentials and activation maps compared with established classical regularization methods. Results for the backward heat equation and limited-view photoacoustic tomography show that the approach also extends to other inverse problems.",
+        "abstract_url": "https://arxiv.org/abs/2612.13394v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13394",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13394v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Manuel Haas, Thomas Grandits, Arsenii Dokuchaev, Thomas Beiert, Simone Pezzuto, Alexander Effland",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

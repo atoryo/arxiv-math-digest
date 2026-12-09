@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.11727",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Selective state-space models (SSMs) such as Mamba-style recurrences are a default long-sequence backbone, yet their statistical behaviour is poorly understood. The depth-$M$ recurrence is a feature map of known per-level rank $2^M$; a risk bound also needs a certified singular-value gap, which we prove, at Hurst $H=1/2$ the ceiling $1/(2M-1)!$ for every $M$ and equality certified for $3\\le M\\le14$, plus a factorial decay of the fractional-Brownian signature shell energy, two-sided for $H \\ge 1/2$, with exact constant at $H=1/2$, $e_k \\sim \\sqrt{e/\\pi}\\,2^kk^{-1/2}/k!$ (C1). That decay gives a distribution-dependent minimax characterization (C2): near-parametric $N^{-1+o(1)}$ on the feature-matched class, bounds matching in exponent over one certified class, and logarithmic in $N$ on the worst-case Sobolev ellipsoid. At fixed state size a non-selective linear recurrence keeps a positive excess-risk floor on Levy-area targets that a selective one drives to zero (C3). Random read-outs of width $N^{o(1)}$ reach that rate, leverage regularity proved rather than assumed (C4), and for feature-saturating targets the risk-optimal depth is $M^*(N) \\sim \\log N / \\log\\log N$ (C5). A PASS/FAIL harness on exact fractional-Brownian oracles passes at small scale (C6): training reproduces the separation and selected depth tracks the schedule, but the models match neither the oracle rate nor the signature spectrum. A GPU scale-up keeps the separation, aligns the spectrum at scale, and narrows the rate gap without closing it, on suggestive, seed-noisy evidence",
+        "abstract_url": "https://arxiv.org/abs/2612.11727v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.11727",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.PR",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11727v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Akmal Xodarev",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Statistical Complexity of Selective State-Space Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

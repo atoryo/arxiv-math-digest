@@ -1,0 +1,63 @@
+{
+  "arxiv_id": "2305.18258",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data, while in offline RL, conservatism is necessary to mitigate risks associated with limited data coverage. Existing approaches rely on optimism for online RL and pessimism for offline RL, but they often involve constrained optimization or posterior sampling, which become computationally intractable under general function approximation. This paper introduces two novel frameworks: MEX (Maximize to Explore) for online RL and MAC (Maximin to Conserve) for offline RL that unify estimation and planning through a single unconstrained optimization objective. MEX balances exploration and exploitation by maximizing a weighted sum of estimated return and estimation accuracy, while MAC ensures conservative learning from offline data by optimizing a similar objective. Both avoid additional optimization loops and are suitable for deep learning implementations. Theoretically, we prove that MEX achieves a $\\widetilde{\\mathcal{O}}(\\sqrt{K})$ regret bound for the policies recommended over $K$ update rounds under general function approximation in Markov decision processes (MDPs). Extending MEX to two-player zero-sum Markov games, we also provide a similar sample efficiency guarantee. For offline RL, we establish that MAC attains global convergence at a rate of $\\widetilde{\\mathcal{O}}(1/\\sqrt{n})$ under a partial coverage assumption, where $n$ is the size of the offline dataset. Empirical results demonstrate that both MEX and MAC outperform existing baselines in various MuJoCo tasks with a stable margin. Furthermore, in an inventory-constrained dynamic pricing problem calibrated to retail sales data, MEX with a neural network demand model substantially reduces regret compared with certainty-equivalent, Thompson sampling, and confidence-set approaches.",
+        "abstract_url": "https://arxiv.org/abs/2305.18258v3",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2305.18258",
+        "authors": [
+          "Zhihan Liu",
+          "Miao Lu",
+          "Hao Hu",
+          "Wei Xiong",
+          "Han Zhong",
+          "Shenao Zhang",
+          "Sirui Zheng",
+          "Zhuoran Yang",
+          "Jose Blanchet",
+          "Zhaoran Wang"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.GT",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2305.18258v3",
+        "primary_category": "cs.LG",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Zhihan Liu, Miao Lu, Hao Hu, Wei Xiong, Han Zhong, Shenao Zhang, Sirui Zheng, Zhuoran Yang, Jose Blanchet, Zhaoran Wang",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2023-05-29T17:25:26Z",
+        "title": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
+        "updated_at": "2026-12-08T00:22:45Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

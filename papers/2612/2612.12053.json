@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2612.12053",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Stochastic gradient descent (SGD) is one of the most fundamental algorithms in machine learning. In practice, its performance depends on how training samples are drawn. Sampling without replacement, also known as random reshuffling (RR), is observed to converge faster than sampling with replacement. However, the theory behind this phenomenon is still not well understood. In this paper, we study why and when RR outperforms SGD by comparing the norms of their expected update operators. A smaller norm implies faster convergence. Using tools from probability and combinatorics, we show that pairwise interactions among samples induce a contraction property behind RR. This property provides an insight into the advantage of RR over SGD. Building on this perspective, we further show that RR's operator norm is at most SGD's for all step sizes $\\alpha$ satisfying $0 \\leq \\alpha \\lesssim 1/\\sqrt{n}$, thereby settling the optimal step-size scale for the RS-GD inequality in the COLT 2021 open problem \\cite{yun2021open}.",
+        "abstract_url": "https://arxiv.org/abs/2612.12053v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.12053",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.CO",
+          "math.OC",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12053v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Xingtu Liu",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Why and When Does Random Reshuffling Beat SGD?",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

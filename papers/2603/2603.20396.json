@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2603.20396",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Human mathematics (HM), the mathematics humans discover and value, is a vanishingly small subset of formal mathematics (FM), the totality of all valid deductions. We argue that HM is distinguished by its compressibility through hierarchically nested definitions and theorems. We model this compression with monoids. A deduction is a string of primitive symbols. A definition or theorem is a named substring, a macro, whose use shortens the string. In the free abelian monoid $A_n$, a sparse set of macros compresses every element exponentially, while in the free monoid $F_n$, macros compress little unless there are exponentially many of them. We test these models on Mathlib, a large Lean 4 library of formalized mathematics that we take as a proxy for HM. Each element has a depth (layers of definitional nesting), a wrapped length (tokens in its definition), and an unwrapped length (primitive symbols after fully expanding all references). We find that unwrapped length grows exponentially with depth and with wrapped length, and that wrapped length grows at most mildly with depth. These relations also hold in Anthropic's Lean formalization of Fermat's Last Theorem, in OpenAI's recent Lean proofs of various open research problems in mathematics and computer science, and in Alp\\\"oge's Lean proof of the Riemann Hypothesis (and in two shorter rewrites of it). These results are consistent with $A_n$ and inconsistent with $F_n$, supporting the thesis that HM occupies a polynomially growing subset of the exponentially growing space FM. Finally, we discuss how compression itself, refined by a PageRank-style analysis of the dependency graph, can serve as a measure of mathematical interest, giving automated agents a sense of direction toward where HM lives. Code: https://github.com/michael-mulligan/compression-is-all-you-need",
+        "abstract_url": "https://arxiv.org/abs/2603.20396v2",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2603.20396",
+        "authors": null,
+        "categories": [
+          "cs.AI",
+          "math.LO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2603.20396v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Vitaly Aksenov, Eve Bodnia, Michael H. Freedman, Michael Mulligan",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Compression is all you need: Modeling Mathematics",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

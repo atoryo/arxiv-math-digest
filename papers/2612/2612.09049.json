@@ -2,7 +2,7 @@
   "arxiv_id": "2612.09049",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -43,6 +43,48 @@
         "title": "Unknown-scale sharp mean estimation under finite covariance",
         "updated_at": null,
         "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Consider mean estimation from $N$ independent observations in $\\mathbb{R}^d$ with a common distribution of finite covariance. As $L=\\log(1/\\delta)$ tends to infinity, the Gaussian leading constant is uniformly attainable exactly when $d=o(L)$ and $L=o(N)$. A Gaussian location model and a model supported on two points force these conditions even when a covariance bound is supplied. In this window, an estimator that needs no scale input has error at most $\\sigma\\sqrt{2L/N}[1+O(\\log(2+R)/R+\\sqrt{L/N}+1/L)]$ with failure probability at most $\\delta$, where $R=L/d$ and $\\sigma^2$ is the operator norm of the covariance. The explicit sample size guards are large. The estimator fits hard trimming weights using a spectral penalty and a mass tolerance. Averaging over Gaussian factors with trace compensation controls the fitted weights. The deterministic implementation takes polynomial bit time on rational inputs and uses polynomially many arithmetic operations and comparisons at unit cost on exact real inputs. A Gaussian quantile lower bound matches the order of the dimension remainder for $d\\ge 4$.",
+        "abstract_url": "https://arxiv.org/abs/2612.09049v2",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.09049",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.DS",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09049v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Bogdan Rubtsov",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Unknown-scale sharp mean estimation under finite covariance",
+        "updated_at": null,
+        "version": 2
       },
       "metadata_status": "pending",
       "summary_status": "pending"

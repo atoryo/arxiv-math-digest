@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.13407",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Multiscale preconditioners with spectral coarse spaces are robust for elliptic problems in high-contrast media, but the local eigenproblems that define their coarse spaces dominate the setup cost and are poorly suited to GPUs. We propose a three-grid multiscale preconditioner in which no eigenproblem is posed on the fine grid. Its coarse space is constructed directly from the connected high-conductivity components of each coarse block: the basis functions are indicator functions of these components and of the remaining background, and the coarse matrix is assembled explicitly from the fine-grid coefficients. This coarse space is further reduced to a small final space by local spectral problems posed on the coarse space, so that both the setup and the solve run entirely on GPUs. We prove that, with the directly constructed coarse space, the condition number of the two-grid preconditioner is bounded independently of the contrast and of the problem size, and that this robustness carries over to the three-grid preconditioner. Numerical experiments for three-dimensional coefficient fields with contrasts up to $10^6$ confirm that the directly constructed space attains iteration counts comparable to those of a spectral space of the same dimension at a significantly lower setup cost. Problems with $1024^3$ unknowns are solved on a single NVIDIA A100 GPU within $13$ seconds, and problems with $2048^3$ unknowns on eight A100 GPUs within $32$ seconds, considerably faster than with the GPU multigrid solvers of hypre and AmgX.",
+        "abstract_url": "https://arxiv.org/abs/2612.13407v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13407",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13407v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Wentian Zhong, Shubin Fu, Xiang Zhong",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Massively Parallel Three-Grid Multiscale Preconditioner on GPUs for High-Contrast Flow Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

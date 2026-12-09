@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.12795",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Many real-time systems share a single resource between time-triggered (TT) and event-triggered (ET) jobs. Both types of jobs have fixed deadlines. Time-triggered jobs also have fixed release and processing times, and their start times are fixed prior to runtime by an offline schedule. In contrast, event-triggered jobs have uncertain release and processing times within a jitter range, and their start times are only determined at runtime by a given online scheduling policy. In this work, we study the computational complexity for the problem of deciding whether there exists a schedule of the time-triggered jobs such that, in every possible realization of the uncertainties of the event-triggered jobs, all jobs meet their deadlines. We do this for three types of priority-based online scheduling policies: preemptive, rigid, and list scheduling policies. For preemptive and rigid policies, we prove that the problem is strongly $\\mathcal{NP}$-complete, and that a given schedule of the time-triggered jobs can be verified in polynomial time. For list scheduling policies, such as earliest-deadline-first list scheduling, we show that the problem is $\\Sigma_2^p$-complete; this holds already when only release times or only processing times are uncertain. Our results show that the type of the scheduling policy, rather than the uncertainty itself, determines the difficulty of the problem, and that list scheduling policies require solution approaches beyond those for $\\mathcal{NP}$-complete problems.",
+        "abstract_url": "https://arxiv.org/abs/2612.12795v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.12795",
+        "authors": null,
+        "categories": [
+          "cs.CC",
+          "cs.DS",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12795v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "David Fischer, Claire Hanen, Zden\\v{e}k Hanz\\'alek",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single resource",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

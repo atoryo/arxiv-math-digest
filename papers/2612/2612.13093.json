@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.13093",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Projection lateral truncation is common in practical cone-beam computed tomography (CBCT) because a finite detector width, high magnification, and large or off-centered objects can place part of the object outside the detector. The resulting loss of support weakens the projection redundancy available for phantom-free geometry calibration. We estimate horizontal detector offset and detector in-plane rotation by maximizing normalized gradient information (NGI) between measured projections and digitally reconstructed radiographs in the three-dimensional domain. Sensitivity analysis identifies horizontal detector offset and in-plane rotation as the two dominant parameters, which are optimized using a two-stage covariance-adaptive Gaussian search. A fixed half-cosine taper is applied only to the Feldkamp-Davis-Kress (FDK) input, while NGI is evaluated on the original measured projections. In basic simulations, the proposed method achieves mean absolute errors of 0.027 px and 0.122 degree, reduces the mean reconstruction root mean square error (RMSE) from 0.256 to 0.055, and increases the mean structural similarity index measure (SSIM) from 0.289 to 0.381. Experiments with additional geometric errors further delineate the applicability of the reduced parameter model. On nontruncated data, calibration suppresses geometric artifacts while preserving fine boundaries and other high-frequency details. Under lateral truncation, the proposed method provides more stable horizontal-offset estimates than Grangeat epipolar consistency condition-based method. Truncated real experiments further show consistent estimates across subsets and clearer preservation of component boundaries. Overall, the proposed method enables accurate, detail-preserving, and phantom-free CBCT self-calibration across both complete and laterally truncated acquisitions.",
+        "abstract_url": "https://arxiv.org/abs/2612.13093v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13093",
+        "authors": null,
+        "categories": [
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13093v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Zhisheng Wang, Xiaoyu Liu, Kang Wang, Wenfeng Xu, Lingfeng Wu, Yan Xiong, Bo Ao",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Projection-Domain Gradient Consistency for Phantom-Free CBCT Self-Calibration",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

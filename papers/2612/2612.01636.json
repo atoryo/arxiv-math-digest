@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.01636",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The hypervolume indicator is used in multiobjective optimization to assess solution sets and guide selection in evolutionary algorithms. Hypervolume Indicator Computation (HVC) asks for the union volume of axis-aligned boxes sharing a reference corner. The Klee Measure Problem (KMP) allows arbitrary axis-aligned boxes. We study exact computation when both the number of boxes and the dimension grow.\n  We reduce the computation of the permanent to exact HVC by an unconditional arithmetic reduction with polynomial overhead. Polynomial-size arithmetic circuits for the constructed HVC instances would yield polynomial-size circuits for the permanent. If $\\mathrm{VP}_{\\mathbb{R}}\\ne\\mathrm{VNP}_{\\mathbb{R}}$, no such circuit family exists. The same obstruction applies to KMP because every anchored instance is also a KMP instance. We relate the construction to earlier counting and algebraic results, give the reverse reduction for rational inputs in the bit model, and derive exact connections with ordinary $\\ell_1$ magnitude. The result announced by Claude AI (Anthropic) on $\\mathrm{VP}\\ne\\mathrm{VNP}$ remains in preprint status, and therefore our lower-bound conclusions remain conditional on its correctness. The reduction and exact identities are unconditional regardless of the status of that preprint.\n  Two limitations are important. Firstly, growing dimension means a growing number of objectives in multiobjective optimization, but practical applications often fix that number. Our result gives no lower-bound conclusion for fixed dimension. Secondly, the arithmetic-circuit statement concerns the permanent as a formal polynomial over $\\mathbb{R}$, but establishes no lower bound for computing the permanent of $0$-$1$ matrices in the classical bit model. It therefore does not resolve the $\\mathrm P$ versus $\\mathrm{NP}$ problem.",
+        "abstract_url": "https://arxiv.org/abs/2612.01636v2",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.01636",
+        "authors": null,
+        "categories": [
+          "cs.CG",
+          "cs.CC",
+          "cs.NE",
+          "math.MG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.01636v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Michael T. M. Emmerich",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On the Arithmetic Complexity of Hypervolume Indicator Computation and Klee's Measure Problem: Lower Bounds via Reduction from the Permanent",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

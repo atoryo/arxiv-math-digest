@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.12217",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Transfer learning can improve estimation and inference for a target population by borrowing information from heterogeneous source populations. However, applying this approach to Cox proportional hazards models with continuous-time right-censored data presents challenges, including inefficient transfer of baseline-hazard information across event-time grids, limited theoretical guarantees, and difficulties in privacy-preserving federated implementation. We develop a semiparametric transfer learning framework for Cox regression that jointly borrows regression and baseline hazard information while accommodating source-target heterogeneity. A common sieve representation aligns baseline-hazard parameters across populations, while the additive structure of the sieve-based likelihood facilitates federated computation without global risk-set calculations. We establish convergence rates for estimators of the target regression coefficients and cumulative baseline hazard under a growing-dimensional sieve. We further develop transfer-assisted one-step inference that addresses regularization bias and accommodates nonsparse sieve coefficients, establishing asymptotic theory and valid pointwise and simultaneous inference for the target regression coefficients, cumulative baseline hazard, and conditional survival function. Simulations and a multi-cohort immunotherapy application demonstrate improved estimation accuracy and inferential precision over target-only and competing transfer learning methods, particularly for small target samples and cumulative baseline hazards at later follow-up times.",
+        "abstract_url": "https://arxiv.org/abs/2612.12217v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12217",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12217v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Sijie Zheng, Yuxi Song, Jeffrey Chiang, Jin Zhou, Hua Zhou, Gang Li",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Semiparametric Transfer Learning for Estimation and Inference in Cox Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

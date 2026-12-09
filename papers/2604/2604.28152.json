@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2604.28152",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce a refined immersed boundary (IB) methodology that is better-than-first-order accurate in practice, while preserving key properties of \"continuous-forcing\" IB approaches that retain a singular source term in the governing equations. Our method leverages a smoothed indicator (Heaviside) function, following ideas from multiphase flow and immersed layers formulations, to recast the IB solution as a composite of distinct interior and exterior fields. We demonstrate that prior continuous-forcing IB formulations that use direct interpolation with the regularized delta kernel to impose an interface constraint can be seen as neglecting leading-order jump-bearing terms in the governing and constraint equations. For the problems considered here, omitting these terms restricts the constraint-determined solution to first-order accuracy. This mechanism is distinct from the lower local accuracy caused by finite-width regularization. We incorporate these leading-order contributions to systematically improve accuracy. In canonical Poisson problems, we empirically demonstrate second-order convergence away from the support of the regularized Dirac delta function. In the circular Couette flow simulations, the global 2-norm and errors measured away from this support converge at better than first order. The framework suggests a path towards second-order accuracy or higher with further extensions. We show that neither smoothing nor interface interpolation inherently restricts attainable order away from the interface. Moreover, we naturally incorporate this higher-order formulation into a projection-based solution process. For Navier-Stokes, a pressure first-moment residual stabilizes the coupled pressure-jump solve. The resulting algorithm simultaneously mitigates the spurious surface stresses produced by ill-conditioned linear systems and improves solution accuracy.",
+        "abstract_url": "https://arxiv.org/abs/2604.28152v2",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace",
+        "arxiv_id": "2604.28152",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2604.28152v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Diederik Beckers, H. Jane Bae, Andres Goza",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Beyond first-order accuracy in continuous-forcing immersed boundary methods, and their well-conditioned projection-based solution",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

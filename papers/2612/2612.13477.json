@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.13477",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The per-edge write-back rule in column-layered TMM decoding searches the same candidate set once for each edge of a node. To avoid this repetition, the proposed decoder reuses the node's decision comparisons to select the two next-best symbols by posterior cost once per visit. Each edge still computes its own write-back costs, and subtracting its row contribution may change the ranking. An order-gap condition identifies exactly when all edges would nevertheless select the shared pair. For each selected alternative and each remaining nondecision candidate, the posterior cost gap must exceed the largest reduction in that gap due to any row; equality suffices if candidate order favors the selected alternative. To assess the effect of local disagreements on frame decoding, simulations compared the two rules on three GF(32) codes. The two FER curves nearly coincided for each code. In hardware, the shift network folds the half-block offset into the shift amount and prunes unused paths. Together these changes reduce die area by 4.3% relative to full-column alignment in the same decoder. For the (837, 726) code at a common 8-iteration limit, the 28 nm decoder has a calculated information throughput of 5.27 Gb/s. Its area efficiency is 2.8 times the highest among the published implementations in this comparison.",
+        "abstract_url": "https://arxiv.org/abs/2612.13477v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13477",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13477v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Bozhi Wang, Min Lin",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Node-Level Selection of Write-Back Candidates for Column-Layered Non-Binary LDPC Decoding",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.12197",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study semantic text compression in the ultra-low-rate regime, where the decoder need not reproduce the source sentence exactly but should preserve its meaning under a semantic similarity measure. We propose Anchored Channel Simulation with Language Models (ACSLM), a two-stage compression scheme that extracts a compact anchor description for shared candidate reconstructions generation. The encoder first transmits selected anchor tokens and their positions, which condition a shared masked language model and concentrate the candidate-generation distribution around the semantic neighborhood of the source sentence. The encoder and decoder then generate a common finite pool of candidate reconstructions using shared randomness, and the encoder transmits an entropy-coded index identifying the candidate that best balances a tradeoff between rate and similarity. We evaluate the resulting rate--semantic-quality tradeoffs on WikiText and European Parliament corpora using embedding-based cosine similarity and bidirectional entailment as semantic quality metrics. Our results show that ACSLM substantially improves semantic quality especially at the ultra-low-rate regime compared with existing works.",
+        "abstract_url": "https://arxiv.org/abs/2612.12197v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.12197",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12197v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Jinheng Zhang, Tara Javidi, Shirin Saeedi Bidokhti",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Ultra-Low-Rate Semantic Text Compression with Anchored Language Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

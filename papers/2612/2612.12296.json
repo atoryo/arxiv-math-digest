@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.12296",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Transfer learning can improve statistical estimation when target data are limited or signals are weak by borrowing information from related sources. For singular subspace estimation from noisy low-rank matrices, principal-angle penalization estimates the target subspace using the leading eigenvectors of the target Gram matrix plus a weighted projection onto the estimated source subspace. Variants of this strategy are widely used in transfer and multi-task PCA, spectral clustering, and data integration, yet its statistical properties remain poorly understood. We develop a theoretical foundation for this framework, which we call penalization-based transfer SVD (PT-SVD). We establish non-asymptotic error bounds that characterize the impact of signal strength, source--target discrepancy, dimensionality, and heterogeneous noise, identify the order of the optimal penalty level, and characterize when transfer provably improves upon target-only estimation. We further derive a minimax lower bound for subspace transfer learning and show that, under suitable conditions, the optimally tuned PT-SVD is minimax optimal. A comparative analysis with Average-SVD and Stack-SVD reveals regimes in which these fixed-weight integration methods are inconsistent or rate-suboptimal, whereas PT-SVD remains consistent or rate-optimal. In addition, we propose a data-driven tuning procedure based on bi-cross-validation with theoretical guarantees, and extend the theory to multi-source transfer learning through two source-aggregation strategies. Simulation studies and an application to large electronic health records data corroborate the theory.",
+        "abstract_url": "https://arxiv.org/abs/2612.12296v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.12296",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12296v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Zhengchi Ma, Chenyin Gao, Rong Ma, Rui Duan",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Transfer Learning for Singular Subspace Estimation: Minimax Optimality and Principal-Angle Penalization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

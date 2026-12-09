@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2605.31426",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Image Scanning Microscopy (ISM) exploits the complementary spatial information encoded in detector-array fluorescence measurements to reconstruct super-resolved images. Among model-based reconstruction approaches, maximum-likelihood Richardson-Lucy type updates such as Multi-Image Deconvolution (MID) enable super-resolution, while its extension, Super-resolution Sectioning ISM (s2ISM), additionally provides computational optical sectioning. Both approaches suffer from semi-convergence: while early iterations recover fine spatial details, later ones amplify noise and artifacts. In practice, quality depends on empirical early stopping, which is hard to tune without ground truth. We propose a self-tuning framework that explicitly regularizes the MID and s2ISM reconstruction problems. For each problem, we combine a multi-image Poisson data fidelity term with two illustrative priors: an l1 and a smoothed total variation penalty. The regularization weight is selected automatically, without ground truth, via the Residual Whiteness Principle adapted to this setting. The framework is compatible with different regularizers and first-order solvers, such as proximal-gradient and mirror-descent schemes with adaptive backtracking. Numerical experiments on both simulated and real ISM data show that the proposed framework stabilizes MID and s2ISM reconstruction and improves super-resolution and optical sectioning performance, particularly in low-photon regimes.",
+        "abstract_url": "https://arxiv.org/abs/2605.31426v3",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2605.31426",
+        "authors": null,
+        "categories": [
+          "eess.IV",
+          "cs.CV",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.31426v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Sofia Agostoni, Lisa Cuneo, Christian Daniele, Giacomo Garr\\'e, Laurent Le, Alessandro Zunino, Giuseppe Vicidomini, Luca Calatroni",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Self-Tuning Regularization for Image Scanning Microscopy",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

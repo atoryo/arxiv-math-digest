@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.13515",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Epidemic dynamics can shift abruptly when a new variant emerges, an intervention is imposed, or the reporting system changes, and our focus is on estimating these time points. Existing changepoint methods for compartmental models are predominantly Bayesian and either fix the number of changes in advance, allow only a single change, or assume complete reporting. The few frequentist approaches use deterministic dynamics and, to the best of our knowledge, lack theoretical guarantees. We propose EpiC, a general frequentist method for estimating an unknown number of abrupt parameter changes in stochastic epidemic models using a goodness-of-fit criterion. We then study the method in detail for stochastic compartmental models, using a Poisson approximate likelihood that is inexpensive to evaluate and can be maximised by gradient-based optimisation. Under regularity and identifiability conditions, we establish consistency of the underlying single-changepoint test as the population size $N$ grows and show that it consistently detects vanishing parameter changes of size $\\Delta \\gg N^{-1/2}$. We also prove that this rate is optimal: no test can consistently detect changes of size $\\Delta = \\mathcal{O}(N^{-1/2})$. Numerical experiments demonstrate good performance in both single- and multiple-changepoint scenarios. We analyse the 1995 Ebola outbreak in the Democratic Republic of the Congo and the first COVID-19 wave in Lombardia, identifying changes consistent with documented interventions and changes in reporting. Code is available at https://github.com/gtromano/EpiC/.",
+        "abstract_url": "https://arxiv.org/abs/2612.13515v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.13515",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.AP",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13515v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Florian Pein, Lorenzo Rimella, Gaetano Romano",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fast Detection of Abrupt Changes in Epidemiological Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

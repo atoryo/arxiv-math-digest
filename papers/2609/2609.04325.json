@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2609.04325",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this work, we use data simulated on the fly to train a model for protein annotation in crowded cryo-electron tomography volumes reconstructed from images collected at limited tilt angles and severely corrupted by the measurement operator. Firstly, we leverage the corruptions imposed by the forward model to generate domain-specific augmented views of the exact same scene for an invariance objective integrated into the LeJEPA self-supervised training framework. Secondly, we use the positions and identities of all proteins in the simulated scene as dense supervision, so that semantic information is localised at protein positions in the feature volume. The resulting model, CARNIVAL, is evaluated without finetuning in classification and detection on a multi-protein benchmark dataset and in-cell datasets of two organisms, spanning three processing types. Compared with TomoTwin, a state-of-the-art model trained on simulated data with a single labelled protein per input block, CARNIVAL is ahead in both tasks on the benchmark and on raw C. reinhardtii tomograms, within 0.02 in classification and behind in detection on the other in-cell data, and computes feature volumes more than six times faster with eight times fewer parameters. TomoTwin retrained on our simulated data improves on the datasets where CARNIVAL leads. Ablations show that scene-level supervision is essential in all six evaluation settings and that view invariance helps on every dataset but one, pointing to how views interact as a potential source of further gains.",
+        "abstract_url": "https://arxiv.org/abs/2609.04325v3",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.04325",
+        "authors": null,
+        "categories": [
+          "cs.CV",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.04325v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Bogdan Toader, Kiarash Jamali, Tanmay A. M. Bharat, Sjors H. W. Scheres",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The microscope is the mask: privileged views and labels from a cryo-ET forward model",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

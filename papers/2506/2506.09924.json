@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2506.09924",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Important pricing problems in centralized matching markets -- such as ridesharing and food delivery platforms -- often exhibit a bilevel structure. At the upper level, the platform sets prices for heterogeneous demand types. At the lower level, the platform matches the resulting demand to minimize operational costs, for example, by pooling riders with similar itineraries into shared vehicles or consolidating multiple food delivery orders into a single courier route. Motivated by these applications, we investigate the optimal cost function of a dynamic stochastic matching problem with limited patience, focusing on its curvature properties with respect to demand arrival rates. We first establish that this cost function is weakly concave. We then investigate whether this property extends to a computationally tractable fluid linear programming relaxation originally proposed by Aouad and Saritac (2022). We show that weak concavity is guaranteed if the linear program admits a nondegenerate optimal basic feasible solution at each arrival-rate vector in the interior of the feasible domain. We further derive an equivalent sufficient condition in terms of strictly positive unmatched rates for all demand types -- a natural feature of stochastic matching systems with limited patience -- and characterize when this condition holds in the fluid linear program. Building on these theoretical insights, we develop a Minorization-Maximization (MM) algorithm that exploits the resulting difference-of-concave structure of the pricing problem with convergence guarantees. The algorithm requires no step-size tuning and substantially outperforms projected gradient methods on a large-scale, real-world ridesharing dataset involving thousands of rider types. These results highlight the practical value of the proposed approach for solving large-scale pricing problems in centralized dynamic matching markets.",
+        "abstract_url": "https://arxiv.org/abs/2506.09924v4",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace",
+        "arxiv_id": "2506.09924",
+        "authors": [
+          "Junlin Chen",
+          "Chiwei Yan",
+          "Hai Jiang"
+        ],
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2506.09924v4",
+        "primary_category": "math.OC",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Junlin Chen, Chiwei Yan, Hai Jiang",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-06-11T16:43:36Z",
+        "title": "On the Linear Programming Model for Dynamic Stochastic Matching and Its Application to Pricing",
+        "updated_at": "2026-12-08T05:28:45Z",
+        "version": 4
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

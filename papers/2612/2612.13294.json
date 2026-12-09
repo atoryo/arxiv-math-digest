@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.13294",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This study develops an event-based modeling and optimization framework for on-orbit servicing under stochastic maintenance demands. The multi-satellite maintenance servicing problem is formulated as a semi-Markov decision process (SMDP) to capture the sequential nature of decision-making in optimal maintenance planning for a satellite constellation. Decision epochs are separated by action-dependent durations representing orbital transfers, preventive and corrective maintenance, and waiting. Satellite health evolves according to a continuous-time Markov chain over each event duration, allowing multiple degradation transitions between consecutive decision epochs. The framework incorporates duration-dependent discounting, within-event cost accrual, continuous propellant accounting, and discrete fuel-time transfer modes to balance propellant usage, mission time, and service needs. The resulting high-dimensional problem is solved using approximate dynamic programming (ADP) with post-decision states, a hierarchically aggregated value-function approximation, and complete-episode backward returns. Case studies of medium Earth orbit and geostationary Earth orbit evaluate limited- and unlimited-fuel operations, sensitivity to degradation rates, and the operational value of multiple transfer modes. At the reference degradation rate of $0.002\\,\\mathrm{day}^{-1}$, the limited-fuel MEO case achieves a longer mean operational lifetime and shorter service delay than the GEO case. Preventive maintenance combined with the efficient-propellant transfer mode dominates the action distribution, while faster modes are chosen only selectively. Relative to an ADP baseline restricted to the low-$\\Delta v$ mode, the three-mode policy shortens the mean service delay in both orbital regimes. On a three-satellite benchmark solved exactly by dynamic programming, the trained ADP policy matches the optimal value to within 0.0142\\%. Additional experiments show that this approach provides a tractable approximate solution for the tested constellation sizes up to 15 satellites.",
+        "abstract_url": "https://arxiv.org/abs/2612.13294v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.13294",
+        "authors": null,
+        "categories": [
+          "cs.AI",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13294v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Susmitha Patnala (LGI), Vincent Mousseau (MICS), Adam Abdin (LGI)",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Event-Based Optimal Planning and Scheduling for Satellite Maintenance Under Stochastic Service Demand",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

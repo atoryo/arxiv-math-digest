@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.13393",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this work, we propose a finite element-neural network hybrid method for elliptic interface inverse problems, aiming to recover unknown interface fluxes from sparse observations. The neural network approximates the unknown interface flux, while the FEM solver computes the corresponding solution to the forward problem. The network is trained by minimizing the loss between the computed solution and the observations, with gradients obtained by automatic differentiation through the FEM solver. To facilitate this workflow, we develop the reconstruction algorithm based on the Learning-Automated FEM (LA-FEM), allowing the same finite element code implemented purely by PyTorch to run on CPUs and GPUs. With LA-FEM, we couple the interface flux network and the FEM solver in a single computational graph and train the network parameters end-to-end. The proposed framework enforces the forward problem through the FEM solver while learning the unknown interface flux from sparse data. Numerical experiments in two and three dimensions demonstrate accurate flux reconstruction and the computational benefit of the tensorized implementation.",
+        "abstract_url": "https://arxiv.org/abs/2612.13393v1",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "new",
+        "arxiv_id": "2612.13393",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13393v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Nan Zhou, Xu Zhang, Ruchi Guo",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Learning-Automated finite element method for electrical interface problems with an unknown flux jump",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

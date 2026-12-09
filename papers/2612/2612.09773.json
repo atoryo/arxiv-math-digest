@@ -2,7 +2,7 @@
   "arxiv_id": "2612.09773",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -42,6 +42,47 @@
         "title": "Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds",
         "updated_at": null,
         "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Discrete diffusion language models update many sequence positions per network call, yet it remains unclear when parallel denoising genuinely reduces sequential generation depth. To answer this question, we separate continuous-time horizon, numerical score evaluations, and sequential denoising rounds, characterizing round complexity through two structural quantities: dependency depth and cut capacity. On the constructive side, when a target distribution admits a layered directed-acyclic factorization with strictly positive conditional probabilities, an explicit coordinate-local continuous-time denoiser refreshes each layer in parallel given its parents, reaching small reverse Kullback-Leibler divergence in rounds linear in dependency depth and logarithmic in sequence length, minimum conditional mass, and target accuracy. On the lower-bound side, for synchronous graph-local samplers initialized from independent noise, cross-cut messages sent near the end of generation arrive too late to influence distant endpoints on both sides. Our space-time cut profile theorem proves that local propagation delay and bandwidth-limited information transfer add rather than merely taking their maximum. On trees with an integer edge budget of at least one bit per round, packet pipelining matches this bound for exact replication of a uniform random string and achieves matching scaling for high-entropy decodable broadcast latents with negligible endpoint decoding loss. Specializing the framework to quantized diffusion Transformers relates propagation delay to full-round reachability and bounds cut capacity via cross-cut attention packets and remasking transcripts.",
+        "abstract_url": "https://arxiv.org/abs/2612.09773v2",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.09773",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09773v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Zheng Chen, Bin Zheng, Haohao Huang, Anlong Chen",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds",
+        "updated_at": null,
+        "version": 2
       },
       "metadata_status": "pending",
       "summary_status": "pending"

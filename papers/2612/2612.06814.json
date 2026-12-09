@@ -2,7 +2,7 @@
   "arxiv_id": "2612.06814",
   "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-08T04:19:27.113334+00:00",
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the sampling widths $\\varrho_m(\\mathbf{W}^r_p, L_p)$ of the class $\\mathbf{W}^r_p$ of periodic functions on the $d$-dimensional torus with mixed smoothness $r$, for $1 < p < \\infty$. Recently, K\\\"a{\\ss}emodel, Neumayer and Ullrich have constructed for $d = 2$ an explicit linear sampling algorithm based on sparse grids of piecewise constant interpolation corrected by digital nets, and proved the sharp order $\\varrho_m(\\mathbf{W}^r_p, L_p) \\asymp m^{-r}(\\log m)^r$ for $\\max\\{1/p, 1/2\\} < r < 1$. We prove the exact order $$ \\varrho_m(\\mathbf{W}^r_p, L_p) \\ \\asymp \\ m^{-r}(\\log m)^{(d-1)r} $$ for all $d \\ge 2$, $1 < p < \\infty$ and $r > \\max\\{1/p, 1/2\\}$. Our linear sampling algorithm attaining the exact order starts from the sparse grid quasi-interpolant by tensor product B-splines of an even order $\\ell$, and corrects it by orthogonal projections onto periodic spline spaces, whose coefficients are computed by quasi-Monte Carlo rules on scaled digital nets. The corrections are organized by Whitney-type tiles and blocks in $d$ variables. For a fixed $\\ell$, the algorithm is explicit and is universal for $\\max\\{1/p, 1/2\\} < r < \\ell$. The main new ingredients in the proof are a quadrature lemma for digital nets applied to piecewise polynomials, a Littlewood--Paley theorem for the tensor product orthogonal spline projections based on the unconditionality of periodic orthonormal spline systems, and, for the blocks, an inclusion--exclusion covering in $d$ variables together with a balanced choice of the net sizes.",
+        "abstract_url": "https://arxiv.org/abs/2612.06814v2",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.06814",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06814v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Dinh D\\~ung",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal sampling recovery of functions with mixed smoothness",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

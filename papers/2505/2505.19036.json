@@ -1,0 +1,54 @@
+{
+  "arxiv_id": "2505.19036",
+  "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-09T05:47:39.420623+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-09T00:00:00-05:00",
+          "item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Conservation laws on curved domains develop shocks, and only the entropy solution selected by entropy inequalities is physically relevant. Neural network solvers based on weak formulations test these inequalities, but lead to min-max problems that are hard to train or to error bounds that involve quantities that training does not control. We ask which entropy residual, measured at a fixed resolution in space and time, controls the $L_1$ error of a trial function, and whether this residual can be minimized by stochastic optimization. For scalar conservation laws with geometry-compatible flux on closed Riemannian manifolds, the positive Kru\\v{z}kov violation integrated over the centres of localized test functions bounds the $L_1$ error, together with the initial error and a localization bias. Integrating over the centres instead of maximizing over test functions turns training into the stochastic minimization of a single space-time network, without an adversary or time marching. For this minimization we prove an oracle inequality and, with ReLU networks, a convergence rate for initial data of bounded variation. Experiments on the sphere confirm the selection of the entropy solution, the bias of the temporal cutoff and the order $1/n$ of the sampling term in the number $n$ of centres.",
+        "abstract_url": "https://arxiv.org/abs/2505.19036v4",
+        "announcement_date": "2026-12-09",
+        "announcement_type": "replace",
+        "arxiv_id": "2505.19036",
+        "authors": [
+          "Lei Shi",
+          "Xin T. Tong",
+          "Hanfei Zhou"
+        ],
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-09T05:47:39.420623+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2505.19036v4",
+        "primary_category": "math.NA",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-09T05:47:39.450364+00:00",
+        "rss_creator": "Lei Shi, Xin T. Tong, Hanfei Zhou",
+        "rss_item_pub_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-05-25T08:36:56Z",
+        "title": "Minimizing Integrated Local Entropy Violations with Neural Networks: $L_1$ Stability and Convergence for Scalar Conservation Laws on Manifolds",
+        "updated_at": "2026-12-08T07:10:22Z",
+        "version": 4
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}
