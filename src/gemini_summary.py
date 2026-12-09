@@ -8,6 +8,7 @@ from pathlib import Path
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from digest_history import read, write
+from summary_transient import Attempts, retry_history
 from math_quality import QualityError, prepare, restore
 
 CONFIG = Path(__file__).resolve().parents[1] / "config/gemini.json"
@@ -156,7 +157,7 @@ def classify(metadata, rules):
     return "C", ["その他の数学"]
 
 
-def exclusion(version, entry, limit):
+def exclusion(version, entry, limit, *, attempts=None, now=None):
     data = entry["metadata"]
     if version != "1" or data["version"] != 1:
         return "revision"
@@ -177,19 +178,24 @@ def exclusion(version, entry, limit):
             return "later_cross_listing"
     if entry["summary_status"] in {"complete", "reserved"}:
         return entry["summary_status"]
-    if entry.get("summary_attempts", 0) >= limit + entry.get("manual_retry_credits", 0):
+    attempts = attempts or Attempts()
+    if attempts.at_quality_limit(entry, limit):
         return "retry_limit"
     if not data.get("abstract"):
         return "missing_abstract"
-    return None
+    return attempts.blocked(now)
 
 
-def select(root, cfg, now, persist):
+def select(root, cfg, now, persist, history=None):
+    if history is None:
+        history = retry_history(root, now)
     queue = []
     for path in sorted((root / "papers").glob("*/*.json")):
         doc = read(path)
         for version, entry in doc["versions"].items():
-            reason = exclusion(version, entry, cfg["max_attempts"])
+            reason = exclusion(
+                version, entry, cfg["max_attempts"], attempts=history[doc["arxiv_id"]], now=now
+            )
             grade, reasons = classify(entry["metadata"], cfg["rules"])
             cross_only = not any(a["type"] == "new" for a in entry["announcements"])
             if persist:
@@ -229,7 +235,9 @@ def generate_structured(model, payload, options, instruction, schema):
         timeout=options.get("timeout_ms", 60000),
         retry_options=types.HttpRetryOptions(attempts=1),
     )
-    with genai.Client(vertexai=False, api_key=os.environ["GEMINI_API_KEY"], http_options=http) as client:
+    with genai.Client(
+        vertexai=False, api_key=os.environ["GEMINI_API_KEY"], http_options=http
+    ) as client:
         reply = client.models.generate_content(model=model, contents=payload, config=config)
     usage = reply.usage_metadata
     tokens = {

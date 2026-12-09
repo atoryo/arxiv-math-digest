@@ -27,6 +27,7 @@ import summary_inputs
 from history_branch import update
 from math_quality import QualityError, prepare
 from summary_budget import day, events, available_in, prior, put
+from summary_transient import DAILY_LIMIT, retry_history
 from summary_retry import Attempt, FIXES
 from summary_recovery import list_open, manage
 from arxiv_sources import verification_paper
@@ -81,7 +82,7 @@ def checked_history(root, now):
     return history
 
 
-def selected_state(root, cfg, target):
+def selected_state(root, cfg, target, now=None, history=None):
     """予約トランザクション内でも選出版と固定入力を照合する。"""
     identifier = target["arxiv_id"]
     if (
@@ -112,7 +113,11 @@ def selected_state(root, cfg, target):
         return "reused", item, grade
     # 過去契約や入力を証明できない完了レコードは保存退避してから再生成する。
     checked = entry if entry["summary_status"] != "complete" else dict(entry, summary_status="pending")
-    return exclusion("1", checked, cfg["max_attempts"]) or "pending", item, grade
+    now = now or datetime.now(UTC)
+    if history is None:
+        history = retry_history(root, now)
+    reason = exclusion("1", checked, cfg["max_attempts"], attempts=history[identifier], now=now)
+    return reason or "pending", item, grade
 
 
 def archive_complete(root, entry):
@@ -125,18 +130,20 @@ def archive_complete(root, entry):
 def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None, selection=None):
     require_running(root)
     persist = mode == "persist"
+    attempts = retry_history(root, now) if persist else None
     if retry:
         (meta,) = retry.inputs
         if selection is not None:
             target = next(t for t in selection["selected"] if t["arxiv_id"] == meta["arxiv_id"])
-            status, current, _ = selected_state(root, cfg, target)
+            status, current, _ = selected_state(root, cfg, target, now, attempts)
             if status != "pending" or current != meta:
                 raise Blocked("再生成対象の入力・状態が変更されました")
         if persist:
             entry = read(paper_path(root, meta["arxiv_id"]))["versions"]["1"]
             if entry.get("summary_request") != retry.request_id or entry["summary_status"] != "failed":
                 raise Blocked("再生成元の確定状態が変更されました")
-            if entry["summary_attempts"] >= cfg["max_attempts"] + entry.get("manual_retry_credits", 0):
+            state = attempts[meta["arxiv_id"]]
+            if state.blocked(now) or state.at_quality_limit(entry, cfg["max_attempts"]):
                 raise Blocked("再生成の累積試行上限")
         grade, _ = classify(meta, cfg["rules"])
         queue = [(0, "", meta["arxiv_id"], grade, meta)]
@@ -145,7 +152,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
         for target in selection["selected"]:
             if target["arxiv_id"] in skip:
                 continue
-            status, item, grade = selected_state(root, cfg, target)
+            status, item, grade = selected_state(root, cfg, target, now, attempts)
             if status == "pending":
                 queue.append((0, "", item["arxiv_id"], grade, item))
                 break
@@ -154,7 +161,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
         grade, _ = classify(meta, cfg["rules"])
         queue = [(0, "", meta["arxiv_id"], grade, meta)]
     else:
-        queue = [r for r in select(root, cfg, now, persist) if r[2] not in skip]
+        queue = [r for r in select(root, cfg, now, persist, attempts) if r[2] not in skip]
     if not queue:
         return None
     if mode != "smoke":
@@ -258,9 +265,10 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
                     summary_request=key,
                     summary_attempts=entry.get("summary_attempts", 0) + 1,
                 )
-                retry_allowed &= entry["summary_attempts"] < cfg["max_attempts"] + entry.get(
-                    "manual_retry_credits", 0
-                )
+                state = attempts[p["arxiv_id"]]
+                retry_allowed &= not state.at_quality_limit(entry, cfg["max_attempts"])
+                if state.first_failure is not None and state.reservations_today + 1 >= DAILY_LIMIT:
+                    retry_allowed = False
                 write(path, doc)
         event["retry_allowed"] = retry_allowed
         put(root, day(now), key, event)

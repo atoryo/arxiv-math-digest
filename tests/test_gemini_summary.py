@@ -65,7 +65,8 @@ class SummaryTests(unittest.TestCase):
 
     def save(self):
         write(
-            self.path, {"arxiv_id": ID, "versions": {"1": self.entry}, "first_seen_at": NOW.isoformat()}
+            self.path,
+            {"arxiv_id": ID, "versions": {"1": self.entry}, "first_seen_at": NOW.isoformat()},
         )
 
     def reserve(self, key="request", now=NOW):
@@ -156,23 +157,26 @@ class SummaryTests(unittest.TestCase):
         self.assertEqual(read(self.path)["versions"]["1"]["summary_status"], "complete")
 
     def test_errors_redacted_and_charged(self):
-        for code in (503, 429):
+        for hours, code in enumerate((503, 429)):
+            # 同じ論文の2回目は一時障害の待機時間を過ぎてから実行する。
+            now = NOW + timedelta(hours=hours)
             err = RuntimeError("fixture-secret")
             err.code = code
             log = io.StringIO()
-            with contextlib.redirect_stdout(log):
+            with contextlib.redirect_stdout(log), patch("summarize.datetime", wraps=datetime) as clock:
+                clock.now.return_value = now
                 self.assertEqual(
                     execute("persist", self.cfg, self.root, self.transaction, Mock(side_effect=err)), 1
                 )
             self.assertNotIn("fixture-secret", log.getvalue())
-        records = events(self.root, day(datetime.now(UTC)))
+        records = events(self.root, day(now))
         self.assertEqual(len(records), 2)
         self.assertTrue(
             all(e["reserved_input"] > 0 and e["status"] == "failed" for e in records.values())
         )
         self.assertNotIn("fixture-secret", json.dumps(records))
         with self.assertRaises(Blocked):
-            plan(self.root, self.cfg, "smoke", self.allowed, datetime.now(UTC), "blocked")
+            plan(self.root, self.cfg, "smoke", self.allowed, now, "blocked")
 
     def test_reservation_conflict_prevents_call(self):
         send = Mock()

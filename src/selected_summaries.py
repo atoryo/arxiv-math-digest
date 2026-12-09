@@ -4,7 +4,7 @@ import argparse
 import json
 import os
 from collections import Counter
-from datetime import date
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 import independent_review
@@ -18,6 +18,7 @@ from math_quality import QualityError, prepare
 from research_screen import PROFILE
 from review_sample import REGRESSION
 from secondary_review import CONFIG as REVIEW, candidates
+from summary_transient import retry_history
 from summarize import SMOKE_MODEL, execute, selected_state
 
 
@@ -82,8 +83,10 @@ def selection(data, reviews, data_commit, review_commit, digest_date, cfg, ids=(
 def inspect(root, manifest, cfg):
     """現在の要約履歴を読む。単一論文の初回予約見積もりを共有台帳の利用前に返す。"""
     papers = []
+    now = datetime.now(UTC)
+    history = retry_history(root, now)
     for target in manifest["selected"]:
-        status, item, grade = selected_state(root, cfg, target)
+        status, item, grade = selected_state(root, cfg, target, now, history)
         entry = read(paper_path(root, target["arxiv_id"]))["versions"]["1"]
         budget = 0
         if status == "pending":
