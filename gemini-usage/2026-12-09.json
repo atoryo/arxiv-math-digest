@@ -2,6 +2,14 @@
   "requests": {
     "d0f6706197f946918d07172bf8e57097": {
       "day": "2026-12-09",
+      "diagnostic": {
+        "finish_reason": null,
+        "issues": [],
+        "reason": "http_503",
+        "request_id": "d0f6706197f946918d07172bf8e57097",
+        "retry_of": null
+      },
+      "finished_at": "2026-12-09T09:46:34.157973+00:00",
       "ids": [
         "2612.06352"
       ],
@@ -23,19 +31,21 @@
       "priority": "A",
       "prompt_version": "abstract-ja-7",
       "quality_may_differ": true,
+      "reason": "http_503",
       "reserved_input": 9381,
       "retry_allowed": true,
       "retry_of": null,
       "scope": "abstract",
       "selection_id": "6339b06dd0aea7e4c29fe0a3678bed8852eaf5025c888f91d5c6ad831cdee00c",
       "selection_reason": "確認済み無料モデル・優先順・利用枠を照合",
-      "status": "reserved",
+      "status": "failed",
       "summary_schema_version": 2,
       "switch_reasons": [
         "gemini-3.8-flash: 無料利用未確認",
         "gemini-3.6-flash: 無料利用未確認"
       ],
-      "timestamp": 1796809590.06375
+      "timestamp": 1796809590.06375,
+      "tokens": {}
     }
   },
   "schema_version": 1
