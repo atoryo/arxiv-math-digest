@@ -1,0 +1,140 @@
+{
+  "arxiv_id": "2612.06352",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "aa95f278daa1399c5a529368b740f4ddfbba3802c4dcc708177f5983fbceda6b",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
+  "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:12:16.148251+00:00",
+  "input_hash": "206fc240e8b37195326587cf24870dba2c048147c0b6cb91c4354d4efb7513df",
+  "issues": [],
+  "key": "2612.06352v1",
+  "legacy_input_hash": "9ec1b057b984df019fb5e57d05f00b981ea529ff6db8745de39f33745ea8f492",
+  "legacy_key": "8fadae5115acdd22cdf42b60f0850d87a7499d7361a708032bbd72c73eb33c2b",
+  "method_version": "secondary-3",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06352",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:11:49.024542+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "integral points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": []
+      },
+      {
+        "cooccurrences": [
+          [
+            "elliptic curve",
+            "integral points"
+          ],
+          [
+            "elliptic curves",
+            "integral points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 99,
+    "title": "On the arithmetic of integral points on elliptic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-3",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "34a83f34f7e04868a85ff4dea04d605e",
+  "result": {
+    "arxiv_id": "2612.06352",
+    "direct": 25,
+    "evidence_ids": [
+      1,
+      2,
+      3
+    ],
+    "evidence_spans": [
+      {
+        "end": 154,
+        "id": 1,
+        "start": 0,
+        "text": "In this article, we study cubic covers of elliptic curves with a rational point of order two by genus-two curves, ramified above a single rational point. "
+      },
+      {
+        "end": 327,
+        "id": 2,
+        "start": 154,
+        "text": "We construct their arithmetic Galois closures and determine the ranks of the Jacobians of the twists arising from an explicit version of the Chevalley-Weil descent theorem. "
+      },
+      {
+        "end": 514,
+        "id": 3,
+        "start": 327,
+        "text": "Then, we apply the uniform Mordell-Lang theorem for curves in order to derive bounds for the number of integral points on Legendre elliptic curves, and then for a general elliptic curve. "
+      }
+    ],
+    "fields": [
+      "数論 (Number Theory)",
+      "算術幾何学 (Arithmetic Geometry)"
+    ],
+    "foundation": 5,
+    "potential": 15,
+    "rank": "B",
+    "rationale": "楕円曲線の有理点や整数点、ガロア閉包、Jacobianのランク、Chevalley-Weil降下法などを扱っており、算術幾何学やアーベル多様体の研究関心に直接関連する。",
+    "review_schema_version": 2,
+    "role": "supporting",
+    "total": 57,
+    "uncertainty": "結果がどの程度一般的なアーベル多様体や高次元のモジュライ空間に一般化可能か。",
+    "unknowns": [
+      "この手法が他のモジュラー多様体や高次元アーベル多様体の有理点・整点問題に応用できるか"
+    ],
+    "urgency": 2,
+    "usefulness": 10,
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "version": 1
+}

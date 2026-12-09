@@ -1,0 +1,101 @@
+{
+  "arxiv_id": "2612.06927",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ddefff0a5748c9f61314909b02102c3eb0ac21aaed8e23d762571a3707476bdf",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
+  "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:12:16.148251+00:00",
+  "input_hash": "85f9b161a884b15108aafdd89b84baac515996a6c0339093f032d7d31250964f",
+  "issues": [],
+  "key": "2612.06927v1",
+  "legacy_input_hash": "39ea60468c8c4d3379b5697a72f9428ceeccdef9272c168d88e4947d215f9fbb",
+  "legacy_key": "e0ec1e1d972e9669a491026886c0be8c4038ca7f21f4088b27cb513078de325d",
+  "method_version": "secondary-3",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06927",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:11:49.024542+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Wolfart's problem and algebraic relations among solutions of second-order linear differential equations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-3",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": true,
+  "request_id": "34a83f34f7e04868a85ff4dea04d605e",
+  "result": {
+    "arxiv_id": "2612.06927",
+    "direct": 0,
+    "evidence_ids": [
+      5,
+      8
+    ],
+    "evidence_spans": [
+      {
+        "end": 817,
+        "id": 5,
+        "start": 601,
+        "text": "The proof uses a structure theorem for arbitrary families of solutions of linear differential equations of order at most two whose differential Galois groups are isomorphic to $1$, $\\mathbb G_a$, or $\\mathrm{SL}_2$. "
+      },
+      {
+        "end": 1167,
+        "id": 8,
+        "start": 1064,
+        "text": "Globally nilpotent equations and $G$-operators both satisfy the group hypothesis in orders one and two."
+      }
+    ],
+    "fields": [
+      "数論 (Number Theory)",
+      "微分ガロア理論 (Differential Galois Theory)"
+    ],
+    "foundation": 0,
+    "potential": 10,
+    "rank": "C",
+    "rationale": "線形微分方程式の解の間の代数的関係やWolfartの問題を扱っており、ガロア表現や特殊値関連の視点から興味深いが、p進コホモロジーやモティーフといった本研究の中心関心からは直接的なつながりが薄い。",
+    "review_schema_version": 2,
+    "role": "mention",
+    "total": 15,
+    "uncertainty": "微分方程式の解の超伝導性・ガロア群の解析手法が、将来的に他の数論的コホモロジー理論にどこまで応用可能か判断保留。",
+    "unknowns": [
+      "この微分ガロア的な手法がp進局所系やp進微分方程式（過収束等値クリスタルなど）の解析に直接拡張できるか"
+    ],
+    "urgency": 0,
+    "usefulness": 5,
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "version": 1
+}
