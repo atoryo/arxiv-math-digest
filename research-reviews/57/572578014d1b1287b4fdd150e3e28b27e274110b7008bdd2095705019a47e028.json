@@ -1,7 +1,180 @@
 {
+  "arxiv_id": "2612.06352",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "572578014d1b1287b4fdd150e3e28b27e274110b7008bdd2095705019a47e028",
+  "comparison_key": "aa95f278daa1399c5a529368b740f4ddfbba3802c4dcc708177f5983fbceda6b",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
   "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:54:35.770812+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "206fc240e8b37195326587cf24870dba2c048147c0b6cb91c4354d4efb7513df",
+  "issues": [],
+  "key": "2612.06352v1",
+  "legacy_input_hash": "9ec1b057b984df019fb5e57d05f00b981ea529ff6db8745de39f33745ea8f492",
+  "legacy_key": "8fadae5115acdd22cdf42b60f0850d87a7499d7361a708032bbd72c73eb33c2b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06352",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:53:52.368973+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "integral points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": []
+      },
+      {
+        "cooccurrences": [
+          [
+            "elliptic curve",
+            "integral points"
+          ],
+          [
+            "elliptic curves",
+            "integral points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 99,
+    "title": "On the arithmetic of integral points on elliptic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7d64d97a91d04192af7c87518cb1195e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.06352",
+    "evidence_spans": [
+      {
+        "end": 154,
+        "id": 1,
+        "start": 0,
+        "text": "In this article, we study cubic covers of elliptic curves with a rational point of order two by genus-two curves, ramified above a single rational point. "
+      },
+      {
+        "end": 327,
+        "id": 2,
+        "start": 154,
+        "text": "We construct their arithmetic Galois closures and determine the ranks of the Jacobians of the twists arising from an explicit version of the Chevalley-Weil descent theorem. "
+      },
+      {
+        "end": 514,
+        "id": 3,
+        "start": 327,
+        "text": "Then, we apply the uniform Mordell-Lang theorem for curves in order to derive bounds for the number of integral points on Legendre elliptic curves, and then for a general elliptic curve. "
+      },
+      {
+        "end": 760,
+        "id": 4,
+        "start": 514,
+        "text": "In particular, for a fixed $\\epsilon > 0$, at least one of the bound predicted by Lang's conjecture and Schmidt's conjecture is satisfied, and Schmidt's conjecture holds for elliptic curves $E/K$ containing a non-trivial K-rational torsion point."
+      }
+    ],
+    "inference": "Chevalley-Weil降下やMordell-Lang定理の応用は、アーベル多様体や数論的スキームの有理点・算術的性質の理解に寄与する。",
+    "rationale": "楕円曲線の有理点・整点およびLang予想やSchmidt予想に関連する算術幾何学の論文であり、関心事項と深く関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "一様Mordell-Lang定理の具体的な適用範囲と算術的モティーフへの一般化の可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
