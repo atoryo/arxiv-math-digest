@@ -1,7 +1,134 @@
 {
+  "arxiv_id": "2612.07803",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "aa1f6eb79ca8fc863673ea5c919113df7b50887e12743cabd46d36bd9fa4bfd8",
+  "comparison_key": "416194b2a13c1e1114f2fcf99547bdabd6b6aa7b45caee3ef5525c41ab1ecd29",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
   "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:54:20.592699+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "83d55bb4c76d92b78219a867918c34fbe370b3656713c702dd0999e6a585cd29",
+  "issues": [],
+  "key": "2612.07803v1",
+  "legacy_input_hash": "d43306e32fa1f530f30ea5632380ecda307c0d3aa71e88718333bcff0cfbe218",
+  "legacy_key": "320f61cfb2712e2dee8c56d14442b90749aa9bd3bf4dd2103ea0098567d0f254",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07803",
+    "categories": [
+      "math-ph",
+      "math.MP",
+      "quant-ph"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-09T00:53:52.368973+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Leakage between quantum observable algebras",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "12195148c8a34b458df707a74952bac7",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.07803",
+    "evidence_spans": [
+      {
+        "end": 81,
+        "id": 1,
+        "start": 0,
+        "text": "Quantum scrambling can move subsystem observables beyond their original algebra. "
+      },
+      {
+        "end": 199,
+        "id": 2,
+        "start": 81,
+        "text": "Using a Haar-averaged squared-commutator measure, we develop an algebraic and geometric account of subsystem leakage. "
+      },
+      {
+        "end": 367,
+        "id": 3,
+        "start": 199,
+        "text": "For arbitrary finite-dimensional algebra types, we obtain the full leakage interval over rank-one projective measurements and construct bases attaining both endpoints. "
+      }
+    ],
+    "inference": null,
+    "rationale": "量子情報論および量子力学における可観測代数のリーケージに関する論文であり、数論的・代数幾何学的なコホモロジーやモチーフとは無関係。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
