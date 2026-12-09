@@ -10,17 +10,19 @@ from collections import Counter
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
+import independent_review as independent
+import review_routes
 from digest_history import read, write
-from gemini_summary import CONFIG as GEMINI, GenerationError, OutputError, generate_structured
+from gemini_summary import CONFIG as GEMINI
+from gemini_summary import GenerationError, OutputError, generate_structured
 from history_branch import git, update
 from research_screen import PROFILE
 from secondary_review import (
     AXES,
     CONFIG,
-    SYSTEM,
-    Output,
     batches,
     candidates,
+    contract,
     estimate,
     packet,
     preview,
@@ -39,9 +41,16 @@ from summarize import (
 from summary_budget import available_in, day, events, put
 from summary_retry import FIXES
 
-REVIEW_FIXES = FIXES | dict.fromkeys(
-    ("selection_count", "selection_type", "unknown_segment_id", "duplicate_segment_id"),
-    "当該論文の abstract_segments の id を1〜3個の異なる整数として選ぶ。",
+REVIEW_FIXES = (
+    FIXES
+    | dict.fromkeys(
+        ("selection_count", "selection_type", "unknown_segment_id", "duplicate_segment_id"),
+        "当該論文の abstract_segments の id を1〜3個の異なる整数として選ぶ。",
+    )
+    | {
+        "non_japanese_summary": "指定された位置の説明を簡潔な日本語で記す。任意欄に情報がなければnullとする。",
+        "duplicate_interest": "各登録関心に対するroleを最大1件にする。",
+    }
 )
 
 
@@ -144,11 +153,12 @@ def process(
     batch, sources, profile, cfg, limits, transaction, send, regenerate, usage, deadline, clock, sleep
 ):
     model = batch[0]["model"]
+    _, _, instruction, schema = contract(cfg)
     detail = ""
     parent = None
     for attempt in range(1 + int(regenerate)):
         payload = packet(batch, sources, profile)
-        budget = estimate(payload, detail)
+        budget = estimate(payload, detail, cfg)
         if budget > limits["models"][model]["input_limit"]:
             raise Blocked("修正指示を含む入力上限")
         if usage["requests"] >= cfg["max_requests"]:
@@ -196,8 +206,8 @@ def process(
                         output_limit=len(batch) * cfg["output_tokens_per_paper"],
                         thinking=None,
                     ),
-                    SYSTEM,
-                    Output,
+                    instruction,
+                    schema,
                 )
                 stop = "STOP"
             except GenerationError as error:
@@ -275,7 +285,11 @@ def process(
         transaction(finalize)
         usage["history"].append(
             dict(
-                request_id=key, retry_of=parent, reason=request_reason, outcomes=outcomes, tokens=tokens
+                request_id=key,
+                retry_of=parent,
+                reason=request_reason,
+                outcomes=outcomes,
+                tokens=tokens,
             )
         )
         for r in batch:
@@ -291,7 +305,7 @@ def process(
         guidance = [dict(issue, paper=r["key"]) for r in batch for issue in r["issues"]]
         detail = "\n評価を再生成する。前回の検証位置と修正指示 " + json.dumps(
             [
-                dict(issue, instruction=REVIEW_FIXES[issue["code"]].replace("summary を", "選定理由を"))
+                dict(issue, instruction=REVIEW_FIXES[issue["code"]])
                 for issue in guidance
                 if issue["code"] in REVIEW_FIXES
             ],
@@ -314,6 +328,8 @@ def run(
     retry_failed=(),
     clock=time.monotonic,
     sleep=time.sleep,
+    target_ids=(),
+    policy=None,
 ):
     if not 1 <= maximum <= 500:
         raise ValueError("実行上限は1〜500件")
@@ -325,17 +341,28 @@ def run(
         raise ValueError("期限・利用上限が不正です")
     deadline = clock() + cfg["max_seconds"]
     model = SMOKE_MODEL
-    rows, sources = candidates(data, profile, cfg, commit, model)
+    new = contract(cfg)[0] == independent.METHOD
+    if new:
+        cfg = dict(cfg, registered_interests=[f["name"] for f in profile["fields"]])
+    rows, sources = candidates(data, profile, cfg, commit, model, set(target_ids))
+    if target_ids:
+        wanted = set(target_ids)
+        if wanted - {r["key"] for r in rows}:
+            raise ValueError("指定された版付きIDは対象外です")
+        rows = [r for r in rows if r["key"] in wanted]
     requested = set(retry_failed)
     if requested - {r["key"] for r in rows}:
         raise ValueError("指定された版付きIDは対象外です")
-    locate_legacy_reviews(lookup, rows, requested)
+    if not new:
+        locate_legacy_reviews(lookup, rows, requested)
     todo = []
     for r in rows:
         if r["status"] == "insufficient":
             continue
         saved = load_history(lookup, r)
-        old_failure = (saved or legacy_failure(lookup, r)) if r["key"] in requested else {}
+        old_failure = (
+            (saved or ({} if new else legacy_failure(lookup, r))) if r["key"] in requested else {}
+        )
         if old_failure.get("status") == "failed":
             r["manual_from"] = old_failure["request_id"]
             todo.append(r)
@@ -355,7 +382,7 @@ def run(
                     )
                 }
             )
-            if r["status"] == "evaluated":
+            if r["status"] == "evaluated" and not new:
                 r["result"]["rank"] = rank(r["result"]["total"], cfg)
             r["reused"] = True
             r["evaluation_data_commit"] = saved.get("data_commit")
@@ -398,18 +425,40 @@ def run(
             stop = str(exc)
         except (OSError, RuntimeError, ValueError, KeyError, subprocess.CalledProcessError):
             stop = "履歴の予約・保存・読み取りに失敗。台帳を確認してください"
-    if stop == "completed" and any(r["status"] in ("failed", "system_error", "reserved") for r in rows):
+    if stop == "completed" and any(
+        r["status"] in ("failed", "system_error", "reserved") for r in rows
+    ):
         stop = "completed_with_failures"
+    if new:
+        summary = review_routes.preview(rows, policy)
+        summary["comparison"] = {}
+        for row in rows:
+            old = {}
+            if row.get("comparison_key"):
+                old = load_history(lookup, dict(row, cache_key=row["comparison_key"]))
+            previous = old.get("result") or {}
+            summary["comparison"][row["key"]] = dict(
+                old_status=old.get("status", "unevaluated"),
+                old_total=previous.get("total"),
+                old_rank=previous.get("rank"),
+                new_routes=summary["routes"][row["key"]],
+            )
+        summary["targets"] = sum(bool(r["reasons"]) for r in rows)
+        summary["reasons"] = Counter(reason for r in rows for reason in r["reasons"])
+        summary["status"] = Counter(r["status"] for r in rows)
+    else:
+        summary = preview(rows, cfg)
     report = dict(
-        **preview(rows, cfg),
+        **summary,
         data_commit=commit,
         settings=cfg,
         papers=rows,
         stop=stop,
         usage=usage,
         planned_requests=len(groups),
-        planned_reserved_input=sum(estimate(packet(g, sources, profile)) for g in groups),
+        planned_reserved_input=sum(estimate(packet(g, sources, profile), cfg=cfg) for g in groups),
         run_requests=len(selected),
+        run_output_budget=len(upcoming) * cfg["output_tokens_per_paper"],
         run_ids=[r["key"] for r in upcoming],
         retry_failed_requested=sorted(requested),
         retry_failed_ineligible=sorted(requested - {r["key"] for r in todo}),
@@ -432,6 +481,7 @@ def markdown(report):
         "planned_requests",
         "planned_reserved_input",
         "run_requests",
+        "run_output_budget",
         "run_ids",
         "retry_failed_ineligible",
         "status",
@@ -445,18 +495,36 @@ def markdown(report):
         "stop",
         "usage",
     ):
+        if k not in report:
+            continue
         lines.append(f"- {k}　{json.dumps(report[k], ensure_ascii=False)}")
-    lines += [
-        "",
-        "| ID | 直接 / 基盤 / 潜在的重要性 / 有用性 / 優先性 | 合計 | ランク |",
-        "|---|---|---:|---|",
-    ]
-    for row in report["papers"]:
-        if row["status"] == "evaluated":
-            result = row["result"]
-            lines.append(
-                f"| {row['key']} | {' / '.join(str(result[k]) for k in AXES)} | {result['total']} | {result['rank']} |"
+    if "routes" in report:
+        lines += ["", "| ID | 旧点・ランク | R/I/F/L/Q | 経路判定 |", "|---|---|---|---|"]
+        for row in report["papers"]:
+            key = row["key"]
+            old = report["comparison"][key]
+            scores = (
+                "/".join(str(row["result"][a]["score"]) for a in independent.AXES)
+                if row.get("result")
+                else "未評価"
             )
+            states = ", ".join(
+                f"{k}: {v['state']} {v.get('reason', '')} {v.get('notice', '')}".rstrip()
+                for k, v in report["routes"][key].items()
+            )
+            lines.append(f"| {key} | {old['old_total']} {old['old_rank']} | {scores} | {states} |")
+    else:
+        lines += [
+            "",
+            "| ID | 直接 / 基盤 / 潜在的重要性 / 有用性 / 優先性 | 合計 | ランク |",
+            "|---|---|---:|---|",
+        ]
+        for row in report["papers"]:
+            if row["status"] == "evaluated":
+                result = row["result"]
+                lines.append(
+                    f"| {row['key']} | {' / '.join(str(result[k]) for k in AXES)} | {result['total']} | {result['rank']} |"
+                )
     lines += ["", "| 論文 | 状態 | 理由・位置 | 再生成 |", "|---|---|---|---|"]
     for row in report["papers"]:
         lines.append(
@@ -473,6 +541,8 @@ if __name__ == "__main__":
     p.add_argument("--maximum", type=int, default=5)
     p.add_argument("--regenerate", action="store_true")
     p.add_argument("--retry-failed", default="", help="失敗済みの版付きID（カンマ区切り）")
+    p.add_argument("--method", choices=["secondary-3", independent.METHOD], default=independent.METHOD)
+    p.add_argument("--ids", default="", help="評価対象の版付きID（カンマ区切り）")
     args = p.parse_args()
     ids = [s.strip() for s in args.retry_failed.split(",")] if args.retry_failed else []
     if "" in ids:
@@ -481,17 +551,25 @@ if __name__ == "__main__":
     def load(path):
         return json.loads(path.read_text(encoding="utf-8"))
 
+    cfg = load(CONFIG)
+    if args.method == independent.METHOD:
+        cfg.update(
+            method_version=args.method,
+            legacy_output_budget=cfg["output_tokens_per_paper"],
+            output_tokens_per_paper=cfg["independent_output_tokens_per_paper"],
+        )
     report, status = run(
         args.mode,
         args.data,
         git(args.data, "rev-parse", "HEAD"),
         load(PROFILE),
-        load(CONFIG),
+        cfg,
         load(GEMINI),
         args.history,
         lambda fn: update(Path.cwd(), False, fn),
         maximum=args.maximum,
         retry_failed=ids,
+        target_ids=[s.strip() for s in args.ids.split(",")] if args.ids else (),
         regenerate=args.regenerate,
     )
     Path("secondary-review.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")

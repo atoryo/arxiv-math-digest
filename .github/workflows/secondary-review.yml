@@ -6,7 +6,18 @@ on:
         type: choice
         description: evaluate のみ Gemini 通信と履歴更新を行う
         default: plan
-        options: [plan, offline, evaluate]
+        options: [plan, offline, sample, evaluate]
+      method:
+        type: choice
+        description: 採点契約
+        default: secondary-4
+        options: [secondary-4, secondary-3]
+      ids:
+        type: string
+        description: 評価対象の版付きID（カンマ区切り）
+      holdout_date:
+        type: string
+        description: sample用の別の初回観測日（JST、YYYY-MM-DD）。空欄は固定12件
       data_ref:
         type: string
         description: 評価資料を固定する digest-data のコミット
@@ -39,6 +50,9 @@ jobs:
         with:
           mode: ${{ inputs.mode }}
           data_ref: ${{ inputs.data_ref }}
+          method: ${{ inputs.method }}
+          ids: ${{ inputs.ids }}
+          holdout_date: ${{ inputs.holdout_date }}
           maximum: ${{ inputs.maximum }}
           retry_failed: ${{ inputs.retry_failed }}
   evaluate:
@@ -56,6 +70,9 @@ jobs:
         with:
           mode: evaluate
           data_ref: ${{ inputs.data_ref }}
+          method: ${{ inputs.method }}
+          ids: ${{ inputs.ids }}
+          holdout_date: ${{ inputs.holdout_date }}
           maximum: ${{ inputs.maximum }}
           retry_failed: ${{ inputs.retry_failed }}
           regenerate: ${{ inputs.regenerate }}
