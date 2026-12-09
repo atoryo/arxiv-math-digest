@@ -1,7 +1,135 @@
 {
+  "arxiv_id": "2612.06389",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3e70f055eeb297057df9acb29fcc131e16cb4e96b554bfef63ae4687e42e9433",
+  "comparison_key": "f3a015a559fb1544420a6815cc42327b235f71ecb7827f1ef506ce103596d9ae",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
   "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:53:59.063659+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "6eadd04b1f6be83244f9b4b0101b3291a56d714843eca571066d5730122e874a",
+  "issues": [],
+  "key": "2612.06389v1",
+  "legacy_input_hash": "c93402e8ff152366a1fa6bf715f483a2f8299481df2be10cff7986b798f46486",
+  "legacy_key": "f3a6d2246dce51a79f52acea207f0d291c291ea4f8fe81a85567c6f4d72d6829",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06389",
+    "categories": [
+      "math.DG",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:53:52.368973+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "The singular symplectic topology of moduli spaces of pseudoholomorphic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "26a2b98a93984eb0bb77fcd3a3ed34b0",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06389",
+    "evidence_spans": [
+      {
+        "end": 313,
+        "id": 1,
+        "start": 0,
+        "text": "We show that moduli spaces of pseudoholomorphic curves in a symplectic manifold admit a natural closed differential $2$-form $\\bar{\\Omega}$, which is compatible in a suitable sense with the canonical stable almost complex structure on this space, and we study the differential topology of this differential form. "
+      },
+      {
+        "end": 539,
+        "id": 2,
+        "start": 313,
+        "text": "We introduce the notion of \\textit{stably folded Hamiltonian manifolds} in order to encode the compatibility of this $2$-form with the natural stable almost complex structure, and initiate the study of their cobordism theory. "
+      }
+    ],
+    "inference": null,
+    "rationale": "シンプレクティック多様体内の擬正則曲線モジュライ空間上の微分形式や特異シンプレクティック位相幾何学を扱っており、登録関心領域との接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
