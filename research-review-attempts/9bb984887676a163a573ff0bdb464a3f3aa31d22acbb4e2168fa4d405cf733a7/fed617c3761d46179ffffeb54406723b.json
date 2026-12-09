@@ -1,0 +1,163 @@
+{
+  "arxiv_id": "2612.07205",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "9bb984887676a163a573ff0bdb464a3f3aa31d22acbb4e2168fa4d405cf733a7",
+  "comparison_key": "a7206e170aab47e2b6ee312927c4bf061f04dd617821f58497682628c411d486",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
+  "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:54:06.796963+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "b0fa3be73df173856d38358796b49e4481718a24c8fcd9913d44257025777479",
+  "issues": [],
+  "key": "2612.07205v1",
+  "legacy_input_hash": "cc199539fcac30f3db6ad500f552d7233382747648679c13286499b66d66e988",
+  "legacy_key": "3e46e1605aade928fed70f0b8a3a209dd291e6559a0cce2820ec4223435c8060",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07205",
+    "categories": [
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:53:52.368973+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry",
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Homological actions of anti-symplectic involutions on toric del Pezzo surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": true,
+  "request_id": "fed617c3761d46179ffffeb54406723b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.07205",
+    "evidence_spans": [
+      {
+        "end": 66,
+        "id": 1,
+        "start": 0,
+        "text": "We study anti-symplectic involutions on toric del Pezzo surfaces. "
+      },
+      {
+        "end": 266,
+        "id": 2,
+        "start": 66,
+        "text": "Our main result is a full classification of their possible actions on homology and of the diffeomorphism type of their fixed point set, completing the study started by the authors in \\cite{BrKiMo23}. "
+      },
+      {
+        "end": 385,
+        "id": 3,
+        "start": 266,
+        "text": "Our results show that these classifications agree with the corresponding classifications in (real) algebraic geometry. "
+      },
+      {
+        "end": 647,
+        "id": 5,
+        "start": 478,
+        "text": "The main ingredients of the proof are constraints derived from $J$-holomorphic curve theory and an adaptation of the Kalinin spectral sequence to the symplectic setting."
+      }
+    ],
+    "inference": "代数幾何学における実代数多様体の分類結果との一致が示されているが、算術幾何学やコホモロジー理論との直接的な接点は薄い。",
+    "rationale": "トーリックdel Pezzo曲面上の反シンプレクティック対合のホモロジー上の作用と不動点集合の分類を研究している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "J正則曲線論の手法がp進コホモロジーやモチーフにどう応用できるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

@@ -1,7 +1,155 @@
 {
+  "arxiv_id": "2612.07621",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "65a54d5701b5385000c61bdeb0dd46a2c688f83848f56edf5f7a8e346b8b892a",
+  "comparison_key": "d44761c604fbfd21a9c2566f3af4edc6f5b3cb2c6adacbe73bf5e4c8bfb8cc0f",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
   "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:54:06.796963+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "91ef960b8346bc15105e956c37b6e2340c194a55517e08ec51c088c82086fa55",
+  "issues": [],
+  "key": "2612.07621v1",
+  "legacy_input_hash": "1954bb46e451e6b2996cdc69aab38c3d1ccf7438a61455d96c01a1e36b2b6d35",
+  "legacy_key": "c2cad687b3f43337dca8baddf29de021d8e783a66849beaa33034c9a70cfb1bf",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07621",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:53:52.368973+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Periods of diagonal Green currents and derivatives of Jacquet--Rallis orbital integrals",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "fed617c3761d46179ffffeb54406723b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.07621",
+    "evidence_spans": [
+      {
+        "end": 195,
+        "id": 1,
+        "start": 0,
+        "text": "We prove an identity between periods of Green currents for the diagonal of a complex two-ball and derivatives of Jacquet--Rallis orbital integrals, modulo orbital integrals on the unitary group. "
+      },
+      {
+        "end": 320,
+        "id": 2,
+        "start": 195,
+        "text": "This gives an archimedean comparison in the relative trace formula approach to the arithmetic Gan--Gross--Prasad conjecture. "
+      },
+      {
+        "end": 465,
+        "id": 4,
+        "start": 353,
+        "text": "We first compare the periods of a diagonal Green current and an incidence Green current in arbitrary dimension. "
+      },
+      {
+        "end": 645,
+        "id": 5,
+        "start": 465,
+        "text": "In dimension two, the incidence locus is the intersection of two divisors, which is an analogue of W. Zhang's geometric reduction in his proof of the arithmetic fundamental lemma. "
+      },
+      {
+        "end": 836,
+        "id": 6,
+        "start": 645,
+        "text": "Using this description of the incidence locus, we compute the incidence Green period and relate it to derivatives of orbital integrals of the Gaussian function of Mihatsch, Sankaran and Yang."
+      }
+    ],
+    "inference": "相対跡公式アプローチにおける局所的なアルキメデス係数の計算であり、大域的な算術的周期やL関数の特殊値に関する研究と接続する可能性がある。",
+    "rationale": "複素二次元の対角Green電流の周期とJacquet--Rallis軌道積分の微分の間の恒等式を証明し、算術的Gan--Gross--Prasad予想のアルキメデス的比較を与える。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "L関数や大域的周期の文脈への具体的な接続の記述がさらに増えれば、基盤的関連性の評価が上がり得る。",
+    "unknowns": [
+      "アルキメデス的比較が大域的L関数の特殊値予想へどのように組み込まれるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
