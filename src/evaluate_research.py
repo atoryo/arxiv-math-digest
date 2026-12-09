@@ -37,7 +37,12 @@ from summarize import (
     require_running,
 )
 from summary_budget import available_in, day, events, put
-from summary_retry import Attempt, FIXES
+from summary_retry import FIXES
+
+REVIEW_FIXES = FIXES | dict.fromkeys(
+    ("selection_count", "selection_type", "unknown_segment_id", "duplicate_segment_id"),
+    "当該論文の abstract_segments の id を1〜3個の異なる整数として選ぶ。",
+)
 
 
 def path_for(root, row):
@@ -54,6 +59,25 @@ def load_history(root, row):
         if event["status"] == "released_unknown":
             return record | {"status": "released_unknown"}
     return record
+
+
+def locate_legacy_reviews(root, rows, requested):
+    """明示指定した論文に限り、旧方式の最新状態を引くキーを一度の走査で特定する。"""
+    wanted = {r["key"]: r for r in rows if r["key"] in requested and "legacy_input_hash" in r}
+    if not wanted:
+        return
+    for path in (root / "research-reviews").glob("*/*.json"):
+        record = read(path)
+        row = wanted.get(record.get("key"))
+        if (
+            row
+            and record.get("method_version") == "secondary-2"
+            and record.get("prompt_version") == "research-review-ja-2"
+            and record.get("input_hash") == row["legacy_input_hash"]
+            and record.get("model") == row["model"]
+            and record.get("profile_hash") == row["profile_hash"]
+        ):
+            row["legacy_key"] = path.stem
 
 
 def legacy_failure(root, row):
@@ -193,7 +217,9 @@ def process(
                 except OutputError as error:
                     reason, issues = str(error), error.issues
         system_failure = (
-            reason and reason not in FIXES and reason not in ("generation_not_stop", "candidate_count")
+            reason
+            and reason not in REVIEW_FIXES
+            and reason not in ("generation_not_stop", "candidate_count")
         )
         timestamp = datetime.now(UTC)
         outcomes = {}
@@ -258,16 +284,18 @@ def process(
             )
         if system_failure:
             raise Blocked(reason)
-        batch = [r for r in batch if r["reason"] in FIXES]
+        batch = [r for r in batch if r["reason"] in REVIEW_FIXES]
         if not batch or attempt or not regenerate or stop != "STOP":
             return
         parent = key
         guidance = [dict(issue, paper=r["key"]) for r in batch for issue in r["issues"]]
-        detail = (
-            Attempt([], batch[0]["reason"], issues=guidance)
-            .instruction()
-            .replace("要約", "評価")
-            .replace("summary を", "選定理由を")
+        detail = "\n評価を再生成する。前回の検証位置と修正指示 " + json.dumps(
+            [
+                dict(issue, instruction=REVIEW_FIXES[issue["code"]].replace("summary を", "選定理由を"))
+                for issue in guidance
+                if issue["code"] in REVIEW_FIXES
+            ],
+            ensure_ascii=False,
         )
 
 
@@ -301,6 +329,7 @@ def run(
     requested = set(retry_failed)
     if requested - {r["key"] for r in rows}:
         raise ValueError("指定された版付きIDは対象外です")
+    locate_legacy_reviews(lookup, rows, requested)
     todo = []
     for r in rows:
         if r["status"] == "insufficient":
