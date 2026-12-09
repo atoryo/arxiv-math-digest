@@ -1,0 +1,134 @@
+{
+  "arxiv_id": "2612.06363",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "fa8343651b924aa2e1b20148a48753b1ae564b67d95a9010c417142b5e89b1e2",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
+  "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:12:22.929727+00:00",
+  "input_hash": "42d81748d203464f611570161f06b2d97261e852a0ee3a2d13580446ddd00b21",
+  "issues": [],
+  "key": "2612.06363v1",
+  "legacy_input_hash": "9bdb783868fe6bdd4ed1134efeba4c4e22c0b8daf12f80526ed2b58d1a998032",
+  "legacy_key": "5f0dd04be4917b73ca0893184e1880d76d95e3bc2edaab1d6b270eceab753f03",
+  "method_version": "secondary-3",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06363",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:11:49.024542+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties",
+          "abelian variety",
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representations"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations",
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Potential automorphy of some atypical abelian fourfolds",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-3",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "5c2fc3bc194149b58524294420d2a68a",
+  "result": {
+    "arxiv_id": "2612.06363",
+    "direct": 30,
+    "evidence_ids": [
+      1,
+      2,
+      4
+    ],
+    "evidence_spans": [
+      {
+        "end": 130,
+        "id": 1,
+        "start": 0,
+        "text": "We prove the potential automorphy of some abelian fourfolds with geometric endomorphism algebra strictly containing $\\mathbb{Q}$. "
+      },
+      {
+        "end": 450,
+        "id": 2,
+        "start": 130,
+        "text": "We use two main technical ingredients: a structure theorem for the compatible system of Galois representations attached to an abelian variety, and a construction of twists of PEL Shimura varieties parameterizing abelian varieties with prescribed Galois actions on the geometric endomorphism algebra and level structure. "
+      },
+      {
+        "end": 924,
+        "id": 4,
+        "start": 698,
+        "text": "These $4$-dimensional even representations arise as tensor factors in the cohomology of certain abelian fourfolds with geometric quaternionic multiplication and a particular Galois action on the geometric endomorphism algebra."
+      }
+    ],
+    "fields": [
+      "数論 (math.NT)",
+      "ガロア表現 (Galois representations)",
+      "Shimura多様体 (Shimura varieties)"
+    ],
+    "foundation": 15,
+    "potential": 15,
+    "rank": "A",
+    "rationale": "アーベル多様体のコホモロジーに付随するガロア表現やPEL Shimura varietiesの構成、潜在的保型性（potential automorphy）を扱っており、算術幾何学およびガロア表現の研究関心に直接合致するため。",
+    "review_schema_version": 2,
+    "role": "main",
+    "total": 73,
+    "uncertainty": "p進Hodge理論との詳細な絡みについてアブストラクトからは限定的にしか読み取れない。",
+    "unknowns": [
+      "偶数的な相似特性を持つガロア表現がp進ガロア表現の文脈でどのように振る舞うか"
+    ],
+    "urgency": 3,
+    "usefulness": 10,
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "version": 1
+}

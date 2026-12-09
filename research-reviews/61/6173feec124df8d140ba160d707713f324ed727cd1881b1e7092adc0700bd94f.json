@@ -1,7 +1,129 @@
 {
+  "arxiv_id": "2612.06353",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "6173feec124df8d140ba160d707713f324ed727cd1881b1e7092adc0700bd94f",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
   "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:12:22.929727+00:00",
+  "input_hash": "55160ed98dfd56009cb55a0643b763431faaa4dc6af7c17ac388e08df5b0df25",
+  "issues": [],
+  "key": "2612.06353v1",
+  "legacy_input_hash": "0cb4700361defc454def4944fa4675408db30bca7c45cf2ed154c2c5d03f3fb7",
+  "legacy_key": "338db99e44d125a0ca9be4e2f6080e3928ac3b618632ece32cce7738648aa102",
+  "method_version": "secondary-3",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06353",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:11:49.024542+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "integral points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": []
+      },
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "integral points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 99,
+    "title": "Lang conjecture on the number of integral points for some families of elliptic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-3",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5c2fc3bc194149b58524294420d2a68a",
+  "result": {
+    "arxiv_id": "2612.06353",
+    "direct": 25,
+    "evidence_ids": [
+      1,
+      2
+    ],
+    "evidence_spans": [
+      {
+        "end": 196,
+        "id": 1,
+        "start": 0,
+        "text": "In this article, we apply a theorem of Han-Luo-Yu establishing the uniform Mordell-Lang conjecture for semiabelian varieties to derive bounds for the number of integral points on elliptic curves. "
+      },
+      {
+        "end": 343,
+        "id": 2,
+        "start": 196,
+        "text": "In particular, for certain families of elliptic curves, including the Legendre family, we obtain bounds of the form predicted by Lang's conjecture."
+      }
+    ],
+    "fields": [
+      "数論 (math.NT)",
+      "算術幾何学 (arithmetic geometry)"
+    ],
+    "foundation": 10,
+    "potential": 10,
+    "rank": "B",
+    "rationale": "楕円曲線の有理点・整数点に関するLang予想の検証に関連し、semiabelian varietiesに対する一様 Mordell-Lang予想の応用を扱っているため。",
+    "review_schema_version": 2,
+    "role": "supporting",
+    "total": 55,
+    "uncertainty": "p進コホモロジーやモチーフとの直接的な関連性は薄い。",
+    "unknowns": [
+      "結果がどの程度一般的なアーベル多様体や他の高さの関数に拡張できるか"
+    ],
+    "urgency": 2,
+    "usefulness": 8,
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "version": 1
 }
