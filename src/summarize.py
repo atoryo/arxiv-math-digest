@@ -15,15 +15,15 @@ from gemini_summary import (
     PROMPT_VERSION,
     INPUT_SCOPE,
     SCHEMA_VERSION,
-    SYSTEM,
-    Output,
     GenerationError,
     OutputError,
     classify,
     generate,
+    exclusion,
     select,
     validate,
 )
+import summary_inputs
 from history_branch import update
 from math_quality import QualityError, prepare
 from summary_budget import day, events, available_in, prior, put
@@ -81,11 +81,57 @@ def checked_history(root, now):
     return history
 
 
-def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None):
+def selected_state(root, cfg, target):
+    """予約トランザクション内でも選出版と固定入力を照合する。"""
+    identifier = target["arxiv_id"]
+    if (
+        type(target["version"]) is not int
+        or target["version"] != 1
+        or target["key"] != identifier + "v1"
+    ):
+        raise Blocked("初版の版付きIDと一致しません")
+    doc = read(paper_path(root, identifier))
+    entry = doc["versions"].get("1")
+    if not entry or doc["arxiv_id"] != identifier:
+        raise Blocked("選出された論文・版が存在しません")
+    item = target["source"]
+    live = entry["metadata"]
+    if (
+        item["arxiv_id"] != identifier
+        or type(item["version"]) is not int
+        or item["version"] != 1
+        or live.get("arxiv_id") != identifier
+        or type(live.get("version")) is not int
+        or live["version"] != 1
+    ):
+        raise Blocked("選出時の要約入力と一致しません")
+    grade, _ = classify(item, cfg["rules"])
+    if any(item[k] != live.get(k) for k in ("abstract", "title")):
+        return "source_changed", item, grade
+    if summary_inputs.reusable(entry, item, cfg, grade):
+        return "reused", item, grade
+    # 過去契約や入力を証明できない完了レコードは保存退避してから再生成する。
+    checked = entry if entry["summary_status"] != "complete" else dict(entry, summary_status="pending")
+    return exclusion("1", checked, cfg["max_attempts"]) or "pending", item, grade
+
+
+def archive_complete(root, entry):
+    """入力や契約の異なる旧成果は、新しい試行に移る前に内容別に退避する。"""
+    old = entry.get("summary_result")
+    if entry["summary_status"] == "complete" and old:
+        write(root / "summary-archive" / (summary_inputs.fingerprint(old) + ".json"), old)
+
+
+def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None, selection=None):
     require_running(root)
     persist = mode == "persist"
     if retry:
         (meta,) = retry.inputs
+        if selection is not None:
+            target = next(t for t in selection["selected"] if t["arxiv_id"] == meta["arxiv_id"])
+            status, current, _ = selected_state(root, cfg, target)
+            if status != "pending" or current != meta:
+                raise Blocked("再生成対象の入力・状態が変更されました")
         if persist:
             entry = read(paper_path(root, meta["arxiv_id"]))["versions"]["1"]
             if entry.get("summary_request") != retry.request_id or entry["summary_status"] != "failed":
@@ -94,6 +140,15 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
                 raise Blocked("再生成の累積試行上限")
         grade, _ = classify(meta, cfg["rules"])
         queue = [(0, "", meta["arxiv_id"], grade, meta)]
+    elif selection is not None:
+        queue = []
+        for target in selection["selected"]:
+            if target["arxiv_id"] in skip:
+                continue
+            status, item, grade = selected_state(root, cfg, target)
+            if status == "pending":
+                queue.append((0, "", item["arxiv_id"], grade, item))
+                break
     elif mode in {"smoke", "paper"}:
         meta = SMOKE if mode == "smoke" else paper
         grade, _ = classify(meta, cfg["rules"])
@@ -107,21 +162,14 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
         if not queue:
             raise Blocked("要約候補に利用できる確認済み無料モデルがありません")
     grade = queue[0][3]
-    size = 1 if mode in {"smoke", "paper"} else cfg["batch_size"]
+    size = 1 if selection is not None or mode in {"smoke", "paper"} else cfg["batch_size"]
     if not 1 <= size <= 10:
         raise Blocked("batch_size は1〜10")
     inputs = []
     for _, _, identifier, candidate_grade, metadata in queue:
         if grade != candidate_grade:
             continue
-        item = {
-            k: metadata.get(k)
-            for k in ("version", "abstract", "title", "categories", "primary_category")
-        }
-        item["arxiv_id"] = identifier
-        if cfg.get("include_authors"):
-            item["authors"] = metadata.get("authors")
-        inputs.append(item)
+        inputs.append(summary_inputs.source(metadata, cfg) | {"arxiv_id": identifier})
         if len(inputs) == size:
             break
     try:
@@ -132,6 +180,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
             path = paper_path(root, error.paper_id)
             doc = read(path)
             entry = doc["versions"]["1"]
+            archive_complete(root, entry)
             entry.update(
                 summary_status="failed",
                 summary_failure=str(error),
@@ -149,19 +198,13 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
             reasons.append(model + ": 無料利用未確認")
             continue
         options = cfg["models"][model] | cfg["priority_options"].get(grade, {})
+        base_options = options.copy()
         if retry:
             options["detail"] = options.get("detail", "") + retry.instruction()
         if options["scope"] != INPUT_SCOPE:
             raise Blocked("対応する入力範囲は abstract のみ")
         # トークナイザによる追加 API 呼び出しを避け、UTF-8 長と構造化指定の余裕分で事前検査。
-        budget = (
-            len(
-                (
-                    SYSTEM + options.get("detail", "") + payload + json.dumps(Output.model_json_schema())
-                ).encode()
-            )
-            + 512
-        )
+        budget = summary_inputs.estimate(payload, options.get("detail", ""))
         if budget > options["input_limit"] or options["output_limit"] <= 0:
             raise Blocked("入力または出力設定が上限外")
         project_wait = available_in(history, cfg["project_limits"], now, budget)
@@ -195,12 +238,21 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
             "scope": INPUT_SCOPE,
             "options": options,
         }
+        if selection is not None:
+            event["selection_id"] = selection["selection_id"]
+        if persist:
+            # 複数件バッチの数式IDは位置依存なので、再利用キーは単一論文として正規化する。
+            canonical = protected if len(inputs) == 1 else [prepare([p])[0][0] for p in inputs]
+            event["input_contract_hashes"] = {
+                p["arxiv_id"]: summary_inputs.signature(p, model, base_options) for p in canonical
+            }
         retry_allowed = not retry and len(inputs) == 1
         if persist:
             for p in inputs:
                 path = paper_path(root, p["arxiv_id"])
                 doc = read(path)
                 entry = doc["versions"]["1"]
+                archive_complete(root, entry)
                 entry.update(
                     summary_status="reserved",
                     summary_request=key,
@@ -249,6 +301,8 @@ def finish(root, key, event, summaries, reason, tokens, now, diagnostic=None):
         entry.update(summary_status="failed" if reason else "complete", summary_failure=reason)
         entry["summary_result"] = {
             "content": summaries.get(identifier),
+            "content_hash": summary_inputs.fingerprint(summaries.get(identifier)),
+            "input_contract_hash": event.get("input_contract_hashes", {}).get(identifier),
             "model": event["model"],
             "prompt_version": PROMPT_VERSION,
             "summary_schema_version": SCHEMA_VERSION,
@@ -284,12 +338,18 @@ def execute(
     transaction=update,
     send=generate,
     *,
+    selection=None,
     max_papers=None,
     max_seconds=None,
     argument="",
     monotonic=time.monotonic,
     sleep=time.sleep,
 ):
+    if selection is not None:
+        if mode != "persist":
+            raise ValueError("選出済み要約の実行モードが不正です")
+        if not selection["selected"]:
+            return 0
     now = datetime.now(UTC)
     if mode == "plan":
 
@@ -330,7 +390,12 @@ def execute(
     )
     try:
         while (remaining or retry) and monotonic() < deadline:
-            settings = dict(cfg, batch_size=1 if retry_enabled else min(remaining, cfg["batch_size"]))
+            settings = dict(
+                cfg,
+                batch_size=1
+                if retry_enabled or selection is not None
+                else min(remaining, cfg["batch_size"]),
+            )
             try:
                 result = one(
                     mode,
@@ -344,6 +409,7 @@ def execute(
                     seen,
                     retry,
                     report,
+                    selection=selection,
                 )
             except ShortLimit as limit:
                 if limit.delay >= deadline - monotonic():
@@ -391,10 +457,13 @@ def execute(
     finally:
         report["failed"] = len(failed)
         print("実行集計", json.dumps(report, ensure_ascii=False))
-    return int(bool(failed) or (mode == "paper" and report["success"] == 0))
+    incomplete_stop = selection is not None and report["stop"] not in ("no_candidates", "max_papers")
+    return int(bool(failed) or incomplete_stop or (mode == "paper" and report["success"] == 0))
 
 
-def one(mode, cfg, code, transaction, send, paper, deadline, monotonic, seen, retry, report):
+def one(
+    mode, cfg, code, transaction, send, paper, deadline, monotonic, seen, retry, report, selection=None
+):
     verified = set(os.environ.get("GEMINI_VERIFIED_FREE_MODELS", "").split(","))
     if os.environ.get("GEMINI_BILLING_DISABLED") != "true" or not os.environ.get("GEMINI_API_KEY"):
         raise Blocked("未課金設定の確認と API キーが必要")
@@ -403,7 +472,18 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic, seen, re
     def reserve(root):
         # 新しい履歴形式であることを検証。履歴ブランチの初期化は観測処理が担当。
         read(root / "cursor.json")
-        return plan(root, cfg, mode, verified, datetime.now(UTC), key, paper, skip=seen, retry=retry)
+        return plan(
+            root,
+            cfg,
+            mode,
+            verified,
+            datetime.now(UTC),
+            key,
+            paper,
+            skip=seen,
+            retry=retry,
+            selection=selection,
+        )
 
     planned = transaction(code, False, reserve)
     if not planned:
@@ -432,7 +512,8 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic, seen, re
                 event["model"],
                 payload,
                 dict(
-                    event["options"], timeout_ms=max(1, min(60000, int((deadline - monotonic()) * 1000)))
+                    event["options"],
+                    timeout_ms=max(1, min(60000, int((deadline - monotonic()) * 1000))),
                 ),
             )
             diagnostic["finish_reason"] = "STOP"
@@ -464,14 +545,18 @@ def one(mode, cfg, code, transaction, send, paper, deadline, monotonic, seen, re
     transaction(
         code,
         False,
-        lambda root: finish(root, key, event, summaries, reason, tokens, datetime.now(UTC), diagnostic),
+        lambda root: finish(
+            root, key, event, summaries, reason, tokens, datetime.now(UTC), diagnostic
+        ),
     )
     report["unconfirmed"] -= 1
     print(f"{mode}: {len(inputs)} 件、{event['model']}、{reason or 'success'}")
     if reason:
         print("生成診断:", json.dumps(diagnostic, ensure_ascii=False))
         if mode == "paper" and os.environ.get("GEMINI_PAPER_DIAGNOSTICS") == "true":
-            Path("gemini-diagnostic.json").write_text(json.dumps(diagnostic, indent=2), encoding="utf-8")
+            Path("gemini-diagnostic.json").write_text(
+                json.dumps(diagnostic, indent=2), encoding="utf-8"
+            )
     if mode in {"preview", "smoke", "paper"} and not reason:
         if mode == "paper":
             summaries = {

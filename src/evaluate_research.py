@@ -118,12 +118,15 @@ def reserve(root, batch, model, budget, limits, key, parent, cfg):
         attempts[row["key"]] = saved.get("attempts", 0) + 1
         if attempts[row["key"]] > cfg["max_attempts_per_input"]:
             raise Blocked("論文別の累積予約上限")
+    headroom = cfg.get("summary_rpd_headroom", 0)
+    if type(headroom) is not int or headroom < 0:
+        raise Blocked("要約に残す日次枠は非負の整数で指定してください")
     waits = []
     for records, cap in (
         (history, limits["project_limits"]),
         ([e for e in history if e["model"] == model], limits["models"][model]),
     ):
-        wait = available_in(records, cap, now, budget)
+        wait = available_in(records, cap | {"rpd": cap["rpd"] - headroom}, now, budget)
         if wait is None:
             raise Blocked("日次または単発利用上限")
         waits.append(wait)

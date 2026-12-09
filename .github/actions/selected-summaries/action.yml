@@ -1,0 +1,68 @@
+name: Selected summaries
+description: 保存評価から選出された論文の要約検証
+inputs:
+  mode: {description: 実行モード, required: true}
+  data_ref: {description: 論文入力版, required: true}
+  review_ref: {description: 評価履歴版, required: true}
+  digest_date: {description: 配信対象日, required: true}
+  fixed_twelve: {description: 固定12件を使用, required: true}
+  api_key: {description: 生成用キー, required: false}
+  billing_disabled: {description: 無課金設定, required: false}
+  free_models: {description: 確認済みモデル, required: false}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: '3.12'
+    - shell: bash
+      run: python -m pip install -r requirements.txt -r requirements-summary.txt
+    - uses: actions/checkout@v6
+      with:
+        ref: ${{ inputs.data_ref }}
+        path: observed-data
+        persist-credentials: false
+    - uses: actions/checkout@v6
+      with:
+        ref: ${{ inputs.review_ref }}
+        path: saved-reviews
+        persist-credentials: false
+    - if: inputs.mode == 'offline'
+      uses: actions/checkout@v6
+      with:
+        ref: e6988828f8663bf2eab74d718f7237cfe4fa636f
+        path: legacy-reviews
+        persist-credentials: false
+    - if: inputs.mode == 'offline'
+      shell: bash
+      env:
+        REVIEW_FIXED_DATA: observed-data
+        REVIEW_FIXED_HISTORY: legacy-reviews
+        SELECTED_FIXED_DATA: observed-data
+        SELECTED_FIXED_REVIEWS: saved-reviews
+      run: python -m unittest discover -s tests -v
+    - if: inputs.mode == 'plan'
+      uses: actions/checkout@v6
+      with:
+        ref: digest-data
+        path: summary-history
+        persist-credentials: false
+    - if: inputs.mode != 'offline'
+      shell: bash
+      env:
+        MODE: ${{ inputs.mode }}
+        DATE: ${{ inputs.digest_date }}
+        FIXED: ${{ inputs.fixed_twelve }}
+        GEMINI_API_KEY: ${{ inputs.api_key }}
+        GEMINI_BILLING_DISABLED: ${{ inputs.billing_disabled }}
+        GEMINI_VERIFIED_FREE_MODELS: ${{ inputs.free_models }}
+      run: |
+        args=()
+        if [[ "$FIXED" == true ]]; then args+=(--fixed-twelve); fi
+        python src/selected_summaries.py "$MODE" observed-data saved-reviews summary-history --date="$DATE" "${args[@]}"
+    - if: always() && hashFiles('selected-summaries.json') != ''
+      uses: actions/upload-artifact@v6
+      with:
+        name: selected-abstract-summaries
+        path: selected-summaries.json
+        retention-days: 1
