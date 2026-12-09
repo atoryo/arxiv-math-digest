@@ -1,11 +1,11 @@
 {
-  "version": "routes-1.1",
+  "version": "routes-1.2",
   "limit": 10,
   "initial_order": ["direct", "related", "important", "learning"],
   "overflow_order": ["direct", "important", "related", "learning"],
   "ranking": ["axis_desc", "Q_desc", "first_candidate_date_asc", "id_asc"],
   "routes": {
-    "direct": {"axis":"R","minimum":80,"confidence":70,"slots":4},
+    "direct": {"axis":"R","minimum":75,"confidence":70,"slots":4},
     "related": {"axis":"F","minimum":75,"confidence":65,"slots":2},
     "important": {"axis":"I","minimum":85,"confidence":65,"slots":2},
     "learning": {"axis":"L","minimum":80,"confidence":65,"slots":2,"any_of":{"R":40,"F":50}}
