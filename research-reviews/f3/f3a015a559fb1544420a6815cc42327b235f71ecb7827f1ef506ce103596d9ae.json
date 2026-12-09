@@ -1,7 +1,112 @@
 {
+  "arxiv_id": "2612.06389",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "f3a015a559fb1544420a6815cc42327b235f71ecb7827f1ef506ce103596d9ae",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
   "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:07:29.005143+00:00",
+  "input_hash": "6eadd04b1f6be83244f9b4b0101b3291a56d714843eca571066d5730122e874a",
+  "issues": [],
+  "key": "2612.06389v1",
+  "legacy_input_hash": "c93402e8ff152366a1fa6bf715f483a2f8299481df2be10cff7986b798f46486",
+  "legacy_key": "e8c3ba1db0d6cee121b39b19dd536688a018939420d14ea532e0d3b106938ba6",
+  "manual_from": "b69aba8b97b6423d95cd667789b0a973",
+  "method_version": "secondary-3",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06389",
+    "categories": [
+      "math.DG",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:07:23.183847+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "The singular symplectic topology of moduli spaces of pseudoholomorphic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-3",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "18d9720ac491406687d49613a5c8daa3",
+  "result": {
+    "arxiv_id": "2612.06389",
+    "direct": 0,
+    "evidence_ids": [
+      1
+    ],
+    "evidence_spans": [
+      {
+        "end": 313,
+        "id": 1,
+        "start": 0,
+        "text": "We show that moduli spaces of pseudoholomorphic curves in a symplectic manifold admit a natural closed differential $2$-form $\\bar{\\Omega}$, which is compatible in a suitable sense with the canonical stable almost complex structure on this space, and we study the differential topology of this differential form. "
+      }
+    ],
+    "fields": [
+      "シンプレクティック幾何学 (symplectic geometry)"
+    ],
+    "foundation": 0,
+    "potential": 0,
+    "rank": "C",
+    "rationale": "擬正則曲線のモジュライ空間に関するシンプレクティック幾何学の論文であり、研究関心との関連は見出せない。",
+    "review_schema_version": 2,
+    "role": "unclear",
+    "total": 0,
+    "uncertainty": "なし",
+    "unknowns": [],
+    "urgency": 0,
+    "usefulness": 0,
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "version": 1
 }

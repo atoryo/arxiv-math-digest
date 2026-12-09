@@ -1,0 +1,102 @@
+{
+  "arxiv_id": "2612.06709",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "78f476eb5c9a6ae225352e9f61ecbdf6434faab509c0671e27d486b176e130fb",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
+  "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:07:29.005143+00:00",
+  "input_hash": "4ad752c60cebb5a2a302db90e90737b9baa99e82d82ab15db79e3b3c1cdf2d7b",
+  "issues": [],
+  "key": "2612.06709v1",
+  "legacy_input_hash": "c567bea772bb27925d1316e14ad53ca885fd300449da962cf8028f32c35f4949",
+  "legacy_key": "30a4c85869464658bf075a4a70a537cbe57d608f52a5330f25736dd185bc6d42",
+  "manual_from": "b69aba8b97b6423d95cd667789b0a973",
+  "method_version": "secondary-3",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06709",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:07:23.183847+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Metabelian geometry of hyperbolic curves I",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-3",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": true,
+  "request_id": "18d9720ac491406687d49613a5c8daa3",
+  "result": {
+    "arxiv_id": "2612.06709",
+    "direct": 20,
+    "evidence_ids": [
+      1,
+      4
+    ],
+    "evidence_spans": [
+      {
+        "end": 187,
+        "id": 1,
+        "start": 0,
+        "text": "We show that the geometrically metabelian fundamental group determines a hyperbolic curve over a field finitely generated over $\\mathbb{Q}$, excluding once-punctured curves of genus one. "
+      },
+      {
+        "end": 561,
+        "id": 4,
+        "start": 404,
+        "text": "For hyperbolic curves of genus zero and every prime $\\ell$, we prove the geometrically pro-$\\ell$ metabelian Grothendieck conjecture in its isomorphism form."
+      }
+    ],
+    "fields": [
+      "数論幾何学 (arithmetic geometry)",
+      "アナベル幾何学 (anabelian geometry)"
+    ],
+    "foundation": 10,
+    "potential": 10,
+    "rank": "C",
+    "rationale": "数論的体上の双曲曲線の基本群と代数多様体の同型に関する結果であり、アナベル幾何学や数論幾何学に関連する。",
+    "review_schema_version": 2,
+    "role": "mention",
+    "total": 46,
+    "uncertainty": "p進コホモロジーやプリズムコホモロジーとの直接的な関わりは明確ではない。",
+    "unknowns": [
+      "ガロア表現やp進エタールコホモロジーへの応用の詳細"
+    ],
+    "urgency": 1,
+    "usefulness": 5,
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "version": 1
+}
