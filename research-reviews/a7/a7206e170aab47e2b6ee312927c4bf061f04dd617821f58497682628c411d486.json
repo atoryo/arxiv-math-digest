@@ -1,7 +1,114 @@
 {
+  "arxiv_id": "2612.07205",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a7206e170aab47e2b6ee312927c4bf061f04dd617821f58497682628c411d486",
+  "data_commit": "bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd",
   "day": "2026-12-08",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-09T00:11:55.474493+00:00",
+  "input_hash": "b0fa3be73df173856d38358796b49e4481718a24c8fcd9913d44257025777479",
+  "issues": [],
+  "key": "2612.07205v1",
+  "legacy_input_hash": "cc199539fcac30f3db6ad500f552d7233382747648679c13286499b66d66e988",
+  "legacy_key": "3e46e1605aade928fed70f0b8a3a209dd291e6559a0cce2820ec4223435c8060",
+  "method_version": "secondary-3",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07205",
+    "categories": [
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-09T00:11:49.024542+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry",
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Homological actions of anti-symplectic involutions on toric del Pezzo surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-3",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "47a038b98b8a49f9a9c3b827e5b685eb",
+  "result": {
+    "arxiv_id": "2612.07205",
+    "direct": 5,
+    "evidence_ids": [
+      3
+    ],
+    "evidence_spans": [
+      {
+        "end": 385,
+        "id": 3,
+        "start": 266,
+        "text": "Our results show that these classifications agree with the corresponding classifications in (real) algebraic geometry. "
+      }
+    ],
+    "fields": [
+      "シンプレクティック幾何学 (math.SG)",
+      "代数幾何学 (algebraic geometry)"
+    ],
+    "foundation": 2,
+    "potential": 5,
+    "rank": "C",
+    "rationale": "トーリック・デル・ペッツォ曲面上の反シンプレクティック対合を扱っており、実代数幾何学との関連はあるものの、主要な研究関心であるp進コホモロジーやプリズムコホモロジーとは直接結びつかない。",
+    "review_schema_version": 2,
+    "role": "mention",
+    "total": 14,
+    "uncertainty": "シンプレクティック多様体とJ正則曲線論が主体であり、数論的・p進的な構造は扱われていない。",
+    "unknowns": [
+      "ミラー対称性等の他のトピックへの拡張可能性"
+    ],
+    "urgency": 0,
+    "usefulness": 2,
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "version": 1
 }
