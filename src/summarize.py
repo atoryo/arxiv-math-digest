@@ -347,6 +347,7 @@ def execute(
     send=generate,
     *,
     selection=None,
+    result_report=None,
     max_papers=None,
     max_seconds=None,
     argument="",
@@ -464,6 +465,8 @@ def execute(
         raise
     finally:
         report["failed"] = len(failed)
+        if result_report is not None:
+            result_report.update(report)
         print("実行集計", json.dumps(report, ensure_ascii=False))
     incomplete_stop = selection is not None and report["stop"] not in ("no_candidates", "max_papers")
     return int(bool(failed) or incomplete_stop or (mode == "paper" and report["success"] == 0))
