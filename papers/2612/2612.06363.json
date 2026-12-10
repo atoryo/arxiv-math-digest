@@ -45,8 +45,131 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "e5e7023a7cc847be8ff0e0592cdf0234",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.06363",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "potential automorphy",
+            "abelian fourfolds",
+            "geometric endomorphism algebra",
+            "Galois representations",
+            "PEL Shimura varieties",
+            "symplectic Galois representations",
+            "similitude character",
+            "quaternionic multiplication"
+          ],
+          "conclusions": null,
+          "japanese_title": "一部の非定型アーベル四次元多様体の潜在的保型性",
+          "main_results": "幾何学的自己準同型代数が $\\mathbb{Q}$ を真に含む一部のアーベル四次元多様体の潜在的保型性の証明、および完全に偶な相似比指標を持つ幾何学的で大きな像を持つシンプレクティックガロア表現の構成。",
+          "methods": "アーベル多様体に付随するガロア表現の整合系に対する構造定理、および幾何学的自己準同型代数とレベル構造上の所望のガロア作用をパラメータ化する PEL Shimura 多様体のねじれの構成を用いる。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{Q}$",
+                "offset": 116
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$4$",
+                "offset": 481
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 508
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{GSp}_4(\\overline{\\mathbb{Q}_\\ell})$",
+                "offset": 608
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$4$",
+                "offset": 704
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "一部の非定型アーベル四次元多様体の潜在的保型性の証明、および特定の性質を持つガロア表現の構成",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "それらのアーベル四次元多様体が潜在的保型性を持つ (have potential automorphy)。",
+              "evidence": "We prove the potential automorphy of some abelian fourfolds with geometric endomorphism algebra strictly containing $\\mathbb{Q}$. We use two main technical ingredients: a structure theorem for the compatible system of Galois representations attached to an abelian variety, and a construction of twists of PEL Shimura varieties parameterizing abelian varieties with prescribed Galois actions on the geometric endomorphism algebra and level structure.",
+              "evidence_span": [
+                0,
+                449
+              ],
+              "methods": [
+                "アーベル多様体に付随するガロア表現の整合系に対する構造定理を用いること",
+                "幾何学的自己準同型代数とレベル構造上に所望のガロア作用を持つ PEL Shimura 多様体のねじれを構成すること"
+              ],
+              "name": "潜在的保型性",
+              "object": "幾何学的自己準同型代数が $\\mathbb{Q}$ を真に含む一部のアーベル四次元多様体 (some abelian fourfolds with geometric endomorphism algebra strictly containing $\\mathbb{Q}$)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "totally real field 上で幾何学的であり、$\\mathrm{GSp}_4(\\overline{\\mathbb{Q}_\\ell})$ 内に大きな像を持ち、完全に偶な相似比指標を持つ $4$ 次元シンプレクティック $\\ell$ 進ガロア表現が構成される。これらの $4$ 次元偶表現は、幾何学的四元数乗法と幾何学的自己準同型代数上の特定のガロア作用を持つある種のアーベル四次元多様体のコホモロジーにおいてテンソル因子として現れる。",
+              "evidence": "We also give a construction of $4$-dimensional symplectic $\\ell$-adic Galois representations over a totally real field which are geometric, have big image in $\\mathrm{GSp}_4(\\overline{\\mathbb{Q}_\\ell})$, but have totally even similitude character. These $4$-dimensional even representations arise as tensor factors in the cohomology of certain abelian fourfolds with geometric quaternionic multiplication and a particular Galois action on the geometric endomorphism algebra.",
+              "evidence_span": [
+                450,
+                924
+              ],
+              "methods": [
+                "幾何学的四元数乗法と特定のガロア作用を持つアーベル四次元多様体のコホモロジーにおけるテンソル因子を利用すること"
+              ],
+              "name": "ガロア表現の構成",
+              "object": "totally real field 上の $4$ 次元シンプレクティック $\\ell$ 進ガロア表現 ( symplectic $\\ell$-adic Galois representations over a totally real field)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "幾何学的自己準同型代数が $\\mathbb{Q}$ を真に含むアーベル四次元多様体 (abelian fourfolds with geometric endomorphism algebra strictly containing $\\mathbb{Q}$)",
+          "summary": "本論文では、幾何学的自己準同型代数が有理数体 $\\mathbb{Q}$ を真に含む一部のアーベル四次元多様体について、その潜在的保型性を証明している。証明には、アーベル多様体に付随するガロア表現の整合系に関する構造定理と、幾何学的自己準同型代数およびレベル構造に対して所望のガロア作用を持つ PEL Shimura 多様体のねじれの構成という2つの主要な技術的手段が用いられている。さらに、完全に偶な相似比指標を持ち、$\\mathrm{GSp}_4(\\overline{\\mathbb{Q}_\\ell})$ 内に大きな像を持つ、実二次体（原文では totally real field）上の幾何学的で $4$ 次元のシンプレクティック $\\ell$ 進ガロア表現の構成も与えられている。これらの偶表現は、幾何学的四元数乗法と自己準同型代数上の特有のガロア作用を備えた特定のアーベル四次元多様体のコホモロジーにおいて、テンソル因子として現れる。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "70f676c5147cacd7e2c815fd5aaaaf040c60fd3baeb2f4092f854b7a3078e0a1",
+        "generated_at": "2026-12-10T06:25:24.046214+00:00",
+        "input_contract_hash": "ecea31a67415999b5bd810c3fc046c9b95d9723e9ff932f055be49c660fec40f",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "e5e7023a7cc847be8ff0e0592cdf0234",
+        "request_tokens": {
+          "candidates_token_count": 1375,
+          "prompt_token_count": 803,
+          "thoughts_token_count": null,
+          "total_token_count": 2178
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
