@@ -1,0 +1,92 @@
+name: Japanese daily digest
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: deliver のみ実送信
+        type: choice
+        default: preview
+        options: [preview, offline, deliver]
+      digest_date:
+        description: 保存済みの選出対象日
+        type: string
+        default: '2026-12-08'
+      selection_id:
+        description: 選出ID
+        type: string
+        default: '6339b06dd0aea7e4c29fe0a3678bed8852eaf5025c888f91d5c6ad831cdee00c'
+permissions: {}
+env:
+  DAY: ${{ inputs.digest_date }}
+  SELECTION: ${{ inputs.selection_id }}
+jobs:
+  inspect:
+    if: inputs.mode != 'deliver'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - if: inputs.mode == 'preview'
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - if: inputs.mode == 'preview'
+        run: python -m pip install -r requirements.txt -r requirements-summary.txt
+      - if: inputs.mode == 'offline'
+        uses: actions/checkout@v6
+        with:
+          ref: 3d365f6deb1750171a53356c0c74f94a8aafb3e7
+          path: fixed-digest
+          fetch-depth: 0
+          persist-credentials: false
+      - if: inputs.mode == 'offline'
+        uses: ./.github/actions/selected-summaries
+        env:
+          DIGEST_FIXED_HISTORY: fixed-digest
+        with:
+          mode: offline
+          data_ref: bbe8b741b2ccb8193108ef9f5aedc21ebd03fcdd
+          review_ref: c465df84990eaf471b46120d7892c57f2c4a1675
+          digest_date: ${{ inputs.digest_date }}
+          fixed_twelve: 'true'
+      - if: inputs.mode == 'preview'
+        uses: actions/checkout@v6
+        with:
+          ref: digest-data
+          path: history
+          fetch-depth: 0
+          persist-credentials: false
+      - if: inputs.mode == 'preview'
+        run: python src/deliver_digest.py preview "$DAY" "$SELECTION" --history history
+      - if: inputs.mode == 'preview'
+        uses: actions/upload-artifact@v6
+        with:
+          name: daily-digest-preview
+          path: daily-digest.json
+          retention-days: 1
+  deliver:
+    if: inputs.mode == 'deliver' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: digest-data-writer
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt -r requirements-summary.txt
+      - env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python src/deliver_digest.py deliver "$DAY" "$SELECTION"
+      - if: always() && hashFiles('daily-digest.json') != ''
+        uses: actions/upload-artifact@v6
+        with:
+          name: daily-digest-delivery
+          path: daily-digest.json
+          retention-days: 1
