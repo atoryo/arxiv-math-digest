@@ -45,22 +45,89 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 3,
-      "summary_failure": "http_503",
+      "summary_failure": null,
       "summary_request": "91a76580e19b4b91a30c06b456ad2ed4",
       "summary_result": {
-        "content": null,
-        "content_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-        "generated_at": null,
+        "content": {
+          "arxiv_id": "2612.06353",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "一様Mordell-Lang予想 (uniform Mordell-Lang conjecture)",
+            "半アーベル多様体 (semiabelian varieties)",
+            "整点 (integral points)",
+            "楕円曲線 (elliptic curves)",
+            "ルジャンドル族 (Legendre family)",
+            "Langの予想 (Lang's conjecture)"
+          ],
+          "conclusions": null,
+          "japanese_title": "いくつかの楕円曲線の族における整点の数に関するLang予想",
+          "main_results": "半アーベル多様体に対する一様Mordell-Lang予想を確立したHan-Luo-Yuの定理を適用し、楕円曲線の整点の数に対する上界を導出した。特にルジャンドル族を含む特定の楕円曲線の族において、Langの予想によって予測される形の評価を得た。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "特定の族の楕円曲線であること"
+              ],
+              "conclusion": "Langの予想によって予測される形の評価が得られる。",
+              "evidence": "In particular, for certain families of elliptic curves, including the Legendre family, we obtain bounds of the form predicted by Lang's conjecture.",
+              "evidence_span": [
+                196,
+                343
+              ],
+              "methods": [
+                "半アーベル多様体に対する一様Mordell-Lang予想を確立したHan-Luo-Yuの定理の適用"
+              ],
+              "name": "Lang予想の形の評価",
+              "object": "楕円曲線の整点の数",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "楕円曲線の整点の数",
+          "summary": "本論文では、半アーベル多様体に対する一様Mordell-Lang予想を確立したHan-Luo-Yuの定理を用いて楕円曲線の整点の数に対する上界を導出している。特にルジャンドル族を含む特定の楕円曲線の族において、Langの予想が予測する形式の評価が得られることを示している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "ccd55fcfc02b8bc00026bbf578d996537c14b1403a7485b2824d79b4f74d44fe",
+        "generated_at": "2026-12-10T06:25:14.567899+00:00",
         "input_contract_hash": "a06d927cfd36f6a13e16336596598e22bd71459da9456e9cb41de7f36e5c6080",
         "input_scope": "abstract",
         "model": "gemini-3.5-flash-lite",
         "prompt_version": "abstract-ja-7",
-        "request_id": "3c38ecbb8c4b4e94b60f7452616c88f9",
-        "request_tokens": {},
+        "request_id": "91a76580e19b4b91a30c06b456ad2ed4",
+        "request_tokens": {
+          "candidates_token_count": 552,
+          "prompt_token_count": 581,
+          "thoughts_token_count": null,
+          "total_token_count": 1133
+        },
         "summary_schema_version": 2,
         "tokens_shared": false
       },
-      "summary_status": "reserved"
+      "summary_status": "complete"
     }
   }
 }
