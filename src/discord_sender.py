@@ -1,7 +1,12 @@
+import math
 import os
 import time
 
 import requests
+
+
+class WebhookRejected(RuntimeError):
+    """Discordが送信を受理しなかったことを示す。"""
 
 
 def send_message(content: str) -> None:
@@ -10,7 +15,7 @@ def send_message(content: str) -> None:
     webhook_url = os.environ.get("DISCORD_WEBHOOK_URL")
 
     if not webhook_url:
-        raise RuntimeError(
+        raise WebhookRejected(
             "DISCORD_WEBHOOK_URL is not configured."
         )
 
@@ -51,21 +56,25 @@ def send_message(content: str) -> None:
             if attempt == max_attempts - 1:
                 break
 
-            retry_after = float(
-                response.json().get("retry_after", 5)
-            )
+            try:
+                retry_after = float(response.json().get("retry_after", 5))
+            except (ValueError, TypeError, AttributeError):
+                raise WebhookRejected("Invalid rate limit response.") from None
 
-            if retry_after > 60:
-                raise RuntimeError("Rate limit wait is too long.")
+            if not math.isfinite(retry_after) or retry_after > 60:
+                raise WebhookRejected("Rate limit wait is too long.")
 
             time.sleep(max(retry_after, 1))
             continue
+
+        if 400 <= response.status_code < 500 and response.status_code != 408:
+            raise WebhookRejected(f"Discord API error: HTTP {response.status_code}")
 
         raise RuntimeError(
             f"Discord API error: HTTP {response.status_code}"
         )
 
-    raise RuntimeError("Discord rate limit exceeded.")
+    raise WebhookRejected("Discord rate limit exceeded.")
 
 
 if __name__ == "__main__":
