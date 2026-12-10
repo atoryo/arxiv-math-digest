@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.14058",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Simulating elastic capsules in Stokes flow with the Skalak constitutive model becomes a major computational bottleneck when the capsule membrane has a large dilatation-to-shear modulus ratio, e.g., on the order of $E_d/E_s = 1000$. This parameter regime leads to pronounced numerical stiffness, forcing explicit time-integration methods to use extremely small, impractical time steps. To address this stiffness, we introduce a linear semi-implicit time-stepping approach that efficiently captures the dynamics of highly dilatational capsules. The scheme relies on a new linearization of the Skalak membrane force obtained by deriving its exact analytical G\\^ateaux derivative. For accurate evaluation of the resulting linearized force, we expand the partition-of-unity (POU) spatial discretization framework introduced in D. Agarwal and G. Biros, \"Numerical simulation of an extensible capsule using regularized Stokes kernels and overset finite differences\", Journal of Computational Physics 2024, to robustly compute and blend second-order surface derivatives over overlapping patches. Numerical tests of a capsule in unbounded shear flow show that our semi-implicit solver, even without preconditioning, preserves long-time accuracy while delivering a $7\\times$ to $30\\times$ speedup relative to the explicit time-stepping reference method.",
+        "abstract_url": "https://arxiv.org/abs/2612.14058v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.14058",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14058v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Ziyu Du, Joar Bagge, George Biros",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A semi-implicit method for 3D capsule dynamics",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

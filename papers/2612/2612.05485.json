@@ -2,7 +2,7 @@
   "arxiv_id": "2612.05485",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
   "schema_version": 1,
   "versions": {
     "2": {
@@ -49,6 +49,47 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce multi-scale roto-translational total variation (MS-RT-TV) flow, a translation, rotation, and scaling equivariant multi-scale crossing-preserving flow on images via total variation flows on continuous wavelet transform (CWT) coefficients. We prove SIM(2)-equivariance of the effective operators in the image domain, and we show how the flows move locally along specific geodesics that can be approximated with specific exponential curves in SIM(2). For this we prove an approximation theorem, and show that for reasonable settings of the left-invariant metric parameters the approximations are good. We include experimental denoising experiments. Our proposed MS-RT- TV achieves higher PSNR than roto-translational total variation (RT- TV) flow, which uses total variation flows on SE(2), revealing the performance benefit of the multi-scale decomposition in SIM(2). MS-RT-TV also attains higher PSNR than non-PDE based methods, such as soft-thresholding of CWT coefficients and BM3D.",
+        "abstract_url": "https://arxiv.org/abs/2612.05485v3",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.05485",
+        "authors": null,
+        "categories": [
+          "cs.CV",
+          "math.AP",
+          "math.DG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.05485v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Remco Duits, Finn Michael Sherry, Leanne Vis, Luis Albert Zavala Mondrag\\'on",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multi-Scale Roto-Translational Total Variation",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

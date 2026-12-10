@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.15284",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Meal delivery platforms control the delivery urgency faced by hired couriers through order assignment. Assigning an order to a busy hired courier delays service and increases the speed required to meet its deadline, which we call implied speed. Outsourcing the order to a gig courier relieves this urgency and preserves hired capacity for future orders, but incurs an additional cost. We study how platforms should use gig capacity to limit the delivery urgency created when orders wait for busy hired couriers, while controlling outsourcing cost. We formulate an infinite-horizon, average-cost Markov decision process embedded at order arrivals and fit an empirical relationship between implied and realized speed using real-world data. We propose an implied speed threshold policy and establish its stability, continuity of average cost in the threshold, and unimodality under shape conditions. An offline benchmark solved by column generation assesses the value of complete advance information and flexible assignment. A capacity relaxation gives a lower bound, and a queueing approximation built on it narrows the threshold search. In experiments, a myopic policy that uses a hired courier whenever feasible increases cost by up to 9.2% relative to the best threshold policy, whereas the threshold policy comes within 1.4%, on average, of a lookahead policy that optimizes over a few future arrivals but requires substantially more computation. Moderate estimation errors have little cost impact, while a larger hired fleet in a zone substantially reduces cost even at the same demand per courier. Our results suggest that managers can approach the performance of a complex lookahead assignment policy using a simple implied speed threshold with substantially less computational effort.",
+        "abstract_url": "https://arxiv.org/abs/2612.15284v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15284",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15284v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Dongyang Xia, Alejandro Toriello, Shadi Sharif Azadeh",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Urgency-Aware Order Assignment for On-Demand Meal Delivery Platforms",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

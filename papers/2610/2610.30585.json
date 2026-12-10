@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2610.30585",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For the method of successive approximations (MSA), a fundamental challenge is that the stochastic maximum principle (SMP) provides an optimality condition rather than a descent rule. To overcome this difficulty for nonconvex stochastic control problems, we develop a soft-update MSA (SU-MSA) with a second-order-adjoint correction of the Hamiltonian and its scalable neural realization called DeepSMP. Without artificial regularization, an explicit stepsize rule is derived to guarantee monotone cost convergence and asymptotic satisfaction of the global SMP condition. We further show that the second-order adjoint reshapes the optimization landscape of the MSA subproblem. For a class of nonconvex problems, the same action can be a strict local minimizer of the proximity-penalized Hamiltonian commonly used to stabilize MSA, yet a strict local maximizer of the corrected Hamiltonian. DeepSMP learns the adjoints directly and updates the policy along frozen trajectories, avoiding the long-horizon gradient chaining that can cause vanishing or exploding gradients in direct approximation and the value-function differentiation in Howard policy iteration. In high dimensions, DeepSMP outperforms baseline methods on test problems with controlled diffusion, attaining substantially lower costs in fewer iterations with consistently low variance. On a 20-dimensional double-well problem, DeepSMP attains a lower mean validation cost after 500 actor updates than either baseline reaches after 29,000.",
+        "abstract_url": "https://arxiv.org/abs/2610.30585v2",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.30585",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.30585v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Shaolin Ji, Xinmeng Liu",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Soft-Update MSA for Nonconvex Stochastic Optimal Control: Theory and Algorithms",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.15390",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Linear programming is a cornerstone of optimization, yet classical polynomial-time methods depend on the binary encoding length of the input data. Answering Smale's ninth problem, OpenAI (2026) recently gave the first deterministic strongly polynomial algorithm for general linear programs $\\max\\{c^{\\mathsf T}x : Ax\\le b\\}$ with arbitrary real coefficients $A\\in\\mathbb{R}^{m\\times n}$, $b\\in\\mathbb{R}^m$, and $c\\in\\mathbb{R}^n$. Writing $N=\\Theta(m+n)$ for the combined problem dimension, their construction traverses $O(N^{60}\\log(NR+1))$ search-tree nodes per price search and incurs a large polynomial total operation count. In this paper, we present a deterministic strongly polynomial algorithm that runs in $O(nm^2 + m^{50})$ total exact arithmetic, comparison, and charged control operations for $m\\ge 1$, while reducing the search-tree size to $O(m^{36}\\log(mR+1))=O(m^{40})$ and maintaining intermediate rational bit lengths polynomial in the input length and dimension. Our speedup combines four components: augmented column-space reduction, strong numerical calibration oracles, star-network pricing with payable contraction, and contracted history via shared one-dimensional pairwise sources.",
+        "abstract_url": "https://arxiv.org/abs/2612.15390v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.15390",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15390v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Yanyi Li, Jinqi Tang, Cong Fang",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Strongly Polynomial Linear Programming in $O(nm^2 + m^{50})$ Operations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

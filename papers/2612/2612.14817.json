@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.14817",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Joint source-channel coding (JSCC)is a key technique of semantic communications. This paper proposes SRNLJSCC. Structurally, self-referential nested learning (SRNL) is adopted as the sequence operator, and the encoder and decoder are built from SRNL-CA blocks (SRNL with channel adaptation) in a multi-stage structure whose resolution decreases stage by stage. The operator takes matrix memories as its state, and the key, value, update step size and retention factor are each generated from its own memory, so that the stored content and the rule that updates it evolve together. For channel adaptation, an additive memory injection of channel state information (CSI-AMI) is proposed: the channel state information is written into the entry of every chunk of the matrix memories with learnable coefficients; the channel condition thus reaches the key, value and readout through the generation path of the operator itself, and no adaptation module has to be added. The decay rate across chunks is analyzed, and the refresh interval of the channel state information writes is determined from it. Experiments on CelebA show that, under the same channel bandwidth ratio, SRNLJSCC attains higher peak signal-to-noise ratio (PSNR) and multi-scale structural similarity (MSSSIM) than MambaJSCC, whose sequence operator is a generalized state space model, and than SwinJSCC with adaptive modules over the 1--20 dB test range, while its learned perceptual image patch similarity (LPIPS) is comparable to the former and better than the latter; at 20 dB the PSNR gain over MambaJSCC is $0.71$ dB, and the number of parameters is $71\\%$ of that of SwinJSCC w/ SA.",
+        "abstract_url": "https://arxiv.org/abs/2612.14817v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.14817",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "eess.IV",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14817v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Zhuoya Jia",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "SRNLJSCC: Adaptive Deep Joint Source-Channel Coding with Self-Referential Nested Learning",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

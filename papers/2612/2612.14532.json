@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.14532",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We extend the first-order equivalent static loads (FESL) method to density-based topology optimization (TO) of structures under transient loads. This formulation solves a reference transient optimization problem through a sequence of sub-problems in which the response is approximated to first order. In each sub-problem, the dynamic response is approximated with first-order equivalent static loads. The gradient of these loads is computed by means of direct sensitivity analysis, which marches forward in time alongside the response analysis. In its standard form, direct analysis is prohibitively expensive both in terms of memory and computation. We therefore use an approximate approach that relies on two components: the first is patch-averaged direct sensitivity analysis (PADSA), which groups design densities into patches and thereby reduces the number of sensitivity analyses required. The second component consists of projecting the sensitivity systems onto a coarse-grid subspace (CGS), reducing the size of each solve. The two approximations can be combined freely, and the transient response itself is computed exactly on the reference mesh. We demonstrate that with this approximation, the FESL method can be used to solve transient TO problems. The numerical examples include both 2-D and 3-D optimization problems, where FESL is compared to the conventional adjoint-in-time approach. In all examples, FESL requires five to ten times fewer transient analyses and reaches final designs in similar or shorter computation time.",
+        "abstract_url": "https://arxiv.org/abs/2612.14532v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.14532",
+        "authors": null,
+        "categories": [
+          "cs.CE",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14532v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Hendrik J. Algra, Nicol\\`o Pollini",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Transient topology optimization with first-order equivalent static loads via approximate direct sensitivity analysis",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

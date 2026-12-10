@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2611.02867",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the characteristic Galerkin-type semi-Lagrangian discontinuous finite element (CSLDG) method for conservative linear transport equations. When the characteristic maps and upstream regions are exact, each update of the ideal CSLDG scheme is equivalent to exact conservative transport of the current numerical solution followed by L^2 projection onto the background DG space. The conventional estimate obtained by accumulating projection errors over successive time steps loses one order when \\Delta t\\asymp h, but this loss does not represent the actual accuracy of the scheme. For smooth velocity fields A(x,t) on a common periodic lattice, we construct local correctors used only in the analysis on uniform Cartesian meshes, assuming that \\Delta t/h is fixed and that every component of the local Courant vector remains uniformly separated from the integers throughout the space-time domain. We prove strict contraction of the reference-cell transport-projection operator on the zero-mean polynomial space, establish uniform solvability of the corrector equation and Lipschitz estimates with respect to its parameter, and control the difference between the exact flow map and a local frozen translation through weak integral moments. This yields a one-step residual of order O(h^{K+2}), and, while retaining the step-by-step update and the standard L^2-projected initial data, gives, for the P^K approximation, an optimal O(h^{K+1}) error bound. The velocity may depend on both space and time, and incompressibility is not required. An appendix extends the analysis to a compact-support setting, in which the velocity field and the solution need not share a common spatial period.",
+        "abstract_url": "https://arxiv.org/abs/2611.02867v3",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.02867",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.02867v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Zhengrong Xie",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal L^2 Error Estimates for CSLDG Ideal Numerical Solutions in Time-Dependent Compressible Periodic Flows",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

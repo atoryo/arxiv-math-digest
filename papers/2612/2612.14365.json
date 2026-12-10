@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.14365",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Robot policy refinement aims at improving a selected behavioral quality of a pretrained policy while retaining its other useful features. As excessive modifications to the policy can compromise these features, refinement is inherently subject to a tradeoff between achieving greater improvement and limiting intervention. Users may wish to explore this tradeoff at deployment time without heavy computation. Principal Policy Refinement (PPR) uses a scaled action correction field as a residual policy. This allows users to adjust the intervention magnitude through the scaling factor at deployment time without retraining. We choose the principal right singular function of the policy-to-value sensitivity operator as the correction field. This choice maximizes local improvement in the refinement objective value per unit intervention effort under user-specified metrics. We develop a data-driven method to approximate the principal direction from nominal-policy rollouts. In simulation and hardware experiments spanning humanoid control and dexterous manipulation, the learned refinements yield meaningful behavioral improvements, while largely preserving the original behavior.",
+        "abstract_url": "https://arxiv.org/abs/2612.14365v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.14365",
+        "authors": null,
+        "categories": [
+          "cs.RO",
+          "cs.SY",
+          "eess.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14365v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Inkyu Jang, Ian Chuang, Gechen Qu, Chams Eddine Mballo, Ebonye Smith, Jason Jangho Choi, Claire Tomlin",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Principal Policy Refinement",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.14527",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Parcel lockers consolidate last-mile deliveries, but a compartment remains occupied until the customer collects the parcel, and the collection time is uncertain. Deposits made on one day may therefore restrict the capacity available on later days. We study the multi-period vehicle routing problem with lockers and stochastic pickup times, in which customers on a prescribed delivery day are either served at home or assigned to eligible lockers. Routes and assignments are determined before pickup times are observed, and a joint chance constraint bounds the probability of locker overflow over an extended horizon. Under unit parcel demands and independent, identically distributed dwell times, we prove that each locker's reliability depends only on its daily deposit counts and that joint reliability factorises across lockers. A finite dynamic program evaluates the resulting occupancy probabilities exactly, and a logarithmic transformation turns the joint chance constraint into a single linear risk-budget constraint over precomputed deposit trajectories. This yields a compact mixed-integer formulation of the true chance-constrained problem and an equivalent route-based reformulation whose columns specify a vehicle tour together with its complete daily locker deposits; both are strengthened by an assignment-level convex hull. The exact solution approach combines column generation with a deterministic resource-constrained pricing problem, reduced-cost column completion, and integer optimisation with exact reliability certification. On 40 instances with 40--60 customers and four or six lockers, the route-based method certifies optimality for all instances within a 3,600-second limit, compared with 17 for the compact formulation solved by a commercial solver, and reduces the aggregate capped computing time by 89.4\\%, at the price of higher memory use.",
+        "abstract_url": "https://arxiv.org/abs/2612.14527v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.14527",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14527v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Ze Zhou, Balazs Kulcsar",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "No room at the parcel locker? Multi-period vehicle routing with stochastic pickup times",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

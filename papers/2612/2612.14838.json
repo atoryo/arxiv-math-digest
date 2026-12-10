@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.14838",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "To cope with the costs of tuning hyper-parameters to train increasingly large neural networks, \\textit{hyper-parameter transfer} suggests to perform the exhaustive search on a smaller, surrogate network and applying the best-performing hyper-parameters to train the large, target model. While the existing literature has been focusing on achieving zero-shot hyper-parameter transfer for a learning rate that is constant throughout training, in this paper we focus on the ambitious goal of transferring a whole sequence of adaptive step sizes from the training of the small network to that of the target one. We tackle this challenge by first studying the behavior of the step sizes yielded by monotone and nonmonotone line searches when training neural networks with different widths/depths. In general, we find out that there does not exist a fixed transfer parameter that allows to re-align their dynamics, least of all the value 1 (i.e., the zero-shot transfer parameter). We thus develop an adaptive transfer method that performs a line search on the small network, scales the resulting step size by an adaptive transfer parameter, and employs this value directly as an adaptive learning rate on the target network. By introducing an adaptive transfer parameter defined as the ratio of the gradient norms of the two loss functions, we establish the same convergence guarantees as classical gradient descent on smooth nonconvex functions without performing a line search on the target model. We test the proposed adaptive transfer algorithm against state-of-the-art stochastic line searches applied directly on the target model and show that the former is very competitive with the latter, especially in terms of per-epoch runtime.",
+        "abstract_url": "https://arxiv.org/abs/2612.14838v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.14838",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14838v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Davide Pucci, Leonardo Galli, Matteo Lapucci, Holger Rauhut",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive Hyper-parameter Transfer for Adaptive Step Sizes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

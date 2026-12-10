@@ -2,7 +2,7 @@
   "arxiv_id": "2612.10799",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-10T04:58:35.703095+00:00",
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -81,6 +81,46 @@
         "title": "Stable harmonically enriched spectral elements forhigh-fidelity simulation",
         "updated_at": null,
         "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a stable harmonically enriched spectral element method that overcomes the finite-precision breakdown of Tchebycheffian B-splines (TB-splines) in high-fidelity simulation. As harmonic pairs accumulate, they lie nearly inside the polynomial subspace, and standard TB basis conversions lose digits to cancellation. We prove a nodal lifting theorem: for any fundamental period exceeding the reference interval, nodal values determine the enriched field uniquely and depart from the polynomial interpolant by a rank-$2m$ correction for $m$ harmonic pairs. Because this correction vanishes on the polynomial subspace, the enrichment is governed entirely by the harmonic remainders outside it. Our orthogonalized Legendre remainder (OLR) construction therefore computes these remainders analytically and orthogonalizes them before basis assembly, preserving the exact space while removing cancellation. In same-space tests, standard TB conversions degrade to $O(10^{-6})$ error at eight pairs, and neither endpoint normalization nor single-pair restriction removes this limit, whereas OLR stays near machine precision. For a Poisson problem on a multiply connected curved domain, the TB error degrades back toward $10^{-6}$ with more pairs, whereas OLR converges past $10^{-12}$ with 22-34% less online time than polynomial spectral elements. In three physical applications, OLR reaches errors below $10^{-10}$ in curved-basin acoustics and Vlasov-Poisson Landau damping with 20-50% less solution time at matched accuracy than polynomial spectral elements and single-pair TB, and resolves the overturning interface of a shoaling internal wave at coarse resolution against refined MITgcm solutions. Harmonic enrichment thus becomes reliable in finite precision across complex geometries and multiphysics problems.",
+        "abstract_url": "https://arxiv.org/abs/2612.10799v3",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.10799",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10799v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Mou Lin, Dongan Li, Xiaolin Bai, Shengli Chen",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stable harmonically enriched spectral elements for high-fidelity simulation",
+        "updated_at": null,
+        "version": 3
       },
       "metadata_status": "pending",
       "summary_status": "pending"

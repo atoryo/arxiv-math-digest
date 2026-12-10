@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2607.08753",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Mathematical progress relies on understanding proofs and adapting their ideas to new problems. Computer-generated arguments, whether from language models or numerical tools, can be unnecessarily complicated, obscuring which hypotheses are actually needed and how they combine to establish the result. Recent work on performance estimation problems has shown that performance bounds and complexity analyses of first-order optimization methods can be discovered by searching over a structured space of Lagrangian dual certificates. We cast the search for simpler proof structures as a second-stage optimization problem over these certificates. The objective is to minimize either the number of active hypotheses or the number of active residual terms, subject to certifying the desired bound. Our post-processing procedures use exhaustive sparsification, concave surrogates for set cardinality, and structured semidefinite programming (SDP) formulations to discover simple proofs and intermediate lemmas. These procedures yield a simpler proof of the classical worst-case function value guarantee for one-step gradient descent and autonomously prune hypotheses unnecessary for certifying the target bound to expose structured proof patterns for the fast gradient method. For the proximal point method and its accelerated variant, simpler proofs follow from potential functions recovered as intermediate lemmas. By distilling dense machine-generated certificates into compact proof structures, this workflow acts as a pre-processing step for the final proof, reducing the complexity that must be managed during human interpretation, reuse, and formalization.",
+        "abstract_url": "https://arxiv.org/abs/2607.08753v2",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2607.08753",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2607.08753v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Daniel Berg Thomsen, Manu Upadhyaya, Baptiste Goujaud, Aymeric Dieuleveut, Adrien Taylor",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Finding Simple Proofs for First-Order Optimization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2601.18425",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We analyze the convergence of generative diffusion models, accounting for initialization, score-matching, and discretization errors in sampling with the reverse-time stochastic differential equation (SDE). Our central tool is the iterative-wise general strong scheme, a broad class of discretization methods of arbitrary strong order, defined via index-wise tolerances on their Ito-Taylor coefficients. We prove a 2-Wasserstein convergence theorem for this entire class and general linear forward SDEs, reducing the analysis of any sampler to a finite checklist while retaining a large design space for the noise schedule. For dissipative reverse-time drifts, the discretization and score-matching errors become independent of the terminal time for sufficiently small step sizes. This holds despite the time-inhomogeneity of the reverse-time SDE and extends to weakly log-concave data. Our theorem covers Euler-Maruyama, the exponential integrator, and the explicit SRA family of derivative-free stochastic Runge-Kutta schemes of strong order 1.5, with any number of stages. To our knowledge, this yields the first end-to-end guarantees for SDE solvers of higher strong order than Euler--Maruyama. Experiments on Gaussian toy models and CIFAR-10 reproduce the predicted convergence orders. On ImageNet, an out-of-the-box SRA solver needs at least four times fewer score evaluations than Euler--Maruyama to reach the error floor. Code available at: https://github.com/emanuelpfarr/SSGDM.",
+        "abstract_url": "https://arxiv.org/abs/2601.18425v4",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2601.18425",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2601.18425v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Emanuel Pfarr, Radu Timofte, Frank Werner",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stochstic Sampling for Generative Diffusion Models: From Euler-Maruyama to Higher-Order Schemes",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

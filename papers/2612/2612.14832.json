@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.14832",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Large Language Models (LLMs) can now automate part of the formulation of Operations Research problems, but a structural limitation remains: a plausible, executable output does not guarantee that the mathematical model represents the original problem. We design and evaluate a hybrid LLM-expert pipeline that treats human time as a quantity to be minimized at a given level of accuracy, rather than as an implicit variable. The framework organizes the process into five stages (text enrichment, modeling and review, code generation with self-repair, independent programmatic validation, and learning through dual memory) and governs the transfer of control to the expert through explicit handoff rules derived from error taxonomies in the literature. Accuracy, human time, efficiency, stage-specific handoff rate and correction cost make the trade-off measurable. The evaluation uses twenty original IP and MILP problems with certified optimum, spanning ten domains and two difficulty levels, and compares the expert alone, three autonomous LLMs from different capability and cost tiers, and the three corresponding hybrid pipelines; a paired ablation isolates the effect of reusing accumulated corrections, and a real planning case addresses transferability. The contribution is an explicit allocation of tasks between model and expert: automation handles the repetitive and verifiable part of formulation, while the expert addresses the points where domain judgment is decisive.",
+        "abstract_url": "https://arxiv.org/abs/2612.14832v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.14832",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.SE"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14832v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Silvia Alonzo",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

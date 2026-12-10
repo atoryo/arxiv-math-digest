@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.15004",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Hyperparameter selection for variational inverse problems can be formulated as a bilevel optimization problem in which each evaluation of the outer objective requires solving one or several lower-level reconstruction problems. In large-scale inverse problems, solving these problems to high accuracy can be computationally expensive, while derivatives of the upper-level objective may be unavailable. We propose a bias-aware Bayesian optimization framework that explicitly accounts for the error introduced by inexact lower-level solves. The outer objective is modeled by a Gaussian process, while computable error bounds for the approximate inner solutions yield bounds on the resulting observation bias. We incorporate these bias bounds into Gaussian process confidence intervals and derive a corresponding bias-aware acquisition rule. We establish high-probability regret bounds and characterize accuracy schedules that preserve sublinear cumulative regret. We further adapt a confidence-gap optimality certificate to biased evaluations and establish sufficient conditions for finite termination with a prescribed accuracy guarantee. Numerical experiments on signal denoising and computed tomography demonstrate that adapting the accuracy of the inner solves can substantially reduce computational effort compared to fixed high-accuracy evaluations, while retaining accurate hyperparameter selection and informative optimality certificates.",
+        "abstract_url": "https://arxiv.org/abs/2612.15004v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15004",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15004v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Mike Baumann, Simone G\\\"ottlich, Simon Weissmann",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Bias-aware Bayesian Optimization for Bilevel Learning in Inverse Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

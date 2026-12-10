@@ -1,0 +1,57 @@
+{
+  "arxiv_id": "2508.18526",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A major open question in contemporary AI research is how to quantify the forms of reasoning neural networks can perform when perfectly trained. This paper answers this by interpreting reasoning tasks as compiling algorithms/circuits built on elementary operations, including first-order Boolean logical, tropical (max/min), algebraic $(+,\\times,\\div)$, and ordering ($<,=$) operations.\n  Our main result is a ``neural compilation theorem'' showing that any such circuit $\\mathcal{C}$ computing a function at finite precision can be exactly represented by a ReLU-MLP $\\Phi$ at the same level of precision, using roughly the same number of neurons as there are gates in $\\mathcal{C}$. Similarly, the depth and width of $\\Phi$ are proportional to the in-line and parallel time complexity of $\\mathcal{C}$. Critically, our constructive proof technique mirrors each sub-circuit structure of $\\mathcal{C}$ in $\\Phi$, ensuring the \\textit{interpretability} of the neural algorithmic reasoning (NAR) and quantifying the (internal/non-looped) chain-of-thought of $\\Phi$.\n  We illustrate the scope of our result as follows: 1) We construct a \\textit{single} neural network using $\\mathcal{O}(\\varepsilon^{-d})$ parameters which approximates every $\\omega$-uniformly continuous function on $[0,1]^d$ in the $L^1([0,1]^d)$-norm with error $\\omega(\\varepsilon)$; thus, our result implies universal approximation. 2) We then go further than traditional approximation theorems by applying our result to deduce that any Turing machine (resp. randomized Boolean map, the triangle detection problem on a $k$-vertex graph) stopped after $T$ rounds (resp. with $N$ Boolean gates) can be approximated by a ReLU MLP with $\\mathcal{O}(T^2\\log(T))$ (resp. $\\mathcal{O}(N)$, $\\mathcal{O}(k^3)$) non-zero parameters.",
+        "abstract_url": "https://arxiv.org/abs/2508.18526v3",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2508.18526",
+        "authors": [
+          "Anastasis Kratsios",
+          "Dennis Zvigelsky",
+          "Bradd Hart"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.CC",
+          "cs.LO",
+          "cs.NA",
+          "cs.NE",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2508.18526v3",
+        "primary_category": "cs.LG",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Anastasis Kratsios, Dennis Zvigelsky, Bradd Hart",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-08-25T21:55:37Z",
+        "title": "AI Reasoning Capabilities Quantified via Algorithmic Complexity: Finite-Precision ReLU-MLP Representations of Algorithms",
+        "updated_at": "2026-12-08T20:21:50Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

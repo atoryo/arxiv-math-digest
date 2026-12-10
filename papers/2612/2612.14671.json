@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.14671",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "An encoder observes a vector $s$ and sends a public message and a private message to a decoder that estimates $As$ for a fixed matrix $A$. Each message has its own bit budget. The public message and any shared public randomness together satisfy $\\rho$-zero-concentrated differential privacy. We measure worst-case expected squared error on a Euclidean ball and require privacy on the whole input space. For $0<\\rho\\le1/4$, we determine the minimax risk up to absolute constants for all singular values of $A$ and all pairs of nonnegative integer budgets. The rate is the larger of two terms. The first is the squared resolution of the task ellipsoid at the total bit budget. The second is a capped energy sum over the singular directions after reverse water filling at the private bit budget. For the lower bound, we choose a product prior by solving a spectral allocation problem. For the upper bound, we quantize a public estimate in the metric given by this allocation, then send a private correction. For fixed problem parameters, the minimum cost as the target error $E$ tends to zero is $(c_s d/2)\\log_2(1/E)+O(1)$, where $c_s$ is the cost per private bit and $d$ is the rank of $A$. A bounded public budget suffices to attain this leading term. Finite probability tables and a fixed number of random bits suffice for the same risk rate and privacy guarantee.",
+        "abstract_url": "https://arxiv.org/abs/2612.14671v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.14671",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.FA",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14671v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Qiushuang Liu, Ning Zhang",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimax Linear Recovery with Public and Private Communication under Concentrated Differential Privacy",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

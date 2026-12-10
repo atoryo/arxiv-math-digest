@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.13726",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper introduces the multifidelity Quasi-Monte Carlo (MFQMC) method and develops its theoretical foundation. Multifidelity methods leverage the correlation of a fixed high-fidelity model with cheaper low-fidelity models to improve the accuracy (respectively, cost) of estimating high-fidelity statistics, compared to single-fidelity approaches for the same computational budget (respectively, target accuracy). The MFQMC method replaces the sample points in a multifidelity Monte Carlo (MFMC) estimator (Ng and Willcox, 2014) by randomly shifted embedded lattice rules (Cools, Kuo, and Nuyens, 2006) to obtain an unbiased estimator of the high-fidelity expectation. For a root mean-square error demand of $\\varepsilon>0$, the MFQMC estimator has a sampling cost of nearly $O(\\varepsilon^{-1})$, which is provably better than the corresponding cost of $O(\\varepsilon^{-2})$ for MFMC. The paper proposes a model selection algorithm using pilot samples to choose a combination of models which minimizes the theoretical error bound and total cost, based on the theoretically derived optimal sample size for each model in the multifidelity ensemble. The MFQMC algorithm then adaptively increases the number of samples for the chosen models until a desired error or budget threshold is met. We compare the performance of the MC, QMC, MFMC, and MFQMC methods in estimating the expected ten-year change in the ice volume above floatation of Pine Island Glacier under uncertainties in the basal friction field.",
+        "abstract_url": "https://arxiv.org/abs/2612.13726v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.13726",
+        "authors": null,
+        "categories": [
+          "stat.CO",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13726v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Nicole Aretz, Michael B. Giles, Frances Y. Kuo, Dirk Nuyens, Karen Willcox",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multifidelity Quasi-Monte Carlo Methods",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

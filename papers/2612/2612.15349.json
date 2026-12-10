@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.15349",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Phase retrieval recovers the phase of a complex signal from intensity-only measurements. Conventional hardware requires interference with a reference source to reveal phase information. Alternative computational approaches often use non-convex optimization and lack guaranteed global convergence. The PhaseLift method addresses these challenges by lifting and reformulating the problem as a semidefinite program, enabling phase recovery from random intensity projections. Although PhaseLift has rigorous theoretical foundations, it is impractical in many applications because it requires several known projections of the information vector, which is not feasible at the physical layer. In this work, we present a programmable microwave hardware front-end for PhaseLift-compatible phase retrieval, combining analog unitary projections at the physical layer with digital semidefinite programming in post-processing. To this end, we use programmable microwave unitary circuits to perform the required structured pseudo-random projections of the information vector onto intensities for the PhaseLift algorithm. For the ten-port inputs tested experimentally, the reconstructions typically stabilized after approximately six programmed projections. Our results show a practical, local-oscillator-free path to phase retrieval in analog hardware, suggesting promising use in on-chip phase measurement and vector demodulation for microwave sensing, signal processing, and radar systems.",
+        "abstract_url": "https://arxiv.org/abs/2612.15349v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.15349",
+        "authors": null,
+        "categories": [
+          "physics.app-ph",
+          "cs.IT",
+          "math.IT",
+          "physics.optics"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15349v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Kevin Zelaya, Rasool Keshavarz, Negin Shariati, Mohammad-Ali Miri",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Robust Phase Retrieval via Programmable Unitary Projections",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

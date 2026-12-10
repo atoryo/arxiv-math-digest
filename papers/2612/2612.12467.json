@@ -2,7 +2,7 @@
   "arxiv_id": "2612.12467",
   "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-10T04:58:35.703095+00:00",
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -42,6 +42,47 @@
         "title": "Very Low-Precision Preconditioners for Least Squares on GPUs",
         "updated_at": null,
         "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Recent GPUs multiply 4-bit and 8-bit matrices faster than 16-bit matrices. Solving a tall regularized least-squares problem by the normal equations, as in kernel models of large scientific data sets, spends most of its time forming the Gram matrix. At 4 or 8 bits that matrix can only precondition an iterative solver on the unrounded data, and existing rounding error theory does not say when it is accurate enough. We characterize each entry's rounding error by its mean, variance, and bound, which yields one error bound for the regularized Gram matrix across floating-point, block floating-point, and fixed-point formats. Stochastic rounding adds the squared rounding errors to the diagonal, and the conversion measures and removes them exactly. For bounded entries and rounding steps at a fixed feature count and fixed positive regularization parameter, the rounding part of the bound then shrinks as $m^{-1/2}$ in the row count $m$. Additional rows make up for a coarser format, whereas the bias of round to nearest can persist however many rows are added. The analysis gives a criterion that chooses the format before the solve, and the Cholesky factor of the rounded Gram matrix preconditions LSQR on the original data. In every tested configuration that this criterion marks eligible on NVIDIA B300 and H200 GPUs, the accuracy target is met within three data passes. With 8,192 or more stored features, the solver runs up to $2.3\\times$ faster than the fastest baseline built on a 16-bit Gram matrix and up to $4.1\\times$ faster than TF32.",
+        "abstract_url": "https://arxiv.org/abs/2612.12467v2",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.12467",
+        "authors": null,
+        "categories": [
+          "cs.PF",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12467v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Joseph McLaughlin, Willow Holton, Jee Choi",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Very Low-Precision Preconditioners for Least Squares on GPUs",
+        "updated_at": null,
+        "version": 2
       },
       "metadata_status": "pending",
       "summary_status": "pending"

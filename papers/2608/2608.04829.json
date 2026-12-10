@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2608.04829",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Reconstructing unknown electromagnetic sources from far-field radiation patterns is a fundamental inverse problem with broad applications in biomedical imaging, non-destructive testing, and telecommunications. In practical settings, however, collecting dense multi-frequency far-field measurements at the Nyquist sampling rate is often infeasible. Under-sampled or sparse data leave Fourier modes unobserved and enlarge the effective null space of the source-to-measurement operator, creating severe artifacts in direct reconstruction. To overcome this limitation, we present a two-stage reconstruction strategy using an approximate finite-rate of innovation (FRI) inspired structured-spectral prior for suitable spatially localized geometrically sparse sources. In the first stage, we construct an associate wrap-around structured Hankel matrix. By exploiting an approximately low-rank Hankel structure when the source spectral prior is suitable, we enrich the sub-sampled data. To that end, we convert missing multi-frequency far-field data recovery into a constrained matrix completion task solved via Annihilating Filter-based Low-rank Hankel Matrix Completion Approach (ALOHA). In the second stage, a Fourier inversion scheme reconstructs the current source density from the enriched dataset. Extensive numerical evaluations on electromagnetic source models show that our enrichment framework reduces under-sampling artifacts in the tested synthetic free-space configurations. The method delivers accurate and stable reconstructions under high sub-sampling rates and strong noise conditions ($10$ dB SNR), outperforming the specific scale-normalized complex 3D DCT-$\\ell_1$ baseline. Additional comparisons show that joint group-$\\ell_1$ can outperform ALOHA at higher sampling rates, while dense and diffuse source configurations expose pronounced limitations.",
+        "abstract_url": "https://arxiv.org/abs/2608.04829v2",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.04829",
+        "authors": null,
+        "categories": [
+          "math-ph",
+          "cs.IT",
+          "math.IT",
+          "math.MP",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.04829v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Atyab Khalifa Al-Shaqsi, Heba Mohammed Al-Subhi, Ahmad Alameldin, Xianchao Wang, Shujaat Khan, Abdul Wahab",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multi-frequency far-field data enrichment for electromagnetic source reconstruction",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

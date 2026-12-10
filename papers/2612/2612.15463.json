@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.15463",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose a Bregman proximal point method with bound identification, called BIPPA, for discrete linearly constrained optimal transport. Its tailored bounded entropy kernel keeps the entries of the transport matrix within their bounds and the slack variables of the inequality side constraints positive through its domain without introducing additional dual variables. BIPPA first applies inexpensive block coordinate updates to all entries and uses the resulting reduced costs to fix entries at zero or at their upper bounds. On the remaining entries, it then solves the proximal subproblems by a Newton conjugate gradient method, releases incorrectly fixed entries by pricing, and stops based on the KKT residual of the original problem. Under the Slater condition and exact proximal steps, we prove eventual identification of reduced-cost signs and of the inequality constraints active at all optimal solutions, and $R$-linear or $R$-superlinear convergence of the KKT residual. If the reduced problems also satisfy the Slater condition, BIPPA terminates after finitely many steps with the required accuracy. In our experiments on eleven test problems from four classes, BIPPA achieves substantial computational savings over state-of-the-art solvers on CPU and GPU platforms and solves instances with approximately 268 million variables to a relative KKT residual of $10^{-8}$ in less than two minutes on a single NVIDIA GeForce RTX 3090 GPU.",
+        "abstract_url": "https://arxiv.org/abs/2612.15463v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15463",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15463v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Di Hou, Tianyun Tang, Kim-Chuan Toh",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

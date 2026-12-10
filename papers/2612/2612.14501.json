@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.14501",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Efficient multiple access has long been a fundamental objective of wireless communication systems. Recently, deep joint source-channel coding (DeepJSCC) has emerged as a promising paradigm for semantic communication, yet extending it to scalable multiple-access scenarios remains challenging. In a multi-user system with a shared encoder, however, the interfering features follow a structured distribution similar to that of the desired feature, making inter-user interference more detrimental than Gaussian noise of the same power and complicating theoretical analysis. Existing learning-based multiple-access schemes either employ user-specific models, thereby limiting scalability, or randomize the inter-user interference without reducing its power or improving the effective signal-to-interference-plus-noise ratio (SINR). To overcome these limitations, we propose scalable semantic division multiple access (SSDMA), in which all users share a common DeepJSCC model and transmit over fully overlapping channel resources. At the transmitters, user-specific interleavers provide lightweight access signatures and transform the structured inter-user interference into Gaussian-like noise. Exploiting the reversibility of interleaving, we further develop a diffusion-Transformer-assisted successive interference cancellation (SIC) receiver that iteratively estimates and cancels the inter-user interference. Extrinsic-information extraction and damping are further incorporated to stop correlated errors from accumulating across iterations. We characterize this reconstruction-denoising tradeoff via a distortion lower bound over Gaussian channels, and predict the receiver's final SINR through a fixed-point analysis. Experiments over AWGN and Rayleigh fading channels show that SSDMA substantially outperforms existing multi-user DeepJSCC schemes.",
+        "abstract_url": "https://arxiv.org/abs/2612.14501v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.14501",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14501v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Maojun Zhang, Yulin Shao, Jianhao Huang, Guangxu Zhu, Kaibin Huang",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Scalable Semantic Division Multiple Access",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

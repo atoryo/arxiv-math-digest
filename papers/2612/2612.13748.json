@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.13748",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Efficient computation on modern hardware, including CPUs and GPUs, requires effective use of parallel features such as SIMD instructions and multiple cores. On Arm CPUs, Arm Neon and SVE2 can be used to accelerate basic linear algebra computations. This paper demonstrates how IEEE binary32- and binary64-based multi-component-type multiple-precision arithmetic can be accelerated with Arm SIMD instructions through benchmark tests on three Arm CPUs -- Cortex-X925, Snapdragon X Plus (Oryon), and Cortex-A76 -- and compares the results with those obtained on x86 CPUs. The branch-free extended-precision algorithms of Zhang and Aiken are key to enabling fully vectorized implementations, because they contain no data-dependent conditional branches. Two of the three machines do not support SVE, and on the third the SVE vector length is equal to Neon's $128$ bits, suggesting that Neon is the more practical SIMD target. We also show that the benefit of switching to a fused multiply-add depends on architectural factors beyond SIMD width alone. As one application, we demonstrate that the optimized basic linear algebra computations accelerate a direct solver: LU decomposition and forward/backward substitution are accelerated by up to $18.0$ and 11.1 times, respectively, on three Arm CPUs while preserving the order of the numerical error.",
+        "abstract_url": "https://arxiv.org/abs/2612.13748v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.13748",
+        "authors": null,
+        "categories": [
+          "cs.PF",
+          "cs.MS",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13748v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Tomonori Kouya",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Performance Evaluation of Multiple-Precision Floating-Point Basic Linear Algebra Computations Optimized for Arm CPUs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

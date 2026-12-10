@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2602.14830",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper presents a detailed convergence and performance analysis of a recently developed approximate Newton-type fully distributed optimization method for $L$-smooth, $\\mu$-strongly convex local loss functions, called Network-GIANT (inspired by the Federated learning algorithm GIANT possessing mixed linear-quadratic convergence properties). Network-GIANT has been empirically seen to achieve faster linear convergence properties compared to its gradient-based counterparts, and several other existing second order distributed algorithms, while having the same communication complexity (per iteration) as its first order distributed counterparts. We first explicitly characterize a global linear convergence rate for Network-GIANT, which can be computed as the spectral radius of a $3 \\times 3$ matrix dependent on $L$, $\\mu$, and the spectral norm ($\\sigma$) of the consensus matrix of the underlying undirected graph. We provide an explicit bound on the step size parameter $\\eta$, below which this spectral radius is guaranteed to be less than $1$. Furthermore, we derive a mixed linear-quadratic inequality based upper bound for the optimality gap norm, and provide a rigorous proof of a local asymptotic convergence rate of $1 - \\eta \\big(1 - \\frac{\\gamma}{\\mu}\\big)$ given the Hessian approximation error $\\gamma < \\mu$, which formally explains the faster convergence rate of Network-GIANT. Numerical experiments are carried out with a reduced CovType dataset for binary logistic regression over a variety of graphs, including heterogeneous data distributions, to illustrate the above theoretical results.",
+        "abstract_url": "https://arxiv.org/abs/2602.14830v3",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2602.14830",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.SY",
+          "eess.SP",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2602.14830v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Souvik Das, Luca Schenato, Subhrakanti Dey",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On Convergence Analysis of Network-GIANT: An approximate Hessian-based fully distributed optimization algorithm",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

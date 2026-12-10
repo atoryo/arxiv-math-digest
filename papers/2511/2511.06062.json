@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2511.06062",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Consider recovering a rank-one tensor of size $n_1 \\times \\cdots \\times n_d$ from exact or noisy observations of a few of its entries. Injectivity of the observation map requires at least $n-d+1$ observations, where $n=\\sum_{i=1}^d n_i$. Existing polynomial-time recovery guarantees under random sampling typically operate at the $O(\\sqrt{N~\\mathrm{polylog}~n})$ sampling scale and impose incoherence or related assumptions, where $N=\\prod_{i=1}^d n_i$. This leaves a substantial gap between injectivity and existing recovery guarantees. We investigate whether convex relaxations can achieve exact and stable recovery under deterministic observation patterns with as few observations as required for injectivity. We propose new semidefinite programming (SDP) formulations for this problem. Assuming that the noiseless observed entries are nonzero, we derive deterministic combinatorial conditions on the observation mask $\\Omega$ under which our SDPs solve the exact completion and achieve robust recovery in the noisy regime. These conditions can be met with as few as $n-d+1$ observations for special masks. For matrices, the propagation conditions are equivalent to unique recovery. We further construct weighted SDPs under weaker propagation assumptions and establish deterministic stability guarantees for the penalized formulation. Our results apply to tensors of arbitrary order, without incoherence assumptions or randomness of the mask. Moreover, under a mild dimensional condition, uniform random sampling satisfies our deterministic conditions with high probability with $O(\\sqrt{N\\log n})$ expected observations. Preliminary computational experiments illustrate the performance of the formulations when observations are limited.",
+        "abstract_url": "https://arxiv.org/abs/2511.06062v2",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2511.06062",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2511.06062v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Diego Cifuentes, Zhuorui Li",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Solving exact and noisy rank-one tensor completion with semidefinite programming",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

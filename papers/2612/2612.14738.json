@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.14738",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Tube model predictive control (MPC) based on robust control contraction metrics (RCCMs) offers a convex synthesis of the ancillary feedback and the tube, which is attractive for nonlinear systems. For state-dependent metrics, however, the feedback requires a minimizing geodesic between the nominal and the true state at every time instant, whose computation is a nonconvex optimization problem. This paper presents a discrete-time RCCM-based tube MPC scheme that does not require online computation of geodesics. We show that the robust contraction property and the constraint tightening of discrete-time RCCMs hold along any piecewise continuously differentiable curve, with the same constants as for minimizing geodesics. This result allows for a new initialization in which the nominal initial state is optimized along an admissible curve between the predicted and the measured state. We prove recursive feasibility, constraint satisfaction and input-to-state stability of the true nonlinear system in closed loop, using standard nominal MPC terminal ingredients. A tightening-aware RCCM synthesis minimizes an upper bound on the constraint tightening. All curves are obtained by energy comparisons with a straight line, so that only the MPC problem is solved online. The approach is illustrated on a pendulum with a polynomial prediction model and on an omnidirectional robot with a learned bilinear Koopman model and obstacle constraints.",
+        "abstract_url": "https://arxiv.org/abs/2612.14738v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.14738",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14738v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Thomas O. de Jong, Mircea Lazar",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

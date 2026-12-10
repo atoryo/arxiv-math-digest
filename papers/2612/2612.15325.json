@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.15325",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When several links in a network fail, a minimum cut gives the smallest number of failures that can disconnect two terminals. It does not tell us which other combinations also cause disconnection or whether two protection options with the same minimum cut size leave different numbers of outage scenarios. The family of minimal cuts answers these questions, but it can be exponentially large. We propose two algorithms to enumerate all minimal cuts between a source and a sink in an undirected network. The articulation-based algorithm (ABA) classifies the candidate vertices of the current sink shore in one depth-first search. The Hybrid algorithm instead tests the candidates individually when the candidate set is small. Both algorithms use the same branching rule to enumerate each cut once. We establish their correctness and time complexity and calibrate the Hybrid threshold separately from the final comparison. On 192 random instances, ABA and Hybrid-2 achieved geometric-mean speedups of 1.128 and 1.145 over the 2020 algorithm. The corresponding speedups on the 30 SNDlib instances completed by all three methods were 1.897 and 1.911. Both proposed methods also completed the six remaining SNDlib instances, for which the 2020 algorithm reached the two-hour limit. In a case study on the SNDlib GEANT topology, three single-link protection options increased the minimum cut size from five to six, but left between eight and sixteen distinct six-link outages that disconnect the selected terminal pair.",
+        "abstract_url": "https://arxiv.org/abs/2612.15325v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.15325",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15325v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Majid Forghani-elahabad, Mohammad K. Fallah, Min Xie",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Articulation-Based and Hybrid Algorithms for Enumerating Minimal s-t Cuts in Undirected Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

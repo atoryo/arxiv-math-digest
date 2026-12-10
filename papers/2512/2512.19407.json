@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2512.19407",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a Cartesian cut-cell finite-volume framework for sharp-interface two-phase diffusion problems in static geometries and prescribed interface motion on a fixed Cartesian grid. Following a two-fluid approach, one scalar field is solved independently in each phase and coupled through embedded interface conditions enforcing conservation and general jump laws. In the static setting, the governing equations are integrated over phase-restricted control volumes and surfaces, yielding conservative discrete divergence and gradient operators. Interface coupling is achieved by introducing a small set of interfacial unknowns per cut cell on the embedded boundary, so that the resulting algebraic system involves bulk and interfacial averages. A key feature of the method is that all operators are assembled from a reduced geometric description based on low-order moments (volumes, apertures), avoiding explicit construction of cut volumes. For moving interfaces, we extend the discrete balance to phase-restricted space-time control volumes over each time interval; swept volumes and apertures provide the geometric weights that account for cut-cell creation and destruction (fresh/dead-cell events) while preserving strict discrete conservation. The space-time formulation retains the algebraic structure of the static scheme, with motion entering only through local geometric weights and interface coupling operators. We validate the approach in steady and unsteady regimes, including curved embedded boundaries, Dirichlet/Neumann/Robin conditions, general jump laws and strong property and jump contrasts. The results demonstrate a super-linear convergence behavior, sharp enforcement of interfacial laws and excellent conservation properties, providing a robust building block for multiphase transport in evolving geometries and a foundation for future Stefan-type free-boundary extensions.",
+        "abstract_url": "https://arxiv.org/abs/2512.19407v3",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2512.19407",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.comp-ph",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2512.19407v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Louis Libat, Can Sel\\c{c}uk, Eric Ch\\'enier, Vincent Le Chenadec",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A space-time Cartesian cut-cell method for two-phase diffusion problems using a two-fluid approach",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

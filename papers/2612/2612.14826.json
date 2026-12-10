@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.14826",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Space-filling curves (SFCs) are a powerful tool for scalable adaptive mesh refinement, but existing SFC implementations are often specialized to individual element types. In this paper, we introduce a new SFC for a general class of elements that combines the Morton SFC for hexahedral elements with the Freudenthal-Kuhn triangulation for simplices. By considering subsets of the inequalities $x_i \\leq x_j$, we construct SFCs for all common element shapes in up to three dimensions. The resulting construction can be implemented efficiently in a templated framework using bit operations and a small set of pre-generated lookup tables, allowing a common implementation for different element types. We demonstrate this approach through an implementation in the open-source library t8code and benchmark it on the CARO supercomputer. The new SFC shows performance increases of up to 40%, with a smaller memory footprint per element and a quarter of the lines of code compared to existing implementations.",
+        "abstract_url": "https://arxiv.org/abs/2612.14826v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.14826",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.DC",
+          "cs.MS",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14826v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Lukas Dreyer, Johannes Albrecht Holke, Sven Beuchler, Chiara Hergl",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Morton-Freudenthal-Kuhn space-filling curve for hybrid adaptive mesh refinement",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

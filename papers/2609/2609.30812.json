@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2609.30812",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Modern service platforms often show customers real-time congestion information before they decide whether to use a service. For example, food-delivery apps display estimated delivery times for restaurants, and healthcare systems post waiting times for hospitals. This creates an intertemporal tradeoff in service recommendation: directing a customer to a service may generate immediate value, but each additional customer lengthens the waiting time at that service and can make it less attractive to future customers. We model this tradeoff as a finite-horizon Markov decision process in which a platform recommends one of multiple services to every arriving customer, who then decides whether to join. These services, each represented by a queue, differ in revenue, popularity, and service speed. The platform aims to maximize expected revenue from customers who complete service within the horizon. We first show that optimal policies depend on the joint congestion state of the services, which leads to a curse of dimensionality. We develop three approximation algorithms that differ in how much information about this joint congestion state they use. First, we propose a quasi-polynomial-time approximation scheme that compresses the joint state into a histogram over service types and obtains near-optimal policies. Second, we propose an index-based greedy policy and show that it is a tight $1/2$-approximation, as it ignores the congestion externality imposed on later customers. Third, we propose an LP-guided policy that accounts for this externality by planning each service's queue-length distribution over the horizon, and show that it is a $(1-1/e)$-approximation. We further conduct numerical experiments to illustrate the strengths and limitations of the greedy and LP-guided policies.",
+        "abstract_url": "https://arxiv.org/abs/2609.30812v3",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.30812",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.30812v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Yi-Chun Akchen, Sena Asl{\\i} Bozkurt, Chen-An Lin",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Recommending Services to Congestion-Averse Customers: Near-Optimal and Constant-Factor Approximation Algorithms",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

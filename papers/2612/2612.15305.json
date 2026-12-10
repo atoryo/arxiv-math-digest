@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.15305",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Motivated by the success of GPU-based first-order solvers such as cuPDLPx, we revisit the problem of multi-commodity routing and network design (MCND) which arises in transportation and communication systems, among many other domains. We study the generalized continuous version of MCND with a path-based formulation, convex costs and resource constraints, where modelling flexibility comes with poor scaling in the number of paths. We propose a context-specific GPU Mirror-Prox solver (GPU-MP) adapted to the geometry of routing and resource decisions; and we enhance it with restarts, fast initialization and congestion-based steps to improve its performance. The mirror map, data layout and CUDA kernels are co-designed so that all operations remain closed-form and GPU-parallelizable. GPU-MP benefits from Mirror-Prox's $\\mathcal{O}(1/T)$ minimax convergence and logarithmic dependency on paths. It outperforms industry-grade solvers: experiments on a middle-mile logistics problem show that GPU-MP remains memory-feasible on large instances where Gurobi and cuPDLPx run out of memory, outperforms them in medium instances, and is comparable in smaller ones. Our approach represents the first design and implementation of a GPU realisation of Mirror-Prox for such MCND problems, highlighting the benefits of tailored GPU-FOMs.",
+        "abstract_url": "https://arxiv.org/abs/2612.15305v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15305",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15305v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Ngan Ha Duong, George Iosifidis, Ruth Misener, Georgios Paschos, Neil Yorke-Smith",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A GPU-Mirror-Prox Solver for Continuous Network Routing and Design",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

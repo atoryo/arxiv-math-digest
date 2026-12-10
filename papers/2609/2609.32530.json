@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2609.32530",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Activation steering adds a direction to the residual stream of a language model, usually the difference between the mean activations recorded with and without a desired behavior. A sandbagging model deliberately underperforms, so the activations with the desired behavior cannot be recorded. We introduce Activation Flow (ActFlow), which manufactures these activations from $k$ correct labels without fine-tuning. ActFlow sets target logits that rank each labeled item's correct answer first, and moves the logits toward them along a straight line by adding one vector $x$ to all $k$ residual streams at one layer. We prove that the map from the residual stream to the logits is a submersion at a generic point, so the minimum-norm flow is unique and lands on the fiber of the target logits. We also introduce ActFlow$_5$, which instead keeps only the top five singular directions of the Jacobian at each step. We test both on three instruction-tuned models, each made to sandbag by a prompt, a password-locked LoRA, and RL. At $k=40$, ActFlow$_5$ raises the mean held-out ARC-Easy accuracy over the nine sandbagging models from $0.12$ to $0.82$, against $0.77$ for gradient descent, $0.68$ for the minimum-norm flow, and $0.91$ when the models are not sandbagging. Its vector $x$ has a smaller norm than that of gradient descent on eight of them, and its fit is about seven times faster. When the models are not sandbagging, ActFlow$_5$ lowers GSM8K accuracy by $0.10$, against $0.32$ and $0.38$ for two trained single-layer rank-one edits, and within a model an $x$ of larger norm does more damage.",
+        "abstract_url": "https://arxiv.org/abs/2609.32530v3",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.32530",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL",
+          "math.DG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.32530v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Hong Kiat Tan, Linh Le, David Williams-King",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Activation Flow: Manufacturing Activations for Steering by Lifting Logit Paths",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

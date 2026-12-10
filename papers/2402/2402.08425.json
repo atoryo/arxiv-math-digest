@@ -1,0 +1,56 @@
+{
+  "arxiv_id": "2402.08425",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this paper, we are concerned with estimating the joint probability of random variables $X$ and $Y$, given $N$ independent observation blocks $(\\boldsymbol{x}^i,\\boldsymbol{y}^i)$, $i=1,\\ldots,N$, each of $M$ samples $(\\boldsymbol{x}^i,\\boldsymbol{y}^i) = \\bigl((x^i_j, y^i_{\\sigma^i(j)}) \\bigr)_{j=1}^M$, where $\\sigma^i$ denotes an unknown permutation of i.i.d. sampled pairs $(x^i_j,y_j^i)$, $j=1,\\ldots,M$. This means that the internal ordering of the $M$ samples within an observation block is not known. We derive a maximum-likelihood inference functional, propose a computationally tractable approximation and analyze their properties. In particular, we prove a $\\Gamma$-convergence result showing that we can recover the true density from empirical approximations as the number $N$ of blocks goes to infinity. Using entropic optimal transport kernels, we model a class of hypothesis spaces of density functions over which the inference functional can be minimized. This hypothesis class is particularly suited for approximate inference of transfer operators from data. We solve the resulting discrete minimization problem by a modification of the EMML algorithm to take additional transition probability constraints into account and prove the convergence of this algorithm. Proof-of-concept examples demonstrate the potential of our method.",
+        "abstract_url": "https://arxiv.org/abs/2402.08425v2",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2402.08425",
+        "authors": [
+          "Florian Beier",
+          "Hancheng Bi",
+          "Clément Sarrazin",
+          "Bernhard Schmitzer",
+          "Gabriele Steidl"
+        ],
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2402.08425v2",
+        "primary_category": "stat.ML",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Florian Beier, Hancheng Bi, Cl\\'ement Sarrazin, Bernhard Schmitzer, Gabriele Steidl",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2024-02-13T12:52:41Z",
+        "title": "Transfer Operators from Batches of Unpaired Points via Entropic Transport Kernels",
+        "updated_at": "2026-12-09T08:43:15Z",
+        "version": 2
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

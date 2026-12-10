@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.13747",
+  "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-10T06:58:48.649763+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-10T00:00:00-05:00",
+          "item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a hybrid Monte Carlo-discrete ordinates method for linear transport based on a labeled particle decomposition. The method combines explicit-scattering Monte Carlo, hybridized Monte Carlo, and a deterministic S_N clean-up solve. In explicit mode, scattering is sampled directly; in hybridized mode, particles stream without sampled scattering, and the removed scattering contribution is accumulated as a deterministic source. We focus on a scatter-history-based switching rule, in which particles transfer to hybridized mode after N_s collisions, and also demonstrate several alternative handoff policies. Relabeling from the deterministic representation back to particle form reconstructs the particle population while preserving source accounting, which allows the work split to be reset from step to step and supports quasi-Monte Carlo sampling on fixed-dimensional source variables. Numerical results on steady and transient benchmarks show that finite-N_s hybrids can improve the effectiveness of source-sampled quasi-Monte Carlo while providing a practical lever for redistributing work between the particle and deterministic stages. The resulting framework opens a broad policy design space for balancing accuracy, cost, and implementation priorities.",
+        "abstract_url": "https://arxiv.org/abs/2612.13747v1",
+        "announcement_date": "2026-12-10",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.13747",
+        "authors": null,
+        "categories": [
+          "stat.CO",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-10T06:58:48.649763+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.13747v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-10T06:58:48.707481+00:00",
+        "rss_creator": "Johannes Krotz, Ryan G. McClarren",
+        "rss_item_pub_date": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Labeled-particle hybrid Monte Carlo-discrete ordinates transport with quasi-Monte Carlo sampling",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
