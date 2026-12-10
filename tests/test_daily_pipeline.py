@@ -1,0 +1,185 @@
+"""固定した対象日で評価・要約・配信と障害復旧を模擬する。"""
+
+import json
+import os
+import sys
+import unittest
+from datetime import timedelta
+from functools import partial
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import Mock, patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+import daily_pipeline as dp
+from digest_history import paper_path, read, write
+from history_branch import git
+from test_independent_review import scored
+from test_gemini_summary import response
+
+DAY = dp.date(2026, 12, 8)
+START, END = dp.window(DAY)
+
+
+class DailyTests(unittest.TestCase):
+    def setUp(self):
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        git(self.root, "init", "-q")
+        write(self.root / "cursor.json", {})
+        for i in range(48):
+            timestamp = START + timedelta(minutes=30*i+13)
+            write(self.root / "runs/2026-12" / f"{i}.json", dict(
+                retrieved_at=timestamp.isoformat(), rss_status="success",
+                metadata_retry=dict(attempted=0, succeeded=0, failure_count=0)))
+        self.webhook = Mock()
+        self.env = patch.dict(os.environ, GEMINI_API_KEY="fixture-key", GEMINI_BILLING_DISABLED="true",
+                              GEMINI_VERIFIED_FREE_MODELS=dp.summarize.SMOKE_MODEL)
+        self.env.start()
+        self.addCleanup(self.env.stop)
+        self.commit()
+
+    def commit(self):
+        git(self.root, "add", ".")
+        git(self.root, "-c", "user.name=test", "-c", "user.email=test@example.invalid",
+            "commit", "--allow-empty", "-qm", "fixture")
+
+    def paper(self, n, when=START):
+        identifier = f"2612.{n:05}"
+        meta = dict(arxiv_id=identifier, version=1, title="A curve", abstract="We study curves.",
+                    categories=["math.AG"], primary_category="math.AG")
+        write(paper_path(self.root, identifier), dict(arxiv_id=identifier, first_seen_at=when.isoformat(),
+              versions={"1": dict(metadata=meta, summary_status="pending", announcements=[{"type": "new"}])}))
+
+    def review(self, model, payload, *args):
+        return json.dumps(dict(papers=[scored(p["arxiv_id"]) for p in json.loads(payload)["papers"]])), {}
+
+    def execute(self, phase, **kwargs):
+        def summary(model, payload, options):
+            return json.dumps(dict(papers=[response(json.loads(payload)[0]["arxiv_id"])])), {}
+        tx = lambda fn: fn(self.root)
+        args = dict(evaluate=partial(dp.evaluate_research.run, send=self.review),
+                    summarize_fn=partial(dp.summarize.execute, send=summary), send=self.webhook)
+        return dp.pipeline(DAY, phase, tx, tx, END, **(args | kwargs))
+
+    def test_prepare_publish_resume(self):
+        self.paper(1)
+        self.paper(2, END)
+        self.commit()
+        planned = self.execute("plan")
+        self.assertEqual(planned["observed"], 1)
+        self.assertFalse((self.root / "daily-pipeline").exists())
+        self.assertEqual(self.execute("prepare")["counts"]["summary_complete"], 1)
+        self.webhook.assert_not_called()
+        report = self.execute("publish")
+        self.assertEqual(report["counts"]["already_sent"], 1)
+        self.assertEqual(report["outcome"], "with_candidates")
+        self.execute("publish")
+        self.webhook.assert_called_once()
+
+    def test_empty_gap_and_delayed_calendar(self):
+        self.assertEqual(self.execute("publish")["outcome"], "empty")
+        later = END + 3*dp.DAY
+        self.assertEqual(dp.choose_day(self.root, "publish", DAY, later), DAY + dp.DAY)
+        self.assertIsNone(dp.choose_day(self.root, "publish", DAY, END))
+        self.assertEqual(dp.choose_day(self.root, "recover", DAY, later), DAY + dp.DAY)
+        self.assertIn("observation_gap", dp.coverage(self.root, DAY+dp.DAY, later)["warnings"])
+        with self.assertRaises(ValueError):
+            dp.pipeline(DAY, "publish", None, None, END - timedelta(seconds=1))
+
+    def test_partial_recovery_and_unknown(self):
+        self.paper(1)
+        self.paper(2)
+        self.commit()
+        def partial_reviews(model, payload, *args):
+            papers = json.loads(self.review(model, payload)[0])["papers"]
+            papers[-1]["R"]["score"] = 42
+            return json.dumps(dict(papers=papers)), {}
+        self.execute("prepare", evaluate=partial(dp.evaluate_research.run, send=partial_reviews))
+        self.webhook.side_effect = TimeoutError
+        report = self.execute("publish")
+        self.assertIn("evaluation_incomplete", report["signals"])
+        self.assertIn("delivery_unknown", report["signals"])
+        self.execute("publish")
+        self.webhook.assert_called_once()
+        self.assertFalse(dp.state(self.root, DAY)["retryable"])
+
+    def test_quota_and_system_stop(self):
+        self.paper(1)
+        self.commit()
+        for code in (429, 503, 504):
+            with self.subTest(code=code):
+                error = Exception()
+                error.code = code
+                with patch.object(dp.evaluate_research, "api_failure", return_value=f"http_{code}"):
+                    report = self.execute("prepare", evaluate=partial(dp.evaluate_research.run,
+                                          send=Mock(side_effect=error)))
+                self.assertIn("review_stopped", report["signals"])
+                if code == 429:
+                    self.assertTrue(read(self.root / "gemini-usage/control.json")["stop"])
+                    from summary_recovery import manage
+                    key = read(self.root / "gemini-usage/control.json")["stop"]["request"]
+                    manage(self.root, "unlock", key, END)
+                    # 次の障害は独立した利用台帳で再現する。
+                    self.tearDown_fixture_for_next_case()
+                else:
+                    self.assertIn("transient_hold", report["signals"])
+                    self.tearDown_fixture_for_next_case()
+        with patch.object(dp, "HEADROOM", 400):
+            report = self.execute("prepare")
+        self.assertIn("budget_limited", report["signals"])
+        self.assertEqual(report["evaluation_requests"], 0)
+
+    def tearDown_fixture_for_next_case(self):
+        import shutil
+        for directory in ("research-reviews", "gemini-usage"):
+            shutil.rmtree(self.root / directory)
+
+    def test_late_metadata_preserves_valid_prepared_summary(self):
+        self.paper(1)
+        self.commit()
+        self.execute("prepare")
+        path = paper_path(self.root, "2612.00001")
+        document = read(path)
+        document["versions"]["1"]["metadata"]["primary_category"] = "math.NT"
+        write(path, document)
+        self.commit()
+        published = self.execute("publish")
+        self.assertEqual(published["evaluation_requests"], 0)
+        self.assertIn("evaluation_incomplete", published["signals"])
+        self.assertEqual(published["delivery"], {"sent": 1})
+
+    def test_unfinished_summary_carried_into_recovery(self):
+        self.paper(1)
+        self.commit()
+        def suspend(*args, result_report, **kwargs):
+            result_report.update(stop="quota_limit", reservations=0)
+            return 1
+        self.assertIn("budget_limited", self.execute("prepare", summarize_fn=suspend)["signals"])
+        due = self.execute("publish")
+        self.assertEqual(due["delivery_pending"], 1)
+        self.assertIn("summary_incomplete", due["signals"])
+        self.assertEqual(dp.choose_day(self.root, "recover", DAY, END), DAY)
+        self.assertEqual(self.execute("recover")["delivery"], {"sent": 1})
+        self.assertIsNone(dp.choose_day(self.root, "recover", DAY, END))
+        self.webhook.assert_called_once()
+
+    def test_dispatch_rerun_keeps_original_day_after_midnight(self):
+        self.assertEqual(dp.bind_dispatch(self.root, "123", "publish", DAY, END), DAY)
+        self.execute("publish")
+        self.assertEqual(dp.bind_dispatch(self.root, "123", "publish", DAY, END+dp.DAY), DAY)
+        self.assertEqual(dp.bind_dispatch(self.root, "124", "publish", DAY, END+dp.DAY), DAY+dp.DAY)
+
+    def test_expired_day_advances_with_auditable_gap(self):
+        tx = lambda fn: fn(self.root)
+        later = END + dp.DAY*8
+        result = dp.pipeline(DAY, "publish", tx, tx, later, send=self.webhook)
+        self.assertEqual(result["signals"], ["missed_deadline"])
+        self.assertEqual(dp.choose_day(self.root, "publish", DAY, later), DAY+dp.DAY)
+        self.webhook.assert_not_called()
+
+    def test_saved_failure_blocks_send(self):
+        with self.assertRaises(OSError):
+            dp.pipeline(DAY, "publish", Mock(), Mock(side_effect=OSError), END, send=self.webhook)
+        self.webhook.assert_not_called()

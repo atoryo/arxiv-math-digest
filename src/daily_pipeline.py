@@ -1,0 +1,419 @@
+"""初回観測の対象日を固定し、既存の評価・要約・配信を段階的に実行する。"""
+
+import argparse
+import json
+import os
+import shutil
+import time as clock
+import uuid
+from collections import Counter
+from datetime import UTC, date, datetime, time, timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from zoneinfo import ZoneInfo
+
+import daily_digest
+import deliver_digest
+import evaluate_research
+import independent_review
+import selected_summaries
+import summarize
+from digest_history import read, write
+from discord_sender import send_message
+from gemini_summary import CONFIG as GEMINI
+from history_branch import git, update
+from research_screen import PROFILE, screen
+from secondary_review import CONFIG as REVIEW
+from summary_inputs import fingerprint
+from summary_budget import day as quota_day, events
+
+JST = ZoneInfo("Asia/Tokyo")
+DAY = timedelta(days=1)
+RETRY_DAYS = 7
+HEADROOM = 20
+
+
+def window(day):
+    end = datetime.combine(day, time(9), JST)
+    return end - DAY, end
+
+
+def stamp(value):
+    parsed = datetime.fromisoformat(value)
+    if parsed.tzinfo is None:
+        raise ValueError("観測日時にタイムゾーンがありません")
+    return parsed
+
+
+def cohort(root, dest, day):
+    """日別母集団を一次選別の前に固定し、抜き取りや候補上限も日内で適用する。"""
+    start, end = window(day)
+    shutil.copyfile(root / "cursor.json", dest / "cursor.json")
+    count = 0
+    for path in (root / "papers").glob("*/*.json"):
+        if start <= stamp(read(path)["first_seen_at"]) < end:
+            target = dest / path.relative_to(root)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(path, target)
+            count += 1
+    return count
+
+
+def coverage(root, day, now):
+    start, end = window(day)
+    until = min(now, end)
+    times, gaps = [], set()
+    metadata = Counter()
+    for month in {start.astimezone(UTC).strftime("%Y-%m"), end.astimezone(UTC).strftime("%Y-%m")}:
+        for path in (root / "runs" / month).glob("*.json"):
+            event = read(path)
+            t = stamp(event["retrieved_at"])
+            gap = event.get("suspected_gap")
+            if gap and stamp(gap["end"]) > start and (not gap["start"] or stamp(gap["start"]) < until):
+                gaps.update(gap["reasons"])
+            if start <= t < until:
+                for key in ("attempted", "succeeded", "failure_count"):
+                    if key in event.get("metadata_retry", {}):
+                        metadata[key] += event["metadata_retry"][key]
+                if event["rss_status"] in ("success", "empty"):
+                    times.append(t)
+                else:
+                    gaps.add("rss_" + event["rss_status"])
+    edges = [start, *sorted(times), until]
+    if not times or any(b - a > timedelta(minutes=55) for a, b in zip(edges, edges[1:])):
+        gaps.add("observation_gap")
+    return dict(metadata=dict(metadata), successful_observations=len(times), warnings=sorted(gaps), closed=now >= end)
+
+
+def ledger_path(root, day):
+    return root / "daily-pipeline" / f"{day}.json"
+
+
+def state(root, day):
+    p = ledger_path(root, day)
+    return read(p) if p.exists() else dict(day=str(day), selections=[], attempts=[])
+
+
+def choose_day(root, phase, first, now):
+    """未処理の配信日を順に取り出す。遅延した実行でも途中の日を飛ばさない。"""
+    current = first
+    while state(root, current).get("published"):
+        current += DAY
+    if phase == "recover":
+        if window(current)[1] <= now < window(current)[1] + RETRY_DAYS * DAY:
+            return current
+        candidates = []
+        for p in (root / "daily-pipeline").glob("????-??-??.json"):
+            s = read(p)
+            d = date.fromisoformat(s["day"])
+            age = now - window(d)[1]
+            if s.get("published") and s.get("retryable") and timedelta(0) <= age < RETRY_DAYS * DAY:
+                candidates.append((s["attempts"][-1]["started"], d))
+        return min(candidates)[1] if candidates else None
+    start, end = window(current)
+    return current if now >= (start if phase == "prepare" else end) else None
+
+
+def bind_dispatch(root, run_id, phase, first, now):
+    """同一Actions runの再実行は、最初に確定した日（対象なしを含む）を使う。"""
+    if not run_id.isascii() or not run_id.isdecimal():
+        raise ValueError("Actions run IDが不正です")
+    path = root / "daily-pipeline/dispatch" / (run_id + ".json")
+    if path.exists():
+        saved = read(path)
+        if saved["phase"] != phase:
+            raise ValueError("保存済みの実行フェーズが一致しません")
+        return date.fromisoformat(saved["day"]) if saved["day"] else None
+    day = choose_day(root, phase, first, now)
+    write(path, dict(phase=phase, day=str(day) if day else None))
+    return day
+
+
+def review_settings():
+    cfg = json.loads(REVIEW.read_text())
+    return cfg | dict(method_version=independent_review.METHOD,
+                      legacy_output_budget=cfg["output_tokens_per_paper"],
+                      output_tokens_per_paper=cfg["independent_output_tokens_per_paper"],
+                      summary_rpd_headroom=HEADROOM, max_seconds=300, max_requests=20)
+
+
+def delivery_status(root, day):
+    path = deliver_digest.path(root, str(day))
+    papers = read(path)["papers"] if path.exists() else {}
+    status = Counter()
+    for paper in papers.values():
+        parts = {part["status"] for part in paper["parts"]}
+        if parts == {"sent"}:
+            status["sent"] += 1
+        elif "unknown" in parts:
+            status["unknown"] += 1
+        elif "failed" in parts:
+            status["failed"] += 1
+        else:
+            status["planned"] += 1
+    return dict(status)
+
+
+def manifests(root, day, new, phase, pending_ids):
+    """送信後の選出ID・順位を維持し、空いた枠にだけ新規候補を追加する。"""
+    s = state(root, day)
+    existing = list(s["selections"])
+    delivery = deliver_digest.path(root, str(day))
+    if delivery.exists():
+        for paper in read(delivery)["papers"].values():
+            if paper["selection_id"] not in existing:
+                existing.append(paper["selection_id"])
+    folder = root / "summary-selections" / str(day)
+    groups = [read(folder / (key + ".json")) for key in existing]
+    taken = {p["key"] for group in groups for p in group["selected"]}
+    overflow = [p["key"] for p in new["carryover"] if p["key"] not in taken]
+    prepared = []
+    # 配信時にAtom補完で評価キーが変化しても、用意済みの版と入力の帰属を保つ。
+    # 新しい採点が確定していれば現在の経路判定を優先する。
+    sources = [new] + [read(folder / (key + ".json")) for key in s.get("prepared", [])
+                       if key not in existing]
+    for index, source in enumerate(sources):
+        eligible = [p for p in source["selected"] if p["key"] not in taken
+                    and (index == 0 or p["key"] in pending_ids)]
+        if index and eligible:
+            cached = selected_summaries.inspect(root, dict(source, selected=eligible),
+                                                json.loads(GEMINI.read_text()))
+            complete = {p["key"] for p in cached["papers"] if p["status"] == "reused"}
+            eligible = [p for p in eligible if p["key"] in complete]
+        slots = max(0, 10 - len(taken))
+        overflow.extend(p["key"] for p in eligible[slots:])
+        if not eligible[:slots]:
+            continue
+        wave = {k: v for k, v in source.items() if k not in ("schema_version", "selection_id")}
+        wave["selected"] = [dict(p, position=i) for i, p in enumerate(eligible[:slots], 1)]
+        wave["selection_id"] = fingerprint(wave)
+        groups.append(wave)
+        taken.update(p["key"] for p in wave["selected"])
+        prepared.append(wave["selection_id"])
+        if phase != "plan":
+            selected_summaries.persist(root, wave)
+    if phase != "plan":
+        if phase == "prepare":
+            s["prepared"] = prepared
+        else:
+            s["selections"] = [g["selection_id"] for g in groups]
+        write(ledger_path(root, day), s)
+    overflow = sorted(set(overflow) - taken)
+    return groups, overflow
+
+
+def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_research.run,
+             summarize_fn=summarize.execute, send=send_message):
+    """snapshotは読み取り、transactionは条件付きpush完了までを担当する。"""
+    start, end = window(day)
+    if phase in ("publish", "recover") and now < end:
+        raise ValueError("対象期間終了前には配信できません")
+    if phase == "publish" and now >= end + RETRY_DAYS * DAY:
+        expired = dict(day=str(day), phase=phase, started=now.isoformat(), outcome="expired",
+                       signals=["missed_deadline"], retryable=False)
+        def mark_expired(root):
+            s = state(root, day)
+            if not s.get("published"):
+                s["attempts"].append(expired)
+                write(ledger_path(root, day), dict(s, published=True, retryable=False))
+        transaction(mark_expired)
+        return expired
+    if phase != "plan" and not start <= now < end + RETRY_DAYS * DAY:
+        raise ValueError("自動処理の対象期間外です。過去日の確認にはplanを使用してください")
+    cfg = json.loads(GEMINI.read_text())
+    profile = json.loads(PROFILE.read_text())
+    settings = review_settings()
+    live = phase != "plan"
+    generate = phase in ("prepare", "recover")
+    run_id = uuid.uuid4().hex
+    report = dict(day=str(day), phase=phase, started=now.isoformat(), run_id=run_id,
+                  window=[start.isoformat(), end.isoformat()], signals=[], summary_stops=[], summary_requests=0)
+
+    def record(root, final=False):
+        s = state(root, day)
+        attempt = dict(report, status="finished" if final else "started")
+        s["attempts"] = [a for a in s["attempts"] if a["run_id"] != run_id] + [attempt]
+        if final and phase in ("publish", "recover"):
+            s.update(published=True, retryable=report["retryable"])
+        write(ledger_path(root, day), s)
+
+    if live:
+        transaction(record)
+    with TemporaryDirectory() as tmp:
+        data = Path(tmp)
+
+        def capture(root):
+            return (git(root, "rev-parse", "HEAD"), cohort(root, data, day), coverage(root, day, now))
+
+        commit, report["observed"], obs = snapshot(capture)
+        report.update(data_commit=commit, observation=obs)
+        if obs["warnings"]:
+            report["signals"].append("observation_gap")
+        primary = screen(data, profile, commit)
+        report.update(screened=primary["evaluated"], primary_passed=primary["selected"])
+        review, _ = snapshot(lambda root: evaluate(
+            "evaluate" if generate else "plan", data, commit, profile, settings, cfg, root,
+            transaction, maximum=40, daily_retry_at=now))
+        report.update(review_outstanding={r["key"]: dict(status=r["status"], reason=r.get("reason"))
+                                          for r in review["papers"] if r["status"] != "evaluated"},
+                      review_status=dict(review["status"]), evaluation_requests=review["usage"]["requests"],
+                      review_stop=review["stop"], planned_evaluation_requests=review["planned_requests"])
+        pending_review = sum(n for k, n in review["status"].items() if k != "evaluated")
+        if pending_review:
+            report["signals"].append("evaluation_incomplete")
+        stop = review["stop"]
+        if stop.startswith("履歴の予約・保存"):
+            raise RuntimeError("評価履歴の整合性を確認してください")
+        headroom = stop == "日次または単発利用上限"
+        if headroom:
+            report["signals"].append("budget_limited")
+        elif stop not in ("completed", "completed_with_failures", "plan"):
+            report["signals"].append("review_stopped")
+        if (stop in ("http_503", "http_504", "transport_error")
+                or any(r.get("reason") in ("http_503", "http_504") for r in report["review_outstanding"].values())):
+            report["signals"].append("transient_hold")
+
+        def select_groups(root):
+            new = selected_summaries.selection(data, root, commit, git(root, "rev-parse", "HEAD"),
+                                              str(day), cfg)
+            return manifests(root, day, new, phase, report["review_outstanding"])
+
+        groups, overflow = (transaction if live else snapshot)(select_groups)
+
+    def summary_transaction(code, dry_run, fn):
+        return (snapshot if dry_run else transaction)(fn)
+
+    summary_deadline = clock.monotonic() + 300
+    for group in groups:
+        if generate and (headroom or stop in ("completed", "completed_with_failures")):
+            stats = {}
+            seconds = int(summary_deadline - clock.monotonic())
+            if seconds <= 0:
+                report["signals"].append("summary_deadline")
+                break
+            try:
+                summarize_fn("persist", cfg, Path.cwd(), transaction=summary_transaction,
+                             selection=group, max_papers=len(group["selected"]), max_seconds=seconds,
+                             result_report=stats)
+            except summarize.Blocked:
+                stats.update(stop="summary_blocked")
+                stats.setdefault("reservations", 0)
+            report["summary_stops"].append(stats["stop"])
+            report["summary_requests"] += stats["reservations"]
+            if stats["stop"] not in ("no_candidates", "max_papers"):
+                if stats["stop"] == "quota_limit":
+                    report["signals"].append("budget_limited")
+                elif stats["stop"] in ("http_503", "http_504", "transport_error"):
+                    report["signals"].append("transient_hold")
+                else:
+                    report["signals"].append("summary_stopped")
+                break
+
+    counts = Counter(dict(selected=0, summary_complete=0, summary_failed=0))
+    if snapshot(lambda root: delivery_status(root, day)).get("unknown"):
+        report["signals"].extend(["delivery_stopped", "delivery_unknown"])
+    for group in groups:
+        key = group["selection_id"]
+
+        def digest(root):
+            return daily_digest.build(root, str(day), key)
+
+        if phase in ("publish", "recover") and "delivery_stopped" not in report["signals"]:
+            if not deliver_digest.deliver(transaction, digest, send, lambda _: None):
+                report["signals"].append("delivery_stopped")
+        summary = snapshot(lambda root: selected_summaries.inspect(root, group, cfg))
+        counts["summary_complete"] += summary["reused"]
+        counts["selected"] += len(group["selected"])
+        for p in summary["papers"]:
+            if p["last_status"] == "failed":
+                counts["summary_failed"] += 1
+            if p["status"].startswith("transient_"):
+                report["signals"].append("transient_hold")
+    if counts["summary_complete"] < counts["selected"]:
+        report["signals"].append("summary_incomplete")
+    delivery = snapshot(lambda root: delivery_status(root, day))
+    if delivery.get("unknown"):
+        report["signals"].append("delivery_unknown")
+    counts.update(already_sent=delivery.get("sent", 0), failed=delivery.get("failed", 0))
+    def remaining(root):
+        path = deliver_digest.path(root, str(day))
+        records = read(path)["papers"] if path.exists() else {}
+        return [p["key"] for g in groups for p in g["selected"]
+                if p["arxiv_id"] not in records or
+                any(part["status"] != "sent" for part in records[p["arxiv_id"]]["parts"])]
+    outstanding = snapshot(remaining)
+    report.update(delivery=delivery,
+                  counts=dict(counts), selections=[g["selection_id"] for g in groups],
+                  route_carryover=overflow, outstanding=outstanding)
+    report["signals"] = sorted(set(report["signals"]))
+    report["outcome"] = ("partial" if report["signals"] or not obs["closed"]
+                         else "with_candidates" if counts["selected"] else "empty")
+    report["retryable"] = bool(pending_review or outstanding) and "delivery_unknown" not in report["signals"]
+    report["delivery_pending"] = len(outstanding)
+    report["failures"] = (review["status"].get("failed", 0) + review["status"].get("system_error", 0)
+                          + counts["failed"] + counts["summary_failed"])
+    def budget(root):
+        current = quota_day(datetime.now(UTC))
+        used = len(events(root, current))
+        limit = cfg["project_limits"]["rpd"]
+        return dict(pacific_day=str(current), reservations=used, remaining=max(0, limit - used),
+                    available_for_review=max(0, limit - HEADROOM - used), summary_headroom=HEADROOM)
+    report["shared_budget"] = snapshot(budget)
+    if live:
+        transaction(lambda root: record(root, final=True))
+    return report
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("phase", choices=("plan", "prepare", "publish", "recover"))
+    p.add_argument("--date", type=date.fromisoformat)
+    p.add_argument("--first-day", type=date.fromisoformat)
+    p.add_argument("--history", type=Path)
+    args = p.parse_args()
+    if args.history and args.phase != "plan":
+        p.error("--history は読み取り専用のplanに使用します")
+    now = datetime.now(UTC)
+    code = Path.cwd()
+
+    def snapshot(fn):
+        return fn(args.history) if args.history else update(code, True, fn)
+
+    def transaction(fn):
+        return update(code, False, fn)
+
+    if not args.date and not args.first_day:
+        p.error("対象日または運用開始日を指定してください")
+    day = args.date
+    try:
+        if day is None:
+            if args.phase == "plan":
+                day = snapshot(lambda root: choose_day(root, args.phase, args.first_day, now))
+            else:
+                day = transaction(lambda root: bind_dispatch(
+                    root, os.environ["GITHUB_RUN_ID"], args.phase, args.first_day, now))
+        result = pipeline(day, args.phase, snapshot, transaction, now) if day else {"outcome": "not_due"}
+    except Exception:
+        # 外部例外の本文・認証情報はArtifactへ入れない。中断したattemptは履歴に残る。
+        result = dict(day=str(day), phase=args.phase, outcome="interrupted", signals=["stage_error"])
+
+    text = json.dumps(result, ensure_ascii=False, indent=2)
+    Path("daily-pipeline.json").write_text(text + "\n")
+    print(text)
+    if summary_path := os.getenv("GITHUB_STEP_SUMMARY"):
+        with Path(summary_path).open("a") as summary:
+            summary.write(f"## 日次処理 {result.get('day', '')}　{result['outcome']}\n\n")
+            for key in ("signals", "observed", "review_status", "counts", "delivery",
+                        "delivery_pending", "shared_budget"):
+                if key in result:
+                    summary.write(f"- {key}　{json.dumps(result[key], ensure_ascii=False)}\n")
+    if args.phase == "plan":
+        return int(result["outcome"] == "interrupted")
+    return int(any(s in result.get("signals", []) for s in (
+        "delivery_stopped", "review_stopped", "summary_stopped", "budget_limited", "transient_hold",
+        "stage_error", "missed_deadline"
+    )))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
