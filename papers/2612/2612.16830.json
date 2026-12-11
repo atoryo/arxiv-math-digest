@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.16830",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A simple, efficient second-order finite volume scheme for the two-dimensional shallow water equations with variable bottom topography is proposed and analyzed. The method combines hydrostatic reconstruction (HR) with the MUSCL-Hancock (MH) framework on Cartesian grids, requiring a single Riemann solve per interface per time step. The resulting MH-HR scheme is well balanced for the lake-at-rest equilibrium, maintains non-negativity of the water depth under the prescribed time-step restrictions, and achieves formal second-order accuracy in smooth, strictly wet regions. The bed-slope contribution in the Hancock predictor is discretized to preserve the lake-at-rest equilibrium, while positivity-preserving corrections are introduced in the reconstruction, predictor, and corrector steps. The theoretical analysis is carried out for the two-dimensional formulation, with the one-dimensional case following as a special case. Numerical experiments, including lake-at-rest configurations, smooth accuracy tests, dam-break problems with wet-dry interfaces, oscillating lakes, solitary-wave run-up on a sloping beach, and solitary-wave interaction with complex bathymetry, demonstrate the accuracy and robustness of the proposed scheme. Comparisons with the standard second-order MUSCL reconstruction with Runge-Kutta time scheme indicate comparable or better accuracy at a reduced computational cost, making the proposed method an efficient alternative for shallow water simulations.",
+        "abstract_url": "https://arxiv.org/abs/2612.16830v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.16830",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.16830v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Suryaraj B., K. Sudarshan Kumar",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A well balanced MUSCL-Hancock scheme for shallow water equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

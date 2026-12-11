@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.15772",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Vertical federated edge learning (VFEEL) enables multiple edge devices with different feature views to collaboratively train an edge model without sharing raw sensing data. Existing integrated sensing, communication, and computation (ISCC)-enabled VFEEL studies typically assume that all available views participate in every communication round. However, full-view participation may be learning-inefficient when some views suffer from sensing distortion, over-the-air misalignment, or limited resources. In this paper, we examine these factors and develop a novel dynamic view selection methodology for AirComp-based ISCC-VFEEL. We derive a selection-aware embedding-error decomposition and establish a convergence bound that captures missing-view bias, sensing distortion, AirComp aggregation error, channel noise, and batch-size-dependent variance. Guided by this bound, we formulate a per-round joint view-selection, batch-size control, and ISCC resource-allocation problem, and develop a greedy marginal-gain algorithm with alternating resource allocation to select participant devices in each round. Simulations on wireless sensing tasks show that the proposed scheme consistently improves learning accuracy and sustainable training lifetime under different sensing impairments and resource budgets. Specifically, it improves the test accuracy by $\\sim$2x over full-view participation and extends the feasible training lifetime in communication rounds by $\\sim$94%.",
+        "abstract_url": "https://arxiv.org/abs/2612.15772v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15772",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.SY",
+          "eess.SY",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15772v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Xiaoyan Ma, Taejoon Kim, Christopher G. Brinton",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Dynamic View Selection for ISCC-enabled Vertical Federated Edge Learning",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

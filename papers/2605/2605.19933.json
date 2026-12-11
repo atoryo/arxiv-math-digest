@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2605.19933",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Diffusion is a core concept prevalent in many AI-related topics, modeling how information spreads throughout a network. These dynamics are usually driven by multiple parties who spread information, to which each agent in the network can adapt individually. However, the majority of theoretical guarantees only considers a single party that spreads information, thus disregarding important interplay of different parties.\n  We address this shortcoming in the literature by defining the IRIR process, in which two parties spread information throughout a network. Each agent can be convinced by one party but loses interest after some time. Afterward, the agent can only be convinced by the other party. We study the survival time of the IRIR process, that is, the time until no agent is interested in any information, with mathematical rigor. For graphs with $n$ vertices, our main result is a tight epidemic threshold separating an expected $O(n \\ln(n))$ upper bound from a high-probability super-polynomial lower bound. The threshold holds for perfectly mixed graphs, which are uniformly weighted cliques of density $p \\in (0,1]$. The lower bound extends to suitable jumbled graphs, including with high probability Erd\\H{o}s--R\\'enyi graphs of average degree $\\omega(\\ln^2(n))$. More specifically, denoting the two parties with $i \\in \\{1, 2\\}$, their information rates by $\\lambda_i$, and their recovery rates by $\\varrho_i$, we show that the survival time changes rapidly once $\\frac{\\varrho_1}{\\lambda_1 p} + \\frac{\\varrho_2}{\\lambda_2 p}$ is close to $n$, where a value slightly less than $n$ leads to long survival, and a value slightly larger to fast extinction.",
+        "abstract_url": "https://arxiv.org/abs/2605.19933v2",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "replace",
+        "arxiv_id": "2605.19933",
+        "authors": null,
+        "categories": [
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.19933v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Nicolas Klodt, Martin S. Krejca",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Tight Epidemic Threshold for Competing Diffusion with Memory",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

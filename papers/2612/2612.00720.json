@@ -2,7 +2,7 @@
   "arxiv_id": "2612.00720",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
   "schema_version": 1,
   "versions": {
     "4": {
@@ -48,6 +48,49 @@
         "version": 4
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The following bounds are unconditional. Inner product modulo a prime $q$ on $k$-bit inputs needs $2^{\\Omega(k)}$ gates in depth-two circuits whose top gate is a $\\mathrm{MOD}_m$ gate, for fixed $m$ coprime to $q$ such as $6$, and whose bottom gates depend on one linear form with bounded integer weights. $\\mathrm{MOD}_q$ needs $2^{\\Omega(n)}$ gates in $\\mathrm{MOD}_m\\circ\\mathrm{MOD}_{m'}$ circuits, such as $\\mathrm{MOD}_{15}\\circ\\mathrm{MOD}_2$, when $q$ is coprime to $mm'$. Polynomial lower bounds hold against $\\mathrm{MOD}_m\\circ\\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, \"Euclidean geometry in the asymptotic spectrum of tensors\". Under it, in unbounded depth, every Kronecker power of a fixed invertible nonmonomial $q\\times q$ matrix, and every Kronecker product of such factors, of order $N$ needs $\\Omega(N\\sqrt{\\log N})$ gates over every field, with constant depending on $q$; an example is the Sierpinski matrix in XOR circuits. Unconditionally, $N(\\log N)^{1/2+o(1)}$ gates suffice for these Kronecker products. In depth two, Kronecker products of invertible $2\\times 2$ matrices with nonzero entries need $N^{(1+\\sqrt{2})/2}$ wires over any field. Via the approach of Alman and Li, Boolean inner product, an $\\mathrm{AC}^0$ function, needs $2^{\\Omega(n)}$ gates in $\\mathrm{SUM}\\circ\\mathrm{ETHR}$ and $\\mathrm{MOD}_p\\circ\\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. Under variable-count Weak ETH, Boolean circuits for shifting and for integer and polynomial multiplication over $\\mathbb{F}_2$ need $\\Omega(n\\sqrt{\\log n})$ gates, which is tight up to $(\\log n)^{o(1)}$. Assuming results of an Anthropic preprint, a language in $\\mathrm{E}^{\\mathrm{NP}}$ needs superlinearly many wires, for infinitely many $N$, in circuits of arbitrary gates of fan-in $N/\\log N$.",
+        "abstract_url": "https://arxiv.org/abs/2612.00720v5",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.00720",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "cs.CC",
+          "cs.DM",
+          "cs.DS",
+          "math.RA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.00720v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Tejasvi Singh Tomar",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

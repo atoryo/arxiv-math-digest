@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.17331",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
+        "abstract_url": "https://arxiv.org/abs/2612.17331v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.17331",
+        "authors": null,
+        "categories": [
+          "cs.RO",
+          "cs.SY",
+          "eess.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17331v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Clinton Enwerem, John S. Baras, Calin Belta",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

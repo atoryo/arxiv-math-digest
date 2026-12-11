@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.15946",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a novel second-order method for smooth unconstrained non-convex optimization which we call Regularized Saddle-Free Newton (R-SFN). This work builds upon several existing ideas related to improving the theoretical and practical performance of Newton's method. In particular, we develop a non-linear transformation of the Hessian which ensures it is positive definite at each iteration by approximating the regularized matrix absolute value. We show that, with a particular form of regularization proportional to the norm of the gradient and an appropriate deterministic perturbation, our method converges globally to approximate second-order stationarity with $\\mathcal{O}(\\epsilon^{-3/2})$ iteration complexity. Moreover, our method inherits the property of local quadratic convergence that is central to Newton-type methods. Beyond theory, we describe an efficient matrix-free Krylov subspace method for computing the update via Lanczos function approximation (LFA), ensuring our algorithm is scalable to higher dimensional problems. Furthermore, we detail a simple linesearch procedure that circumvents knowledge of any global constants. Using the CUTEst optimization benchmark, we empirically show that R-SFN is competitive with Adaptive Regularization with Cubics (ARC), which is considered among the state of the art for general non-convex solvers.",
+        "abstract_url": "https://arxiv.org/abs/2612.15946v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15946",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15946v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Cooper Simpson, Stephen Becker",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

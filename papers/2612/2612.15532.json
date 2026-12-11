@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.15532",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The RISC-V Vector extension (RVV) enables greater flexibility for Single Instruction, Multiple Data~(SIMD) and vector processing compared to established extensions like AVX for x86. For Fast Fourier transforms (FFTs) in particular, variable vector lengths, strided and segmented loads and stores, and advanced permutation instructions allow for novel vectorization strategies previously not feasible with traditional SIMD. In this work, different vectorization schemes for FFTs are derived by systematically matching these unique RVV features to complex data flows and arithmetic operations found in the computational kernels. The resulting vectorized FFT algorithms are then rigorously evaluated on a wide range of RVV 1.0 hardware, including the SpacemiT K1 and K3, the Sophon SG2044, and the SiFive X280. The results demonstrate that achieving high performance across these platforms requires at least four distinct vectorization paths, as the optimal strategy depends heavily on the hardware. Ultimately, these results highlight the necessity of dynamic kernel selection at run-time to sustain optimal performance in FFT across the heterogeneous RISC-V ecosystem. Such auto-tuning framework is part of the next release of juFFTe (https://github.com/FZJ-JSC/juFFTe/), a RISC-V optmized FFT library developed by the authors.",
+        "abstract_url": "https://arxiv.org/abs/2612.15532v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.15532",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15532v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Daniel Seibel, Kaveh Haghighi Mood, Stepan Nassyr, Prateek Chawla, Jayesh Badwaik, Andreas Herten",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Accelerating Fast Fourier Transforms with the RISC-V Vector Extension",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

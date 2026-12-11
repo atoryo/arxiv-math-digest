@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.15753",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We describe how to use the geometry of the effective channel support to reduce the complexity of Zak-OTFS equalization. We generate a family of orthonormal bases by applying generalized discrete affine Fourier transforms to the Zak-OTFS basis of carrier waveforms. The Zak-OTFS basis is parametrized by $M$ discrete delay shifts and by $N$ discrete Doppler shifts, and each basis in our family is associated with a line modulo $MN$ in the delay-Doppler plane. The channel taps on each line form a commutative group of delay and Doppler shifts, and the corresponding basis consists of its common eigenvectors. We show that an orthonormal basis associated with a line $L$ represents the effective channel as a banded matrix whose band width is the width of the projection of the support onto $L$. We assume delay and Doppler are coupled, so the support is an ellipse. The basis that minimizes equalization complexity is associated with the minor axis, found by lattice reduction in a logarithmic number of states. We prove a converse: no domain in the family achieves a width below the square root of the support area, so the reduction is optimal up to a constant. The receiver selects its domain from the channel estimate and solves the banded system exactly by a bordered banded Cholesky factorization, with no symbols reserved and no iterations. Only grid-preserving, that is integer, chirp rates keep the band, and the tolerance is a small fraction of $1/n$ rather than of a bin: an offset of one twentieth of $1/n$ raises the out-of-band energy at five diagonals from $3\\times10^{-6}$ to $4\\times10^{-2}$. In a coupled channel with sixteen-bin spreads, the receiver retains five diagonals where time needs eighteen and frequency sixteen, a nine- to eleven-fold reduction in complexity, and it matches direct delay-Doppler equalization down to a bit error rate of $10^{-5}$, where the coordinate domains floor.",
+        "abstract_url": "https://arxiv.org/abs/2612.15753v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.15753",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15753v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Mudasir Ahmad Sheikh, Robert Calderbank",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Geometry-Aware Equalization of Zak-OTFS",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

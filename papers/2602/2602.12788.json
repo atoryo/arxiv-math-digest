@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2602.12788",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce and analyze a space-time discontinuous Galerkin (DG) method, discontinuous in both space and time, for nonlinear acoustic wave propagation, based on a recently derived first-order-in-time pressure-velocity formulation. The method combines an upwind discretization of the hyperbolic part, which is a symmetric Friedrichs operator, with an interior penalty discretization of the damping terms. Using tensor-product space-time approximation spaces with locally varying polynomial degrees, the method supports local $p$-adaptivity, and the all-at-once formulation allows for parallelization in both space and time. Under regularity and smallness assumptions on the exact solution and a suitable mesh-balance condition, we prove, for sufficiently fine meshes, the existence of a discrete solution, its uniqueness in a neighborhood of the exact solution, and a priori error estimates in a mesh-dependent DG norm. Moreover, we establish quadratic convergence of Newton's method from every initial guess in this neighborhood. The analysis combines stability estimates for the linearized discrete problem with a Newton-Kantorovich argument. All constants in the error estimates are independent of the spatial and temporal mesh sizes. The resulting nonlinear all-at-once algebraic systems are solved by Newton's method combined with parallel iterative solvers for the linear systems. Numerical experiments confirm the predicted convergence behavior, investigate residual-based adaptation of the local polynomial degrees, and demonstrate the generation of higher harmonics at integer multiples of the excitation frequency.",
+        "abstract_url": "https://arxiv.org/abs/2602.12788v2",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "replace",
+        "arxiv_id": "2602.12788",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2602.12788v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Daniele Corallo, Pascal Lehner, Christian Wieners",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A space-time discontinuous Galerkin method for nonlinear acoustic wave propagation",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

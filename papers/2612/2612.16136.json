@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.16136",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Auxiliary measurements on the same units can substantially improve latent factor estimation, but their usefulness depends on the unknown degree of similarity between the underlying latent structures. Complete pooling can introduce substantial bias when the latent factors differ, whereas separate estimation may sacrifice valuable information. We develop an adaptive transfer learning framework for generalized latent factor models, allowing the target and source views to differ in observation dimensions, loading structures, distribution families, and signal strengths. A row-wise fusion penalty on paired latent factors induces a regularization path from target-only estimation to complete pooling. We develop a bootstrap-calibrated Goldenshluger-Lepski procedure to select the pooling strength by balancing transfer bias against variance reduction, including a score bootstrap based on local quadratic approximations for non-Gaussian likelihoods. We establish nonasymptotic oracle inequalities that explicitly account for loading estimation error and characterize the interplay between factor discrepancy and relative signal strengths. Under suitable conditions, the adaptive estimator attains the complete-pooling rate when the latent factors coincide, even when the source dimension far exceeds the target dimension, while preserving the target-only convergence rate under factor discrepancy. Simulation studies and applications to large language model ability estimation and macroeconomic data imputation demonstrate the benefits of adaptive information borrowing.",
+        "abstract_url": "https://arxiv.org/abs/2612.16136v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.16136",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.16136v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Yuqi Gu, Zhongyuan Lyu, Kaizheng Wang",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive Transfer Learning for Generalized Latent Factor Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

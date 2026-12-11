@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2609.19558",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "High-dimensional statistical inference in non-linear and dependent models faces two main obstacles: structural degeneracy of the empirical Hessian (as in Cox's proportional hazards and multinomial Markov models) and the trade-off between convex shrinkage bias and non-convex false-positive inflation. We resolve both challenges through a unified two-stage framework. In Stage I, an orthogonal projection matrix $\\mathbf{P}_n$ removes the degenerate null space of the predictor-space Hessian, yielding global $\\ell_2$- and $\\ell_1$-consistency with explicit convergence rates for the Lasso and Dantzig Selector under projected curvature. In Stage II, we introduce \"Scale-Adaptive Reparameterization\" (SARP), which maps a latent vector $\\beta \\in \\mathbb{R}^{p_n}$ to the physical parameter $\\theta \\in \\mathbb{R}^{p_n}$ via $\\theta_i = \\hat{c}\\,\\psi(\\beta_i/\\hat{c})$ under an ordinary $\\ell_1$ penalty, using the Stage I scale estimate $\\hat{c} > 0$, and minimizes the resulting objective over a data-driven physical-space neighborhood around the Stage I estimator. By choosing a smooth generator $\\psi$ with $\\psi(0)=\\psi'(0)=\\psi''(0)=0$, such as $\\psi(t)=t^3$, SARP suppresses noise coordinates and enables regularization in a micro-penalty regime $\\lambda_n^{\\mathrm{micro}} \\ll n^{-1/2}$; carrying the Stage I error rate into Stage II uniquely identifies the local oracle minimizer, achieving asymptotic support recovery and oracle asymptotic normality without post-selection refitting. We consider four canonical models---high-dimensional linear models, logistic regression, Cox regression, and multinomial Markov time series---and confirm through Monte Carlo experiments that SARP maintains tight false-positive control, resists shrinkage bias under heterogeneous active signals and low likelihood curvature, and delivers accurate plug-in confidence interval coverage without post-selection refitting.",
+        "abstract_url": "https://arxiv.org/abs/2609.19558v4",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.19558",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.19558v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Yoichi Nishiyama",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Oracle High-Dimensional $M$-estimation via Orthogonal Projection and Scale-Adaptive Reparameterization",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

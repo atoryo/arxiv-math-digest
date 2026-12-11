@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2610.25721",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study block sparse principal component analysis with orthogonal scores, posed as the maximisation of a convex function over the Stiefel manifold and computed by polar ascent: each step soft-thresholds the correlations between the data and the current scores and replaces the scores by the polar factor of the resulting gradient. Eliminating the loadings exactly gives two block models: a sum of thresholded norms (A-SUM), which lets a component switch off, and the sum of their squares (A-SQ), the $\\ell_1$ block objective in common use. They have the same maximisers for one component and different ones for several; a computer-assisted proof exhibits a two-component instance on which their maximiser sets are disjoint. We prove finite length and last-iterate convergence of polar ascent, unconditionally for one component and under a full-rank condition at cluster points for several, and of a safeguarded Riemannian Armijo variant without that condition (for A-SUM, away from boundary ties). A strict threshold margin gives identification of the support and signs inside an explicit radius. On the identified cell the one-component limit is the unique local-non-global maximiser of a trust-region subproblem, which gives an exact local rate, strictly slower than power iteration on the same support, and an identify-then-solve step. The measured rates agree with the predicted ones, and on real data the two models select different supports. Applied to four multilingual language models, the block estimate recovers neuron ensembles shared across languages, most strongly among languages written in Latin script; with ungated MLPs these are the most selective ensembles on one model and within 4% of the best per-language ranking on the other, while with gated MLPs the same neurons serve computation common to all languages.",
+        "abstract_url": "https://arxiv.org/abs/2610.25721v2",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.25721",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.AI",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.25721v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Omid Shams Solari",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Polar Ascent for Sparse PCA on the Stiefel Manifold: Exact Models, Finite Identification and Local Rates",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

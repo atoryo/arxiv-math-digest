@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.15942",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Drone delivery couples slow fleet decisions with fast onboard control, so an efficient dispatch plan can still fail because of wind, battery-model error, communication loss, or actuator dynamics. We present Assured Residual Autonomy (ARA), an evidence-governed architecture in which advanced methods may propose actions but do not receive unconditional execution authority. In this paper, \"assured\" is an architectural term: route/resource contracts, stable fallback control, runtime assurance, and an independent final command filter can limit or reject performance-oriented proposals; it does not mean certification or an unconditional full-aircraft safety guarantee. Earlier experiments show that a compact Cellular Neural Network (CeNN) residual can help in favorable regimes but does not consistently beat strong model-based baselines, and that the original high-order control-barrier-function assurance model fails to transfer to more source-faithful Dryden-wind and actuator dynamics. Three coordinated but separate experiments address the remaining cross-layer gaps. The first models actuator realization explicitly and improves severe stuck-proposal containment while remaining transparent in healthy cases. The second evaluates risk-bounded energy admission on 48,000 untouched missions, reducing admitted-mission reserve violations from 2.11% to 0.112%; online adaptation removes the remaining violations in the tested set, although headwind and compound regimes expose conditional-calibration and conservatism limits. The third performs equal-budget fleet optimization and finds no advantage for the tested Simulated-Bifurcation quantum-inspired backend, run on a conventional processor, over strong classical methods. The contribution is therefore an evidence-governed authority architecture in which component authority is strengthened, bounded, reformulated, or removed according to controlled evidence.",
+        "abstract_url": "https://arxiv.org/abs/2612.15942v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15942",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15942v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Kyandoghere Kyamakya, Taha Benarbia, Selain K. Kasereka",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Assured Residual Autonomy for Drone Delivery: Coordinated Evidence on Energy Risk, Runtime Safety, and Solver Regimes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

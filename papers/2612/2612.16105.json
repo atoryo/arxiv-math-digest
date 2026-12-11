@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.16105",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Due to high blade-to-air density ratios, loosely coupled fluid-structure calculations of turbomachinery are generally numerically stable. However, their staggered form introduces a one-step phase lag between the fluid load and the motion, and the resulting damping error in blade rows has rarely been quantified. This paper extends the energy analysis of Piperno and Farhat to blade-row coupling, derives the error in closed form, and isolates it in coupled calculations by comparing blade-motion and fluid-work damping. Asymptotically, the relative damping error is $-(2\\pi/N)\\cot\\varphi$ for $N$ steps per cycle and a force leading the motion by $\\varphi$. A load predictor reduces this error to second order, and a modal corrector removes this lag. The model is verified on the 10th and 11th Standard Configurations and Rotor 67. From prescribed-motion calculations, the model predicts the staggered error to within 0.8% of the aerodynamic damping and, near flutter, the signed damping shift to within 0.5%. Without structural damping, staggered coupling reverses the predicted stability when the phase lag $2\\pi/N$ shifts the force phase across $0^\\circ$ or $180^\\circ$, masking compressor and turbine flutter and producing spurious turbine flutter. Staggered coupling also lowers the compressor resonant amplitude by 11% and raises the turbine's by 13%, so uncorrected staggered results are not reliably conservative. The model can predict these changes before any coupled calculation is run. Guidelines are given for the number of steps per cycle that keeps the staggered and predictor errors within a prescribed tolerance. The modal corrector needs no such limit and adds negligible cost.",
+        "abstract_url": "https://arxiv.org/abs/2612.16105v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.16105",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.16105v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Guorong Gao, Siying Zhou, Rui Wang, Hui Xu, Feng Wang",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Predicting the aerodynamic damping error of staggered fluid-structure coupling in turbomachinery aeroelasticity",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

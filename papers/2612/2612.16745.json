@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.16745",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For partitioned methods coupling an incompressible fluid to a thick elastic structure, controlling the interface traction error is a major difficulty in proving optimal temporal convergence. We introduce an auxiliary interface variable \\(\\theta\\) to transfer Robin data and derive its update from the discrete Robin conditions. This yields a partitioned finite element method without interface subiterations for nonlinear fluid--structure interaction on moving domains. For the linear problem on fixed domains, we use the update for \\(\\theta\\) to prove unconditional energy stability for any fixed Robin parameter \\(L>0\\). The update expresses the discrete velocity mismatch at the interface in terms of the time increment of \\(\\theta\\). We use this identity together with a coupled Ritz projection to control the accumulation of interface splitting errors. With finite elements of degree \\(k+1\\) for velocity and displacement and degree \\(k\\) for pressure, the spatial \\(H^1\\) errors of the fluid velocity and structural displacement attain the optimal order \\(O(\\tau+h^{k+1})\\). Under additional assumptions, we obtain the same error bound for the fluid pressure in the discrete space--time \\(L^2\\) norm. A manufactured-solution test examines the convergence rates. For the Turek--Hron FSI3 benchmark, we compare the computed periodic tip displacements and oscillation frequency with reference values.",
+        "abstract_url": "https://arxiv.org/abs/2612.16745v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.16745",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.16745v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Wenlong He, Thomas Wick, Xiaohe Yue, Haibiao Zheng",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal Error Estimates for a Robin--Robin Partitioned Method with an Auxiliary Interface Variable in Fluid--Structure Interaction",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

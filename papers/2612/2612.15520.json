@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.15520",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Tube-based stochastic model predictive control tightens chance constraints by a back-off from a probabilistic reachable set (PRS). The PRS propagates a Gaussian-mixture disturbance model through the error dynamics, so the tube is a superlevel set of a barrier read off that density, not of a family fitted to error trajectories. The covariance is propagated, not estimated, reducing the excess of predicted over true reach. The barrier scores a whole trajectory, so one order statistic on its worst step certifies the whole path. The density supports two members, a moment-matched ellipsoid and a union of ellipsoids, both with closed-form support functions. Since the level is an order statistic of measured error, a mis-specified mixture degrades tightness rather than coverage, which holds at confidence $1-\\alpha$ for any trajectory law meeting the sampling assumptions, over the transient and without input saturation. The region of attraction (ROA) the tightening leaves separates the two: the ellipsoid is sharper and carries the bulk of it, while the union, not sharper, admits initial states the ellipsoid refuses. Since the member is chosen from the initial condition alone, both are calibrated at a shared budget and their ROAs certified together, recovering, in the constrained cases tested, all but 0.5% of what a tightening given the true reach profile admits. On the i.i.d. marginal of four years of wind at six stations a moment-matched Gaussian quantile misses the level in all eighteen cells, as does a per-facet empirical one; the distribution-free joint level holds.",
+        "abstract_url": "https://arxiv.org/abs/2612.15520v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15520",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.RO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15520v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Bongsob Song",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Dynamics-Shaped Ellipsoidal Tubes for Chance-Constrained MPC: Error Prediction and the Region of Attraction",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

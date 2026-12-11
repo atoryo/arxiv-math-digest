@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.15523",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A fleet towing a load through taut cables in a GNSS-denied harbor has no absolute frame or fusion center: each agent has drifting odometry and senses only its own cable direction. We treat the cable constraint as organizing joint estimation rather than as a disturbance. It trivializes the agent-frame bundle over the shape torus, and its induced adjoints are locally computable restriction maps of a cellular estimation sheaf. This sheaf is isomorphic to the constant $\\se$ sheaf through a mechanics-supplied vertex-wise transformation, enabling load beliefs to be compared without an absolute frame. Its static fusion kernel encodes exactly one global $\\SE$ gauge: a full-pose anchor removes it, whereas a position-only anchor leaves one rotation about the pinned point. The metric sets the fusion rate: under a pullback metric, the sheaf Laplacian is similar to the graph Laplacian and fusion matches the graph rate, whereas a shape-blind Euclidean metric incurs a closed-form worst-case slowdown reaching a factor of $146$ at deployment cable lengths. A distributed invariant filter realizes the construction; its frozen fixed-gain surrogate contracts on a declared subspace transverse to the gauge, under a coercivity condition that fails on the shape block pointwise and along the own-heading direction, which no cable channel observes. Under frozen shapes, composing lagged transports without restriction maps can make traversal order matter. For a two-agent round trip, the defect is a bounded, periodic pure translation with exact closed-form amplitude; interleaving the maps removes it at every order. We verify predictions on the reduced plant, with selected robustness claims evaluated on an independent, non-reduced plant.",
+        "abstract_url": "https://arxiv.org/abs/2612.15523v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.15523",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.RO",
+          "cs.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15523v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Hadi Hajieghrary",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Constraint-Induced Estimation Sheaves for Decentralized Load-Pose Estimation in GNSS-Denied Multi-Vessel Towing",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

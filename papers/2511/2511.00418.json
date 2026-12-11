@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2511.00418",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Physics-informed neural networks (PINNs) approximate solutions of partial differential equations (PDEs) by incorporating the governing equations into the objective function, but the standard formulation of this approach does not directly control conserved quantities. We develop a structure-preserving PINN (SP-PINN) for the Korteweg--de Vries (KdV) equation by adding mass and Hamiltonian energy penalties to the standard PINN objective, since these are standard conserved physical quantities for this equation. The penalty weights are determined from gradient norms and updated during optimization. We evaluate the proposed method on several benchmark problems, including one-soliton propagation, two-soliton interaction, and periodic cosine-pulse evolution, and compare its accuracy, conservation behavior, and computational cost with other existing models. Compared with the vanilla PINN~\\cite{raissi2019pinn}, CL-PINN~\\cite{wang2026clpinn}, and an adapted PirateNet~\\cite{wang2024piratenets}, the proposed SP-PINN achieves competitive solution accuracy and improved conservation of physical invariants. The comparisons also reveal trade-offs among the solution error, invariant drift, and training cost. A sensitivity study of the regularization parameter $\\varepsilon$ examines its effects on training convergence and conservation of physical invariants.",
+        "abstract_url": "https://arxiv.org/abs/2511.00418v4",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2511.00418",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math-ph",
+          "math.MP",
+          "nlin.PS",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2511.00418v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Victory C. Obieke, Emmanuel E. Oguadimma",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Structure-Preserving Physics-Informed Neural Network for the Korteweg--de Vries (KdV) Equation",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

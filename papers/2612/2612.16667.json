@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.16667",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper studies the factorized gradient descent (FGD) for recovering a tensor with low tubal rank $r$ from noisy linear measurements. To avoid costly tensor singular value decomposition, a widely used strategy to solve low rank tensor recovery is to decompose the target tensor into small factors, and then FGD is a commonly applied algorithm for the resulting problem. However, this approach typically requires a prior rank estimate and only a loose rank estimate may available in practice, motivating convergence behavior analysis of FGD under overparameterization. While the local convergence rate of FGD has been characterized under T-PSD setting for low-tubal-rank tensor sensing, it remains unresolved in the asymmetric case. In this paper, we prove that FGD achieves a t-spectral-norm reconstruction error $\\left\\lVert \\mathcal L_t\\mathbin{\\ast} \\mathcal R_t^{\\mathsf T}- \\mathcal X^\\star \\right\\rVert_{t\\text{-}\\mathrm{op}}$ of sublinear order $O((\\eta t+1/\\underline{\\sigma})^{-1})$ until the statistical error is reached, where $\\eta$ is the step size, and $\\underline{\\sigma}$ is the smallest nonzero singular value across the target Fourier slices. Moreover, an overparameterized population trajectory attains the $\\Theta(1/t)$ rate. Specifically, if every Fourier slice of target tensor has rank $r$ and the rank estimate is exact, the iteration decays geometrically.",
+        "abstract_url": "https://arxiv.org/abs/2612.16667v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.16667",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.16667v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Yongjun Chen, Liping Zhang",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Local Convergence Rate of Factorized Gradient Descent for Overparameterized Low-Tubal-Rank Tensor Sensing",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

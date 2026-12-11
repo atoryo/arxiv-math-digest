@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.16792",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Spectral methods provide spectrally accurate approximations of collisional kinetic equations of Boltzmann type, but their cost can become prohibitive in three velocity dimensions. This is particularly true for the quantum Boltzmann--Nordheim equation, which describes the evolution of a gas of bosons or fermions and whose collision operator contains trilinear terms. Building on the spectral--Galerkin discretization introduced by Filbet, Hu, and Jin, we propose a fast algorithm in which the collision integral is discretized with a quadrature rule whose nodes do not depend on the velocity variable. All the terms of the collision operator, including the trilinear ones, then reduce to finite sums of discrete convolutions, computed with fast Fourier transforms at a cost of $\\mathcal{O}\\left(P N^{d}\\log N\\right)$ operations, where $N$ is the number of modes per direction, $d$ the velocity dimension, and $P$ the number of quadrature nodes.\n  Numerical experiments in two and three velocity dimensions show that the method retains spectral accuracy on quantum equilibria and is about three orders of magnitude faster than the classical spectral method. They also show that it captures the relaxation towards equilibrium close to Bose--Einstein condensation and Fermi--Dirac saturation, until the solution is no longer resolved by the velocity grid.",
+        "abstract_url": "https://arxiv.org/abs/2612.16792v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.16792",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.16792v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Alexandre Mouton, Thomas Rey",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On Deterministic Numerical Methods for the Quantum Boltzmann--Nordheim Equation. II. Fast Algorithms",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

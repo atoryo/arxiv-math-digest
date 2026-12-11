@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.16122",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Decentralized online Riemannian optimization on Hadamard manifolds arises in decentralized learning problems with intrinsically non-Euclidean decision spaces. Existing first-order methods typically yield curvature-dependent regret bounds of order $\\mathcal{O}(N^{5/4}\\rho^{-1/2}\\sqrt{\\zeta T})$ for geodesically convex losses, where $N$ is the number of agents, $\\rho$ denotes the spectral gap of the communication matrix, $T$ is the time horizon, and $\\zeta$ is a curvature-dependent factor. To overcome this limitation, we propose Decentralized Manifold Implicit Online Gradient Descent (DMI-OGD), a fully decentralized algorithm that combines an implicit proximal update with weighted Fr\\'echet mean consensus. For geodesically convex losses, DMI-OGD achieves a curvature-free regret bound of $\\mathcal{O}(N^{5/4}\\rho^{-1/2}\\sqrt{T})$. For strongly geodesically convex losses, it achieves a regret bound of $\\mathcal{O}(N^{3/2}\\rho^{-1}\\log T)$. To improve the network dependence, we introduce Accelerated Decentralized Manifold Follow-the-Regularized-Leader (ADM-FTRL). ADM-FTRL achieves regret bounds of $\\mathcal{O}(N\\rho^{-1/4}\\sqrt{T\\log N})$ for geodesically convex losses and $\\mathcal{O}(N\\rho^{-1/2}\\log N\\log T)$ for strongly geodesically convex losses, matching known Euclidean lower bounds up to logarithmic factors. Together, these results show that neither curvature dependence nor an additional polynomial dependence on the network parameters is intrinsic to decentralized online Riemannian optimization on Hadamard manifolds.",
+        "abstract_url": "https://arxiv.org/abs/2612.16122v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.16122",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.16122v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Ruixu Hu, Hao Qiu, Wenying Xu",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

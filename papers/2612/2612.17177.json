@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.17177",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Out-of-support extrapolation and controllable representation learning are usually treated as separate problems. Both require models to capture the constraints underlying the training distribution rather than only fit its observed support. Existing methods use smoothness, sparsity, orthogonality, or distribution-specific penalties, but their connection to the geometry of the distribution and the learned function class is often indirect. We ask whether classical complex analysis can provide design principles for distribution-agnostic geometric regularization. For maps $f:\\mathbb{C}^k\\to\\mathbb{C}^m$, the Cauchy-Riemann (CR) equations are equivalent to the vanishing of the Wirtinger conjugate derivative, $\\partial_{\\bar{z}}f=0$. This constraint has two consequences. (1) In the holomorphic regime, analytic continuation restricts predictions outside the training support. (2) Locally, complex-linearity couples paired real-imaginary directions through orthogonality and matched scaling. We turn this condition into a differentiable regularizer for split-real neural networks. The same regularizer can therefore guide continuation and impose structure on learned representations. In particular, it promotes conformality by encouraging angle preservation and a common local scale within each coordinate pair, and it supports equivariance to transformations represented by complex multiplication. In sparse-landmark image registration, this geometric bias reduces held-out coordinate error and improves rendered-image PSNR for a conformal warp, while a non-conformal warp control reverses the bias benefit.",
+        "abstract_url": "https://arxiv.org/abs/2612.17177v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.17177",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17177v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Marina Barannikov",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Cauchy-Riemann Regularization for Extrapolation and Structured Representations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

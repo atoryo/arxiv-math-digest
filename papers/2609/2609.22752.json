@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2609.22752",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study a variant of the classical black-box optimization (BBO) setting, where we only have black-box access to queries of the objective function, but we would like to learn a universal optimizer that solves a parameterized family of BBO instances simultaneously, capturing the potential multi-modal landscape of non-convex objectives. For these purposes, we propose minimization policy as a new solution concept, which provides a sampling distribution over the solutions that concentrate around the minimizer set for each instance, and is therefore naturally able to capture multi-modal landscapes and also reduce the additional computational cost at the inference stage. To learn such a minimization policy, we design Iterative Minimization Policy Learning (IMPL), a generative-model-based framework for parameterized BBOs that may incorporate generative models such as diffusion models to learn a policy whose density is proportional to the exponential of the negated objective values, which amortizes the computational costs across instances and provably efficiently learns a $\\delta$-approximate minimization policy within $\\mathcal{O}(\\log(1/\\delta))$ iterations. We further instantiate our IMPL framework with denoising diffusion probabilistic models (DDPM) and flow matching models to obtain D-IMPL and F-IMPL, two practical algorithm whose performances are justified by both theoretical sample complexity guarantees and extensive empirical evaluations.",
+        "abstract_url": "https://arxiv.org/abs/2609.22752v2",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.22752",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.22752v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Yang Hu, Yuyang Zhang, Na Li",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Solving Parameterized Black-box Optimization with Generative Models",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

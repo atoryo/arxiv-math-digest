@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.16097",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In adaptive and reinforcement-learning schemes for the linear-quadratic regulator (LQR), policy iteration (PI) runs on policy evaluations computed from data, and hence inexact. Existing analyses of this inexact iteration bound the resulting error only from above, and those based on input-to-state stability (ISS) assert the existence of comparison functions that cannot be evaluated for a given plant. For the undiscounted discrete-time LQR, with errors of size $\\delta$ entering at the policy-evaluation oracle, we show that the gain and closed-loop-cost error floors are of orders $\\Theta(\\delta)$ and $\\Theta(\\delta^2)$, where the upper bounds are matched from below by an admissible oracle, so neither exponent can be improved. All constants are explicit in $(A,B,Q,R)$ and the Riccati solution $P^\\star$, and can be estimated conservatively from any upper bound on $\\|P^\\star\\|$. These constants define a ball around the optimal gain on which every gain is stabilizing with a uniform margin, and on which the inexact iteration is invariant and converges linearly to those floors. The same constants certify a threshold for switching from value iteration to PI that delivers a stabilizing initial gain. The guarantees extend to $Q$-function learning with an oracle of no fixed sign, and Lyapunov-based safety certificates built from the inexact value matrix remain valid with explicitly degraded margins. Numerical experiments on an inverter benchmark and on 200 random instances confirm both exponents and show that the lower bound is attained up to a factor of two.",
+        "abstract_url": "https://arxiv.org/abs/2612.16097v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.16097",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.16097v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "C\\'esar Rodr\\'iguez, V\\'ictor Sosa, Jorge Becerril",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inexact Policy Iteration for the Undiscounted LQR: Explicit Constants, Error Floors, and a Certified Value-to-Policy Switching Rule",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

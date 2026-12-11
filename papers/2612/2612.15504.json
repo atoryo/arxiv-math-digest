@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.15504",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Autonomous vessels towing a shared load through a confined harbor cannot measure the load pose: quay walls block satellite positioning, and no vessel sees the load. The towing cables supply that measurement: a taut cable turns a vessel's odometry into the load's motion through a locally computable map, and a distributed filter fuses $\\tau$-stale packets from neighbors into the estimate. Two results follow. The residual ambiguity is exactly one global $SE(2)$ gauge no fusion rule can remove, so one absolute fix at one vessel corrects the whole fleet through packet exchange alone. More surprising: delayed fusion pays a first-order price for staleness, not the smooth, second-order cost expected, set by the transport mismatch the lag commits between reconstructions---steepest at the lags assumed safe. We derive this exactly, prove the first-order expansion under stated conditions, and confirm it event by event on two numerically independent plants. The remedy, three extra scalars per packet, provably halves the leading coefficient under smooth motion and empirically removes $45$--$71\\%$ of the excess on the reduced plant, $15$--$27\\%$ on the multibody plant. The coefficients are architecture-specific and simulation-only; the estimator assumes co-located attachments while the multibody plant retains $3.24$--$\\SI{4.00}{\\meter}$ offsets.",
+        "abstract_url": "https://arxiv.org/abs/2612.15504v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15504",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.MA",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15504v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Hadi Hajieghrary",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Cable-Constraint Fusion for GNSS-Denied Multi-Vessel Towing: Distributed Load-Pose Estimation and the Price of Staleness",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

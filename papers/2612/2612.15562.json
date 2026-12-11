@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.15562",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Finite element methods underpin modern computational mechanics, however their predictive capabilities are fundamentally limited by modelling uncertainties arising from idealised assumptions, variability, and incomplete knowledge. Consequently, statistical and stochastic finite element methods have been developed as principled tools for appropriately considering and incorporating uncertainty into models. Whilst these methods provide a principled means to quantify uncertainty, their required computational cost can often render them impractical for large-scale or complex systems. However, practical engineering judgement suggests that confidence in model fidelity is often spatially localised to specific materials, components, or subregions of a model; whilst the rest of a domain can be considered well-characterised. This observation motivates a subdomain-based approach to modelling uncertainty, one in which stochasticity is confined to specific regions, where the resulting uncertainty is then propagated to the rest of the solution field. This paper proposes a new approach for modelling structural uncertainty through a subdomain-based approach for stochastic and statistical finite element models. By only considering uncertainty in specific (non-overlapping) subdomains, identified using engineering insight, the proposed method can substantially reduce the dimensionality of the stochastic problem whilst preserving a global estimate of the uncertainty. In this work, the proposed approach is demonstrated for the statistical finite element method (statFEM) and applied to static elasticity problems. Numerical studies show significant computational savings compared to conventional approaches, whilst maintaining prediction accuracy. This framework provides a scalable pathway towards practical stochastic finite element modelling for complex engineering systems with domain knowledge of uncertainty.",
+        "abstract_url": "https://arxiv.org/abs/2612.15562v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15562",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "stat.ME"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15562v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Brandon John O'Connell, Keith Worden, Timothy James Rogers",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Efficient computation of uncertainty for statistical finite elements using domain decomposition",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

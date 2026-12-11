@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2609.17063",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Muon-spin rotation and relaxation (muSR) is a sensitive local probe for investigating magnetic order, spin dynamics, superconductivity, and emergent electronic phases. Quantitative muSR analysis requires accurate knowledge of the implanted positive muon (mu+) stopping site, conventionally determined using computationally demanding density functional theory (DFT+mu) calculations. Here, we introduce MEOWN (Muon Engine for Optimized Weighted Networks), a Python-based, physics-informed framework for efficient muon-site prediction. MEOWN combines a Polarizable Unperturbed Electrostatic Potential (P-UEP) model, crystallographic space-group and Wyckoff symmetry analysis, a lightweight three-dimensional convolutional neural network (3D-CNN), trust-region Newton optimization, and multi-stage machine-learned interatomic potential and tight-binding relaxation methods, including MACE-MH-1, CHGNet, dxtb/GFN1-xTB, and xtbloom/GFN2-xTB, to account for host-lattice relaxation and muon-induced distortions. The framework incorporates electrostatic interactions, dielectric and Thomas-Fermi screening, ionic polarization, overlap repulsion, and zero-point energy. It also calculates electronic and nuclear dipolar magnetic fields directly from magnetic CIF (.mcif) data, enabling predictions of zero-field muSR precession frequencies. We benchmark MEOWN across eleven compounds spanning helimagnets, ionic and antiferromagnetic fluorides, iron-pnictide superconductors, 6H-perovskite ruthenates, and layered rare-earth tellurides. MEOWN reproduces established DFT+mu and experimental muon stopping sites and local magnetic fields, typically within an hour on standard desktop hardware, offering an efficient and accessible alternative for quantitative muSR investigations.",
+        "abstract_url": "https://arxiv.org/abs/2609.17063v2",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.17063",
+        "authors": null,
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "cond-mat.str-el",
+          "math-ph",
+          "math.MP",
+          "physics.data-an",
+          "quant-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.17063v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "A. Pandey, K. Sharma, S. Ghosh, G. Roy, T. Basu",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Development of a Physics-Informed Neural Framework, MEOWN, for Rapid Prediction of Muon Stopping Sites in Crystalline Materials, for understanding Quantum Magnet employing Muon Spectroscopy",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

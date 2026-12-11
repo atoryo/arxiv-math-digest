@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.17006",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The weight-adjusted approximation of the inverse of a weighted mass matrix requires only two solves with the unweighted mass matrix and one product with the mass matrix of the reciprocal weight. Instead of replacing the mass matrix, as in weight-adjusted discontinuous Galerkin methods, we analyze it as a preconditioner for arbitrary finite-dimensional subspaces of scalar- or vector-valued $L^2$ and uniformly positive definite scalar or matrix weights. We prove sharp, mesh-independent bounds: all eigenvalues of the preconditioned mass matrix lie between one and the ratio of the arithmetic and harmonic means of the weight's extreme eigenvalues, and they cluster near one when the space nearly contains its image under multiplication by the weight. For spline spaces with identical component spaces, the condition number converges to one at least quadratically in the mesh size for smooth weights; for mixed-component spaces, it need not. We apply the preconditioner to mapped spline de Rham sequences. For each space, the complementary Piola transform with the inverse material tensor induces exactly the reciprocal weight. In two- and three-dimensional experiments, it requires fewer conjugate gradient iterations than the Jacobi, Kronecker and Loli-Sangalli-Tani preconditioners. For the $H(\\mathrm{curl})$ and $H(\\mathrm{div})$ spaces, it reduces the condition number three- to sevenfold and the solve time two- to fivefold relative to the best alternative. Scalar-space solve times are comparable.",
+        "abstract_url": "https://arxiv.org/abs/2612.17006v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.17006",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17006v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Julian Owezarek, William Barham",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Compatible Weight-Adjusted Mass Preconditioning",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

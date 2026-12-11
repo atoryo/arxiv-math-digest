@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.17073",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We formulate conservative local time stepping for finite volume discretizations of conservation laws on a graph as an explicit sparse block Runge Kutta method, the Graph Multirate Runge Kutta (GMRK) method. Each cell advances with forward Euler substeps whose number is an integer power of a base $m\\ge 2$, all substeps are rows of one multirate Butcher tableau (MRBT), and each face flux is weighted by the substep of the finer of its two cells. The coefficients are indexed by cell and face and depend only on the refinement levels. A macro step consists of flux evaluations and products of state independent sparse matrices with vectors, and for linear transport it is a single affine map. For $m=2$, the method coincides with adaptive conservative time integration ($\\mathsf{ACTI}$). Among flux form methods, conservation holds for arbitrary stage fluxes if and only if the two cells of each face share its weights. Mass is conserved for every distribution of refinement levels, and a discrete maximum principle holds under the local forward Euler limit of each cell. The analysis is restricted only to first order discretizations in space and time. Numerical experiments confirm the algebraic form against its implementation to machine precision, and conservation and the maximum principle on heterogeneous transport problems, with up to three orders of magnitude fewer cell updates than a single rate method.",
+        "abstract_url": "https://arxiv.org/abs/2612.17073v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.17073",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17073v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Brea Swartwood, Omar Duran, Hamdi Tchelepi",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Graph Multirate Runge Kutta for Scalar Conservation Laws",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

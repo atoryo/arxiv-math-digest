@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.15902",
+  "first_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-11T06:48:10.010882+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-11T00:00:00-05:00",
+          "item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Mass-action chemical reaction networks (CRNs) are often formulated with more apparent degrees of freedom than are intrinsic to their dynamics. Additionally, their dimensional variables and rate constants may span several orders of magnitude, while stoichiometric conservation laws can confine trajectories to affine compatibility classes whose dimension may be substantially smaller than the number of species. As such, we have developed algorithms to efficiently preprocess CRNs, combining non-dimensionalisation through CRNNondim (arXiv:2611.04127) with conservation-law reduction to simplify the corresponding dimensionless system while removing algebraically redundant state variables. We characterise the admissible reductions, allowing prescribed variables to remain explicit, and establish the correspondence between the full and reduced dynamics under affine reconstruction. Noting that every admissible reduction gives an exact representation of the same invariant dynamics, we consider two approaches for selecting among equivalent charts. Magnitude-based preprocessing minimises the largest logarithmic deviation among the retained variables, while monomial-based preprocessing minimises the total substitution frequency and resolves ties using structural and conditioning criteria. These methods are implemented in the open-source Python package CRNPreprocessor, available at https://github.com/georgio-hawi/crnpreprocessor , and are applied to two well-known biochemical reaction networks.",
+        "abstract_url": "https://arxiv.org/abs/2612.15902v1",
+        "announcement_date": "2026-12-11",
+        "announcement_type": "new",
+        "arxiv_id": "2612.15902",
+        "authors": null,
+        "categories": [
+          "math.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-11T06:48:10.010882+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.15902v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-11T06:48:10.051833+00:00",
+        "rss_creator": "Georgio Hawi, Martin Wechselberger",
+        "rss_item_pub_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Automated Preprocessing of Chemical Reaction Networks with CRNPreprocessor",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
