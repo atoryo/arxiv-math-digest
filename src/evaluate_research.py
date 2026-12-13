@@ -333,6 +333,7 @@ def run(
     sleep=time.sleep,
     target_ids=(),
     policy=None,
+    daily_retry_at=None,
 ):
     if not 1 <= maximum <= 500:
         raise ValueError("実行上限は1〜500件")
@@ -363,6 +364,16 @@ def run(
         if r["status"] == "insufficient":
             continue
         saved = load_history(lookup, r)
+        if daily_retry_at is not None and saved.get("status") == "system_error":
+            # 日次処理の再予約だけを制限する。元の試行と利用量は台帳に残る。
+            retryable = (
+                saved.get("reason") in ("http_503", "http_504")
+                and saved.get("attempts", 0) < cfg["max_attempts_per_input"]
+                and daily_retry_at - datetime.fromisoformat(saved["evaluated_at"]) >= timedelta(hours=1)
+            )
+            r.update(status="system_error", reason=saved.get("reason"))
+            if not retryable:
+                continue
         old_failure = (
             (saved or ({} if new else legacy_failure(lookup, r))) if r["key"] in requested else {}
         )
