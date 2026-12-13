@@ -12,6 +12,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zoneinfo import ZoneInfo
 
+import daily_notice
 import daily_digest
 import deliver_digest
 import evaluate_research
@@ -72,6 +73,8 @@ def coverage(root, day, now):
             if gap and stamp(gap["end"]) > start and (not gap["start"] or stamp(gap["start"]) < until):
                 gaps.update(gap["reasons"])
             if start <= t < until:
+                if event.get("metadata_retry", {}).get("failed") or event.get("recent_listing", {}).get("failed"):
+                    metadata["incomplete_runs"] += 1
                 for key in ("attempted", "succeeded", "failure_count"):
                     if key in event.get("metadata_retry", {}):
                         metadata[key] += event["metadata_retry"][key]
@@ -95,23 +98,24 @@ def state(root, day):
 
 
 def choose_day(root, phase, first, now):
-    """未処理の配信日を順に取り出す。遅延した実行でも途中の日を飛ばさない。"""
-    current = first
-    while state(root, current).get("published"):
-        current += DAY
-    if phase == "recover":
-        if window(current)[1] <= now < window(current)[1] + RETRY_DAYS * DAY:
-            return current
-        candidates = []
-        for p in (root / "daily-pipeline").glob("????-??-??.json"):
-            s = read(p)
-            d = date.fromisoformat(s["day"])
-            age = now - window(d)[1]
-            if s.get("published") and s.get("retryable") and timedelta(0) <= age < RETRY_DAYS * DAY:
-                candidates.append((s["attempts"][-1]["started"], d))
-        return min(candidates)[1] if candidates else None
-    start, end = window(current)
-    return current if now >= (start if phase == "prepare" else end) else None
+    """当日の準備・配信を優先し、期限内の滞留は復旧枠で1日ずつ扱う。"""
+    today = now.astimezone(JST).date()
+    if phase != "recover":
+        if today < first or state(root, today).get("published"):
+            return None
+        return today if phase == "prepare" or now >= window(today)[1] else None
+
+    latest = today if now >= window(today)[1] else today - DAY
+    candidates = []
+    for offset in range(RETRY_DAYS):
+        d = latest - offset * DAY
+        if d < first or now >= window(d)[1] + RETRY_DAYS * DAY:
+            continue
+        s = state(root, d)
+        if not s.get("published") or s.get("retryable"):
+            last = s["attempts"][-1]["started"] if s["attempts"] else ""
+            candidates.append((last, d))
+    return min(candidates)[1] if candidates else None
 
 
 def bind_dispatch(root, run_id, phase, first, now):
@@ -249,6 +253,8 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
         report.update(data_commit=commit, observation=obs)
         if obs["warnings"]:
             report["signals"].append("observation_gap")
+        if obs["metadata"].get("incomplete_runs"):
+            report["signals"].append("observation_incomplete")
         primary = screen(data, profile, commit)
         report.update(screened=primary["evaluated"], primary_passed=primary["selected"])
         review, _ = snapshot(lambda root: evaluate(
@@ -311,7 +317,7 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
 
     counts = Counter(dict(selected=0, summary_complete=0, summary_failed=0))
     if snapshot(lambda root: delivery_status(root, day)).get("unknown"):
-        report["signals"].extend(["delivery_stopped", "delivery_unknown"])
+        report["signals"].append("delivery_unknown")
     for group in groups:
         key = group["selection_id"]
 
@@ -319,7 +325,7 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
             return daily_digest.build(root, str(day), key)
 
         if phase in ("publish", "recover") and "delivery_stopped" not in report["signals"]:
-            if not deliver_digest.deliver(transaction, digest, send, lambda _: None):
+            if not deliver_digest.deliver(transaction, digest, send, lambda _: None, skip_known_unknown=True):
                 report["signals"].append("delivery_stopped")
         summary = snapshot(lambda root: selected_summaries.inspect(root, group, cfg))
         counts["summary_complete"] += summary["reused"]
@@ -348,7 +354,9 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
     report["signals"] = sorted(set(report["signals"]))
     report["outcome"] = ("partial" if report["signals"] or not obs["closed"]
                          else "with_candidates" if counts["selected"] else "empty")
-    report["retryable"] = bool(pending_review or outstanding) and "delivery_unknown" not in report["signals"]
+    report["retryable"] = (len(outstanding) > delivery.get("unknown", 0) or
+                           any(r["status"] in ("unevaluated", "system_error", "insufficient")
+                               for r in report["review_outstanding"].values()))
     report["delivery_pending"] = len(outstanding)
     report["failures"] = (review["status"].get("failed", 0) + review["status"].get("system_error", 0)
                           + counts["failed"] + counts["summary_failed"])
@@ -359,6 +367,15 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
         return dict(pacific_day=str(current), reservations=used, remaining=max(0, limit - used),
                     available_for_review=max(0, limit - HEADROOM - used), summary_headroom=HEADROOM)
     report["shared_budget"] = snapshot(budget)
+    if phase in ("plan", "publish", "recover"):
+        previous = snapshot(lambda root: next((a for a in reversed(state(root, day)["attempts"])
+                            if a["phase"] == "prepare"), None))
+        report["notice_preview"] = daily_notice.message(report, previous)
+    if phase in ("publish", "recover"):
+        report["notice"] = daily_notice.notify(transaction, day, report["notice_preview"], send)
+        if report["notice"] != "sent":
+            report["signals"].append("notice_" + report["notice"])
+            report["retryable"] |= report["notice"] == "failed"
     if live:
         transaction(lambda root: record(root, final=True))
     return report
@@ -397,6 +414,12 @@ def main():
         # 外部例外の本文・認証情報はArtifactへ入れない。中断したattemptは履歴に残る。
         result = dict(day=str(day), phase=args.phase, outcome="interrupted", signals=["stage_error"])
 
+        if day and args.phase in ("publish", "recover"):
+            try:
+                result["notice"] = daily_notice.notify(transaction, day, daily_notice.message(result), send_message)
+            except Exception:
+                result["notice"] = "storage_unavailable"
+
     text = json.dumps(result, ensure_ascii=False, indent=2)
     Path("daily-pipeline.json").write_text(text + "\n")
     print(text)
@@ -411,7 +434,7 @@ def main():
         return int(result["outcome"] == "interrupted")
     return int(any(s in result.get("signals", []) for s in (
         "delivery_stopped", "review_stopped", "summary_stopped", "budget_limited", "transient_hold",
-        "stage_error", "missed_deadline"
+        "stage_error", "missed_deadline", "delivery_unknown", "notice_unknown", "notice_failed"
     )))
 
 

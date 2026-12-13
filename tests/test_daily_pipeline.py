@@ -63,6 +63,71 @@ class DailyTests(unittest.TestCase):
                     summarize_fn=partial(dp.summarize.execute, send=summary), send=self.webhook)
         return dp.pipeline(DAY, phase, tx, tx, END, **(args | kwargs))
 
+    def paper_calls(self):
+        return [c.args[0] for c in self.webhook.call_args_list if not c.args[0].startswith("数学ダイジェスト運用状況")]
+
+    def test_status_messages_are_distinct_and_idempotent(self):
+        first = self.execute("publish")
+        self.assertEqual(first["notice"], "sent")
+        self.assertIn("正常終了", self.webhook.call_args.args[0])
+        self.execute("publish")
+        self.webhook.assert_called_once()
+        # 観測が欠けた日の0件は別の状態として通知する。
+        for path in (self.root / "runs/2026-12").glob("*.json"):
+            path.unlink()
+        self.execute("publish")
+        self.assertIn("欠測", self.webhook.call_args.args[0])
+        self.assertNotIn("正常終了", self.webhook.call_args.args[0])
+
+    def test_unknown_notice_never_retried(self):
+        self.webhook.side_effect = TimeoutError
+        self.assertEqual(self.execute("publish")["notice"], "unknown")
+        self.assertEqual(self.execute("publish")["notice"], "unknown")
+        self.webhook.assert_called_once()
+
+    def test_unknown_paper_does_not_block_other_papers(self):
+        self.paper(1)
+        self.paper(2)
+        self.commit()
+        self.execute("prepare")
+        self.webhook.side_effect = [TimeoutError, None]
+        first = self.execute("publish")
+        self.assertTrue(first["retryable"])
+        self.webhook.side_effect = None
+        second = self.execute("recover")
+        self.assertEqual(second["delivery"], {"sent": 1, "unknown": 1})
+        self.assertEqual(len(set(self.paper_calls())), 2)
+        self.assertFalse(second["retryable"])
+        self.execute("publish")
+        self.assertEqual(len(self.paper_calls()), 2)
+
+    def test_notice_finalization_failure_leaves_unknown(self):
+        tx = lambda fn: fn(self.root)
+        def broken(fn):
+            if self.webhook.called:
+                raise OSError("保存失敗")
+            return tx(fn)
+        with self.assertRaises(OSError):
+            dp.daily_notice.notify(broken, DAY, "状態", self.webhook)
+        self.assertEqual(dp.daily_notice.notify(tx, DAY, "状態", self.webhook), "unknown")
+        self.webhook.assert_called_once()
+
+    def test_plan_reports_failed_metadata_without_sending(self):
+        path = self.root / "runs/2026-12/0.json"
+        event = read(path)
+        event["metadata_retry"]["failed"] = True
+        write(path, event)
+        report = self.execute("plan")
+        self.assertIn("観測後のメタデータ補完・一覧照合が未完了", report["notice_preview"])
+        self.assertEqual(report["outcome"], "partial")
+        self.webhook.assert_not_called()
+
+    def test_backlog_respects_today_and_expiry(self):
+        first = DAY - 20*dp.DAY
+        self.assertEqual(dp.choose_day(self.root, "prepare", first, END-timedelta(hours=1)), DAY)
+        self.assertEqual(dp.choose_day(self.root, "publish", first, END), DAY)
+        self.assertEqual(dp.choose_day(self.root, "recover", first, END), DAY-6*dp.DAY)
+
     def test_prepare_publish_resume(self):
         self.paper(1)
         self.paper(2, END)
@@ -76,12 +141,12 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(report["counts"]["already_sent"], 1)
         self.assertEqual(report["outcome"], "with_candidates")
         self.execute("publish")
-        self.webhook.assert_called_once()
+        self.assertEqual(len(self.paper_calls()), 1)
 
     def test_empty_gap_and_delayed_calendar(self):
         self.assertEqual(self.execute("publish")["outcome"], "empty")
         later = END + 3*dp.DAY
-        self.assertEqual(dp.choose_day(self.root, "publish", DAY, later), DAY + dp.DAY)
+        self.assertEqual(dp.choose_day(self.root, "publish", DAY, later), DAY + 3*dp.DAY)
         self.assertIsNone(dp.choose_day(self.root, "publish", DAY, END))
         self.assertEqual(dp.choose_day(self.root, "recover", DAY, later), DAY + dp.DAY)
         self.assertIn("observation_gap", dp.coverage(self.root, DAY+dp.DAY, later)["warnings"])
@@ -102,7 +167,7 @@ class DailyTests(unittest.TestCase):
         self.assertIn("evaluation_incomplete", report["signals"])
         self.assertIn("delivery_unknown", report["signals"])
         self.execute("publish")
-        self.webhook.assert_called_once()
+        self.assertEqual(len(self.paper_calls()), 1)
         self.assertFalse(dp.state(self.root, DAY)["retryable"])
 
     def test_quota_and_system_stop(self):
@@ -158,12 +223,14 @@ class DailyTests(unittest.TestCase):
             return 1
         self.assertIn("budget_limited", self.execute("prepare", summarize_fn=suspend)["signals"])
         due = self.execute("publish")
+        self.assertIn("予算不足", self.webhook.call_args.args[0])
+        self.assertIn("要約が未完了", self.webhook.call_args.args[0])
         self.assertEqual(due["delivery_pending"], 1)
         self.assertIn("summary_incomplete", due["signals"])
         self.assertEqual(dp.choose_day(self.root, "recover", DAY, END), DAY)
         self.assertEqual(self.execute("recover")["delivery"], {"sent": 1})
         self.assertIsNone(dp.choose_day(self.root, "recover", DAY, END))
-        self.webhook.assert_called_once()
+        self.assertEqual(len(self.paper_calls()), 1)
 
     def test_dispatch_rerun_keeps_original_day_after_midnight(self):
         self.assertEqual(dp.bind_dispatch(self.root, "123", "publish", DAY, END), DAY)
@@ -176,7 +243,7 @@ class DailyTests(unittest.TestCase):
         later = END + dp.DAY*8
         result = dp.pipeline(DAY, "publish", tx, tx, later, send=self.webhook)
         self.assertEqual(result["signals"], ["missed_deadline"])
-        self.assertEqual(dp.choose_day(self.root, "publish", DAY, later), DAY+dp.DAY)
+        self.assertEqual(dp.choose_day(self.root, "publish", DAY, later), DAY+8*dp.DAY)
         self.webhook.assert_not_called()
 
     def test_saved_failure_blocks_send(self):

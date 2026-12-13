@@ -75,14 +75,15 @@ def transition(root, day, base, index, unit_id, allowed, status):
     write(file, report)
 
 
-def deliver(transaction, make_digest, send, save_preview):
+def deliver(transaction, make_digest, send, save_preview, *, skip_known_unknown=False):
     """各transactionがリモートへの保存を完了した後だけ次の段階へ進む。"""
     preview = transaction(lambda root: plan(root, make_digest(root), persist=True))
     save_preview(preview)
     ok = True
     for paper in preview["papers"]:
         if paper["reason"] == "unknown":
-            ok = False
+            if not skip_known_unknown:
+                ok = False
             continue
         for index, part in enumerate(paper["parts"]):
             if part["status"] == "sent":
