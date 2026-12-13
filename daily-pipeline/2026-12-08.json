@@ -355,12 +355,352 @@
       ]
     },
     {
+      "counts": {
+        "already_sent": 3,
+        "failed": 0,
+        "selected": 5,
+        "summary_complete": 3,
+        "summary_failed": 1
+      },
+      "data_commit": "cd259a97c2497dad2cb38eb368465d5a93fb71b1",
       "day": "2026-12-08",
+      "delivery": {
+        "sent": 3
+      },
+      "delivery_pending": 2,
+      "evaluation_requests": 0,
+      "failures": 1,
+      "notice": "sent",
+      "notice_preview": "数学ダイジェスト運用状況　2026-12-08（JST）\n選出 5 件・要約完了 3 件・配信済み 3 件\n二次評価が未完了\n観測に欠測・遅延あり\n要約が未完了",
+      "observation": {
+        "closed": true,
+        "metadata": {
+          "attempted": 500,
+          "failure_count": 0,
+          "succeeded": 450
+        },
+        "successful_observations": 13,
+        "warnings": [
+          "observation_gap",
+          "scheduled_observation_interval_over_90m"
+        ]
+      },
+      "observed": 649,
+      "outcome": "partial",
+      "outstanding": [
+        "2612.06709v1",
+        "2612.07621v1"
+      ],
       "phase": "publish",
+      "planned_evaluation_requests": 35,
+      "primary_passed": 18,
+      "retryable": true,
+      "review_outstanding": {
+        "2612.05994v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06352v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06353v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06355v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06363v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06372v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06376v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06378v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06389v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06440v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06447v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06467v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06475v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06531v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06532v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06540v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06545v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06574v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06576v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06579v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06595v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06596v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06615v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06707v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06709v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06713v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06795v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06807v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06858v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06868v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06895v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06900v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06904v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06927v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.06938v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07014v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07024v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07035v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07050v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07125v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07175v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07182v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07205v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07241v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07255v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07287v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07360v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07387v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07402v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07466v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07478v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07504v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07513v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07525v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07548v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07562v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07569v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07607v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07621v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07665v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07684v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07738v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07791v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07803v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07842v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07844v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07886v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07904v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07936v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.07944v1": {
+          "reason": null,
+          "status": "unevaluated"
+        }
+      },
+      "review_status": {
+        "unevaluated": 70
+      },
+      "review_stop": "plan",
+      "route_carryover": [],
       "run_id": "dc41f94efb334eefa659ebe55c647881",
-      "signals": [],
+      "screened": 417,
+      "selections": [
+        "6339b06dd0aea7e4c29fe0a3678bed8852eaf5025c888f91d5c6ad831cdee00c"
+      ],
+      "shared_budget": {
+        "available_for_review": 380,
+        "pacific_day": "2026-12-12",
+        "remaining": 400,
+        "reservations": 0,
+        "summary_headroom": 20
+      },
+      "signals": [
+        "evaluation_incomplete",
+        "observation_gap",
+        "summary_incomplete"
+      ],
       "started": "2026-12-13T02:56:25.971230+00:00",
-      "status": "started",
+      "status": "finished",
       "summary_requests": 0,
       "summary_stops": [],
       "window": [
