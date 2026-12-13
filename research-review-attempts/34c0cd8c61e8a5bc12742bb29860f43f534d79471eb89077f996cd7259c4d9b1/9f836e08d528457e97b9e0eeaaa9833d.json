@@ -1,0 +1,145 @@
+{
+  "arxiv_id": "2612.06389",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "34c0cd8c61e8a5bc12742bb29860f43f534d79471eb89077f996cd7259c4d9b1",
+  "comparison_key": "da7cd6f4b905c9c704bb1086eb1019f94308eb4ce53f846c34605cbf3a2437da",
+  "data_commit": "3407a700f71f63fade9b27c6c1031e0bdb3e493f",
+  "day": "2026-12-12",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-13T05:25:35.121345+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "df485db609ae32aca9e827c5c79ab28e9cc1af065baa4516464a5ee7eb1e0082",
+  "issues": [],
+  "key": "2612.06389v1",
+  "legacy_input_hash": "230bbde37505e91a990083ffb64b91d061b96fcc63f06dff30bc610eaba7f223",
+  "legacy_key": "80f2a58bfb4358590715013b607c85973572198ae601b4e2e44b22ca380c7b85",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06389",
+    "categories": [
+      "math.DG",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-13T05:25:29.671759+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "The singular symplectic topology of moduli spaces of pseudoholomorphic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": true,
+  "request_id": "9f836e08d528457e97b9e0eeaaa9833d",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06389",
+    "evidence_spans": [
+      {
+        "end": 313,
+        "id": 1,
+        "start": 0,
+        "text": "We show that moduli spaces of pseudoholomorphic curves in a symplectic manifold admit a natural closed differential $2$-form $\\bar{\\Omega}$, which is compatible in a suitable sense with the canonical stable almost complex structure on this space, and we study the differential topology of this differential form. "
+      },
+      {
+        "end": 539,
+        "id": 2,
+        "start": 313,
+        "text": "We introduce the notion of \\textit{stably folded Hamiltonian manifolds} in order to encode the compatibility of this $2$-form with the natural stable almost complex structure, and initiate the study of their cobordism theory. "
+      },
+      {
+        "end": 795,
+        "id": 4,
+        "start": 620,
+        "text": "We show that when the underlying manifold is K\\\"{a}hler, the moduli spaces are themselves K\\\"{a}hler with respect to an arbitrarily small exact perturbation of $\\bar{\\Omega}$."
+      }
+    ],
+    "inference": null,
+    "rationale": "擬正則曲線のモジュライ空間のシンプレクティック幾何学および微分トポロジーを扱っており、登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
