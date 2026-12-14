@@ -1,0 +1,158 @@
+{
+  "arxiv_id": "2612.06353",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "deef887ed624a8e146b2366cf57638365067ae1ba50828cf0c3f926ffb3f841d",
+  "comparison_key": "1e1f9c31e7adcebd515102fb8aa4602ba72e7d8b0fc04153ab7949f2296bbfc2",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
+  "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:34:50.013210+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "c26868a698e810dfac6a1b7ecbe6c1b9dde3433e896962fc207d0cdb99abb36d",
+  "issues": [],
+  "key": "2612.06353v1",
+  "legacy_input_hash": "04611e7b567cc6bf7873d5eadbf11f384c68067378089b2fa4980c639b5efb5f",
+  "legacy_key": "8481a7a17c0ca8e274fae999c783f359e94c3167cf10c5e66cd754aad89d9913",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06353",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "integral points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": []
+      },
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "integral points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "Lang conjecture on the number of integral points for some families of elliptic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "69009ae625b0440dab34a74196fc6731",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.06353",
+    "evidence_spans": [
+      {
+        "end": 196,
+        "id": 1,
+        "start": 0,
+        "text": "In this article, we apply a theorem of Han-Luo-Yu establishing the uniform Mordell-Lang conjecture for semiabelian varieties to derive bounds for the number of integral points on elliptic curves. "
+      },
+      {
+        "end": 343,
+        "id": 2,
+        "start": 196,
+        "text": "In particular, for certain families of elliptic curves, including the Legendre family, we obtain bounds of the form predicted by Lang's conjecture."
+      }
+    ],
+    "inference": "アーベル多様体や半アーベル多様体の数論的性質（均一Mordell-Lang予想等）に関する結果であり、算術幾何学の中心的なテーマに直接接続する。",
+    "rationale": "Han-Luo-Yuの定理を適用して楕円曲線の整数点の数に関するLang予想の形の上界を得ている。算術幾何学およびディオファントス幾何学に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

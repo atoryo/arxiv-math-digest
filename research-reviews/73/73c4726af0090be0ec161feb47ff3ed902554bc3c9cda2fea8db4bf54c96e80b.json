@@ -1,7 +1,177 @@
 {
+  "arxiv_id": "2612.06363",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "73c4726af0090be0ec161feb47ff3ed902554bc3c9cda2fea8db4bf54c96e80b",
+  "comparison_key": "d042464a3185cbbb36f40dac94d96f584a05cf12fde1adb2c51754cf03c00f0b",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:34:50.013210+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "0baabc12189b700179ce5a248e0ab26b580bf0b9e98d9cae40020f76b7bf3496",
+  "issues": [],
+  "key": "2612.06363v1",
+  "legacy_input_hash": "21c5c87266ac71c8407af8de01f913f0749fb803f65b41aa826ac1ed5f31af99",
+  "legacy_key": "b9149c3753b8bf1235a547740414bf37109223f16d0050c178b87ee5f57a850e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06363",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties",
+          "abelian variety",
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representations"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations",
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Potential automorphy of some atypical abelian fourfolds",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "69009ae625b0440dab34a74196fc6731",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.06363",
+    "evidence_spans": [
+      {
+        "end": 130,
+        "id": 1,
+        "start": 0,
+        "text": "We prove the potential automorphy of some abelian fourfolds with geometric endomorphism algebra strictly containing $\\mathbb{Q}$. "
+      },
+      {
+        "end": 450,
+        "id": 2,
+        "start": 130,
+        "text": "We use two main technical ingredients: a structure theorem for the compatible system of Galois representations attached to an abelian variety, and a construction of twists of PEL Shimura varieties parameterizing abelian varieties with prescribed Galois actions on the geometric endomorphism algebra and level structure. "
+      },
+      {
+        "end": 698,
+        "id": 3,
+        "start": 450,
+        "text": "We also give a construction of $4$-dimensional symplectic $\\ell$-adic Galois representations over a totally real field which are geometric, have big image in $\\mathrm{GSp}_4(\\overline{\\mathbb{Q}_\\ell})$, but have totally even similitude character. "
+      },
+      {
+        "end": 924,
+        "id": 4,
+        "start": 698,
+        "text": "These $4$-dimensional even representations arise as tensor factors in the cohomology of certain abelian fourfolds with geometric quaternionic multiplication and a particular Galois action on the geometric endomorphism algebra."
+      }
+    ],
+    "inference": "Shimura多様体、Galois表現、アーベル多様体のコホモロジーを結ぶ算術幾何学・数論の深い結果である。",
+    "rationale": "特殊な幾何学的自己準同型代数を持つアーベル4多様体の潜在的自己保型性を証明し、PEL Shimura多様体の構成やGalois表現のCOMPATIBLE SYSTEMに関する構造定理を利用している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
