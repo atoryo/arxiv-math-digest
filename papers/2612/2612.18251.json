@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.18251",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper analyzes policy gradient (PG) dynamics in infinite-horizon general-sum linear quadratic (LQ) games with continuous- or discrete-time systems. Numerical studies in the literature report nonconvergent behavior such as limit cycles, but a general analytical treatment is still missing. It is not even known whether learning preserves closed-loop stability, without which the PG dynamics are undefined. To address these gaps, we study a class of preconditioned PG dynamics that contains the vanilla, natural, and quasi-Newton variants. In this class, preconditioners and learning rates define the metric in which the players follow their gradients. Unlike in the single-player case, this metric can change the qualitative behavior of learning, whereas every behavior we identify occurs in both time domains. Deriving the game Hessian in closed form, we prove that local convergence to a hyperbolic feedback Nash equilibrium (FNE) is independent of the metric if the game is locally monotone or potential-like, give a sufficient condition for general games that reveals the role of the metric and a bias toward convergence, and confirm numerically that limit cycles can emerge from Hopf bifurcations of FNEs. For closed-loop stability, the metric is even decisive: we give a sufficient condition for a finite-time loss of closed-loop stability, which vanilla PG meets in examples, and prove that natural and quasi-Newton PG never lose closed-loop stability at a finite gain in any game.",
+        "abstract_url": "https://arxiv.org/abs/2612.18251v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.18251",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.GT",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.18251v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Felix Th\\\"ommes, Lucas G\\\"unther, Karl Handwerker, Balint Varga, S\\\"oren Hohmann",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On Policy Gradient Dynamics in Linear Quadratic Games",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

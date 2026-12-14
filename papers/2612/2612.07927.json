@@ -2,7 +2,7 @@
   "arxiv_id": "2612.07927",
   "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-08T04:19:27.113334+00:00",
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty points is $P(20)=2{,}318{,}349{,}898{,}859{,}360{,}533{,}546{,}006{,}682{,}188{,}851{,}320{,}190{,}219$. The Stirling transform gives $T(20)=2{,}444{,}993{,}644{,}239{,}788{,}020{,}763{,}559{,}347{,}254{,}270{,}305{,}422{,}234$ labeled topologies in all. Our previous computation for nineteen points already supplied all but one term in the Ern\\'{e}--Stege formula for $P(20)$. The missing term, $G(17,3)$, counts the ways to choose a partially ordered set (poset) on seventeen labeled points and an ordered triple of its downward closed subsets. The same subset may occur more than once. To evaluate the sum, we distinguish two cases according to the number of minimal points, those with no point strictly below them. If just one point is minimal, deleting it leaves a sixteen-point poset, and the sums needed for this case are known from the nineteen-point computation. For posets with at least two minimal points, we specify a pair of them and start with a poset on the other fifteen points. A fixed number of passes over its downward closed subsets counts all ways to adjoin the two specified minimal points and choose an ordered triple of downward closed subsets of the resulting poset. When three or more points are minimal, the same poset occurs for several choices of the pair. Inclusion--exclusion over larger sets of specified minimal points counts each triple just once. We check $P(20)$ and $G(17,3)$ against congruences derived from counts on fewer points. Counting posets fixed by specified permutations gives two further checks on $P(20)$, modulo $49$ and $625$. A table of partial sums permits reconstruction of both numbers from the residues of the individual blocks of the computation.",
+        "abstract_url": "https://arxiv.org/abs/2612.07927v2",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.07927",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "cs.DM",
+          "math.GN"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07927v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Rafael Ayala",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The number of labeled partial orders and topologies on 20 points",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

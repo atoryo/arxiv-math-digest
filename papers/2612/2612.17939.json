@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.17939",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The number of pairs of points on which two clusterings disagree, the distance behind the Rand index, is determined by their contingency table. We study its minimum over all contingency tables with prescribed cluster sizes: the distance between two clusterings of which only the size profiles are known, and equivalently the edit distance between two unlabelled disjoint unions of cliques. The underlying maximization of the sum of squares over a transportation polytope is a classical problem, known to be strongly NP-hard; for the minimization no approximation scheme was known. We give an efficient polynomial-time approximation scheme: a $(1+\\varepsilon)$-approximate table is found in time $2^{\\mathrm{poly}(1/\\varepsilon)}$ times a polynomial in the binary input length. The scheme works for the excess $\\frac{1}{2}(\\sum_i \\lambda_i^\\alpha + \\sum_j \\mu_j^\\alpha) - \\max \\sum_{ij} x_{ij}^\\alpha$ for every fixed $\\alpha > 1$, the Tsallis analogue of the variation of information of a coupling, and it is the best kind of scheme possible, since the problem has no FPTAS unless P = NP. The proof charges every rounding error to the cost of the cell where it occurs, and combines a configuration integer program with a totally unimodular flow for the cells whose cost may vanish. For the quadratic case we also give an exact algorithm with running time $2^{O(\\sqrt{q})}$ plus a polynomial, where $q$ is the distance itself, and an explicit embedding of the resulting metric space into $\\ell_1$ of dimension $O(\\sqrt{n})$ with distortion less than 2, whose Euclidean distortion $O(n^{1/4})$ is of optimal order; the distortion bounds are formalized in Lean.",
+        "abstract_url": "https://arxiv.org/abs/2612.17939v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.17939",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.CC",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17939v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "JiYe Liu, Wenkai Wang, Qiang Tian, Wenjun Wang",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An EPTAS for Comparing Clusterings with Prescribed Cluster Sizes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

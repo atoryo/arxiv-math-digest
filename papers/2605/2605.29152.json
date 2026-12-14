@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2605.29152",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Randomly initialized neural networks induce a prior over functions, but the predictor used in practice is produced only after training. We ask how much of this initial bias survives the training pipeline. To make the question measurable, we introduce initialization memory: the dependence of the validation-selected predictor on the scale of the random initialization. We perform controlled experiments on BatchNorm ResNet 9/56/110 (CIFAR-10) and NanoGPT (OpenWebText) where initialization memory already sharply separates training regimes. Low-learning-rate SGD interpolates while still remembering its initialization: ResNet-9 with batch size $b=128$, test accuracy varies by $26.5$ percentage points across initialization scales despite $\\ge99.5\\%$ training accuracy. In contrast, Adam-family methods largely erase the dependence. SGD can also be made to forget when larger learning rates are paired with explicit $L_2$ norm control. We interpret these findings in terms of the time scale of forgetting: gradient-flow-like dynamics can preserve initialization memory, whereas stochastic finite-step effects, explicit norm decay, and adaptive preconditioning erase it on scales governed by the size of explicit or implicit regularization. The practical inductive bias of a trained network is therefore not the architectural/initialization prior alone, but the architectural prior after being filtered by the forgetting dynamics of the training pipeline. On our grid, training procedures with stronger implicit or explicit regularization tend to both improve generalization and reduce the $\\sigma_{w}$-spread.",
+        "abstract_url": "https://arxiv.org/abs/2605.29152v2",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2605.29152",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.29152v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Mohua Das, Pierfrancesco Beneventano, Shibshankar Dey, Gareth H. McKinkey, Tomaso Poggio",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Do Deep Networks Forget Initialization? A Forgetting-Time View of Practical Inductive Bias",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

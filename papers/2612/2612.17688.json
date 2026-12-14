@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.17688",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Multi-fidelity Bayesian optimisation (MFBO) reduces the cost of expensive black-box optimisation by exploiting inexpensive lower-fidelity evaluations. Existing methods primarily use these evaluations to improve global surrogate refinement models, yet under sparse evaluation budgets in high-dimensional spaces, this strategy often becomes ineffective, causing canonical MFBO methods to underperform their single-fidelity counterparts. This raises a fundamental question: where does the value of lower-fidelity evaluations lie under sparse high-dimensional budgets? We hypothesise that their value lies in guiding local optimisation structure through reliable search directions rather than in improving global surrogate refinement models. To test this hypothesis, we propose Structure-Aware Multi-Fidelity Bayesian Optimisation (SA-MFBO), which integrates adaptive low-fidelity directional search with target-fidelity Bayesian optimisation. Our analysis is consistent with this hypothesis, showing that local directional rounds remain productive while the adaptive portfolio retains target-fidelity search. SA-MFBO achieves lower median error in 75% of 92 comparisons across 12 benchmarks spanning from 1 to 180 dimensions, 2 fidelity regimes, and 4 baselines, attaining the best mean rank in both fidelity regimes and ranking best on the d >= 50 benchmark group in both. Together, these findings are consistent with the hypothesis that, under sparse high-dimensional budgets, the value of lower-fidelity evaluations lies in their local exploitation through optimisation structure.",
+        "abstract_url": "https://arxiv.org/abs/2612.17688v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.17688",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17688v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Md Masud Ahmad, Yu Zhang, Marco Discacciati, He Haitao",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

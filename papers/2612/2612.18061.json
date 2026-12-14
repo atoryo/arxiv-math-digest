@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.18061",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We prove existence and local uniqueness (at fixed Re_P and phase condition) of five isolated smooth, non-laminar, strictly three-dimensional traveling waves of the unforced incompressible Navier-Stokes equations in a unit-radius Hagen-Poiseuille pipe at Re_P in {2048, 2112, 2176, 2240, 2304} (bulk Re_m in [1641.6, 1899.9]), exact wavenumber alpha = 39/16, and shift-reflect symmetry G = <R_3, S> ~= D_3 (excluding Pringle-Duguet-Kerswell's N3 family via a nonzero (0,1) harmonic). Although laminar pipe flow is linearly stable at high Re, Faisst and Eckhardt (2003) and Wedin and Kerswell (2004) numerically found traveling waves whose PDE existence remained open. Using exact divergence-free, no-slip, pole-regular weighted-Jacobi polynomials u_bar in V_G, we apply an augmented radii-polynomial contraction in V_G x R with zero-residual phase pinning, a four-shell Bessel-Stokes eigenbasis (92,946 modes to R_ext = 128, exact Lommel normalization), a Collar-Identity symmetrizer, and a discretization-free complementary-energy and exact weighted-Chebyshev-Gram far-tail bound (R > 128 -> infinity). We certify classical waves u_tot^* = (1-r^2)e_z + u^* within r^* in [4.3443 x 10^-8, 2.2216 x 10^-7], c^* in [0.5301792, 0.5574480] (each individual speed interval has half-width <= 4.444 x 10^-7), and ||u^*||_V / r^* >= 2.83 x 10^6. A public >= 266-bit CPU FLINT/Arb suite proves Stokes catalog completeness (R <= 96: 38,832 modes, 0 undecided), computes the full all-orbit PDE residual feeding Y_0, and checks the theorem chain. Global dense operator norms, strain and coercivity bounds rest on a closed-source directed-rounding GPU engine and are not recomputed on CPU; only sampled matrix entries, published PTX/SASS audit records and mutants are checked. Both sm_80 (A100) and sm_90 (H100) close fully at Re_P = 2048.",
+        "abstract_url": "https://arxiv.org/abs/2612.18061v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.18061",
+        "authors": null,
+        "categories": [
+          "math.AP",
+          "cs.NA",
+          "math.NA",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.18061v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Kristoffer Selberg",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Computer-Assisted Existence Proof of Three-Dimensional Traveling Waves in Circular Hagen-Poiseuille Pipe Flow",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

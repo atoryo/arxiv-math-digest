@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.18386",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The dissipative rotating Gross--Pitaevskii equation is an effective model for relaxation and vortex dynamics in finite-temperature Bose--Einstein condensates. Despite its widespread use in computational physics, structure-preserving discretizations and rigorous numerical analysis for its mass-conservative formulation remain limited, particularly in the presence of a globally defined, solution-dependent chemical potential. In this work, we rigorously analyze two Crank--Nicolson-type finite difference schemes in 2D. The fully implicit scheme exactly preserves mass and satisfies a discrete energy dissipation law. We establish its solvability and optimal $\\mathcal{O}(h^2+\\tau^2)$ error estimates in the discrete $L^2$ norm, and investigate its long-time behavior at both the time-semidiscrete and fully discrete levels. To reduce the cost of nonlinear solves, we further propose a linearly implicit method via temporal extrapolation and an auxiliary correction of the chemical potential. The resulting scheme requires only two linear solves with a fixed coefficient matrix and a scalar quadratic equation, while maintaining mass conservation and the same error estimate, incurring only a controllable energy-dissipation residual. For $g\\ge0$, the schemes and main theoretical results can be extended to 3D with minor modifications. Numerical experiments validate the theoretical results and illustrate the performance of the proposed schemes for rotating condensate dynamics.",
+        "abstract_url": "https://arxiv.org/abs/2612.18386v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.18386",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.18386v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Xueqing Teng, Wei Liu, Xu Qian",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Numerical Analysis of Crank--Nicolson-Type Schemes for the Dissipative Rotating Gross--Pitaevskii Equation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

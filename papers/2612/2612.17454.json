@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2612.17454",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Agentic networks place large language model (LLM) agents inside feedback loops that govern shared infrastructure. Persistent memory gives these collectives continuity, but it can also turn relational language into control state. We introduce NetMAT, a memory-governed multi-agent framework that assigns action authority by information provenance. A typed router admits verified performance memory to candidate selection and releases interaction history only after action commit. A domain adapter supplies legal candidates, task features, typed messages, and verifiable telemetry. An LLM scores the frozen candidates, while a conditional-choice calibrator combines those scores with authorised task evidence. Under the stated adapter and inference assumptions, relational history cannot change the joint action committed in the current control cycle. A repeat-corrected audit separates memory response from black-box serving variation and traces it from model scores to physical outcomes. We instantiate the interface in multi-cell downlink orthogonal frequency-division multiple access and evaluate model-based, score-free, and deterministic selectors. Matched component contrasts localise the primary-topology utility gain to the trained calibrator within the reputation-only branch. The feature-only selector further shows that the authority contract composes with either model-based or deterministic ranking. A longer-horizon evaluation improves final proportional-fair utility over raw control by 0.812 units and exposes the resulting throughput--power operating point.",
+        "abstract_url": "https://arxiv.org/abs/2612.17454v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.17454",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "cs.IT",
+          "cs.MA",
+          "cs.SY",
+          "eess.SY",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17454v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Nan CHeng, Junxi Huang, Xiucheng Wang, Conghao Zhou, Fan Wu, Wenchao Xu, Xuemin Shen",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "NetMAT: Memory-Governed Multi-Agent Framework for Agentic Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

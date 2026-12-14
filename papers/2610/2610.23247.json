@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2610.23247",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider the fluid subsystem of a variationally derived hyperbolic thermodynamically compatible (HTC) model of compressible multiphase flows. Its total energy is in general not convex in the natural state variables, so a scalar numerical viscosity acting on these variables need not produce non-negative entropy. We reformulate the equations in terms of the volume fractions, making explicit the distinction between changes in the amount of each phase and changes in its intrinsic state. This structure guides the construction of a configurational numerical viscosity in phase variables in which the energy is convex, while the scheme retains the original mathematical structure of the HTC model. At the semi-discrete level, the new schemes: I) conserve the phase masses, the mixture momentum and the total energy, with a single-valued numerical energy flux; II) satisfy a cell entropy inequality whose production is non-negative face by face and phase by phase, without convexity in the evolved variables and without clipping; III) keep the partial densities and the volume fractions positive under explicit time-step conditions; IV) preserve contact equilibria exactly, transporting the volume fractions upwind with the material velocity. The key ingredients are an exact decomposition of the jump of each phase into a configurational part, dissipated with the material speed, and an intrinsic part, dissipated with the acoustic speed; an exchange form of the dissipation with non-negative, bounded weights; a side-wise transfer to the evolved variables through the chain rule, which turns the energy defects into Bregman divergences; and a direction of the thermodynamic correction built in the phase variables, whose denominator is non-negative. Numerical tests include a shock tube in which the Rusanov viscosity produces negative entropy and the interaction of a shock with a water column.",
+        "abstract_url": "https://arxiv.org/abs/2610.23247v2",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.23247",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.23247v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Davide Ferrari, Ilya Peshkov, Michael Dumbser",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A configurational numerical viscosity for thermodynamically compatible finite volume schemes of compressible multiphase flows",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2602.13841",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a monolithic hp space-time multigrid method (hp-STMG) for the incompressible Navier-Stokes equations, using mapped inf-sup stable $\\mathbb Q_{r+1}/\\mathbb P_{r}^{\\mathrm{disc}}$ pairs in space and slabwise upwind discontinuous Galerkin DG($k$)in time. Fully coupled nonlinear systems are solved by Newton-FGMRES preconditioned with hp-STMG, combining geometric and polynomial coarsening. Matrix-free evaluation uses column-wise, state-dependent spatial kernels, while reduced, order-preserving time quadrature handles convection. An inexact space-time Vanka smoother evaluates patch models at a single time point. We compare element and vertex-star patches with additive and multiplicative updates, relating iteration reduction to patch cost. Implemented in deal$.$II, the method achieves the expected discretization convergence rates, with iteration counts only mildly dependent on h and p across the tested Reynolds numbers, and high throughput with more than 4 billion degrees of freedom per nonlinear time-slab system.",
+        "abstract_url": "https://arxiv.org/abs/2602.13841v2",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "replace",
+        "arxiv_id": "2602.13841",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2602.13841v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Nils Margenberg, Markus Bause",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Monolithic hp Space-Time Multigrid Preconditioned Newton-Krylov Solver for Space-Time FEM applied to the Incompressible Navier-Stokes Equations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

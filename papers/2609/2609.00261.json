@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2609.00261",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Augmented Lagrangian methods are among the most effective approaches for solving constrained convex optimization problems. However, classical complexity analyses of first-order methods within the augmented Lagrangian framework typically rely on the assumption that the objective function has a Lipschitz continuous gradient. This assumption excludes an important class of generalized smooth functions whose gradients may be unbounded.\n  In this paper, we study an inexact augmented Lagrangian method for solving linearly constrained convex optimization problems with \\((L_0,L_1)\\)-smooth objective functions. We show that the augmented Lagrangian subproblems inherit the \\((L_0,L_1)\\)-smoothness property, with smoothness parameters depending on the penalty coefficient. This allows us to employ recent accelerated first-order methods developed for generalized smooth optimization rather than relying on classical methods designed for functions with Lipschitz continuous gradients. In particular, we combine the inexact augmented Lagrangian framework with the AGMsDR method, which incorporates clipped gradient descent and accelerated optimization.\n  We establish first-order oracle complexity bounds of \\(O(\\varepsilon^{-1})\\) for a geometrically increasing penalty schedule and \\(O(\\varepsilon^{-3/2})\\) for a constant penalty schedule. These bounds hold under the assumptions that the inner-subproblem radii are uniformly bounded and a global lower bound on the objective function is known. Finally, numerical experiments demonstrate the practical benefits of exploiting the generalized smoothness structure of the objective.",
+        "abstract_url": "https://arxiv.org/abs/2609.00261v2",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.00261",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.00261v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Aleksandr Vyguzov, Fedor Stonyakin",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Inexact Augmented Lagrangian Method for $(L_0, L_1)$-Smooth Convex Optimization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

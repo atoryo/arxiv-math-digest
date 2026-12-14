@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.18473",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Small global errors in flow fields reconstructed from sparse observations can accompany substantial errors in computed physical quantities. We present a bandwise analysis based on a common orthogonal wavelet decomposition to determine which scales are needed to evaluate a physical quantity and how retaining those scales changes its error in a given reconstruction. Truncations of the reference field identify the scales required to meet a prescribed tolerance. Exact proper orthogonal decomposition (POD) projections distinguish the scales representable in the reduced space from those recovered from sparse observations. In a radial dam break, both water-depth integrals typically meet the tolerance with the coarsest band alone. In a cylinder wake, the median requirement ranges from two bands for velocity deficit to all five bands for the enstrophy surrogate. For velocity deficit, adding the fourth band reduces the reference-field task risk and increases the reconstructed-field task risk by approximately $17\\%$ relative to retaining three bands in a noise-free multilayer perceptron reconstruction with 50 sensors. The increase persists when the added band is taken directly from the reference field, because its contribution reinforces the task residual at coarser scales. These results show that the scale requirements identified from reference fields provide a basis for band selection, and that the benefit of retaining a band depends on how its contribution interacts with the error already present in the reconstruction.",
+        "abstract_url": "https://arxiv.org/abs/2612.18473v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.18473",
+        "authors": null,
+        "categories": [
+          "cs.CE",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.18473v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Yuran Wang, Lijie Ji, Jialiang Lu, Jean-Philippe Argaud, Zhenli Xu, Helin Gong",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Scale recovery and physical task fidelity in flow-field reconstruction from sparse observations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

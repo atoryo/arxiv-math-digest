@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.18741",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present an extension of the multi-scale spectral generalized finite element method (MS-GFEM), originally introduced by Babuska & Lipton (Multiscale Model. Simul. 9, 2011) for linear problems, to efficiently solve large-scale nonlinear problems in composite structures, without relying on any scale separation assumptions. The method constructs a high-quality coarse approximation space by solving local generalized eigenproblems within A-harmonic subspaces across subdomains. We extend MS-GFEM to include nonlinear behaviour, such as geometric nonlinearities for large displacements and cohesive zones to model inter-ply decohesion in aerospace components. The nonlinear MS-GFEM framework is integrated into an inexact Newton-Raphson solver using a two-scale strategy: the coarse space is updated at each load step and held fixed during the inner nonlinear iterations. To solve the full problem efficiently, a two-level, restricted additive Schwarz (RAS) domain decomposition method is used. It combines local subdomain solves with the global coarse approximation. This reduces a nonlinear problem with over two million degrees of freedom to a global coarse problem approx. 200 times smaller, solved alongside independent local problems of a few thousand DoF each. This enables a robust, scalable and parallel solution in just a few hours, without requiring prior knowledge of a domain decomposition or the position of nonlinearities.",
+        "abstract_url": "https://arxiv.org/abs/2612.18741v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.18741",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.18741v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Jean B\\'en\\'ezech, Anne Reinarz, Linus Seelinger, Chupeng Ma, Robert Scheichl, Richard Butler",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

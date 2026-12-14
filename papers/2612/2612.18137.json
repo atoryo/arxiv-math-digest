@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.18137",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In the classic secretary problem, $n$ candidates arrive in random order and our goal is to hire the best one. For each interviewed candidate, we observe a \"best-so-far\" signal, a binary indicator of whether they are better than all previous ones, and we need to make an irrevocable decision either to hire them and terminate the search, or to reject them and keep searching. This signal is used as a test regarding whether the current candidate is the best one overall, and its false negative rate is zero: a candidate that is not best-so-far cannot be the best one overall. On the other hand, its false positive rate is strictly decreasing over time: the probability that a best-so-far candidate is the best one overall decreases with the number of previous candidates that we are comparing them to.\n  We introduce a broad class of optimal stopping problems defined by the false negative and false positive rates of the binary signals available in each round. This framework captures several variants of the secretary problem as special cases, and it provides a closed-form characterization of the optimal policy for any problem within this class. We then use this characterization to analyze a non-trivial extension of the secretary problem involving two interviewers with a quota on the number of candidates they can interview. Each interviewer provides a best-so-far signal relative to the candidates they previously interviewed, and we must decide which interviewer(s) to assign to each round, e.g., one or both of them can interview a given candidate. Each assignment yields a different signal vector which, in turn, determines the optimal policy. Using our characterization, we identify the optimal assignment as a function of the interviewers' quota. Finally, we extend our framework to settings with multiple independent signals per round.",
+        "abstract_url": "https://arxiv.org/abs/2612.18137v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.18137",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.DS",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.18137v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Vasilis Gkatzelis, Renato Paes Leme, Xizhi Tan, Sergei Vassilvitskii",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "When to Trust a Signal: Optimal Stopping Beyond Secretaries",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

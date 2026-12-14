@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.18827",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The convergence speed of the Alternating Direction Method of Multipliers (ADMM) is sensitive to the penalty matrix $\\rho$ that weights constraint violations in the augmented Lagrangian. Schemes that adapt $\\rho$ online are widely used and known to converge, but existing analyses do not explain why they accelerate ADMM, even though speedups are routinely observed in practice. Moreover, with a single scalar penalty, even the optimal selection strategy cannot guarantee a convergence factor lower than $1/2$ for a strongly convex quadratic program, and this bound worsens as the problem becomes ill-conditioned. We show that this ceiling comes from treating every constraint alike, and that it can be overcome by a class of \\textit{active set aware} rules that adapt each diagonal entry of $\\rho$ separately, raising the penalty on constraints the iterates push against and lowering it on the rest. Such update rules decouple the two terms that bound the convergence rate, and a subset of them attains a rate that can be made arbitrarily small. The analysis rests on a finite-time active set identification result. As a byproduct, we give a global convergence analysis for $\\rho$-adaptive ADMM that applies equally to standard scalar schemes. On optimal control benchmarks the predicted sharp convergence is observed, and on the Maros--M\\'{e}sz\\'{a}ros set the method is competitive with state-of-the-art quadratic programming solvers in terms of performance and reliability, also on problems that violate our theoretical assumptions.",
+        "abstract_url": "https://arxiv.org/abs/2612.18827v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.18827",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.18827v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Alberto Zaupa, Mikael Johansson",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Accelerating Convergence of ADMM for Quadratic Programming through Per-Constraint Penalty Adaptation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

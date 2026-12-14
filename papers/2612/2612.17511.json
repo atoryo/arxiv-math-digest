@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.17511",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The isentropic Navier-Stokes equations provide a velocity-pressure formulation to study coupled flow and acoustic phenomena. The fidelity of physics-informed neural networks (PINNs) in reproducing vortex shedding and associated pressure fluctuations within this formulation remains insufficiently characterized. This study develops a PINN solver that retains the nonlinear pressure-density coupling in the normalized governing residuals. For flow past a circular cylinder in a truncated domain, the solver combines perfectly matched layer (PML) damping with sequential training over consecutive time windows. Steady and unsteady manufactured solutions are used for verification, and stabilized finite element method (FEM) solutions serve as references for flow over a backward-facing step and past a circular cylinder. In the steady manufactured cases, the selected training configuration reduces relative $L^2$ errors from the order of $10^{-4}$ to the order of $10^{-6}$. In the unsteady cases, accuracy depends on the training configuration and time horizon. In the backward-facing step, the PINN reproduces the changes in primary recirculation between the incompressible and isentropic configurations. Initialized from a developed FEM flow field, the PINN sustains vortex shedding in the cylinder case without fitting the subsequent reference trajectory. The dominant pressure peaks fall within the same frequency bins as the FEM peaks, while the transverse wake velocity develops a phase shift and the pressure spectra show discrepancies in peak amplitudes and weaker components. These results support the feasibility of the solver for the investigated flows and show that the recovered fidelity depends on the observable.",
+        "abstract_url": "https://arxiv.org/abs/2612.17511v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.17511",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "cs.CE",
+          "cs.NA",
+          "math.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17511v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Tom\\'as Gandara, Ramon Codina, Joan Baiges",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A physics-informed neural network solver for isentropic Navier-Stokes flows",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

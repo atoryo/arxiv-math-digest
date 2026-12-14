@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2611.34737",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Let $p_d(n)$ denote the number of $d$-dimensional partitions of weight $n$. We develop an exact enumeration method operating on recursively parsed partition words (which are shown to encode $d$-dimensional partitions), beginning with an elementary interior-part decomposition of ordinary partitions. Conditioning on an interior word block separates the preceding and succeeding nested blocks. For higher-dimensional partitions, transversely re-parsing the preceding words permits the same conditioning operation to be iterated. Recursive containment and joins carry effective floors across the cuts, while a nonnegative excess permits exact truncation and pruning. The resulting procedure is a complete row-conditioning algorithm. For every fixed $d\\ge3$, we prove that it computes $p_d(0),\\ldots,p_d(N)$ using at most $\\exp\\!\\bigl(O_d(N^{(d-1)/(d+1)}\\log(N+2))\\bigr)$ arithmetic operations. A diagonal refinement replaces the final row-conditioning stages by coupled interlacing chains of ordinary-partition words and sharpens the bound to $\\exp\\!\\bigl(O_d(N^{(d-1)/(d+1)})\\bigr)$. The algorithms count constrained completions through reusable weight-indexed coefficients rather than enumerating finished partitions. Exact computations with these algorithms reach weights 100, 50, 45, 40 and 35 in dimensions 3, 4, 5, 6 and 7, respectively. On a single 2.1\\,GHz core the program computes $p_3(0),\\ldots,p_3(100)$ in under four hours and each of the tables in dimensions 4--7 in under 30 minutes.",
+        "abstract_url": "https://arxiv.org/abs/2611.34737v2",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.34737",
+        "authors": null,
+        "categories": [
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.34737v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Hartosh Singh Bal",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Recursive Word Conditioning for Higher-Dimensional Partitions: Exact Enumeration and Complexity",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

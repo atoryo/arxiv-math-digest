@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.17851",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Simulating 3D incompressible turbulence at infinite Reynolds number ($\\mathrm{Re} \\to \\infty$) is intractable via Direct Numerical Simulation (DNS): as kinematic viscosity vanishes ($\\nu \\to 0$), the Kolmogorov scale $\\eta \\to 0$, and velocity loses classical differentiability. Conversely, conventional Large Eddy Simulation (LES) relies on phenomenological eddy viscosities that struggle with backscatter and non-equilibrium subfilter transport. We introduce a hybrid Eulerian-Lagrangian macro-stepping closure grounded in the Constantin-Iyer stochastic Lagrangian formulation and spontaneous stochasticity. Exploiting the scale separation between advective sweeping ($\\Delta t_{\\mathrm{CFL}}$) and the filter-scale eddy turnover time $\\tau_\\ell \\sim (\\ell^2/\\varepsilon)^{1/3}$, we evolve a smooth, filtered carrier field over macro-intervals $T_1 \\lesssim \\tau_\\ell$ and reconstruct subfilter transport via backward-in-time stochastic trajectories. Driven by a finite-correlation-time Ornstein-Uhlenbeck (OU) model approximating inertial-range relative dispersion, these trajectories form a backward dispersion cone whose sampled initial velocities are pulled forward via a unimodular tangent-linear deformation Jacobian and projected onto the divergence-free, momentum-preserving subspace. Comparing the carrier predictor against the stochastic reconstruction yields an energy-based diagnostic to dynamically update the dissipation parameter $\\varepsilon$, while the ensemble covariance provides a structural proxy for subfilter stress and local energy flux $\\Pi_\\ell$. By decoupling large-scale advection from subfilter dispersion on a coarse grid, this architecture promises orders-of-magnitude speedups over DNS and a viable path to simulating intractable Reynolds numbers. Finally, the framework serves as an end-to-end differentiable, conservation-constrained inductive bias for Scientific Machine Learning.",
+        "abstract_url": "https://arxiv.org/abs/2612.17851v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.17851",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "math-ph",
+          "math.MP",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17851v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Bogdan Teaca",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Stochastic Backward-Cone Closure for Turbulence at Infinite Reynolds Number",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

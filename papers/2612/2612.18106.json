@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.18106",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a conforming stabilization-free virtual element method for the steady incompressible Navier-Stokes equations on polygonal and polyhedral meshes. For $k\\geq2$, the local velocity space requires no enhancement in two dimensions and only partial face enhancement in three dimensions. From the degrees of freedom of this space, we construct a continuous piecewise polynomial interpolant using a simplicial subdivision of each element together with the standard $H^1$-projection and a modified polynomial projection. The modified projection uses only the $H^1$-projection and the available moments through degree $k-2$, so no further enhancement is needed. The interpolant preserves polynomials of degree at most $k$ and is uniformly equivalent to the virtual element function in the $L^2$-norm and the $H^1$-seminorm. We evaluate the viscous and skew-symmetric convective forms on the velocity interpolant, while the incompressibility constraint ensures that the virtual velocity is exactly divergence-free. Under a small-data condition and for sufficiently regular exact solutions, we obtain error estimates of order $k$ for the velocity in the $H^1$-seminorm and the pressure in the $L^2$-norm. Numerical comparisons with the standard conforming virtual element method indicate that the proposed method generally requires less assembly time, yields smaller velocity and pressure errors on the most anisotropic mesh, and shows more robust Picard convergence in the low-viscosity test.",
+        "abstract_url": "https://arxiv.org/abs/2612.18106v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.18106",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.18106v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Wenhao Zhu, Jikun Zhao, Bei Zhang",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An interpolation-based virtual element method for the steady incompressible Navier-Stokes equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

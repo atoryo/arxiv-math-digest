@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.17466",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider the computation of the expectation $\\mathbb{E}[f(X_T)]$ using quasi-Monte Carlo (QMC) methods, where $X_T$ denotes the terminal value of the solution to a stochastic differential equation (SDE) and $f$ is a given function. We approximate $X_T$ by its Euler--Maruyama (EM) approximation $\\widetilde X_T$, computed on a time grid with $m$ time steps. After standardizing the Brownian increments, $ f(\\widetilde X_T)$ can be represented as a deterministic function of independent standard Gaussian variables. Its nominal dimension grows with $ m$ and can therefore become very large when a fine time discretization is required. This may deteriorate the performance of QMC. In practice, however, QMC performance often remains stable as $ m$ increases. This paper explains this apparent discrepancy from an effective dimension perspective. Under suitable smoothness assumptions on the coefficients and $ f$, we prove that, for each fixed order of components in ANOVA decomposition of $ f(\\widetilde X_T)$, the corresponding variance contribution converges at the rate $O(m^{-1/2})$ to the variance of the associated Wiener--It\\^o chaos component of $f(X_T)$. This implies that the superposition effective dimension of $ f(\\widetilde X_{T})$ remains bounded for all sufficiently large $m$. We further prove that its ANOVA mean dimension converges at the same rate $O(m^{-1/2})$ to a finite limit characterized by the Malliavin derivative of $f(X_T)$. These convergence results remain valid under substantially weaker regularity assumptions, albeit without a universal convergence rate. These results demonstrate Wiener--It\\^o chaos and Malliavin calculus as powerful tools for analysing the effective dimension of the integrand induced by EM discretizations. Numerical experiments show that randomized QMC methods outperform Monte Carlo and remain stable as $m $ increases.",
+        "abstract_url": "https://arxiv.org/abs/2612.17466v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.17466",
+        "authors": null,
+        "categories": [
+          "stat.CO",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17466v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Du Ouyang, Xiaoqun Wang",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Why Quasi-Monte Carlo Can Remain Effective in SDE Simulation: An Effective Dimension Perspective",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

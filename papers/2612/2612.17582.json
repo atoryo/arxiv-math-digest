@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.17582",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Network interference methods often rely on an observed interference graph to model how treatment effects spill over across units. In practice, however, this graph is rarely known exactly and is often constructed from imperfect proxies. This paper studies how graph misspecification affects the PC balancing estimator proposed by Li and Wager (2022) for the average indirect effect under network interference. In their random graph framework, the PC balancing estimator modifies a natural unbiased estimator by balancing its weights against the leading principal components of the interference graph, yielding consistency and asymptotic normality when the graph is correctly specified. We consider several forms of graph misspecification. First, we show that when the true interference graph has unobserved edge weights, the PC balancing estimator constructed from the corresponding binary graph remains consistent and asymptotically normal. Second, we study observed graphs that are supergraphs or subgraphs of the true graph. The estimator remains valid under suitable supergraph conditions, which motivates a union-graph strategy when several candidate graphs are available. For randomly sampled subgraphs, a modified estimator using known sampling probabilities restores consistency. Finally, when graph errors are independent of treatment assignment, the estimator remains consistent and asymptotically normal as long as the observed graph is close enough to the true graph in operator norm, and a counterexample with an error of the same order shows that the operator norm of the adjacency error is the right measure of misspecification. In contrast, when graph errors depend on treatment assignment, even very small perturbations can invalidate inference.",
+        "abstract_url": "https://arxiv.org/abs/2612.17582v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.17582",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17582v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Binghua Li, Tianhao Wang, Shuangning Li",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Graph Misspecification in Network Interference: Robustness of the PC Balancing Estimator",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

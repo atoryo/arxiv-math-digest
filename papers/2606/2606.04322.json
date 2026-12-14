@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2606.04322",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Best Linear Unbiased Prediction (BLUP) has been a dominant approach in Generalized Linear Mixed Models, spatial models, and Gaussian Process Regression (GPR). In addition to their optimal properties, BLUP procedures quantify prediction uncertainty. However, the general implementation of BLUP goes as follows: (i) assume the probability distribution and covariance function are known; only the covariance parameter values are unknown; (ii) plug in parameter estimates into BLUP equations to get the Estimated Best Linear Unbiased Prediction (EBLUP) and its variance. In applications, the reality is that the true covariance function for the process is unknown and choosing the wrong covariance model to estimate parameters yields a quasi-EBLUP whose prediction variance is biased. In this paper we first derive an exact decomposition of the difference between the actual mean squared prediction error (MSPE) and the working-model prediction variance, and examine both: the effect of covariance misspecification and parameter estimation. We then propose a new way to estimate the MSPE of the quasi-EBLUP that accounts for covariance function uncertainty: a shrinkage-optimized estimator, formed from cross-validated squared errors and model variances, is combined across observed inputs. Our new estimator is compared against five competing prediction-variance estimators for the latent process using coverage, interval length, and a proper interval scoring rule. Under correct specification the new estimator retains near-nominal coverage at a modest length premium. As covariance smoothness misspecification grows its coverage improves markedly on that of the model-based estimators and approaches that of the empirical cross-validation estimator with shorter intervals, and under severe misspecification it attains the best proper interval scores among latent-target methods at most prediction inputs.",
+        "abstract_url": "https://arxiv.org/abs/2606.04322v2",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2606.04322",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.04322v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Roberto Rivera",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Robust Prediction Variance Estimation for Gaussian Process Regression Under Covariance Smoothness Misspecification",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

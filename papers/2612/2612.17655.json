@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.17655",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper investigates hybrid beamforming (HBF) for integrated sensing and communications (ISAC), focusing on the tradeoff between the multiuser communications sum rate (SR) and the multi-target sensing Cram\\'er-Rao lower bound (CRLB). The resulting optimization is challenging because of the nonconvex SR and CRLB expressions, hardware-constrained analog-digital architecture, and high computational cost for large arrays. We establish the full-power property of locally optimal solutions and reveal a compact computational structure, deriving matrix-chain representations that evaluate the sensing Fisher information matrix and the SR-CRLB gradient without constructing high-dimensional matrices. Based on these results, we propose a shifted successive projection HBF (SSP-HBF) algorithm that constructs a shifted beamformer and projects it onto the hardware-feasible HBF set. For fixed numbers of users, targets, and RF chains, its dominant complexity scales linearly with the number of transmit antennas. We further develop Deep-SSP-HBF by unfolding SSP-HBF and learning a few bounded layer-wise parameters. Numerical results show that Deep-SSP-HBF achieves nearly 99% of the long-run SSP-HBF objective improvement with 90.8% fewer iterations and up to 43x lower runtime, while generalizing well across diverse system configurations.",
+        "abstract_url": "https://arxiv.org/abs/2612.17655v1",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "new",
+        "arxiv_id": "2612.17655",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.17655v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Tianyu Fang, Nhan Thanh Nguyen, Markku Juntti",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Linear-Complexity Hybrid Beamforming for ISAC: From Optimization to Deep Unfolding",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

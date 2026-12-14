@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2610.39303",
+  "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-14T07:13:03.747778+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-14T00:00:00-05:00",
+          "item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Algebraic multigrid (AMG) is one of the most effective methods for solving large sparse linear systems. Its standard workflow consists of two sequential phases: setup and solve. As supercomputers become more powerful and parallel computations grow in scale, AMG faces severe challenges in both algorithmic and parallel scalability. To address these challenges, we propose an asynchronous concurrent algebraic multigrid--preconditioned iterative method (ACAMG). An MPI process-grouping strategy assigns setup and solve to separate groups for asynchronous concurrent execution. An appropriate setup-group size balances setup efficiency and AMG hierarchy quality, while concurrent execution saves time by overlapping the two phases. Based on this model, we design and implement the ACAMG algorithm. Theoretical analysis and numerical experiments demonstrate that the method effectively improves both algorithmic and parallel scalability. For a three-dimensional diffusion problem with spatially localized anisotropy, ACAMG converges during the asynchronous stage on both 64 and 128 processes. Its speedups are 6.46 and 24.07, respectively, over conventional AMG--FGMRES at the same process counts, and 2.33 and 3.77, respectively, over the fastest conventional configuration among 1--64 processes.",
+        "abstract_url": "https://arxiv.org/abs/2610.39303v2",
+        "announcement_date": "2026-12-14",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.39303",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-14T07:13:03.747778+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.39303v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-14T07:13:03.800332+00:00",
+        "rss_creator": "Chunsheng Feng, Shuai Liu, Linjie Zhang, Zirui Zhu",
+        "rss_item_pub_date": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Parallel Asynchronous Concurrent Algebraic Multigrid Preconditioned Iterative Method",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
