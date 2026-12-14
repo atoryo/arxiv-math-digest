@@ -1,7 +1,139 @@
 {
+  "arxiv_id": "2612.06713",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "21a55490c609655fb31cd065cbab058c5d09ede6eb7e0a738682f1e65f8da5c2",
+  "comparison_key": "adcff75d452798c5bede26fdc423d0f3c4f63df95268235a10c2ae66c016eb2c",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:36:31.173231+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "04a3f1cd8aff93460a908f4353805100373bbd3a68c8d0edd19faa2d83c0149f",
+  "issues": [],
+  "key": "2612.06713v1",
+  "legacy_input_hash": "00b489fd0ff2e65424f4b4286a3435efd1f2adf6cc5f80ab4b687e3d1ce61f71",
+  "legacy_key": "776919549f46cf59257dac3f18dbfb18827ddf9d4ee76b07a1a11923e2d12a69",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06713",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "The geometry of a Verra fourfold through its Pfaffian cubic model",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "dbf20872eda148d1815f0cd676bd0285",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.06713",
+    "evidence_spans": [
+      {
+        "end": 212,
+        "id": 1,
+        "start": 0,
+        "text": "We exhibit explicit cubic forms defining a birational map from a general Pfaffian cubic fourfold $X$ in $\\mathcal C_{2,3}$ to its associated Verra fourfold $V_4$, answering a question of Galluzzi and van Geemen. "
+      },
+      {
+        "end": 352,
+        "id": 2,
+        "start": 212,
+        "text": "By varying a line in the plane contained in $X$, we obtain two families of rational surfaces in $V_4$ exchanged by the covering involution. "
+      },
+      {
+        "end": 495,
+        "id": 3,
+        "start": 352,
+        "text": "Since each of these surfaces gives a rational section of the second projection, we obtain a direct geometric proof of the rationality of $V_4$."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数多様体（Verra四次元多様体、Pfaffian三次四次元多様体）の双有理幾何学と有理性に関する結果であり、代数幾何学の広い範疇には入るが、p進コホモロジーやモチーフなどの関心とは直接的な結びつきが書かれていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

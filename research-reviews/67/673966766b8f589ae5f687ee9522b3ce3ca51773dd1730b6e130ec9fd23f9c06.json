@@ -1,7 +1,134 @@
 {
+  "arxiv_id": "2612.06707",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "673966766b8f589ae5f687ee9522b3ce3ca51773dd1730b6e130ec9fd23f9c06",
+  "comparison_key": "a69839f8df4fc379255ce72e3d990a6f57fa3d34b5ab12c6806ee886a7f2f438",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:36:31.173231+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "36c7908df651dca689987857828918b2bc2ff436149a8a632880f51047ea2756",
+  "issues": [],
+  "key": "2612.06707v1",
+  "legacy_input_hash": "e4a0c8c7095892614de32a1144caac2dae880c155c9e53d80dd149e6c6c3d09a",
+  "legacy_key": "acf3e2699b9897111eb0f56af9c62a936ec1ac00948c06aa9f9064cafdee93f6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06707",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Counting representations in a rational base with unbounded digits",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "dbf20872eda148d1815f0cd676bd0285",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.06707",
+    "evidence_spans": [
+      {
+        "end": 100,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we study representations in a rational base $\\frac{p}{q} > 1$ with unbounded digits. "
+      },
+      {
+        "end": 231,
+        "id": 2,
+        "start": 100,
+        "text": "We prove that if $\\frac{p}{q} < 2$, then the range of the representation-counting function is the entire set of positive integers. "
+      },
+      {
+        "end": 397,
+        "id": 3,
+        "start": 231,
+        "text": "On the other hand, if $\\frac{p}{q} \\geq 2$, then the range is a subset of positive integers that is sparse in a suitable sense (in particular of natural density $0$)."
+      }
+    ],
+    "inference": null,
+    "rationale": "有理数基における数の表現と計数関数の範囲に関する数論・力学系の結果であり、代数幾何学やコホモロジー論などの登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
