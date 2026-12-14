@@ -47,8 +47,133 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "b50327862eef42bab93c9aaf2cf23ac8",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.07125",
+          "assumptions": "$G\\subset GL_{n,C}$は連結なA型半単純部分群であり、周囲の空間に既約に作用する。",
+          "background": null,
+          "concepts": [
+            "既約形式指標",
+            "A型半単純部分群",
+            "代数的モノドロミー群",
+            "$\\lambda$進ガロア表現"
+          ],
+          "conclusions": "形式指標が一致する連結半単純部分群$H\\subset GL_{n,C}$が完全に決定され、その分類結果が代数的モノドロミー群の$\\lambda$独立性の確立に応用される。",
+          "japanese_title": "A型既約形式指標からの表現の決定",
+          "main_results": "$G$と形式指標が一致する連結半単純部分群$H\\subset GL_{n,C}$の完全な決定、および特定の$\\lambda$進ガロア表現の互換系における代数的モノドロミー群$G_\\lambda$に対する新しい$\\lambda$独立性結果の確立。",
+          "methods": "分類結果の応用",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$G\\subset GL_{n,C}$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$H\\subset GL_{n,C}$",
+                "offset": 170
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$G$",
+                "offset": 238
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\lambda$",
+                "offset": 303
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$G_\\lambda$",
+                "offset": 369
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\lambda$",
+                "offset": 413
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "$G$の形式指標と同じ形式指標を持つ連結半単純部分群$H\\subset GL_{n,C}$を完全に決定すること。",
+          "results": [
+            {
+              "assumptions": [
+                "$G\\subset GL_{n,C}$は連結なA型半単純部分群である",
+                "$G\\subset GL_{n,C}$は周囲の空間に既約に作用する"
+              ],
+              "conclusion": "$G$の形式指標と同じ形式指標を持つ連結半単純部分群$H\\subset GL_{n,C}$を完全に決定する。",
+              "evidence": "We completely determine the connected semisimple subgroups $H\\subset GL_{n,C}$ whose formal characters are the same as that of $G$.",
+              "evidence_span": [
+                111,
+                242
+              ],
+              "methods": [],
+              "name": "形式指標による部分群の決定",
+              "object": "連結半単純部分群$H\\subset GL_{n,C}$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "特定の$\\lambda$進ガロア表現の互換系が存在する",
+                "分類結果が適用される"
+              ],
+              "conclusion": "代数的モノドロミー群$G_\\lambda$に関する新しい$\\lambda$独立性結果を確立する。",
+              "evidence": "This classification result is then applied to establish new $\\lambda$-independence results for the algebraic monodromy groups $G_\\lambda$ of certain compatible system of $\\lambda$-adic Galois representations.",
+              "evidence_span": [
+                243,
+                451
+              ],
+              "methods": [
+                "分類結果の応用"
+              ],
+              "name": "代数的モノドロミー群の独立性",
+              "object": "代数的モノドロミー群$G_\\lambda$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "連結なA型半単純部分群($G\\subset GL_{n,C}$)および連結半単純部分群($H\\subset GL_{n,C}$)",
+          "summary": "本論文では、周囲の空間に既約に作用する連結なA型半単純部分群$G\\subset GL_{n,C}$に対し、$G$と同じ形式指標を持つ連結半単純部分群$H\\subset GL_{n,C}$を完全に決定している。さらに、この分類結果を用いて、特定の$\\lambda$進ガロア表現の互換系における代数的モノドロミー群$G_\\lambda$に関する新しい$\\lambda$独立性結果を確立している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "d46f9bf59b4a8bbceacf0fb43469d0ff9c4d02cb14914ba7e9348fcf75270660",
+        "generated_at": "2026-12-14T06:37:41.543099+00:00",
+        "input_contract_hash": "4e2f0e9b8f781da1152a7be386da109efeb666fdc7fb60c436ef6e2c14f2dbe1",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "b50327862eef42bab93c9aaf2cf23ac8",
+        "request_tokens": {
+          "candidates_token_count": 1067,
+          "prompt_token_count": 761,
+          "thoughts_token_count": null,
+          "total_token_count": 1828
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
