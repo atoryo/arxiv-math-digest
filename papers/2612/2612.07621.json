@@ -45,8 +45,84 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "bf35000a770d4899a4ca600f41773d1f",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.07621",
+          "assumptions": null,
+          "background": "算術的Gan--Gross--Prasad予想に対する相対跡公式アプローチにおけるアルキメデス的比較",
+          "concepts": [
+            "グリーン・カレントの周期",
+            "Jacquet--Rallis軌道積分",
+            "算術的Gan--Gross--Prasad予想",
+            "相対跡公式",
+            "入射グリーン・カレント"
+          ],
+          "conclusions": "対角グリーン・カレントの周期とJacquet--Rallis軌道積分の微分の間に、ユニタリ群上の軌道積分を法とする恒等式が成り立つ。",
+          "japanese_title": "対角グリーン・カレントの周期とJacquet--Rallis軌道積分の微分",
+          "main_results": "複素2次元ボールの対角に対するグリーン・カレントの周期と、Jacquet--Rallis軌道積分の微分との間の恒等式を、ユニタリ群上の軌道積分を法として証明した。",
+          "methods": "任意の次元における対角グリーン・カレントと入射グリーン・カレントの周期の比較、および入射軌跡の記述を用いた入射グリーン周期の計算とMihatsch、Sankaran、Yangによるガウス関数の軌道積分の微分との関連付け",
+          "prior_work": "W. Zhangによる算術的基本補題の証明における幾何学的還元のアナロジーを利用",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "assumptions": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "複素2次元ボールの対角に対するグリーン・カレントの周期とJacquet--Rallis軌道積分の微分の間に、ユニタリ群上の軌道積分を法として成り立つ恒等式を証明すること",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "複素2次元ボールの対角に対するグリーン・カレントの周期とJacquet--Rallis軌道積分の微分の間に、ユニタリ群上の軌道積分を法とする恒等式が成り立つ。",
+              "evidence": "We prove an identity between periods of Green currents for the diagonal of a complex two-ball and derivatives of Jacquet--Rallis orbital integrals, modulo orbital integrals on the unitary group.",
+              "evidence_span": [
+                0,
+                194
+              ],
+              "methods": [
+                "任意の次元における対角グリーン・カレントと入射グリーン・カレントの周期の比較",
+                "入射軌跡の記述を用いた入射グリーン周期の計算",
+                "Mihatsch、Sankaran、Yangのガウス関数の軌道積分の微分との関連付け"
+              ],
+              "name": "対角グリーン・カレントの周期と軌道積分の微分の間の恒等式",
+              "object": "複素2次元ボールの対角に対するグリーン・カレントの周期とJacquet--Rallis軌道積分の微分",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "算術的Gan--Gross--Prasad予想に対する相対跡公式アプローチにおいてアルキメデス的比較を与える",
+          "subject": "複素2次元ボールの対角に対するグリーン・カレントの周期とJacquet--Rallis軌道積分の微分",
+          "summary": "本論文では、複素2次元ボールの対角に対するグリーン・カレントの周期とJacquet--Rallis軌道積分の微分の間に、ユニタリ群上の軌道積分を法として成り立つ恒等式を証明し、算術的Gan--Gross--Prasad予想に対するアルキメデス的比較を与えている。証明は、任意の次元における対角および入射グリーン・カレントの周期の比較と、次元2における入射軌跡の計算およびガウス関数の軌道積分の微分との関連付けという2つの部分から構成される。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "14d647ea56bb3e448c1b95f180d5d9e06fe5b01924b421bcd7e474458c032815",
+        "generated_at": "2026-12-14T06:37:20.194477+00:00",
+        "input_contract_hash": "d4127284a8152abdb61407b361edef1fddb222e8d93093c3bc8e736f508fc575",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "bf35000a770d4899a4ca600f41773d1f",
+        "request_tokens": {
+          "candidates_token_count": 879,
+          "prompt_token_count": 673,
+          "thoughts_token_count": null,
+          "total_token_count": 1552
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
