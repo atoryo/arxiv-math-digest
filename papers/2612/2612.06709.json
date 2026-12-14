@@ -45,22 +45,131 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 2,
-      "summary_failure": "http_503",
+      "summary_failure": null,
       "summary_request": "c2dc665cc9044f27a96ae8e933ba8375",
       "summary_result": {
-        "content": null,
-        "content_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-        "generated_at": null,
+        "content": {
+          "arxiv_id": "2612.06709",
+          "assumptions": "体は $\\mathbb{Q}$ 上有限生成である",
+          "background": null,
+          "concepts": [
+            "双曲曲線 (hyperbolic curves)",
+            "幾何学的メタ可換基本群 (geometrically metabelian fundamental group)",
+            "Grothendieck 予想 (Grothendieck conjecture)"
+          ],
+          "conclusions": "幾何学的メタ可換基本群は種数1の1点区切り曲線を除いて双曲曲線を決定する",
+          "japanese_title": "双曲曲線のメタ可換幾何学 I",
+          "main_results": "幾何学的メタ可換基本群が、$\\mathbb{Q}$ 上の有限生成体上の双曲曲線（種数1の1点区切り曲線を除く）を決定すること、およびすべての双曲曲線に対する3ステップ可換版の証明。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{Q}$",
+                "offset": 127
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 456
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 495
+              }
+            },
+            "unknowns": {
+              "added": {
+                "methods": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "体は $\\mathbb{Q}$ 上有限生成である"
+              ],
+              "conclusion": "幾何学的メタ可換基本群は、種数1の1点区切り曲線を除いて、$\\mathbb{Q}$ 上の有限生成体上の双曲曲線決定する。また曲線同型は幾何学的アーベル化上の誘導された同型により一意に定められる。",
+              "evidence": "We show that the geometrically metabelian fundamental group determines a hyperbolic curve over a field finitely generated over $\\mathbb{Q}$, excluding once-punctured curves of genus one. The curve isomorphism is uniquely determined by the induced isomorphism on geometric abelianizations.",
+              "evidence_span": [
+                0,
+                288
+              ],
+              "methods": [],
+              "name": "幾何学的メタ可換基本群による双曲曲線の決定",
+              "object": "双曲曲線 (hyperbolic curves over a field finitely generated over $\\mathbb{Q}$)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "除外された場合には反例が存在し、すべての双曲曲線に対して3ステップ可換版が成り立つ。",
+              "evidence": "We give a counterexample in the excluded case and prove the three-step solvable version for all hyperbolic curves.",
+              "evidence_span": [
+                289,
+                403
+              ],
+              "methods": [],
+              "name": "除外された場合の反例と3ステップ可換版の証明",
+              "object": "種数1の1点区切り曲線およびすべての双曲曲線",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "種数0の双曲曲線である",
+                "$\\ell$ は素数である"
+              ],
+              "conclusion": "幾何学的プロ-$\\ell$ メタ可換 Grothendieck 予想が同型形式において成り立つ。",
+              "evidence": "For hyperbolic curves of genus zero and every prime $\\ell$, we prove the geometrically pro-$\\ell$ metabelian Grothendieck conjecture in its isomorphism form.",
+              "evidence_span": [
+                404,
+                561
+              ],
+              "methods": [],
+              "name": "プロ-$\\ell$メタ可換 Grothendieck 予想",
+              "object": "種数0の双曲曲線と素数 $\\ell$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "双曲曲線 (hyperbolic curves) およびその幾何学的メタ可換基本群 (geometrically metabelian fundamental group)",
+          "summary": "本論文では、種数1の1点区切り曲線を除き、幾何学的メタ可換基本群が $\\mathbb{Q}$ 上有限生成体上の双曲線を決定することを示す。曲線同型は幾何学的アーベル化上の誘導同型により一意に定まる。除外例に対する反例を与え、すべての双曲曲線に対する3ステップ可換版を証明する。さらに、種数0の双曲曲線および各素数 $\\ell$ に対し、幾何学的プロ-$\\ell$ メタ可換 Grothendieck 予想を同型形式で証明する。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "2a2093d5c623a09d0c37d32b539c6d032bfa71fc0181db1e72e01a523ebb9f4a",
+        "generated_at": "2026-12-14T06:37:11.163495+00:00",
         "input_contract_hash": "5b0a893a6d4d20acd16b708baaab7e3d73a62407eca38ff5347ad67698cf3830",
         "input_scope": "abstract",
         "model": "gemini-3.5-flash-lite",
         "prompt_version": "abstract-ja-7",
-        "request_id": "1035831700d64448bc0b91a172e7950b",
-        "request_tokens": {},
+        "request_id": "c2dc665cc9044f27a96ae8e933ba8375",
+        "request_tokens": {
+          "candidates_token_count": 1094,
+          "prompt_token_count": 685,
+          "thoughts_token_count": null,
+          "total_token_count": 1779
+        },
         "summary_schema_version": 2,
         "tokens_shared": false
       },
-      "summary_status": "reserved"
+      "summary_status": "complete"
     }
   }
 }
