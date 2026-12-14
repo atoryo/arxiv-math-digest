@@ -1,12 +1,226 @@
 {
   "attempts": [
     {
+      "counts": {
+        "already_sent": 0,
+        "failed": 0,
+        "selected": 2,
+        "summary_complete": 0,
+        "summary_failed": 0
+      },
+      "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
       "day": "2026-12-15",
+      "delivery": {},
+      "delivery_pending": 2,
+      "evaluation_requests": 11,
+      "failures": 2,
+      "observation": {
+        "closed": false,
+        "metadata": {
+          "attempted": 504,
+          "failure_count": 100,
+          "incomplete_runs": 2,
+          "succeeded": 404
+        },
+        "successful_observations": 12,
+        "warnings": [
+          "observation_gap",
+          "scheduled_observation_interval_over_90m"
+        ]
+      },
+      "observed": 633,
+      "outcome": "partial",
+      "outstanding": [
+        "2612.18098v1",
+        "2612.18507v1"
+      ],
       "phase": "prepare",
+      "planned_evaluation_requests": 29,
+      "primary_passed": 13,
+      "retryable": true,
+      "review_outstanding": {
+        "2612.17388v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.17408v1": {
+          "reason": "http_503",
+          "status": "system_error"
+        },
+        "2612.17568v1": {
+          "reason": "http_503",
+          "status": "system_error"
+        },
+        "2612.17690v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.17693v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.17706v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.17969v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18189v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18231v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18281v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18460v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18526v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18542v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18546v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18603v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18651v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18689v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18715v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18716v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18735v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18754v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18787v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18792v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18805v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18835v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18845v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18848v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18875v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18883v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18885v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18919v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18924v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18945v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18955v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18982v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.18992v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.19010v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.19016v1": {
+          "reason": null,
+          "status": "unevaluated"
+        }
+      },
+      "review_status": {
+        "evaluated": 20,
+        "system_error": 2,
+        "unevaluated": 36
+      },
+      "review_stop": "http_503",
+      "route_carryover": [],
       "run_id": "07e499d47e6c41e4a91ed7d97af27042",
-      "signals": [],
+      "screened": 410,
+      "selections": [
+        "7237a808d85038659bb51ea91fc41328737cf83d926c98c58648a9139ce8d4c6"
+      ],
+      "shared_budget": {
+        "available_for_review": 369,
+        "pacific_day": "2026-12-14",
+        "remaining": 389,
+        "reservations": 11,
+        "summary_headroom": 20
+      },
+      "signals": [
+        "evaluation_incomplete",
+        "observation_gap",
+        "observation_incomplete",
+        "review_stopped",
+        "summary_incomplete",
+        "transient_hold"
+      ],
       "started": "2026-12-14T23:41:16.753139+00:00",
-      "status": "started",
+      "status": "finished",
       "summary_requests": 0,
       "summary_stops": [],
       "window": [
