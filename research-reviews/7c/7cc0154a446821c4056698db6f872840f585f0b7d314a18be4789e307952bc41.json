@@ -1,7 +1,115 @@
 {
+  "arxiv_id": "2612.06532",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "7cc0154a446821c4056698db6f872840f585f0b7d314a18be4789e307952bc41",
+  "comparison_key": "c596acb8709306dc219bf00f25df3d4dfeb3fbbd46f869b0ae928a0fd80b9985",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:36:06.790748+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "cf18da7f263bfa5367e5dd008ab15012b91406d143c8fbaab9fa521bdc87c5e4",
+  "issues": [],
+  "key": "2612.06532v1",
+  "legacy_input_hash": "cbe179476a4636159c39b39511666598ff7c0746c235bbf7aa1545ea10e1008e",
+  "legacy_key": "3a26693151a3d5e84487798a41b57e8e73aae11502b25f61f4e6b734754f3b37",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06532",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "The base-$b$ irrationality exponent of $\\pi$ is one",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "0a08f22742d34c2ab032483f713f2747",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06532",
+    "evidence_spans": [
+      {
+        "end": 177,
+        "id": 1,
+        "start": 0,
+        "text": "For every fixed integer $b \\ge 2$ and every $\\varepsilon>0$, we prove that $|\\pi-p/b^n|>b^{-(1+\\varepsilon)n}$ for all sufficiently large integers $n$ and all $p\\in\\mathbb{Z}$. "
+      },
+      {
+        "end": 296,
+        "id": 2,
+        "start": 177,
+        "text": "Nearest-integer rounding gives the reverse exponent bound, so the base-$b$ irrationality exponent of $\\pi$ equals $1$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "円周率の数論的・超越数論的性質（底bに関する無理数度）に関する論文であり、代数幾何学やp進コホモロジーといった登録関心領域とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
