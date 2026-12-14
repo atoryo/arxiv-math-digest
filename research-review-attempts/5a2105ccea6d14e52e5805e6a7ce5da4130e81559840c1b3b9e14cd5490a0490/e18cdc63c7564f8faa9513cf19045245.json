@@ -1,0 +1,147 @@
+{
+  "arxiv_id": "2612.18342",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "5a2105ccea6d14e52e5805e6a7ce5da4130e81559840c1b3b9e14cd5490a0490",
+  "comparison_key": "b30f380ab2b591f77ee66cbd9cffb0d61bb166788a98e207341344102dbb58d5",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:41:55.396370+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "d0f94dc7e42902cf3941f5077c94d1cb7d78d6560ad9ebd5975fc68d781f41e6",
+  "issues": [],
+  "key": "2612.18342v1",
+  "legacy_input_hash": "962618d5e4a77ab71211a59005521ea89b88b289e076c591632872e04ac4dec3",
+  "legacy_key": "19cd6bf396a023cb47aa319b6ac727331d70c420a4e480899c49d16016430a07",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18342",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Geometric Classification of Types for Supercuspidal Representations of Inner Forms of GLN",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "e18cdc63c7564f8faa9513cf19045245",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.18342",
+    "evidence_spans": [
+      {
+        "end": 96,
+        "id": 1,
+        "start": 0,
+        "text": "Let $G=GL_N(D)$, where $D$ is a central division algebra over a nonarchimedean local field $F$. "
+      },
+      {
+        "end": 401,
+        "id": 2,
+        "start": 96,
+        "text": "For positive-depth supercuspidal representations of $G$ associated with separable maximal parameter fields and satisfying suitable hypotheses on their defining simple-type data, we establish a geometric classification of their archetypes in terms of orbits of stable vertices in the Bruhat-Tits building. "
+      },
+      {
+        "end": 946,
+        "id": 5,
+        "start": 739,
+        "text": "Finally, an explicit tame example for $GL_3(D)$ within the range of the classification theorem has exactly four archetypes and disproves two conjectures of Latham and Nevins concerning maximal-compact types."
+      }
+    ],
+    "inference": "局所体上の表現論は算術幾何学のラングランズプログラムの背景と共通する用語や枠組みを持つ。",
+    "rationale": "局所体上の一般線形群の超カスプ的表現の分類やブルハ・ティッツ建物に関する結果であり、代数的整数論や局所体の文脈に微かに触れるが、算術幾何学やコホモロジー理論等の主要な関心とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
