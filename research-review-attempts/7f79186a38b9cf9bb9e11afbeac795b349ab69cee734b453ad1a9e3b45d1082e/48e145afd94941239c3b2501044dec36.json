@@ -1,0 +1,124 @@
+{
+  "arxiv_id": "2612.06378",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "7f79186a38b9cf9bb9e11afbeac795b349ab69cee734b453ad1a9e3b45d1082e",
+  "comparison_key": "ad662f06970e2a695646f38ecec5465b48e87694ea85c54f3cb65da999be9ac7",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
+  "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:35:49.891163+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "907490f530c3231409a8a834294d63912a30e4d7f51060e3d9bb03289f865b78",
+  "issues": [],
+  "key": "2612.06378v1",
+  "legacy_input_hash": "ed8a247ad1957fb7c20f830295afc5fe9966c5c39957790bd1ffba4f982bd17a",
+  "legacy_key": "89fde9ac0211326184e1939bd2f83c4848f8b7b71bcab7b413529ce798c1ad58",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06378",
+    "categories": [
+      "cs.IT",
+      "math.IT",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Polynomials with Low Boomerang Uniformity from PN Functions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "48e145afd94941239c3b2501044dec36",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06378",
+    "evidence_spans": [
+      {
+        "end": 374,
+        "id": 3,
+        "start": 263,
+        "text": "Let $q\\equiv3\\pmod4$ and let $f$ be an even perfect nonlinear (PN) function over $\\mathbb{F}_q$ with $f(0)=0$. "
+      },
+      {
+        "end": 462,
+        "id": 4,
+        "start": 374,
+        "text": "We prove that the function $F(x)=f(x)(1+\\chi(x))$ has boomerang uniformity at most $2$. "
+      },
+      {
+        "end": 635,
+        "id": 5,
+        "start": 462,
+        "text": "Moreover, we show that $F$ is locally almost perfect nonlinear (locally-APN) by proving that $\\delta_F(a,0)=(q+1)/4$ and $\\delta_F(a,b)\\le2$ for all $a,b\\in\\mathbb{F}_q^*$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "有限体のブーメラン一様性やPN関数に関する組合せ論的・暗号理論的な研究であり、登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

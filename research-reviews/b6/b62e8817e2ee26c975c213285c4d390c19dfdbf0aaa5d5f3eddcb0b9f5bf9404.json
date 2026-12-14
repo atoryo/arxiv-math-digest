@@ -1,7 +1,123 @@
 {
+  "arxiv_id": "2612.06447",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "b62e8817e2ee26c975c213285c4d390c19dfdbf0aaa5d5f3eddcb0b9f5bf9404",
+  "comparison_key": "c45c562fe31d4d23f8d2605e906fdec6fb91d829c096800471c360b0f3d6b7af",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:35:49.891163+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "d93da8602415d7ac3a8c97280172c76a8e1f6bd7df35cfc393c3bcd743ffa105",
+  "issues": [],
+  "key": "2612.06447v1",
+  "legacy_input_hash": "c97792e8e98d081bed30f2cafd17da05c492aba42dd63e9008e3e4a31595e47a",
+  "legacy_key": "294f988e9a2f1b239b49b2333e4edc0064c7beeb2ef7d6989ff00d26d10174fb",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06447",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Automaticity and gap criteria for algebraic continued fractions in finite characteristics",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "48e145afd94941239c3b2501044dec36",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06447",
+    "evidence_spans": [
+      {
+        "end": 349,
+        "id": 3,
+        "start": 228,
+        "text": "We prove that algebraicity over $\\mathbb F_p(\\mathcal{A})$ forces the sequence of partial quotients to be $p$-automatic. "
+      },
+      {
+        "end": 596,
+        "id": 4,
+        "start": 349,
+        "text": "We also establish two necessary conditions on the gaps between successive occurrences of each letter occurring infinitely often: their averages are bounded, and the prime-to-$p$ parts of the corresponding distances take only finitely many values. "
+      },
+      {
+        "end": 825,
+        "id": 5,
+        "start": 596,
+        "text": "As an application, for distinct $a,b\\in\\mathcal{A}$, we prove that the continued fraction defined by the word over $\\{a,b\\}$ in which $a$ occurs precisely at positions $p^k$, $k\\geq 0$, is transcendental over $\\mathbb F_p(a,b)$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "正標数における代数的連分数と自動性（automaticity）に関する数論的研究であるが、登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
