@@ -1,0 +1,130 @@
+{
+  "arxiv_id": "2611.17614",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0a02f09198095cefe61e2d7c224d796d340ad80e6597dbe2a9679b2b1d5dac2a",
+  "comparison_key": "c94045add109032651051562c0412e93eda342b1618ad7cab324c33b85a9b334",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:43:00.874222+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "59bc0a54d13703f6694324a9951116516cdd9e4b112b7dae42234037760fc46e",
+  "issues": [],
+  "key": "2611.17614v1",
+  "legacy_input_hash": "36f0d0383bf9f88d2c524e24233b4561efdc7da17cfaa8c766c87b91df2c8b6c",
+  "legacy_key": "e95ce681751ab038c30e464fa1b4bd46da565d04debd6d26e1432be7133790b8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2611.17614",
+    "categories": [
+      "math-ph",
+      "math.MP",
+      "math.NT",
+      "nlin.PS",
+      "physics.flu-dyn"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Global saddle selection and exact absolute-instability boundaries for convection in porous media with throughflow",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "5510924eff9f4fb8ae825069ecbeb035",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        11
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        11
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        11,
+        12,
+        13
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2611.17614",
+    "evidence_spans": [
+      {
+        "end": 1327,
+        "id": 11,
+        "start": 1182,
+        "text": "At the Darcy level the selected saddles trace an arc of the elliptic curve 11a3, a degeneration of a genus-two family at nonzero shifted levels. "
+      },
+      {
+        "end": 1444,
+        "id": 12,
+        "start": 1327,
+        "text": "Series inversion on this arc gives an integer weak-throughflow series and an all-order strong-throughflow expansion. "
+      },
+      {
+        "end": 1542,
+        "id": 13,
+        "start": 1444,
+        "text": "Rational certificates establish the exact convergence radii of both series on the selected sheets."
+      }
+    ],
+    "inference": null,
+    "rationale": "流体力学および非線形物理学の問題を扱っており、楕円曲線（11a3）への言及はあるものの、算術幾何や代数幾何学の主要な研究対象ではない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
