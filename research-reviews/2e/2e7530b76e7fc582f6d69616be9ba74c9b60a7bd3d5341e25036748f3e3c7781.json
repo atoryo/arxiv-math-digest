@@ -1,7 +1,123 @@
 {
+  "arxiv_id": "2612.06795",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2e7530b76e7fc582f6d69616be9ba74c9b60a7bd3d5341e25036748f3e3c7781",
+  "comparison_key": "bd971994084a34f144eab4198aa55d5168054bf24e155d968fef3dc465691829",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:36:39.403898+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "703e7bca50a52a8aa87551af849790972c1822f5aeb5fefd7ab009dd1c39d06a",
+  "issues": [],
+  "key": "2612.06795v1",
+  "legacy_input_hash": "3ce752d8991e946c96b6a320c88295ee49af61633f4f2c6284d18eef642daeb0",
+  "legacy_key": "034ab2218d27d2f42f10b33610b2ba61647f222652151091c9e64329046d12a7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06795",
+    "categories": [
+      "math.AG",
+      "math.CV"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "A Tropical Second Main Theorem for Hypersurfaces without Nondegeneracy",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "0ebd0bcf376140a6854e3e9c72e3a451",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06795",
+    "evidence_spans": [
+      {
+        "end": 151,
+        "id": 1,
+        "start": 0,
+        "text": "We prove the tropical analogue of the second main theorem for hypersurfaces, that is, of the defect relation conjectured by Shiffman and proved by Ru. "
+      },
+      {
+        "end": 422,
+        "id": 2,
+        "start": 151,
+        "text": "More precisely, for a tropical holomorphic map $f: \\mathbb{R}^k\\to\\mathbb{TP}^n$ intersecting tropical hypersurfaces in general position, we establish the corresponding second main theorem without any nondegeneracy hypothesis on the map and without any growth condition. "
+      },
+      {
+        "end": 820,
+        "id": 4,
+        "start": 711,
+        "text": "As a direct corollary, the total defect of a nonconstant tropical holomorphic map is bounded above by $n+1$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "トロピカル幾何学およびネヴァンリンナ理論における第二基本定理のトロピカル類似に関する論文であり、算術幾何学やモティーフなどの登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

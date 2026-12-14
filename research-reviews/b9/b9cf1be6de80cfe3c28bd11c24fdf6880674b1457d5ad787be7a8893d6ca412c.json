@@ -1,7 +1,123 @@
 {
+  "arxiv_id": "2612.06900",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "b9cf1be6de80cfe3c28bd11c24fdf6880674b1457d5ad787be7a8893d6ca412c",
+  "comparison_key": "78160eba7069a8c30686800dfba719199d79eb3930401da9b71f4c930efe2ace",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:36:39.403898+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "0a27f292961288c21a69c5c48cfa6493f434740d3f4fce037dfabc9114d4f34b",
+  "issues": [],
+  "key": "2612.06900v1",
+  "legacy_input_hash": "d2a5aab4c3f4f196a228b472882dacd5984ddeac1f71ee88d3341b155996a7b2",
+  "legacy_key": "fce5931d40a583fd854ff0e8efa33755ff27c5fbfdf9a48cf3cd9fb2c5100e68",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06900",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On three conjectures of Lev on restricted sumsets",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "0ebd0bcf376140a6854e3e9c72e3a451",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06900",
+    "evidence_spans": [
+      {
+        "end": 269,
+        "id": 2,
+        "start": 72,
+        "text": "Write $$A\\mathbin{\\widehat{+}}B=\\{a+b:a\\in A,\\ b\\in B,\\ a\\neq b\\}.$$ In this paper we prove that $$|A\\mathbin{\\widehat{+}}B|\\geqslant|A|+|B|-2-\\min_{z\\in A+B}|A\\cap(z-B)|,$$ as conjectured by Lev. "
+      },
+      {
+        "end": 639,
+        "id": 3,
+        "start": 269,
+        "text": "In particular, if $A\\mathbin{\\widehat{+}}B\\neq A+B$, then $$|A|+|B|\\leqslant|A\\mathbin{\\widehat{+}}B|+|\\{x\\in G:2x=0\\}|+2.$$ For each $d\\geqslant3$, we give a counterexample in $(\\mathbb Z_4)^d$ to his conjecture that $$|A\\mathbin{\\widehat{+}}B|\\geqslant\\min\\{|A+B|,|A|+|B|-1\\}-2.$$ The difference between the conjectured bound and $|A\\mathbin{\\widehat{+}}B|$ is $d-2$. "
+      },
+      {
+        "end": 822,
+        "id": 4,
+        "start": 639,
+        "text": "As an application, if $0\\in A\\subseteq\\mathbb Z_m$, $|A|\\geqslant2$ and $\\gcd(a,m)=1$ for all $a\\in A\\setminus\\{0\\}$, we obtain $$|A\\mathbin{\\widehat{+}}A|\\geqslant\\min\\{m,2|A|-3\\}.$$"
+      }
+    ],
+    "inference": null,
+    "rationale": "アーベル群における制限和集合に関するLevの諸予想の解決および反例の構成を扱っており、数論や代数幾何学の主要な関心対象とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
