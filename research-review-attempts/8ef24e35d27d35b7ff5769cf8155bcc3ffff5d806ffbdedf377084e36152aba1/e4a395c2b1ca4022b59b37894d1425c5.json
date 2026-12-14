@@ -1,0 +1,139 @@
+{
+  "arxiv_id": "2612.17567",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8ef24e35d27d35b7ff5769cf8155bcc3ffff5d806ffbdedf377084e36152aba1",
+  "comparison_key": "fa1db1c7299f95c93ce3a70b4afc3a4aeeabdd53903f65e21b74536f63606848",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:41:45.939564+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "53732b32b4b492b4d643a8f89fe0d624e0c02d21592af15e4f9a9b0c6a45dd50",
+  "issues": [],
+  "key": "2612.17567v1",
+  "legacy_input_hash": "009b3535a899c9810e7dbda4fc80136dd42b0455f74df51957ea113f967037f8",
+  "legacy_key": "644584a080881f360db9f0b72c9cc308e335f472e4c1b71942850d089b0e4b37",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.17567",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Whittaker coefficients of cuspidal representations of symplectic and even orthogonal groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "e4a395c2b1ca4022b59b37894d1425c5",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.17567",
+    "evidence_spans": [
+      {
+        "end": 227,
+        "id": 1,
+        "start": 0,
+        "text": "We establish Whittaker period formulas for strongly generic cuspidal automorphic representations of symplectic groups and quasi-split even orthogonal groups over number fields, assuming temperedness at every archimedean place. "
+      },
+      {
+        "end": 674,
+        "id": 4,
+        "start": 495,
+        "text": "Together with the symplectic result, this proves the Lapid-Mao conjectures for symplectic and quasi-split even special orthogonal groups under the stated temperedness assumption. "
+      },
+      {
+        "end": 836,
+        "id": 5,
+        "start": 674,
+        "text": "The formulas relate Whittaker coefficients to the Petersson pairing, the adjoint L-value, and canonical local Whittaker forms, with the predicted finite factors. "
+      }
+    ],
+    "inference": null,
+    "rationale": "保型形式のWhittaker係数やLapid-Mao予想に関する研究であり、数論や保型表現論に属するが、p進コホモロジーやモティーフなどの登録関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

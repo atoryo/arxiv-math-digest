@@ -1,7 +1,134 @@
 {
+  "arxiv_id": "2612.18104",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "85141dfe431e148d4df9e77d90efcce33a6380ce2c57691f2813ce514dfc5291",
+  "comparison_key": "e43f368b90de775fe6fb3a1e31dc35c62e45f7c6d450fa944776a2f5093bb22b",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:41:45.939564+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "7d1f400d2b867c9e06b24d6a3b0c562186ab317c3a1cc91a1cea763c13595bfa",
+  "issues": [],
+  "key": "2612.18104v1",
+  "legacy_input_hash": "d468a5736ce9d29160aa82e8dcd7a99d5c840eec2640a0f37d9f5248b0dbf696",
+  "legacy_key": "4e0312c3482a715cced1afd771166ea9e40551a441520b965fb6cfa4df8fdbb0",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18104",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "The moduli of curves is stably rational for $g\\leq 10$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "e4a395c2b1ca4022b59b37894d1425c5",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.18104",
+    "evidence_spans": [
+      {
+        "end": 156,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that the moduli space of complex curves of genus $g$ is stably rational for $g\\leq10$, extending the theorem of Koll\\'ar and Schreyer for $g\\leq6$."
+      }
+    ],
+    "inference": "モジュライ空間の幾何学は代数幾何学やモティーフの基礎的な文脈に関連し得る。",
+    "rationale": "代数的曲線のモジュライ空間の安定有理性に関する代数幾何学の主要な結果であり、モジュライ空間や代数多様体という登録関心と背景的な接点を持つ。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
