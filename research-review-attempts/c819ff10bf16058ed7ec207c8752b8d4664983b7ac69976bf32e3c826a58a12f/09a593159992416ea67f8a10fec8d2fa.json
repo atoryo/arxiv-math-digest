@@ -1,0 +1,135 @@
+{
+  "arxiv_id": "2612.17397",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "c819ff10bf16058ed7ec207c8752b8d4664983b7ac69976bf32e3c826a58a12f",
+  "comparison_key": "4d279ac0187184d3737e7b4ecd631c8f88d5e48ac25668610079440bc5fad01d",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:13.902303+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "60a927cad80049ebac82d5c423f4333f057a017864ea705787cdc097d89f0e4f",
+  "issues": [],
+  "key": "2612.17397v1",
+  "legacy_input_hash": "e218a5fab6c34eda8d9b23ee2ac3c0e06559ab7e1f0bb1e73b9b13634ec51e45",
+  "legacy_key": "f212fe6d83488c780c99ef30c4ad49c863e5bfc101c79c68ba8c7daa2d392088",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.17397",
+    "categories": [
+      "cs.CC",
+      "cs.IT",
+      "math.CO",
+      "math.IT"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "An Explicit Optimal Separation of BPP from NP in Number-on-Forehead Communication Complexity",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "09a593159992416ea67f8a10fec8d2fa",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.17397",
+    "evidence_spans": [
+      {
+        "end": 289,
+        "id": 1,
+        "start": 0,
+        "text": "For every fixed $k\\ge3$, we construct an explicit total Boolean function in the $k$-player number-on-forehead model with public-coin randomized communication complexity $O_k(1)$ and nondeterministic communication complexity $\\Omega_k(n)$, where $n$ is the number of bits on each forehead. "
+      },
+      {
+        "end": 573,
+        "id": 2,
+        "start": 289,
+        "text": "This extends the explicit three-player separations of Kelley, Lovett, and Meka (STOC 2024) and Kelley and Lyu (FOCS 2025) to every fixed number of players, and as a side product improves the three-player nondeterministic lower bound from $\\Omega(n^{1/2})$ to the optimal $\\Omega(n)$. "
+      },
+      {
+        "end": 627,
+        "id": 3,
+        "start": 573,
+        "text": "Our construction is based on algebraic geometry codes."
+      }
+    ],
+    "inference": null,
+    "rationale": "計算機科学・通信計算量の論文であり、代数幾何符号は構成の道具としてのみ軽く触れられているため、数論や代数幾何学の主要な関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

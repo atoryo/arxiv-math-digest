@@ -1,7 +1,134 @@
 {
+  "arxiv_id": "2612.17450",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a84aff4fa36f6104f022becfd9364c09e87fdc5c248dd66e429e6bf3921021d3",
+  "comparison_key": "a4bca9f916ca3bf788e341c7e5c65ed0d2f104805022f0c67316651c7a864483",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:13.902303+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "4749a4d94197c137fceaccebcc57757a0903f849f590e5bc6cff3375f75e66ef",
+  "issues": [],
+  "key": "2612.17450v1",
+  "legacy_input_hash": "75912bde634324418fdcea86dca37df029ec3fabb4aed2787033be072852fa14",
+  "legacy_key": "c13dafcff69e863de6bed59c8b1f33a11f47970b24be6dafb4fdba9affbd2bfb",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.17450",
+    "categories": [
+      "cs.IT",
+      "math.IT",
+      "quant-ph"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Quantum Locally Repairable Codes from Bicycle Codes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "09a593159992416ea67f8a10fec8d2fa",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.17450",
+    "evidence_spans": [
+      {
+        "end": 210,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we study quantum locally repairable codes (qLRCs), in which any single erased qudit can be recovered from only a few others. qLRCs are a candidate primitive for large-scale quantum data storage. "
+      },
+      {
+        "end": 443,
+        "id": 2,
+        "start": 210,
+        "text": "Known qLRC constructions are algebraic (evaluation codes, cyclic or constacyclic codes, algebraic-geometry codes, matrix-product codes, combinatorial designs); none exploits the quantum LDPC families used in fault-tolerant practice. "
+      },
+      {
+        "end": 654,
+        "id": 3,
+        "start": 443,
+        "text": "We show that strict bicycle codes, i.e., the self-orthogonal CSS codes with $H_X=H_Z=[A\\mid A^T]$ and $A$ a circulant of column weight $w$, are binary quantum LDPC codes that are qLRCs with locality $r\\le2w-1$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "量子誤り訂正符号に関する論文であり、代数幾何学や数論の主要なテーマとは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
