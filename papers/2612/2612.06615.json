@@ -45,8 +45,116 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "996f17aea4d54f4db1c81b1909a42650",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.06615",
+          "assumptions": "偏極付き複素アーベル曲面であること。対象 E が与えられていること。",
+          "background": "Jiang と Pareschi による分極付き複素アーベル曲面上のコホモロジー的階数関数に関する研究。次元2における彼らの問いが存在していた。",
+          "concepts": [
+            "コホモロジー的階数関数 (cohomological rank functions)",
+            "Bridgeland 極限 Harder--Narasimhan フィルトレーション (Bridgeland limit Harder--Narasimhan filtration)",
+            "ボゴモロフ不等式 (Bogomolov inequality)",
+            "向井の補題 (Mukai's lemma)",
+            "基点自由性閾値 (basepoint-freeness threshold)",
+            "ジェッツ分離閾値 (jets-separation thresholds)",
+            "IT(0)閾値 (IT(0)-thresholds)"
+          ],
+          "conclusions": "コホモロジー的階数関数は区分的多項式であり、有限個の臨界点を持ち、それらはすべて有理数または二次無理数である。",
+          "japanese_title": "アーベル曲面上のコホモロジー的階数関数は区分的多項式である",
+          "main_results": "分極付き複素アーベル曲面上のコホモロジー的階数関数が、有限個の臨界点を持つ区分的多項式であり、すべての臨界点が有理数または二次無理数であることを証明した。これにより次元2における Jiang と Pareschi の問いに答えた。また、消滅閾値（basepoint-freeness threshold、jets-separation thresholds、IT(0)-thresholds など）が有理数または二次無理数であり、無理数閾値では関数が正確に1次の位数で消滅することを示した。",
+          "methods": "傾けたハート $\\operatorname{Coh}^\\beta(A)$ のすべての対象が、ボゴモロフ不等式および向井の補題による Harder--Narasimhan 因子の数の上界から従う、すべての無理数 $\\beta$ における Bridgeland 極限 Harder--Narasimhan フィルトレーションを許容するという事実を用いた。",
+          "prior_work": "区分的多項式性は Polishchuk によって異なる方法で独立に証明されている。",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\operatorname{Coh}^\\beta(A)$",
+                "offset": 331
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$\\beta$",
+                "offset": 444
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$E$",
+                "offset": 669
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$E$",
+                "offset": 739
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$\\frac14e^2+e$",
+                "offset": 892
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$e=\\dim\\operatorname{Ext}^1(E,E)$",
+                "offset": 914
+              }
+            },
+            "unknowns": {
+              "added": {},
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "分極付き複素アーベル曲面上のコホモロジー的階数関数がどのような性質を持つか（特に区分的多項式性および臨界点の値の性質）という問いに答えること。",
+          "results": [
+            {
+              "assumptions": [
+                "分極付き複素アーベル曲面であること",
+                "対象 $E$ が与えられていること"
+              ],
+              "conclusion": "コホモロジー的階数関数は区分的多項式であり、有限個の臨界点を持ち、すべての臨界点は有理数または二次無理数である。また、各臨界点におけるコーナーは対応するピースの判別式の平方根であり、その数は高々 $\\frac14e^2+e$ である（ここで $e=\\dim\\operatorname{Ext}^1(E,E)$）。",
+              "evidence": "We prove that the cohomological rank functions of Jiang and Pareschi on a polarized complex abelian surface are piecewise polynomial, with finitely many critical points, all of them rational numbers or quadratic irrationals; this answers their question in dimension two.",
+              "evidence_span": [
+                0,
+                270
+              ],
+              "methods": [
+                "ボゴモロフ不等式",
+                "向井の補題による Harder--Narasimhan 因子の数の上界",
+                "Bridgeland 極限 Harder--Narasimhan フィルトレーションの存在"
+              ],
+              "name": "コホモロジー的階数関数の性質",
+              "object": "分極付き複素アーベル曲面上の対象 $E$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "次元2における Jiang と Pareschi の問いを解決し、コホモロジー的階数関数の臨界点および消失閾値の数論的性質（有理数または二次無理数であること）を明らかにした。",
+          "subject": "分極付き複素アーベル曲面上のコホモロジー的階数関数 (cohomological rank functions of Jiang and Pareschi on a polarized complex abelian surface)",
+          "summary": "本論文では、分極付き複素アーベル曲面上の Jiang と Pareschi によるコホモロジー的階数関数が、有限個の臨界点を持つ区分的多項式であり、すべての臨界点が有理数または二次無理数であることを証明し、次元2における彼らの問いに解答を与えた。鍵となる新規の結果として、傾けたハートのすべての対象がボゴモロフ不等式と向井の補題から導かれる Bridgeland 極限 Harder--Narasimhan フィルトレーションを許容することを示した。さらに、コホモロジー的階数関数の臨界点が関連する対象のチェインのピースが作動する点であることを示し、消滅閾値が有理数または二次無理数になることなどを導いた。",
+          "summary_schema_version": 2,
+          "unknowns": [],
+          "version": 1
+        },
+        "content_hash": "1a687a20c7ce726f2a59ad9061ae73a99ac5cc434cf7ad7a262555b7311374eb",
+        "generated_at": "2026-12-14T06:37:32.345889+00:00",
+        "input_contract_hash": "b0c03d869b2c11c7bc78b0d3dd683cd5f991f48792f7901e0c75427106353a67",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "996f17aea4d54f4db1c81b1909a42650",
+        "request_tokens": {
+          "candidates_token_count": 1225,
+          "prompt_token_count": 952,
+          "thoughts_token_count": null,
+          "total_token_count": 2177
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
