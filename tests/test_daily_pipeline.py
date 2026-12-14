@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 import sys
 import unittest
 from datetime import timedelta
@@ -231,6 +232,49 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(self.execute("recover")["delivery"], {"sent": 1})
         self.assertIsNone(dp.choose_day(self.root, "recover", DAY, END))
         self.assertEqual(len(self.paper_calls()), 1)
+
+    def test_cron_phase_and_jst(self):
+        workflow = (Path(__file__).resolve().parents[1] / ".github/workflows/daily-pipeline.yml").read_text()
+        guard = workflow.split("  integrate:", 1)[1].split("runs-on:", 1)[0]
+        self.assertIn("github.event_name == 'schedule' && vars.DAILY_PIPELINE_ENABLED == 'true'", guard)
+        self.assertIn("vars.DAILY_PIPELINE_FIRST_DAY != ''", guard)
+        self.assertIn("github.event_name == 'workflow_dispatch' &&", guard)
+        routes = dict(re.findall(r"github.event.schedule == '([^']+)' && '([^']+)'", workflow))
+        slots = []
+        for cron in re.findall(r"^    - cron: '([^']+)'", workflow, re.MULTILINE):
+            minute, hours, *calendar = cron.split()
+            self.assertEqual(calendar, ["*"] * 3)
+            for hour in hours.split(","):
+                utc = dp.datetime(2026, 12, 7, int(hour), int(minute), tzinfo=dp.UTC)
+                slots.append((utc.astimezone(dp.JST).strftime("%H:%M"), routes[cron]))
+        self.assertEqual(sorted(slots), [("07:22", "prepare"), ("08:22", "prepare"),
+                                         ("09:00", "publish"), ("11:22", "recover")])
+
+    def test_schedule_stops_before_history_access(self):
+        for enabled, first in ((None, DAY), ("false", DAY), ("true", DAY + dp.DAY)):
+            env = {"GITHUB_EVENT_NAME": "schedule"}
+            if enabled is not None:
+                env["DAILY_PIPELINE_ENABLED"] = enabled
+            with patch.dict(os.environ, env, clear=True), patch.object(dp, "datetime") as clock, \
+                    patch.object(dp, "update") as update, patch.object(dp, "pipeline") as pipeline, \
+                    patch.object(sys, "argv", ["daily_pipeline.py", "recover", "--first-day", str(first)]):
+                clock.now.return_value = END
+                self.assertEqual(dp.main(), 0)
+                update.assert_not_called()
+                pipeline.assert_not_called()
+
+    def test_first_day_jst_boundary_and_experiment_exclusion(self):
+        midnight = END - timedelta(hours=9)
+        self.assertIsNone(dp.choose_day(self.root, "prepare", DAY, midnight - timedelta(seconds=1)))
+        self.assertEqual(dp.choose_day(self.root, "prepare", DAY, midnight), DAY)
+        self.assertIsNone(dp.choose_day(self.root, "publish", DAY, END - timedelta(seconds=1)))
+        self.assertEqual(dp.choose_day(self.root, "publish", DAY, END), DAY)
+        self.assertEqual(dp.bind_dispatch(self.root, "900", "recover", DAY, END), DAY)
+        self.assertIsNone(dp.bind_dispatch(self.root, "900", "recover", DAY+dp.DAY, END+dp.DAY))
+        write(dp.ledger_path(self.root, DAY), dict(day=str(DAY), published=True, retryable=True,
+                                                 attempts=[dict(started=END.isoformat())]))
+        self.assertIsNone(dp.choose_day(self.root, "recover", DAY+dp.DAY, END+timedelta(hours=23)))
+        self.assertEqual(dp.choose_day(self.root, "recover", DAY+dp.DAY, END+dp.DAY), DAY+dp.DAY)
 
     def test_dispatch_rerun_keeps_original_day_after_midnight(self):
         self.assertEqual(dp.bind_dispatch(self.root, "123", "publish", DAY, END), DAY)
