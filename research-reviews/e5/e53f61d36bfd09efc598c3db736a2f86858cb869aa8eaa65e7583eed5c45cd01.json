@@ -1,7 +1,159 @@
 {
+  "arxiv_id": "2612.18910",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e53f61d36bfd09efc598c3db736a2f86858cb869aa8eaa65e7583eed5c45cd01",
+  "comparison_key": "c9b90a75b1a0821fbc630143955bf97bd46ffbae89b425216fe1f6cb9fb366e5",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:04.445567+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "7f86847744e475c9526891ed94b07aaf00e54794024418c6244e3a090dcebdaa",
+  "issues": [],
+  "key": "2612.18910v1",
+  "legacy_input_hash": "5d06890e83fdbf31e74a5c581f495924721c4b303102b21e831e941a7c6eada0",
+  "legacy_key": "9de60f047d16a313d6e31b36306eb1e1e529076d916a7c3add752967c57d9d2b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18910",
+    "categories": [
+      "math.AG",
+      "math.DS"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Grand orbits of endomorphisms of $(\\mathbb P^1)^d$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "1ea6933aa1e54b0ab8d7f8b9c773820e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.18910",
+    "evidence_spans": [
+      {
+        "end": 120,
+        "id": 1,
+        "start": 0,
+        "text": "Let $X$ be a smooth projective variety over a number field $K$, and let $f:X\\to X$ be an endomorphism defined over $K$. "
+      },
+      {
+        "end": 479,
+        "id": 2,
+        "start": 120,
+        "text": "Pasten and Silverman conjectured that if $X(K)$ contains a point with Zariski dense forward $f$-orbit, then there are many such orbits in the following sense: there exists a finite extension $L/K$ such that every set of $L$-rational representatives for the grand orbits of points in $X(L)$ with Zariski dense forward $f$-orbit is itself Zariski dense in $X$. "
+      },
+      {
+        "end": 559,
+        "id": 3,
+        "start": 479,
+        "text": "We show that for $X=(\\mathbb P^1_K)^d$ this conjecture already holds for $L=K$. "
+      },
+      {
+        "end": 860,
+        "id": 4,
+        "start": 559,
+        "text": "Specifically, we prove that if $f$ has a $K$-rational point with Zariski dense forward orbit, then for every proper closed subset $Y\\subsetneq X_{\\bar{\\mathbb Q}}$ there is a $K$-rational point $P$ with Zariski dense forward orbit such that no $K$-rational point in the grand orbit of $P$ lies in $Y$."
+      }
+    ],
+    "inference": "有理点や多様体の Zariski 密着性など、算術幾何学の技法や視点が用いられている。",
+    "rationale": "数上の代数多様体上の自己準同型と軌道に関する結果であり、算術幾何学の周辺に位置する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

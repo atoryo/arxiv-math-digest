@@ -1,7 +1,170 @@
 {
+  "arxiv_id": "2612.18897",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e7bae3bbbf04ebc15b25e6ad92ce0b517470cdb9a5cc0998c2d5e0ce3f5420f3",
+  "comparison_key": "ac9b88d3fa2fe9d10f7f7f1c47ec881ac1a230a9e5a4c288eea91a4cb31da963",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:04.445567+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "cb1d223a02cc190fe0d25cd3f6bc1f397fd8f08dd7d62e202d118fb2eba48692",
+  "issues": [],
+  "key": "2612.18897v1",
+  "legacy_input_hash": "d9e2136d320d76cf9bf6b86fe89b5a390f7526742d39e630cad8fda70b827024",
+  "legacy_key": "e2d0a9bdd5a565a6d54ab9cf539415f3ae365bcc26e9fe7e5ae36c5553b2ef2e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18897",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields",
+          "quadratic fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "New Algebraic Points on Curves II",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "1ea6933aa1e54b0ab8d7f8b9c773820e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        6
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.18897",
+    "evidence_spans": [
+      {
+        "end": 89,
+        "id": 1,
+        "start": 0,
+        "text": "Let $C/\\mathbb{Q}$ be a smooth projective absolutely irreducible curve of genus $\\ge 2$. "
+      },
+      {
+        "end": 320,
+        "id": 2,
+        "start": 89,
+        "text": "For a number field $L$, define the set of $L$-new points on $C$ as $C(L)_{\\mathrm{new}}=\\{P \\in C(L) \\; : \\; \\mathbb{Q}(P)=L\\}$; this is the set of points on $C$ defined over $L$, but not over any strictly smaller subfield of $L$. "
+      },
+      {
+        "end": 490,
+        "id": 4,
+        "start": 335,
+        "text": "In a recent paper, we conjectured that $C(L)_{\\mathrm{new}}=\\emptyset$ for $100\\%$ of degree $n$ number fields $L$, when ordered by absolute discriminant. "
+      },
+      {
+        "end": 642,
+        "id": 5,
+        "start": 490,
+        "text": "In this paper, we prove a general theorem that gives sufficient conditions for the conjecture to follow from the ABC conjecture and Malle's conjecture. "
+      },
+      {
+        "end": 808,
+        "id": 6,
+        "start": 642,
+        "text": "The following are corollaries of our theorem, under the assumption of these two conjectures.\n  (i) Let $C/\\mathbb{Q}$ be a hyperelliptic curve of genus at least $4$. "
+      }
+    ],
+    "inference": "ABC予想などの条件付きの結果であり、数論的性質やスキームの有理点に関する一般的な議論が含まれる。",
+    "rationale": "代数曲線の有理点や数論的性質、ABC予想・Malle予想を用いた結果に関する論文。算術幾何学や代数的整数論に直接関わる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
