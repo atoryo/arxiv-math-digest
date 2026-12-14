@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.06579",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "8113af099fb734d437c217ad6d695f3bcf00d9751d29d49e665384af70ca8c43",
+  "comparison_key": "c0794c98641616287c22dd67e2119c5df03f12e8f7d228d0ad7c5852ce5fff61",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:34:32.847176+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "2936ae547a748db59459b7a805437425eed065f1c3c7b157bea1e15d3c2e339c",
+  "issues": [],
+  "key": "2612.06579v1",
+  "legacy_input_hash": "8add102c90b6f535fe3ea137dfdcf7adc2f11c428098a49c9c2cdaea958e839d",
+  "legacy_key": "82d0df4430f153f8641e33ef646a8cc9a7c304ab39f419f9b360d0690853ef52",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06579",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Explicit matrix zeta functions and reconstruction of finite curvilinear schemes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "17ab15cb7fe04d09bc4861197d63ced7",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.06579",
+    "evidence_spans": [
+      {
+        "end": 160,
+        "id": 1,
+        "start": 0,
+        "text": "We give an explicit rational factorization of matrix zeta functions of finite curvilinear schemes and prove exact reconstruction theorems from these functions. "
+      },
+      {
+        "end": 304,
+        "id": 2,
+        "start": 160,
+        "text": "For $D=\\mathrm{Spec}\\,R$ over $\\mathbb{F}_q$, let $Z_n(D,T)$ be the Hasse--Weil zeta function of its scheme of $n$-dimensional representations. "
+      },
+      {
+        "end": 552,
+        "id": 4,
+        "start": 471,
+        "text": "The proof is independent of general rationality theorems and uses no cohomology. "
+      },
+      {
+        "end": 688,
+        "id": 5,
+        "start": 552,
+        "text": "On the inverse side, we prove that $Z_n(D,T)$ determines, and is determined by, $\\mathrm{Spec}(R/\\mathrm{Jac}(R)^n)$ up to isomorphism. "
+      }
+    ],
+    "inference": "フロベニウス作用やゼータ関数の解析を通じて、代数幾何学的なスキームの構造決定に寄与する。",
+    "rationale": "有限曲線スキームの行列ゼータ関数とその分解、および表現スキームの再構築を扱っており、算術幾何学や有限体上のスキーム論に関連するが、コホモロジーを用いない手法をとっている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      },
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,7 +1,136 @@
 {
+  "arxiv_id": "2612.06858",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "fffaf0dca3b25568c9ebfc494e5580e7f060918110a45c3ce134f6a5e855fe29",
+  "comparison_key": "c4b4816bfd1adaa8e55bddb697ff74e8b86a78deee023eee4bde7cdb7a985953",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:34:32.847176+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "5c7461e0b30a18ac0eb9dd8e9714d5672c1ff5155bb57b0fb4f4f77c04842f1c",
+  "issues": [],
+  "key": "2612.06858v1",
+  "legacy_input_hash": "ff81b5bb58e42d85f2992584a3364090005706e48aa560aa15f5f62b168b07f4",
+  "legacy_key": "850c89415a5055ebfe7639416282476f5edc2150284c744098b645afc77a4a5b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06858",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "The irrationality of $\\zeta(5)$ and finite windows of odd zeta values",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "17ab15cb7fe04d09bc4861197d63ced7",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        6
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.06858",
+    "evidence_spans": [
+      {
+        "end": 127,
+        "id": 1,
+        "start": 0,
+        "text": "We give a new proof of the irrationality of $\\zeta(5)$ using positive Gram determinants of factorially normalized polynomials. "
+      },
+      {
+        "end": 366,
+        "id": 3,
+        "start": 313,
+        "text": "Lean verifies the proof and its finite inequalities. "
+      },
+      {
+        "end": 771,
+        "id": 5,
+        "start": 537,
+        "text": "For finite windows, we use a Pearson relation to select nonzero minors of Hankel matrices formed from derivatives of rational functions, then combine uniform estimates for these minors with finite arithmetic and contour certificates. "
+      },
+      {
+        "end": 932,
+        "id": 6,
+        "start": 771,
+        "text": "In each of the windows $\\{5,7\\}$, $\\{7,9,11,13\\}$, $\\{9,11,\\ldots,21\\}$, and $\\{15,17,\\ldots,41\\}$, at least one of the corresponding zeta values is irrational. "
+      }
+    ],
+    "inference": null,
+    "rationale": "ゼータ関数の特殊値の無理性に関する初等的な証明と有限窓の奇数ゼータ値の無理性を示しており、登録関心領域との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
