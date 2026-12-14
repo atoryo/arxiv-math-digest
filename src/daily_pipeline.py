@@ -127,7 +127,8 @@ def bind_dispatch(root, run_id, phase, first, now):
         saved = read(path)
         if saved["phase"] != phase:
             raise ValueError("保存済みの実行フェーズが一致しません")
-        return date.fromisoformat(saved["day"]) if saved["day"] else None
+        bound = date.fromisoformat(saved["day"]) if saved["day"] else None
+        return bound if bound and bound >= first else None
     day = choose_day(root, phase, first, now)
     write(path, dict(phase=phase, day=str(day) if day else None))
     return day
@@ -391,6 +392,14 @@ def main():
     if args.history and args.phase != "plan":
         p.error("--history は読み取り専用のplanに使用します")
     now = datetime.now(UTC)
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule":
+        if os.getenv("DAILY_PIPELINE_ENABLED") != "true":
+            return 0
+        if args.date or not args.first_day:
+            p.error("定期実行には運用開始日が必要です")
+        if now.astimezone(JST).date() < args.first_day:
+            print("運用開始日前のため処理をスキップしました")
+            return 0
     code = Path.cwd()
 
     def snapshot(fn):
