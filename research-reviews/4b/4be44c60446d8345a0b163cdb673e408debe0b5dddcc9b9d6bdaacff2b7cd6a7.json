@@ -1,7 +1,116 @@
 {
+  "arxiv_id": "2612.17578",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "4be44c60446d8345a0b163cdb673e408debe0b5dddcc9b9d6bdaacff2b7cd6a7",
+  "comparison_key": "0c44d4d737341719a3c6e7e05fc616f72c616bfd1140e359f68de55abacfddad",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:31.544878+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "c0bb04438592fab7859a2cbc8f9d00595786c970e28299d837a321d19a9dbd53",
+  "issues": [],
+  "key": "2612.17578v1",
+  "legacy_input_hash": "fcdc6559d8b401b3e7adf8dc323e5fea05207f5d7fae9ad946a1b7c974c5c158",
+  "legacy_key": "a80d331b8b1d0ebd57840907cd55846b7c0fa67d4234275edf1bd720c31ff8a2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.17578",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Finite bounds and restricted digit products for multiplicative persistence in base six",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "386f93855ae44689909f5777216138ff",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.17578",
+    "evidence_spans": [
+      {
+        "end": 133,
+        "id": 1,
+        "start": 0,
+        "text": "We classify the products $2^a5^c$, $a\\ge1$, $c\\ge0$, whose base-six digits lie in $\\{1,2,4,5\\}$, through twenty-five million digits. "
+      },
+      {
+        "end": 430,
+        "id": 3,
+        "start": 236,
+        "text": "Combining this classification, a second exponent rectangle, a bounded odd search and exact predecessor exclusions, we prove $P_6(N)\\le5$ for every input with at most 39,143,411 base-six digits. "
+      }
+    ],
+    "inference": null,
+    "rationale": "乗法的持続性と基底6における桁の積に関する数論的計算の論文であり、代数的数論の主要な関心対象やコホモロジー論とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
