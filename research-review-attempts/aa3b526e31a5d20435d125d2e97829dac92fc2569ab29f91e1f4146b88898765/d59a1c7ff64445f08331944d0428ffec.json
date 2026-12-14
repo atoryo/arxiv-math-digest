@@ -1,0 +1,131 @@
+{
+  "arxiv_id": "2612.17770",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "aa3b526e31a5d20435d125d2e97829dac92fc2569ab29f91e1f4146b88898765",
+  "comparison_key": "2e63c941da06752d9ff99f3f1d5f9d150193667374e8be8df7394c41c8c650dd",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:40.355641+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "0b9b287ea538f04c3a55f50a9e36edba3f149a92f3f4343a12d7fd92cfb06a98",
+  "issues": [],
+  "key": "2612.17770v1",
+  "legacy_input_hash": "4d241fcdc8a8d8c491cce6dd3be6dfe2d908dd9958eafa5e50a48485abe7ee18",
+  "legacy_key": "9a776b5b586007eaefa2794d17f9afb6af7d5b4018a6d098e3579075d8147eff",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.17770",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On a Lower Bound for the Least Prime in an Arithmetic Progression",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d59a1c7ff64445f08331944d0428ffec",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.17770",
+    "evidence_spans": [
+      {
+        "end": 235,
+        "id": 2,
+        "start": 108,
+        "text": "Denote by $p(q,a)$ the least prime congruent to $a$ modulo $q$, and set $P(q)=\\max_{\\substack{1\\leq a<q\\\\\\gcd(a,q)=1}}p(q,a)$. "
+      },
+      {
+        "end": 367,
+        "id": 3,
+        "start": 235,
+        "text": "We prove that $P(q)\\gg\\varphi(q)\\log q\\log\\log q, \\text{ for }q\\in\\mathbb{N},\\ q\\to\\infty,$ thereby proving Pomerance's conjecture. "
+      },
+      {
+        "end": 608,
+        "id": 4,
+        "start": 367,
+        "text": "Furthermore, we establish $P(q)\\gg\\varphi(q)\\frac{\\log q\\,(\\log\\log q)^2\\log\\log\\log\\log q}{(\\log\\log\\log q)^2}$ for almost all positive integers $q$, as well as for all sufficiently large moduli $q$ whose prime factors all exceed $\\log q$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "算術級数における最小の素数に関するPomeranceの予想の解決を扱う解析的数論の論文であり、代数幾何学やコホモロジー理論等の登録関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
