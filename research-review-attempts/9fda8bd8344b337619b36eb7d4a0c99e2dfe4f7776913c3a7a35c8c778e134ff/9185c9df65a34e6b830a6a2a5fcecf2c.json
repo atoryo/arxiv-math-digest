@@ -1,0 +1,145 @@
+{
+  "arxiv_id": "2612.07125",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "9fda8bd8344b337619b36eb7d4a0c99e2dfe4f7776913c3a7a35c8c778e134ff",
+  "comparison_key": "a39f899a1d7eae2a6a9a292602a70dc84e341230afc0467cd21e4a5fe6b6897c",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
+  "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:35:25.946607+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "e7dc93f7ab3fc1fa10d1c9677e68004f62627e9b577cc418fa17c675895a1b17",
+  "issues": [],
+  "key": "2612.07125v1",
+  "legacy_input_hash": "b737c5c1c45ece04b3ea4a95feaec02cdc1a83a82f0d3e4a36d5bd01bab4acae",
+  "legacy_key": "05be889d0dc8fe63b772bc080dedc38cd0819eead6ebd822515bddecc4545e3a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07125",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representations"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 68
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 72,
+    "title": "Determining representations from type A irreducible formal characters",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "9185c9df65a34e6b830a6a2a5fcecf2c",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.07125",
+    "evidence_spans": [
+      {
+        "end": 243,
+        "id": 2,
+        "start": 111,
+        "text": "We completely determine the connected semisimple subgroups $H\\subset GL_{n,C}$ whose formal characters are the same as that of $G$. "
+      },
+      {
+        "end": 451,
+        "id": 3,
+        "start": 243,
+        "text": "This classification result is then applied to establish new $\\lambda$-independence results for the algebraic monodromy groups $G_\\lambda$ of certain compatible system of $\\lambda$-adic Galois representations."
+      }
+    ],
+    "inference": "ガロア表現の代数的一意性やモノドロミー群の解析を通じて算術幾何やガロア表現の研究に寄与する。",
+    "rationale": "接続群の形式的指標からの分類を行い、 compatible system の lambda-adic ガロア表現の代数的モノドロミー群の lambda 独立性に応用しているため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "lambda-adic ガロア表現のモノドロミー群に関する具体的な結果の詳細が不明である点。",
+    "unknowns": [
+      "対象とする compatible system の範囲"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
