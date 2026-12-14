@@ -1,7 +1,140 @@
 {
+  "arxiv_id": "2612.18085",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "d0679480723cd3158ca1f87b3dcbb7f22ca432e830b2480b30e955856b8bf98f",
+  "comparison_key": "7ce140dbef65482d3c1159d73f5f9f417ba16797874ce45ce4d3d44e552b0053",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:22.615271+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "b63542c96902e7bbaf9274888a3750228741be6e471336237f5ebddefdbf55ed",
+  "issues": [],
+  "key": "2612.18085v1",
+  "legacy_input_hash": "7609881f853ac24d598a4f79c73a49a1e2b1762622683a5101b267dfc0623f29",
+  "legacy_key": "125fe21948f17ccc3a418827c9cecd77a76d303ef1af4d35597844bf5cf6f104",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18085",
+    "categories": [
+      "math.CT",
+      "math.GR"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "homological algebra"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Weak-split extensions and derived functors in topological abelian groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "cc36da7a9cc54ef3a5019daabca06e04",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.18085",
+    "evidence_spans": [
+      {
+        "end": 286,
+        "id": 2,
+        "start": 217,
+        "text": "We develop a relative homological algebra for weak-split extensions. "
+      },
+      {
+        "end": 736,
+        "id": 4,
+        "start": 470,
+        "text": "Using canonical free resolutions we define relative extension groups $\\mathrm{Ext}^{n,\\mathrm{ws}}(A,B)$ for all topological abelian groups $A,B$ and all $n\\geq 0$, and we show that they classify $n$-fold weak-split extensions, with the Baer sum as group operation. "
+      },
+      {
+        "end": 1043,
+        "id": 5,
+        "start": 736,
+        "text": "We compare these groups with the classical groups $\\mathrm{Ext}^n$ of abelian groups and with Moskowitz's homological algebra of locally compact abelian groups, and we show that, for Hausdorff groups, the resulting projective dimension agrees with the one studied by Nummela and by Mack, Morris and Ordman. "
+      }
+    ],
+    "inference": "ホモロジー代数や圏論の手法一般において類似の相対構造の考察に役立つ可能性があるが、直接の接続は薄い。",
+    "rationale": "トポロジー的アーベル群の弱い分裂拡張に関する相対ホモロジー代数とExt群の構成を扱っており、算術幾何学やp進コホモロジー等の主要な関心とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,0 +1,136 @@
+{
+  "arxiv_id": "2612.18099",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "4b91de8696e93a789d55bc90268d8fc57be7654774dac15955bdbd12df48559d",
+  "comparison_key": "ad240ba4a302626870c1988edde24b183fa613dd99304d713cd56e7e153580f3",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:22.615271+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "d0397e16b19088115f3c2044c165a21d4e91dd6d10cbc9a9f25c8be8fabbc935",
+  "issues": [],
+  "key": "2612.18099v1",
+  "legacy_input_hash": "6d0bad04c0c774c8c4fe3ab2cb2ced21fd1736535d093121ddfdbf16abd98272",
+  "legacy_key": "660056871998c63421140112d9e808fbfee480cdac97bb19486ec2ba0b51919d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18099",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "Balancing flows on total stability conditions for Dynkin quivers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "cc36da7a9cc54ef3a5019daabca06e04",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.18099",
+    "evidence_spans": [
+      {
+        "end": 119,
+        "id": 1,
+        "start": 0,
+        "text": "Let \\(Q\\) be a Dynkin quiver and \\(\\ToSt(Q)\\) the space of total stability conditions on its bounded derived category. "
+      },
+      {
+        "end": 279,
+        "id": 2,
+        "start": 119,
+        "text": "We introduce a balancing equation of dissipative nature \\[\n  \\dot Z_t=-\\e^{-\\ii\\pi\\gldim(\\sigma_t)}Z_t\\circ\\tau-Z_t \\] that induces a semiflow on \\(\\ToSt(Q)\\). "
+      },
+      {
+        "end": 363,
+        "id": 3,
+        "start": 279,
+        "text": "We show that this balancing flow contracts to the \\(\\C\\)-orbit of the Gepner point. "
+      }
+    ],
+    "inference": "安定性条件の力学系的な挙動やフロートポロジー的手法は広範な派生圏の研究に応用できるかもしれないが、現在の背景とは直接結びつかない。",
+    "rationale": "ディンキン・クィーバーの有界派生圏上の全安定性条件空間におけるフローと平衡方程式を扱っており、算術幾何学やモチーフ等の登録関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
