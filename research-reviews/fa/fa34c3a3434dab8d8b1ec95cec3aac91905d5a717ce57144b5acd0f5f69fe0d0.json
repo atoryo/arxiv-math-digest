@@ -1,7 +1,116 @@
 {
+  "arxiv_id": "2612.06475",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "fa34c3a3434dab8d8b1ec95cec3aac91905d5a717ce57144b5acd0f5f69fe0d0",
+  "comparison_key": "cf6ba3327d1a309d758306ce3c72f660ab613771c5d2a17a0335573f3e2c71a9",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:35:58.420041+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "ea5bc43bd033fe01232c5944d7d954f78177bcbdcbb6ab364d439b8ba718405a",
+  "issues": [],
+  "key": "2612.06475v1",
+  "legacy_input_hash": "4d56639dfc66276c960ed5988de2a3139f4b87d2de56f96ada8053325fac52fb",
+  "legacy_key": "0e43d87f158f0e816e94dd9c80fb76b3469ca6ff6e46e895b5a3d6e6a6659eb5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06475",
+    "categories": [
+      "math.AG",
+      "math.CO"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Harnack polynomials and Descartes' rule of signs",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "00418a9a804f4247b68176da50659892",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06475",
+    "evidence_spans": [
+      {
+        "end": 453,
+        "id": 2,
+        "start": 170,
+        "text": "We prove a two variable counterpart: if the real zero locus of a real polynomial $f$ with Newton polygon $\\Delta$ is a non singular Harnack curve, then $\\supp(f)=\\Delta\\cap\\mathbb{Z}^2$ and $\\sgn(a_\\alpha)=s\\chi(\\alpha)(-1)^{\\alpha_1\\alpha_2}$ for a sign $s$ and a character $\\chi$. "
+      },
+      {
+        "end": 711,
+        "id": 3,
+        "start": 453,
+        "text": "For Harnack curves with isolated real double points the sign rule holds at every non zero coefficient, and the support is full for the triangles $d\\Sigma$, for all polygons of lattice width at most three, and in lattice width four outside one configuration. "
+      }
+    ],
+    "inference": null,
+    "rationale": "実多項式およびハーナック曲線の係数・ニュートン多角形に関する実代数幾何学・組合せ論の論文であり、算術幾何学やコホモロジー理論との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

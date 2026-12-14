@@ -1,0 +1,156 @@
+{
+  "arxiv_id": "2612.06531",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "e8839ac21e8d0c991a2d9cea43f249bf2ed238198aa25e55199e7f3235d48258",
+  "comparison_key": "8c99b226b3d75829a210b98da878f7cbc9eb895e498c2e223d63847ece558ef4",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
+  "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:35:58.420041+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "358caa36b05375acb7972a0489ae840c492e26159710e55556d23b6028166b70",
+  "issues": [],
+  "key": "2612.06531v1",
+  "legacy_input_hash": "52258b0dbee91cba34bd7584cc8a564826a9560312afd4cd14b6410a9c84b54b",
+  "legacy_key": "8e116b563d4374a9212ce1174c77e6f2a29d5eb3d3b373978e2799f26c2228a6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06531",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Analytically Dense Entire Curves on Classically $\\mathbb{A}^1$-connected Varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "00418a9a804f4247b68176da50659892",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        7
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.06531",
+    "evidence_spans": [
+      {
+        "end": 82,
+        "id": 1,
+        "start": 0,
+        "text": "Let $\\underline{X}^\\circ$ be a quasi-projective smooth variety over $\\mathbb{C}$. "
+      },
+      {
+        "end": 267,
+        "id": 2,
+        "start": 82,
+        "text": "We prove that if $\\underline{X}^\\circ$ is classically $\\mathbb{A}^1$-connected, then there exists an analytically dense entire curve $h: \\mathbb{C} \\xrightarrow{} \\underline{X}^\\circ$. "
+      },
+      {
+        "end": 419,
+        "id": 3,
+        "start": 267,
+        "text": "This gives a logarithmic counterpart of the existence theorem for dense entire curves on rationally connected projective smooth varieties in [CWK23].\n  "
+      },
+      {
+        "end": 782,
+        "id": 5,
+        "start": 521,
+        "text": "We show that by modifying $\\underline{X}$ birationally, we can always assume that there is a sufficiently free $\\mathbb{A}^1$-curve intersecting a codimension one stratum of the boundary, which is the ideal situation to apply logarithmic techniques in [CTL26]. "
+      },
+      {
+        "end": 997,
+        "id": 6,
+        "start": 782,
+        "text": "And we inductively construct a converging sequence of $\\mathbb{A}^1$-curves passing through an increasing finite subset of a countable analytically dense set and obtain a dense entire curve as its analytical limit. "
+      },
+      {
+        "end": 1155,
+        "id": 7,
+        "start": 997,
+        "text": "The results of this article strengthen the relation between theories of $\\mathbb{A}^1$-curves on non-proper varieties and rational curves on proper varieties."
+      }
+    ],
+    "inference": "A1連結性や対数多様体の議論はホモトピー的・スキーム論的手法の代数多様体への応用として背景的に関連しうる。",
+    "rationale": "複素代数多様体上の対数的有理連結性や整型曲線に関する結果であり、代数幾何学の一般的な枠組みに属するが、算術幾何学やモティーフ理論の主要対象とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
