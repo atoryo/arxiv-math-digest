@@ -1,0 +1,158 @@
+{
+  "arxiv_id": "2612.07466",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "e11f3293cfb3477a48fff68b3e8d2a2018280ed9e42e466caae62c9011112913",
+  "comparison_key": "9b3b494ecff495f6e835c04624b527f270bdee70cd6c20f223ab2dfb25c70fd0",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
+  "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:35:17.178641+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "96598118f064a53fbf5fa939c663ff44f0a210938131a2605e2226ed05a1d331",
+  "issues": [],
+  "key": "2612.07466v1",
+  "legacy_input_hash": "38c425b9ac1280dee71772542648cb6650f7219c2a879eff9ebf4863db80a713",
+  "legacy_key": "cdcc22da578e96bfd8145779dcc8b74dbbb2d5dd250421e53f4399a5a694a6b2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07466",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "quadratic fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Thue equations over $\\mathbb{Q}$ and imaginary quadratic fields: small solutions, failures of the integral Hasse principle and the $100\\%$ conjecture on average",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "e3f14649ed8d40a3b08219ec2ec48559",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.07466",
+    "evidence_spans": [
+      {
+        "end": 133,
+        "id": 1,
+        "start": 0,
+        "text": "Let $K$ be $\\mathbb{Q}$ or an imaginary quadratic field of class number one, let $n\\geq3$, and let $h$ be a non-zero integer of~$K$. "
+      },
+      {
+        "end": 329,
+        "id": 2,
+        "start": 133,
+        "text": "We show that almost all binary forms~$F$ of degree~$n$ with coefficients in the ring of integers of~$K$ and height at most~$X$ do not represent~$h$ by a solution of size at most $X^n/(\\log X)^n$. "
+      },
+      {
+        "end": 501,
+        "id": 3,
+        "start": 329,
+        "text": "Combined with the quantitative subspace theorem, this shows that a positive proportion of the Thue equations $F(x,y)=h$ are soluble everywhere locally but not in integers. "
+      }
+    ],
+    "inference": null,
+    "rationale": "Thue方程式と整数論的性質についての統計的結果を扱っており、代数的整数論周辺の話題であるが、直接のp進コホモロジーやモチーフとの接点は薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

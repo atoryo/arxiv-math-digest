@@ -1,7 +1,156 @@
 {
+  "arxiv_id": "2612.07014",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "50a1268510f4e71d0e6b3436db599809c126fcf700fce300a902f4a533ebc523",
+  "comparison_key": "ee2b631f7c8193cc2125524b225a390e7f9da4891e3a2c5f5b6f32f51b6811ac",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:35:17.178641+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "9d0c995fcf1de6b202e3ddff3884b5f77a2709c294d1901afcb66a5c9eda8bf3",
+  "issues": [],
+  "key": "2612.07014v1",
+  "legacy_input_hash": "779d89342d4c019a2b6563f87db78ebdad1677a1148b9fbb34f7d1a8977039b4",
+  "legacy_key": "bc12d463a0785a3266ae10ea76a48a1e1def0fdff6c3932ae3b5d7bdf989e41e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07014",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "special values",
+            "l functions"
+          ]
+        ],
+        "field": "special value conjectures",
+        "location": "abstract",
+        "points": 76,
+        "terms": []
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory",
+      "special value conjectures"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 76
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 80,
+    "title": "On local Bump-Friedberg integrals",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "e3f14649ed8d40a3b08219ec2ec48559",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.07014",
+    "evidence_spans": [
+      {
+        "end": 79,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper we establish the archimedean theory of Bump-Friedberg integrals. "
+      },
+      {
+        "end": 310,
+        "id": 3,
+        "start": 185,
+        "text": "The resulting modifying factors will be used to study the special values of standard automorphic L-functions in future works."
+      }
+    ],
+    "inference": null,
+    "rationale": "Bump-Friedberg積分のアルキメデス的理論を構築し、将来的にL関数の特殊値の研究に応用されることが示されているが、主要な関心であるp進的側面との直接の結びつきは抽象の範囲では明確ではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "special value conjectures",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
