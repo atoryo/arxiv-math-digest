@@ -1,0 +1,123 @@
+{
+  "arxiv_id": "2612.17863",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "e1e4583026ac5d44484f3f52f62535b7e4218778dc94d8a1c5be075298415ef3",
+  "comparison_key": "f0321a61799b454db96b770b5a2447822ee307d98be7f4c6a42a8e87eb44d992",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:42:50.772245+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "5a47cb1b76b0ef446ec160d1cf9be9a597bcdb40bd3a09f2cab3cec5a3b2cdf8",
+  "issues": [],
+  "key": "2612.17863v1",
+  "legacy_input_hash": "cd58b1eb468478f29e2084de92e7a6e02b2b50739af8884e2ddea60daf6cdb1a",
+  "legacy_key": "f449ae8b6c184f1520f668e5949f572230888bb9adcc5d1d90134c731c4d847f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.17863",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Van der Laan Sequences and a Conjecture on Padovan Numbers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f0ab32be10454c33a29315fb30fcaefc",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.17863",
+    "evidence_spans": [
+      {
+        "end": 121,
+        "id": 1,
+        "start": 0,
+        "text": "The Padovan sequence has the property that the largest of any four consecutive terms equals the sum of the two smallest. "
+      },
+      {
+        "end": 319,
+        "id": 2,
+        "start": 121,
+        "text": "We examine when sequences with this property can merge with multiples of the Padovan sequence, and show that any increasing sequence with this property is a linear combination of Padovan sequences. "
+      },
+      {
+        "end": 479,
+        "id": 3,
+        "start": 319,
+        "text": "We then show that linear combinations of Fibonacci numbers arise when we weaken the condition to sequences that increase following certain permutation patterns."
+      }
+    ],
+    "inference": null,
+    "rationale": "パドヴァン数列の一般化やフィボナッチ数に関する整数論的な組合せ論的性質を扱っているが、登録関心である代数整数論の主対象（数体や類体論など）とは直接的な結びつきがない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
