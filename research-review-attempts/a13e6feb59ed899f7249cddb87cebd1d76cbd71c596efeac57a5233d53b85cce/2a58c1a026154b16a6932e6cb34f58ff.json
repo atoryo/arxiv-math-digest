@@ -1,0 +1,157 @@
+{
+  "arxiv_id": "2612.18098",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "a13e6feb59ed899f7249cddb87cebd1d76cbd71c596efeac57a5233d53b85cce",
+  "comparison_key": "d8813f8c527fad2b0463a4ec5b9f4e5a5f6067476614bc58f73b71548661989d",
+  "data_commit": "6a35a51527795785480e66c94b01996929bfe99a",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-14T23:41:36.650525+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "cbdd5a27b3f8db224a199b9eb20de39d41b3881d8a1dc6b449fb0794ac57a917",
+  "issues": [],
+  "key": "2612.18098v1",
+  "legacy_input_hash": "c2166e9cd90aa717af2066f75c90f91a44b4866b1c10726889cc9de684c966b0",
+  "legacy_key": "47743556ec1334c00f3ab4f6b7572e50029efbbc711f23d83ebd94072e83d4c8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18098",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T23:41:29.899023+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "shimura varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "Components of complex unitary Shimura varieties associated with CM fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2a58c1a026154b16a6932e6cb34f58ff",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.18098",
+    "evidence_spans": [
+      {
+        "end": 125,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper we investigate the set of connected components of complex unitary Shimura varieties associated with CM fields. "
+      },
+      {
+        "end": 316,
+        "id": 2,
+        "start": 125,
+        "text": "The key input is an explicit determination of local similitude factors in terms of the classifying invariants for Hermitian lattices due to Jacobowitz, including in the ramified dyadic case. "
+      },
+      {
+        "end": 588,
+        "id": 3,
+        "start": 316,
+        "text": "Combining this with a result of Kirschmer on the determinant of level groups, we obtain an explicit description of the image of the level group under the natural projection onto the CM torus in question, yielding an explicit formula for the number of connected components."
+      }
+    ],
+    "inference": "エルミート格子の分類やレベル群の決定手法が、局所大域的な数論的幾何学の計算に寄与する。",
+    "rationale": "複素ユニunitary Shimura varietyの連結成分に関する明示的な公式を導出しており、arithmetic geometryにおける基礎的な対象を扱っている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
