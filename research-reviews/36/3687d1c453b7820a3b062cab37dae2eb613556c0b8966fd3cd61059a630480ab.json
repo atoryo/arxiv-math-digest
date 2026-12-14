@@ -1,7 +1,116 @@
 {
+  "arxiv_id": "2612.06904",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3687d1c453b7820a3b062cab37dae2eb613556c0b8966fd3cd61059a630480ab",
+  "comparison_key": "6ba1f9ca9c835b598c18c449ea09426e78763b87aae50fab0d557dd337a95296",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:36:47.544260+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "f4bf37cde7365c53b7e63eedf4253ab1f2c10c919011ae9cf64ee639834975cc",
+  "issues": [],
+  "key": "2612.06904v1",
+  "legacy_input_hash": "a122bed8385309c8632fec978d0e452013eb462400676cf564ce755291615e90",
+  "legacy_key": "28aef97e7c420a5724ee0c8d767b335fd50a0331c625c91ba6be43ac9be8dcff",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06904",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "A restricted sumset analogue of Chowla's theorem",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "da7a750b97e74654bb129a4269e098a2",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06904",
+    "evidence_spans": [
+      {
+        "end": 148,
+        "id": 1,
+        "start": 0,
+        "text": "Let $m\\geqslant2$ and let $A$ and $B$ be two nonempty subsets of $\\mathbb Z_m$ such that $0\\in B$ and $\\gcd(b,m)=1$ for all $b\\in B\\setminus\\{0\\}$. "
+      },
+      {
+        "end": 423,
+        "id": 2,
+        "start": 148,
+        "text": "Write $$A\\mathbin{\\widehat{+}}B=\\{a+b:a\\in A,\\ b\\in B,\\ a\\neq b\\}.$$ In this paper, we prove that, if $A\\neq B$, then $$|A\\mathbin{\\widehat{+}}B|\\geqslant\\min\\{m,|A|+|B|-2-\\varepsilon(B)\\},$$ where $\\varepsilon(B)=0$ if $|\\{2b:b\\in B\\}|=|B|$ and $\\varepsilon(B)=1$ otherwise."
+      }
+    ],
+    "inference": null,
+    "rationale": "整数環における制限された加法集合の下界に関する加法数論の論文であり、代数幾何学やコホモロジー理論との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
