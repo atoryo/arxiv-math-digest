@@ -1,7 +1,127 @@
 {
+  "arxiv_id": "2612.07803",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3e7e0c405bf1357e2f8d86a3bba1ea6ae4febde043dab23438c7ab7d850d3af8",
+  "comparison_key": "541121d550746dc4b61f038e707eea24d6516fb97585c9980062eafedd3584ee",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:34:24.478857+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "e044511ad6ea2ccf85e2f8f3bb69b9921f28e8431a0883816247d830c71801b0",
+  "issues": [],
+  "key": "2612.07803v1",
+  "legacy_input_hash": "451094cd2fdca7ad00cde62a059256bde7174cc796eaa96a4e66704e704100ba",
+  "legacy_key": "98ff0325c38ebefa7721f2446f9338f9c33428f4401bbcb12eb75de50e0efdf8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.07803",
+    "categories": [
+      "math-ph",
+      "math.MP",
+      "quant-ph"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Leakage between quantum observable algebras",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": true,
   "request_id": "0ef30af5d1bc4b0b98c05703c40bc379",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.07803",
+    "evidence_spans": [
+      {
+        "end": 199,
+        "id": 2,
+        "start": 81,
+        "text": "Using a Haar-averaged squared-commutator measure, we develop an algebraic and geometric account of subsystem leakage. "
+      },
+      {
+        "end": 367,
+        "id": 3,
+        "start": 199,
+        "text": "For arbitrary finite-dimensional algebra types, we obtain the full leakage interval over rank-one projective measurements and construct bases attaining both endpoints. "
+      }
+    ],
+    "inference": null,
+    "rationale": "量子情報および数理物理の論文であり、代数幾何学や数論、ホモロジー代数等の関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
