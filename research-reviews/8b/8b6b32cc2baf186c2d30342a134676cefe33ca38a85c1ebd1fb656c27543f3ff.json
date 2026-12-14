@@ -1,7 +1,116 @@
 {
+  "arxiv_id": "2612.06576",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "8b6b32cc2baf186c2d30342a134676cefe33ca38a85c1ebd1fb656c27543f3ff",
+  "comparison_key": "bc3eacd43cfb9a6baf3b740e04b8152847a4334e39e61d2fdaf746b9bcda56eb",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
   "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:36:22.869338+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "568e7c305c4898c2f6b6d834050824f7b2962ad7362b1d8307209b6e0a46a8d7",
+  "issues": [],
+  "key": "2612.06576v1",
+  "legacy_input_hash": "0791af8a4fa726109ff250cd275b147b0611e38383bf048155d42190653de2e6",
+  "legacy_key": "8b34af0dbd50dda0626fba9d6b93225875ba1fd0703a1d10398fb5959cdfadc5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06576",
+    "categories": [
+      "math.CA",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On metric properties of Heisenberg continued fractions in $\\mathbb{R}^3$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "37bcf53c381e404ebfb291bf11d08833",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06576",
+    "evidence_spans": [
+      {
+        "end": 223,
+        "id": 1,
+        "start": 0,
+        "text": "We show that the set of points in the Heisenberg group with continued fraction coefficients $\\gamma_i$ satisfying $\\lim_{n \\to \\infty} \\|\\gamma_n\\| = \\infty$ has Hausdorff dimension equal to half that of the ambient space. "
+      },
+      {
+        "end": 466,
+        "id": 3,
+        "start": 295,
+        "text": "In the process, we further refine the theory of continued fractions on the Heisenberg group, characterizing the behavior of the Gauss map when restricted to cylinder sets."
+      }
+    ],
+    "inference": null,
+    "rationale": "ハイゼンベルク群上の連分数のメトリック的性質に関する論文であり、算術幾何やコホモロジー理論等の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

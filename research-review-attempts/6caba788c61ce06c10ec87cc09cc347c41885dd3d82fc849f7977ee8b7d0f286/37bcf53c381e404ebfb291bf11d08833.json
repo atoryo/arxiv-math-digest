@@ -1,0 +1,117 @@
+{
+  "arxiv_id": "2612.06596",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "6caba788c61ce06c10ec87cc09cc347c41885dd3d82fc849f7977ee8b7d0f286",
+  "comparison_key": "229b010535c4e5822c259585d7fc92db4e804418ed86c1ef7a1ffa6df9fef74a",
+  "data_commit": "55e3040d9b38052ed28b3a5b0c4b3b450ed8b958",
+  "day": "2026-12-13",
+  "digest_date": "2026-12-08",
+  "evaluated_at": "2026-12-14T06:36:22.869338+00:00",
+  "first_candidate_date": "2026-12-08",
+  "input_hash": "e2dc8def9e8364385ad9720aded6be929de58aef2d36340089001a58f3bc5c61",
+  "issues": [],
+  "key": "2612.06596v1",
+  "legacy_input_hash": "e5785003b575652fb4699cbd74223288035bce4924de47077242a78406c8a93d",
+  "legacy_key": "02dc691c60a2fbf663ed64c1cff2594b5beb7030465fb60c58209eee06bbbace",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.06596",
+    "categories": [
+      "math.AG",
+      "math.RA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-14T06:34:09.524918+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.RA"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "A classification of four-dimensional Koszul Artin-Schelter regular algebras whose Nakayama automorphism has distinct eigenvalues",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "37bcf53c381e404ebfb291bf11d08833",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.06596",
+    "evidence_spans": [
+      {
+        "end": 171,
+        "id": 1,
+        "start": 0,
+        "text": "We classify the Koszul Artin-Schelter regular algebras of global dimension four with four generators that are domains, outside an explicit finite list of Nakayama strata. "
+      },
+      {
+        "end": 1261,
+        "id": 7,
+        "start": 982,
+        "text": "We find 91 maximal families (67 up to Galois conjugation), each dense in an irreducible component of the scheme of relation spaces with $\\dim A_3\\ge 20$, and prove that the generic member of 89 of them is regular and that the general member of 80 of them is a noetherian domain. "
+      }
+    ],
+    "inference": null,
+    "rationale": "非可換代数・AS正則代数の分類に関する論文であり、代数幾何学の語彙は一部含まれるが算術幾何やコホモロジーとは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
