@@ -1,7 +1,122 @@
 {
+  "arxiv_id": "2612.18542",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "cf374bc35c4d31e9d380140e60bdd728117ccf7e04edd6eb8927ecb3e9dcdec2",
+  "comparison_key": "f4224a4269382570d86ef4a56435f24f30c050b8e2ab4038b3d2f31fa85fb4e0",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:58:52.221594+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "58ba878d6da01cac797369d1e3233455ceb0154bdfa32985ea6e14c9df5c8db6",
+  "issues": [],
+  "key": "2612.18542v1",
+  "legacy_input_hash": "00dd296fc727e0adf016e38ee461e9f58c34417d540f4119a271b753b81105bb",
+  "legacy_key": "f3e7edba9b26cc799f2c4977a6460dd5c406679036de5c2b7ca7bdc3ce7e3743",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18542",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "An exponent one-sixth factoring algorithm for balanced semiprimes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b0b81aac6f234328bc0756191c8a9ac4",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.18542",
+    "evidence_spans": [
+      {
+        "end": 111,
+        "id": 1,
+        "start": 0,
+        "text": "We present a novel and deterministic algorithm for the factorization of semiprime numbers $n=pq$, where $p<q$. "
+      },
+      {
+        "end": 306,
+        "id": 2,
+        "start": 111,
+        "text": "Conditional on a conjecture about the existence of small $a,b\\in\\mathbb{N}$ such that $ap-bq$ has a divisor around $q^{1/3}$, we prove that we can factor $n$ in time $\\mathcal{O}(q^{1/3+o(1)})$. "
+      },
+      {
+        "end": 436,
+        "id": 3,
+        "start": 306,
+        "text": "For balanced semiprimes with $q\\in \\mathcal{O}(n^{1/2})$, this implies a conditional runtime cost of $\\mathcal{O}(n^{1/6+o(1)})$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "半素数の因数分解アルゴリズムに関する論文であり、代数的整数論や暗号理論に関連するが、登録されたコホモロジー論やモチーフ等の主要関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
