@@ -1,0 +1,134 @@
+{
+  "arxiv_id": "2612.18546",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "d049bed6da316743ab2afd0d44a91a5545e384ac093d106648aae03fa7b068ce",
+  "comparison_key": "e9eecdd16233c1507ef8dfb746663d4c3131f301407bbf35cf1a5ce96e32563a",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:59:01.064713+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "cd71238b5c06a115c15052bf59b8479d9e6de16d433b54244871d9e2f6030436",
+  "issues": [],
+  "key": "2612.18546v1",
+  "legacy_input_hash": "46fcb9a290ed8f30f6e053414fe8290be3d14eadf69defe0ea35eeb98a374d71",
+  "legacy_key": "f3fa530bc34a043f119a4c4d79d1cc5774c26c67932a3025c5f57fa084a74510",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18546",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On the cone conjecture and boundedness of rationally connected pairs",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "270e02621fb74c6e92786e51b7d24467",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.18546",
+    "evidence_spans": [
+      {
+        "end": 245,
+        "id": 1,
+        "start": 0,
+        "text": "Assuming existence of good minimal models of dimension at most $d$, we prove that for a rationally connected $\\mathbb{Q}$-factorial klt Calabi-Yau pair $(X,\\Delta)$ of dimension $d$, the Morrison-Kawamata cone conjecture holds for $(X,\\Delta)$. "
+      },
+      {
+        "end": 365,
+        "id": 2,
+        "start": 245,
+        "text": "Moreover, the set of rationally connected klt Calabi-Yau pairs of fixed dimension and index forms a log bounded family. "
+      },
+      {
+        "end": 436,
+        "id": 3,
+        "start": 365,
+        "text": "In particular, these results hold unconditionally up to dimension $3$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "双有理幾何学における Morrison-Kawamata 錐予想および対の有界性に関する結果であり、代数幾何学の範囲に属するが、算術幾何学やコホモロジー理論との直接的な接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "特になし",
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
