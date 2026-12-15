@@ -1,7 +1,118 @@
 {
+  "arxiv_id": "2612.17568",
   "attempts": 2,
+  "attributed": false,
+  "cache_key": "7c85dc351e9e47c85ce8f21c15f36a76961120733bc51df31a3ceeb2e270f13e",
+  "comparison_key": "933cf70c0276542cf0daec6800c782352dce445bea936ccbcf5763ee2424082a",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:59:18.109423+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "f607c57c45b7ccc628a60b9e2617ff217abee58419dc63423560f43976005db9",
+  "issues": [],
+  "key": "2612.17568v1",
+  "legacy_input_hash": "0432c65172825867be37f158dc561534dd70050caa2ad76a7eeb3219a322541f",
+  "legacy_key": "2cdef42f9ba6061f8e4cf397e7e504008d5fec4b013087b1cdafe967e43b027a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.17568",
+    "categories": [
+      "math.CO",
+      "math.MG",
+      "math.NT",
+      "math.PR"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Gilbreath's conjecture for a sieved random set: Granville's model",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "44da2764f66643ebb8d57e96c3926845",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.17568",
+    "evidence_spans": [
+      {
+        "end": 658,
+        "id": 3,
+        "start": 425,
+        "text": "We prove that the analogue of Gilbreath's conjecture holds almost surely for the gap sequence of a single random set of Granville type, in the dyadic specification of Banks, started at the first block on which the model sieves by 2. "
+      },
+      {
+        "end": 1103,
+        "id": 4,
+        "start": 658,
+        "text": "The proof uses the tower machinery of Chase-Hunter-Tao with three new ingredients: a weighted form of their tower lemma that needs conditional escape from 2-separated sets only on a positive proportion of indices; an explicit formula for the law of a gap given all later elements of the set; and an elementary second-moment count showing that a positive proportion of sieve survivors have a pair of survivors at distance 2 nearby on both sides. "
+      }
+    ],
+    "inference": null,
+    "rationale": "確率論におけるGilbreath予想の類似に関する論文であり、登録関心領域との接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
