@@ -1,7 +1,135 @@
 {
+  "arxiv_id": "2612.18460",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a58349d8581306abb5940590d525e2a9daf462e01021ec7a1670ee5294160abc",
+  "comparison_key": "618c36b61256ec667788b9abb3b94dab3df2931c279704640caa01507dd22f4b",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:58:43.819706+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "0031f1662645e7bd1b4b5951ff49fd4b74ae49c135bc7807b062a52dfb6f0937",
+  "issues": [],
+  "key": "2612.18460v1",
+  "legacy_input_hash": "fba95eed8fce9a3ce7d8a20661625101daa404661b625196eb8c52514896e2ef",
+  "legacy_key": "965ae3d04eb6fedfb8285ae61a82f8a4bdf261801af082a12e9b758bb3f48570",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18460",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On the Upper Bounds of Lehmer Number's Prime Factors",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "e27eb679ba7f4dcc9e3c5d0857306e1f",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.18460",
+    "evidence_spans": [
+      {
+        "end": 72,
+        "id": 1,
+        "start": 0,
+        "text": "The Lehmer conjecture on Euler totient is a currently unsolved problem. "
+      },
+      {
+        "end": 211,
+        "id": 2,
+        "start": 72,
+        "text": "To the best of the author's knowledge, currently no definitive conclusion has been reached on the bounds of Lehmer number's prime factors. "
+      },
+      {
+        "end": 352,
+        "id": 3,
+        "start": 211,
+        "text": "In this paper, the upper bounds of the Lehmer number's prime factors (especially the least and greatest one, namely p_1 and p_k) is analyzed."
+      }
+    ],
+    "inference": "解析的数論・素因数に関する研究であり、数論的幾何学やモティーフ理論への直接的な寄与は推論しにくい。",
+    "rationale": "レーマー予想とオイラーのファイ関数に関する素因数の上界についての解析を行っているが、代数的数論の一般的な構造や代数幾何学の道具との直接の接点は薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "得られた上界の評価が他の数論的予想やL関数の特殊値等へどのように影響するかは不明。",
+    "unknowns": [
+      "解析的手法の具体的な評価式"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

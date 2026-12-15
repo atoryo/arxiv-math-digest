@@ -1,7 +1,133 @@
 {
+  "arxiv_id": "2612.18281",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "feb2e30f66c2a0dd428ffce18763dbaa38776f2f61b5c575345e91f2a3a456b1",
+  "comparison_key": "e0201570594f61760c8dc185bbc341f65695bdff9dd75b9b509c8c8d7db23c90",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:58:43.819706+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "081a014081cc6f90fde410617fcd63f4eac037c5458e694b1d2fbbbe9e4f30a6",
+  "issues": [],
+  "key": "2612.18281v1",
+  "legacy_input_hash": "910df215f5d3becebb2cc2ea54822b415d18f024752784a44c6f4602d067e805",
+  "legacy_key": "345b22810dbd739e99b97188906bde35eccd1a41e52ea31f46d3050b67f732d4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18281",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "From polynomial abc to Campana's Orbifold Mordell Conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "e27eb679ba7f4dcc9e3c5d0857306e1f",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.18281",
+    "evidence_spans": [
+      {
+        "end": 214,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that given a smooth projective orbifold curve $(C,\\Delta)$ of general type, a (weaker) polynomial version of the $abc$ conjecture implies that Campana's Orbifold Mordell Conjecture holds for $(C,\\Delta)$. "
+      },
+      {
+        "end": 322,
+        "id": 2,
+        "start": 214,
+        "text": "This improves the known implication that the $abc$ conjecture implies Campana's Orbifold Mordell Conjecture."
+      }
+    ],
+    "inference": "abc予想やディオフアントス幾何学の枠組みから、算術幾何学全般への波及効果が期待されるが、p進コホモロジーやモティーフなどの専門的道具は直接扱われていない。",
+    "rationale": "abc予想の多項式版とカンパナのオービフォールドモデル予想の間の論理的含意を証明しており、算術幾何学やディオファントス幾何学に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "証明に用いられた具体的な手法やディオファントス的アプローチの詳細が不明なため、算術幾何学以外の深部への接続は限定的。",
+    "unknowns": [
+      "証明の鍵となる多項式abc予想の形式化の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
