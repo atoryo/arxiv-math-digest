@@ -1,7 +1,137 @@
 {
+  "arxiv_id": "2612.18614",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e380008893873b56f26b537d5168caa3c6571c7f4d7f47d38b9f00b57b717533",
+  "comparison_key": "5e591ba7506c922afa65ea0d10e7637b56add1594a3fbfbf42c87f81cce99496",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:58:34.468271+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "1870585ae189943fc4cda523e4510b5d977dc05cd7d3528b91755e267be54446",
+  "issues": [],
+  "key": "2612.18614v1",
+  "legacy_input_hash": "2104c293bdacdf62b54b7245c075a174b3cfd246267acd5f3145c5e7581d6140",
+  "legacy_key": "f48df0f05dba8f18344c82fe3108a88ba76b1f73e692f796babedcf6152435a1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18614",
+    "categories": [
+      "math.CT",
+      "math.RA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "monoidal category"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT",
+      "math.RA"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 59,
+    "title": "Constructing Monoidal Double Categories of Bimodules",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "011d825cc111469ba0a533292c707251",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.18614",
+    "evidence_spans": [
+      {
+        "end": 282,
+        "id": 1,
+        "start": 0,
+        "text": "In this thesis we construct a monoidal fibred double category (also known as a proarrow equipment or framed bicategory) of cocommutative Hopf al- gebras, algebra morphisms, and bimodules in an arbitrary closed symmetric monoidal category $\\mathcal{V}$ with sufficient coequalisers. "
+      },
+      {
+        "end": 533,
+        "id": 3,
+        "start": 445,
+        "text": "We provide some background on enriched categories, bicategories, and double categories. "
+      },
+      {
+        "end": 1391,
+        "id": 7,
+        "start": 1243,
+        "text": "We show this is equivalent to a double category of Hopf algebras and bimod- ules to explicitly describe the data of the constructed double category."
+      }
+    ],
+    "inference": null,
+    "rationale": "ホップ代数と双加群に関する圏論的・二重圏論的構成の論文であり、代数幾何学や数論とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

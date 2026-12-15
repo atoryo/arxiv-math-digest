@@ -1,7 +1,128 @@
 {
+  "arxiv_id": "2612.18231",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "452be79c96092342580a6200c1398a76e48e4d55df3956c21f37c11bf1c93792",
+  "comparison_key": "78c59a0de8167b6a088305e3973d697652414dffa24399503114d09d440b76f7",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:58:34.468271+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "3b07ceb7f0a4224876c014b1a4732ec393b1b87bc7fe6f3a8a5351f60999920e",
+  "issues": [],
+  "key": "2612.18231v1",
+  "legacy_input_hash": "1413e38990cd23ebd926932b4fa6085c237c4278577b6b8c4ff119f5e58ec61e",
+  "legacy_key": "597fb5950d9f66209cf1255fca904c5b04714ca926608ae427f6754e4ede6ecf",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18231",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Integral points on thin sets of type II: a Galois-group-dependent polynomial sieve",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "011d825cc111469ba0a533292c707251",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.18231",
+    "evidence_spans": [
+      {
+        "end": 143,
+        "id": 1,
+        "start": 0,
+        "text": "Let $F(Y,X_1,\\dots,X_n)\\in \\mathbb{Z}[Y,X_1,\\dots,X_n]$ be an absolutely irreducible polynomial with $\\text{deg}_Y F\\geq 2$, and monic in $Y$. "
+      },
+      {
+        "end": 1087,
+        "id": 2,
+        "start": 143,
+        "text": "This polynomial defines an affine thin set of type II, and one can count the integral points on the set of bounded height:\n  $$N_1(F,B) := \\#\\{\\mathbf{x}\\in \\mathbb{Z}^n\\cap [-B,B]^n: \\exists y \\in \\mathbb{Z}, F(y,\\mathbf{x})=0\\}.$$\n  In this paper, we construct a new variant of the polynomial sieve to upper bound both $N_1(F,B)$ and study the generalized count\n  $$N_e(F,B) := \\#\\{\\mathbf{x}\\in \\mathbb{Z}^n\\cap [-B,B]^n: \\exists g(Y,\\mathbf{x}) \\in \\mathbb{Z}[Y] \\text{ of degree $e$ s.t. } g(Y,\\mathbf{x}) \\mid F(Y,\\mathbf{x})\\}.$$\n  In particular, for a generic class of polynomials $F(Y,\\mathbf{X})$, we show that for all $\\epsilon>0$,\n  \\begin{equation}\n  N_e(F,B) \\ll_{F,\\epsilon} B^{n-1+\\frac{1}{n+1}+\\epsilon}.\n  \\end{equation}\n  In doing so, we introduce a new notion of a $n$-genuinely closed extension, building on the theory developed by recent work of Bonolis, Pierce, and Woo of strongly $n$-genuine and $n$-genuine extensions."
+      }
+    ],
+    "inference": null,
+    "rationale": "薄い集合上の整数点数え上げと多項式篩法に関する数論的論文であり、算術幾何・数論の周辺的な話題を含む。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
