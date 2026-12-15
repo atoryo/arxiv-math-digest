@@ -1,7 +1,108 @@
 {
+  "arxiv_id": "2612.18715",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "7abb53228a86b0fc89ccd47d09e65f30112f6a9fa83539c16710fb100e9c789c",
+  "comparison_key": "8a566c8308ca02accd8c503db668165c4b34f24b532cd46730f1f74cb9a44387",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:59:09.474999+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "9ab744304b43427107d522474facdd1b58bdf76d1be847f1fe8d2ef1347893a9",
+  "issues": [],
+  "key": "2612.18715v1",
+  "legacy_input_hash": "6d3e40faf2da41d7cab20c7c9b9a63683ce3a2bc8db41affc0c640e02c58be6f",
+  "legacy_key": "df4cc83796e31e40e4509e8f10992d023137034f197494033af3274786b4f69f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18715",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Distribution of large zeta sums",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "8d80416686734463a5c6a658951310dd",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.18715",
+    "evidence_spans": [
+      {
+        "end": 499,
+        "id": 3,
+        "start": 197,
+        "text": "For some absolute constants \\(u_0,b_0>0\\), uniformly for \\(u\\ge u_0\\) with \\(au\\le\\tfrac12\\log\\log T-b_0\\), we prove that \\[\n  \\log\\log\\frac{1}{\\Prob(M_T(t)>u\\sqrt T)}\n  =au-\\log u+O(1). \\] The approximate functional equation reduces the upper bound to estimates for harmonic sums with dyadic cutoffs. "
+      }
+    ],
+    "inference": null,
+    "rationale": "リーマンゼータ関数の部分和の確率論的最大値に関する論文であり、代数幾何学やコホモロジー理論、数論の登録関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,0 +1,112 @@
+{
+  "arxiv_id": "2612.17408",
+  "attempts": 2,
+  "attributed": false,
+  "cache_key": "e3be5817472cf2e06dafe535d099c9f8f54094e906f19b39895379ebcbb07389",
+  "comparison_key": "bd8f734897d21bc5fdd07b2e39137bb6af38edff20b11b75d5117c8c13263e87",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
+  "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:59:09.474999+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "681ba56e6e5fb620e92165269fdf2b1098f9865f05439f536ff0e7c73ae03fd4",
+  "issues": [],
+  "key": "2612.17408v1",
+  "legacy_input_hash": "14dc0b0b40edf8e81849683d67090db2577cd42952d8664e29c92aa83eb8ab27",
+  "legacy_key": "c95b1dd7bd8b6fbc7b813a15c3d441c3ce33ad0397b9c4432468d5a343be280b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.17408",
+    "categories": [
+      "math.AG",
+      "math.ST",
+      "q-bio.QM",
+      "stat.ME",
+      "stat.TH"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Effects of infinite parameter limits on the structural identifiability of linear compartment models",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "8d80416686734463a5c6a658951310dd",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.17408",
+    "evidence_spans": [
+      {
+        "end": 1168,
+        "id": 6,
+        "start": 908,
+        "text": "Here, we show that for linear compartmental models, the limit and the transfer function commute---namely that the transfer function of the original model converges to the transfer function of the collapsed model under the infinite limit of a single parameter. "
+      }
+    ],
+    "inference": null,
+    "rationale": "線形コンパートメントモデルの構造的可識別性とパラメータの特異極限を扱う応用数理の論文であり、純粋数学の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
