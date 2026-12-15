@@ -1,7 +1,198 @@
 {
+  "arxiv_id": "2612.22569",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "f28460ad7e0519dde9dfdcb546053226d5b598d0d8a643fce3a4fe1d82970713",
+  "comparison_key": "8036e15604adddb904c557e9981eddc8dee337ee9bf1dfdcce576e6d63112b30",
+  "data_commit": "438372a27171e21856d1ace39b7f9ca6e43078e2",
   "day": "2026-12-15",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-15T23:42:23.086991+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "11c288ca18a71ad0bb742efb926704ec478eb29b63b3508eb0b2fb1588e951fd",
+  "issues": [],
+  "key": "2612.22569v1",
+  "legacy_input_hash": "f1f1cf267db1ee91c6140c3bd694c96bb3bd4b79d50c9d525dd83d72a993cd56",
+  "legacy_key": "00df923b29134c304954c0207a02f193398e0cbc6bfe30b24531b04bd9f9f822",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.22569",
+    "categories": [
+      "hep-th",
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-15T23:42:11.497600+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "title",
+        "points": 100,
+        "terms": [
+          "motives"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "crystalline cohomology",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "crystalline cohomology"
+        ]
+      }
+    ],
+    "fields": [
+      "crystalline cohomology",
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 100
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "Motives, L-Functions, and Rational Conformal Field Theory - I : \\'Etale and Crystalline Realizations of Gepner Models",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b62de248394c44d78f1b8545e290fc37",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5,
+        10
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.22569",
+    "evidence_spans": [
+      {
+        "end": 273,
+        "id": 1,
+        "start": 0,
+        "text": "From the Gepner model associated to a diagonal Fermat hypersurface $X$ in weighted projective space, together with a model of $X$ over $\\mathbb{Q}$, we explicitly construct and compute the $\\ell$-adic and crystalline realizations of the primitive middle cohomology of $X$. "
+      },
+      {
+        "end": 847,
+        "id": 4,
+        "start": 587,
+        "text": "We prove that twisting these operators by Hecke characters gives a representation of $\\mathrm{Gal}(\\bar{\\mathbb{Q}}/\\mathbb{Q})$ isomorphic to the primitive $\\ell$-adic cohomology of $X$, and that Euler factors can be read off from Ramond ground state labels. "
+      },
+      {
+        "end": 1115,
+        "id": 5,
+        "start": 847,
+        "text": "Depending on the Gepner model, at primes $p\\neq 2$ of ``good reduction'', the same operators twisted with values of the $p$-adic Gamma function ($p$-adic values of brane periods) give a filtered $\\varphi$-module isomorphic to the corresponding crystalline cohomology. "
+      },
+      {
+        "end": 1840,
+        "id": 10,
+        "start": 1494,
+        "text": "We apply the construction to all 14 diagonal K3 Fermat-type Gepner models and to 141 of the 147 diagonal Calabi--Yau threefold Fermat-type Gepner models, and tabulate Cardy lattices, Euler factors, Newton polygons, Hodge number of crepant resolutions, Mumford--Tate groups, CM newforms and factorizations of $L$-functions, and Sato--Tate moments."
+      }
+    ],
+    "inference": "共形場理論のデータから数論的代数幾何におけるコホモロジー的実現やガロア表現、クリスタリンコホモロジーを再構築する具体的な手法を与えている。",
+    "rationale": "ゲプナーモデルを通じて、フェルマー多様体のエタール（l進）コホモロジーおよび結晶コホモロジーを明示的に構成・計算し、ガロア表現やL関数のオイラー因子、p進ガンマ関数を用いたフィルトレーション付きphi加群との同型を示している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "p-adic cohomology",
+        "role": "main"
+      },
+      {
+        "interest": "crystalline cohomology",
+        "role": "main"
+      },
+      {
+        "interest": "motives",
+        "role": "main"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "motivic L-functions",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "Dブレイン電荷と中コホモロジーの具体的な対応関係の一般の多様体への拡張可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
