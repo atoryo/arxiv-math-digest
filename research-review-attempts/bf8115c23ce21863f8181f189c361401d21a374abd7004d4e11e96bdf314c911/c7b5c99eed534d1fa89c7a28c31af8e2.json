@@ -1,0 +1,102 @@
+{
+  "arxiv_id": "2612.22702",
+  "attempts": 1,
+  "attributed": true,
+  "cache_key": "bf8115c23ce21863f8181f189c361401d21a374abd7004d4e11e96bdf314c911",
+  "comparison_key": "0bf3791f1f2aeccdfee6088218ec0640f9cedd72e2877894dbd161573220f6b5",
+  "data_commit": "438372a27171e21856d1ace39b7f9ca6e43078e2",
+  "day": "2026-12-15",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-15T23:42:36.028847+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "f2a9d56d4a29351fb881254ed93a6aad95f4e217ad4dbbc6264672045f3d10e2",
+  "issues": [
+    {
+      "characters": 126,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.22702v1",
+  "legacy_input_hash": "c748822ae5a2209baeaf508b816b498c2d7d8cf6cfd9a8ee12b3c0081fcac741",
+  "legacy_key": "a17275e7bb3d5c5cbf227e93aa7420ec6fcd2f88426f9258375a753d83a37996",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.22702",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T23:42:11.497600+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "shimura varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura variety"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 99,
+    "title": "Generic Zilber-Pink for Shimura varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "c7b5c99eed534d1fa89c7a28c31af8e2",
+  "result": null,
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
