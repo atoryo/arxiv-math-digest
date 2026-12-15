@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.21956",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Motivated by computational trade-offs in modern sequence model architectures, we study the cost of restricting prediction context to the most recent $k$ observations, measured by the average KL divergence from the full-history predictor over a fixed evaluation horizon. For hidden Markov models with non-linear continuous-state dynamics, we establish capacity-based bounds scaling as $H/k$ for $H$-step prediction. Our main assumptions are sub-linear capacity growth over time and some degree of non-degeneracy in the process noise; crucially neither condition requires mixing, ergodicity, or stability of the underlying dynamics. For control systems, we derive analogous action-prediction bounds when the context also includes past actions, and construct examples in which omitting past actions incurs constant risk. Finally, for time-varying linear Gaussian systems that are uniformly observable and controllable, we prove that prediction risk decays exponentially with context length $k$, even under unstable dynamics. Experiments demonstrate the sharpness of inverse context length scaling, while also illustrating exponential decay of prediction risk in several non-linear systems. They also show that action conditioning improves action prediction, though these gains translate to improved closed-loop control only in some settings tested. Together, these findings motivate future study extending our time-varying linear systems results based on uniform observability and controllability to non-linear systems, and developing a deeper understanding of the closed-loop benefits of action conditioning.",
+        "abstract_url": "https://arxiv.org/abs/2612.21956v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21956",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "cs.SY",
+          "eess.SY",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21956v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Sungje Park, Stephen Tu",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Short-Context Prediction in Continuous-State Dynamical Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2607.03145",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When only a small fraction of a labeled pool can be used for training, which examples should be kept? We study this question through a local statistical model of label agreement: a $q$-state Potts field on the $k$-nearest-neighbor graph, fitted by pseudo-likelihood. We prove that the ratio between its two local Fisher quantities, the squared score and the log-likelihood curvature, is a node-level Rao score statistic; it reduces exactly to the $k$-NN vote margin for two classes and separates homogeneous from out-voted vertices exponentially fast in general. The analysis yields CuBAS, a model-free selection rule whose three ingredients are formally justified: curvature strata, a $\\beta$-freefilter for probable label errors, and class-stratified allocation, whose variance advantage decays as $(1-f)/f$ with the budget fraction $f$. On 60 OpenML datasets and seven classifiers, CuBAS is the best of eight methods at a 10\\% budget for every classifier (mean rank 2.94), beating entropy-based uncertainty sampling by up to 2.6 percentage points (significant for five classifiers) and stratified sampling for six; its advantage vanishes above about 40\\%, where uncertainty sampling leads. Casting a sequential variant as greedy maximisation of a submodular coverage function, we explain with a-posteriori certificates why its fast surrogate underperforms.",
+        "abstract_url": "https://arxiv.org/abs/2607.03145v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2607.03145",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CV",
+          "cs.IT",
+          "math.IT",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2607.03145v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Alexandre L. M. Levada",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "CuBAS: Curvature-Based Adaptive Sampling",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

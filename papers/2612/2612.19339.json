@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2612.19339",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Mechanical effects play an important role in solid-state batteries, where lithiation-induced particle swelling can substantially alter local transport and stress fields. A physics-based integrated formulation unifies the pressure applied at the electrode level with particle-scale lithiation and delithiation. The proposed approach combines spherical diffusion in the active particles, a small-strain, spherically symmetric elastic description of particle deformation and stress, and the representative volume element formulation to synthesize an overall electrode strain. However, particle volume changes within the Fickian diffusion equation lead to a moving-boundary problem and to poorly conditioned algebraic equations. To address this computational issue, this paper introduces a numerical-oriented approximation to preserve tractability, accounting for particle volume change in the solid-mechanics formulation while retaining a constant particle radius in the molar flux term of Fick's law. A 2C discharge was simulated in PyBaMM, incorporating the integrated lithiation-induced stress model. The results show peak hydrostatic stresses of about 200 MPa in the positive and 500 MPa in the negative electrode, with corresponding surface displacements of 75 nm and 177 nm, respectively. Analyzing the effects of external pressure and C-rate on the electrodes reveals that the cathode response remains nearly insensitive to the investigated pressure range, while being more strongly influenced by C-rate. In contrast, the anode is significantly affected by externally applied pressure, except for low stack pressures, where the effect of C-rate is predominant. Overall, the results are consistent with the literature and demonstrate a practical compromise between physical fidelity and numerical robustness, making the model suitable for large-scale simulation and design optimization of solid-state batteries.",
+        "abstract_url": "https://arxiv.org/abs/2612.19339v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19339",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cond-mat.mtrl-sci",
+          "cs.NA",
+          "cs.SY",
+          "math.NA",
+          "physics.app-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19339v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Maurizio Clemente, Faissal El Idrissi, Marcello Canova",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Numerical-oriented Approximation for Integrated Solid Mechanics in Solid State Battery Modeling",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

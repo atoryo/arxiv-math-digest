@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.22212",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Gaussian moment closure (GMC) provides a compact representation of uncertainty in finite stochastic neural networks through layerwise means and full covariances. We establish finite-network Wasserstein error bounds for independent Gaussian parameter blocks, allowing within-layer correlation and singular covariance. An orthogonal activation projection identifies the nonlinear and random-weight contributions to closure error, while Gaussian covariance transport sharpens the bound without changing the approximation. The analysis propagates through depth and numerical moment discrepancies. At fixed architecture, we prove second-order small-noise accuracy for bounded-curvature activations and ReLU networks with nonzero deterministic gate margins. Scalar constructions establish sharpness, and a complementary conditional covariance bound captures width averaging in identity layers. Controlled studies and regression tasks demonstrate the value of covariance preservation. On five classification data sets, GMC achieves 8.4--16.8-fold lower mean empirical raw-logit sliced-Wasserstein scores than validation-selected Adams grid-signature mixtures in our implementation, with 10.1--20.2-fold faster warm construction and 12.1--28.0-fold smaller retained representations. Full ten-dimensional empirical transport supports the same ordering. Compared with conditional Sobol mixtures, GMC offers comparable sliced fidelity with 9.2--16.1-fold faster construction and 193.7-fold lower retained storage. These results support full-covariance GMC as an efficient, theoretically grounded approach to finite-network distribution propagation.",
+        "abstract_url": "https://arxiv.org/abs/2612.22212v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.22212",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22212v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mohammed El-Amine Azz, Emilio Porcu, Antonello Maruotti, Marcos L\\'opez de Prado",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

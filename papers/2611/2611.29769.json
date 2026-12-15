@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2611.29769",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When graph coloring is solved exactly by branch-and-price (B&P), the performance hinges on the column generation (CG) step, where the pricing problem is a maximum-weight independent set (MWIS). Since MWIS is NP-hard, practical B&P implementations rely on heuristic pricing. The state-of-the-art machine-learning (ML) pricing heuristic MLPH follows a prediction-sampling paradigm: an ML model scores each vertex, and independent sets are then sampled from the resulting distribution. We observe, however, that the scores do not need to come from a learned model, and critically assess the role of the ML-based scorer by replacing it with the dual values of the restricted master problem, while keeping the subsequent sampling procedure unchanged. Thus, we propose Dual-Weighted Sampling (Dual), a lightweight pricing heuristic that requires no feature engineering or training. We compare Dual with MLPH, metaheuristics, and exact solvers within a unified CG and B&P framework that varies only the pricing method. The results show that Dual outperforms the compared methods in both runtime and solution quality, and that its advantage over MLPH is consistent across groups of structurally similar benchmark graphs.",
+        "abstract_url": "https://arxiv.org/abs/2611.29769v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.29769",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.29769v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Nikolai Antonov, P\\v{r}emysl \\v{S}\\r{u}cha, Mikol\\'a\\v{s} Janota",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "When Simpler Beats Learned: Dual-Based vs. ML-Based Vertex Scoring for Heuristic Pricing in Graph Coloring",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

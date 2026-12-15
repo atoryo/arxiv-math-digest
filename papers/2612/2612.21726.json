@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.21726",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "How large a step can Muon take when training a neural network? We study two variants with Nesterov momentum ($0 < \\beta < 1$) and five Newton-Schulz iterations per update. For losses bounded below with $L$-Lipschitz gradients, we bound the largest interval of constant learning rates for which the gradient tends to zero from every starting point with zero initial momentum. Accounting for the normalization before the Newton-Schulz iterations strictly enlarges the interval guaranteed by a sector bound. Yet for $\\beta$ close to one, the iterates can approach a regular polygonal orbit even at rates below the threshold for local exponential stability on a quadratic of curvature $L$. At that threshold, we use an integral quadratic constraint (IQC) on successive gradients to prove local convergence for convex losses in this class that attain their minimum and satisfy the Polyak-Lojasiewicz inequality. After $k$ Muon updates, the loss gap is $O(k^{-2})$, and a scalar example attains this order.\n  In a transformer, rescaling the query and key matrices can rule out a global Lipschitz bound on the gradient. How then should we choose the learning rate? Our line search uses the loss and gradient at both ends of a trial step to enforce an IQC that tracks how the gradient change affects the error in the moving average. If the loss is bounded below and its gradient is locally Lipschitz, the smallest gradient norm seen so far tends to zero and every finite accumulation point is stationary, even if the iterates are unbounded. For one bilinear classifier, every sufficiently small constant rate admits initial weights from which the gradient stays away from zero. From the same weights, however, the line search drives the loss to its infimum when each step is tested separately. To assess the cost of the search, we count the extra gradient evaluations in full-batch training of a small transformer.",
+        "abstract_url": "https://arxiv.org/abs/2612.21726v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21726",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21726v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mohit Sinha",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On Learning Rates and Convergence of Muon via Integral Quadratic Constraints",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

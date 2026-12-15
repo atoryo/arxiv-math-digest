@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.21119",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Simulation-based neural estimation uses neural networks to learn mappings from datasets to unknown parameters based on simulated parameter--data pairs. A commonly used architecture for exchangeable observations is Deep Sets, where a shared encoder is applied to each observation and the resulting features are averaged to form a summary statistic before being passed to a decoder. An interesting phenomenon known as sample-size transfer has been empirically observed in the literature, where neural estimators based on the Deep Sets architecture can be trained with a relatively small training sample size $m$ and directly applied to datasets with a much larger inference sample size $n$ without retraining while retaining statistical accuracy. We develop a theoretical framework to explain this phenomenon by revealing a connection between neural estimation with Deep Sets and the generalized method of moments (GMM). For a fixed encoder, we show that the optimal decoder under squared-error loss approximates a map from the population moments of the encoder features to the underlying parameter with an error of order $m^{-1}$. Since this map is independent of the sample size and locally equivalent to optimally weighted GMM, applying the decoder trained at sample size $m$ to the averaged encoder features of $n$ observations yields an estimator with the same first-order behavior as the corresponding GMM estimator whenever $n=o(m^2)$. We further show that even in the absence of a sufficient statistic of fixed dimension, the neural estimator can attain the asymptotic efficiency of the maximum likelihood estimator by allowing the dimension of the encoder features to grow. Finally, for jointly learned encoders and decoders, we establish an oracle inequality showing that the neural estimator performs nearly as well as the best GMM estimator based on the summary statistics induced by the encoder class.",
+        "abstract_url": "https://arxiv.org/abs/2612.21119v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21119",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "cs.LG",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21119v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Haoyu Jiang, Yuexi Wang, Yun Yang",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Neural Estimation with Deep Sets: Sample-Size Transfer and Statistical Efficiency",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.21363",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Kernel models of fine-tuning summarize a network by its initial function and neural tangent kernel (NTK). The two determine how training responds to labels in the infinite-width, continuous-time kernel limit, but not necessarily in finite-width ReLU networks under mean-field scaling. We ask how many bits about the initial weights a predictor needs beyond the initial function and NTK. A sender who knows the initial weights of a width-$m$ two-layer ReLU network sends one message, from which a receiver must predict training on a fixed training set after every allowed sequence of two given tasks. Each task is one gradient step of size $hm$ on its labels, for fixed $h>0$. The sender may first move each weight by at most $\\zeta$, and the receiver predicts the moved network. The number of bits depends on crossing units: units that become active or inactive at a training input during training. Fix the input dimension and the number of training inputs, and let $1+W/\\zeta\\le m^{O(1)}$ for a bound $W$ on the weights. If each network can be moved to weights on the grid $\\zeta\\mathbb Z$ whose training has at most $k$ crossing units, $O((1+k)\\log m)$ bits suffice to predict that training exactly. Take one training input with labels $\\pm1$ and $h\\le1/16$. For every $2\\le k\\le m$, some networks share the initial function and NTK, differ only on $k$ crossing units, and need order $k\\log m$ bits at error up to a small multiple of $k/m$. If the training inputs lie on a line through the origin, networks without crossing units that share the initial function and NTK on these inputs predict identically there throughout training, so zero bits suffice. For every other finite input set in the unit ball, some tasks and networks without crossing units need order $\\log m$ bits after one step at error up to a small multiple of $1/m$. Both lower bounds hold after moving each weight by up to a small multiple of $1/m$.",
+        "abstract_url": "https://arxiv.org/abs/2612.21363v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21363",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21363v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Jiaxuan Guo, Youran Sun, Jingxin Yang, Fritz B. Prinz",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "How Many Bits Do Activation Crossings Reveal in ReLU Training?",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

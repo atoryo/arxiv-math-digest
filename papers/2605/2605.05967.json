@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2605.05967",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Existing guarantees for misspecified kernelized bandit optimization pay for misspecification through kernel complexity: in generic offline bounds, the misspecification level $\\varepsilon$ is multiplied by $\\sqrt{d_\\mathrm{eff}}$, where $d_\\mathrm{eff}$ is the kernel effective dimension, while in online regret bounds, the corresponding penalty is $\\sqrt{\\gamma_n}\\,n\\varepsilon$, where $\\gamma_n$ is the maximum information gain after $n$ rounds of interaction.\n  In this work, we show that, for a large class of kernels, the misspecification amplification can be reduced to logarithmic or polylogarithmic growth. In the offline setting, we first prove high-probability simple-regret bounds whose misspecification term is governed by a spectral Lebesgue constant. This yields logarithmic amplification for one-dimensional monotone spectra and polylogarithmic amplification for multivariate Fourier-diagonal product kernels. In the online setting, we modify a domain-splitting algorithm and prove a cumulative regret bound of $\\widetilde{\\mathcal O}(\\sqrt{\\gamma_n n}+n\\varepsilon)$ under mild localized eigendecay assumptions, removing the extra $\\sqrt{\\gamma_n}$ factor from the misspecification term. The common principle is localization: spectral localization controls the Lebesgue constant of the offline approximation operator, while domain splitting implements the spatial analogue of this mechanism in the online setting, preventing local misspecification errors from being amplified globally.",
+        "abstract_url": "https://arxiv.org/abs/2605.05967v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2605.05967",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.05967v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Davide Maran, Csaba Szepesv\\'ari",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sharper Guarantees for Misspecified Kernelized Bandit Optimization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "arxiv_id": "2610.01063",
   "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-10T04:58:35.703095+00:00",
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "schema_version": 1,
   "versions": {
     "2": {
@@ -47,6 +47,46 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Standard scalar auxiliary variable (SAV) discretizations of gradient flows need not preserve the positivity of the square-root auxiliary variable. We construct positivity-preserving schemes based on Crank--Nicolson (CN) and the second-order backward differentiation formula (BDF2) by advancing the square of the auxiliary variable. The resulting scalar equation is quadratic for CN and has degree at most four for BDF2. In both cases it has a unique positive root at every admissible step with positive input scalars. The CN scheme uses the product of the endpoint scalars in both nonlinear terms. Among fixed-coefficient homogeneous quadratics in these two values that are second-order accurate at the midpoint, only the product guarantees this property for all problems considered. The BDF2 scheme combines an implicit squared coupling with an auxiliary difference compatible with a two-level energy law. Both schemes and their backward Euler counterpart are unconditionally energy stable for spatially discrete systems with self-adjoint, non-negative mobility and energy operators. At fixed spatial resolution, under smoothness and positivity assumptions, we derive bounds for the phase error, scalar error, and auxiliary-energy defect of order two for CN and BDF2 and order one for backward Euler. For the original backward Euler SAV scheme, we give an exact one-step sign criterion and an explicit sufficient time-step bound for positivity. Cahn--Hilliard experiments illustrate sign loss in the original schemes and the predicted convergence rates. Comparisons with standard and exponential SAV schemes quantify differences in accuracy and energy consistency.",
+        "abstract_url": "https://arxiv.org/abs/2610.01063v3",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.01063",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.01063v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Qiong-Ao Huang, Zhen-Zhen Peng, Li-Na Yan",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A positivity-preserving scalar auxiliary variable approach to second-order time integration of gradient flows",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

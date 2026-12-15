@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.19216",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present \\texttt{EA-ChebyKANConv}, a local convolutional layer that improves \\texttt{ChebyKAN} by representing the univariate transformations associated with the components of a neighbourhood by finite expansions in Chebyshev polynomials of the first kind. Each component is normalised by a learnable shift and scale, then projected onto the polynomial basis; the contributions are aggregated by means of trainable coefficients. We establish the tensor formulation of the layer and analyse its additive structure, its parameter cost and its main numerical properties, showing how this parameterisation improves image classification performance while reducing the parameter cost compared with the dense \\texttt{ChebyKAN} baseline (see subsubsection~\\ref{subsubsec:results}, \\emph{Results and discussion}). The method is positioned with respect to Chebyshev-based KANs, convolutional KANs and existing physics-informed networks, from which it differs by its local convolutional parameterisation. Its evaluation is considered in two complementary but independent settings: image classification on Fashion-MNIST and EuroSAT, on the one hand, and the solution of partial differential equations, on the other. For this second setting, we define an experimental variant, \\texttt{EA-ChebyKANConv-PICN}, which integrates \\texttt{EA-ChebyKANConv} into the generator module of the Physics-Informed ConvNet while preserving the fixed differential operators and the interpolation mechanism of the reference PICN.",
+        "abstract_url": "https://arxiv.org/abs/2612.19216v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19216",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19216v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "E. Simon Njitchoua, H. Donfack, P. Njionou Sadjang",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

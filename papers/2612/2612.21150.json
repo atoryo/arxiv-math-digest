@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.21150",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Time-optimal path parameterization with jerk limits is nonconvex: existing methods approximate jerk constraints or rely on slow general-purpose solvers. Exploiting the fact that every discretized constraint couples at most three consecutive squared-speed samples, we develop a direct solver and an optimality certificate. First, a feasible primal-dual interior-point method solves the nonconvex problem via pentadiagonal Newton systems in $O(Nm)$ time per iteration ($N$ samples, $m$ axes), initialized from a scaled lattice-based bound omitting upper jerk limits. Second, a closed-form multiplier map produces dual variables of a known convex relaxation, yielding an $O(Nm)$ lower bound on optimal travel time without solving the relaxation, plus a pointwise sign test for global optimality and relaxation exactness. Against eight published methods and two nonlinear solvers on 240 six-axis instances with velocity, acceleration, jerk, and torque limits, ours is fastest on every shared-grid instance (2.2-3.3x median speedup over the fastest baseline) with equal or shorter travel times on matching discretizations. The closed-form certificate proves optimality of the discretized problem within a $10^{-6}$ relative gap on 98% of instances, and local repair certifies the remainder to $3.6\\times 10^{-7}$. UR10e hardware experiments confirm direct executability with sub-milliradian joint tracking error.",
+        "abstract_url": "https://arxiv.org/abs/2612.21150v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21150",
+        "authors": null,
+        "categories": [
+          "cs.RO",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21150v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Yongxue Chen, Ye Ding",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fast Jerk-Limited Time-Optimal Path Parameterization with Global Optimality Certificates",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

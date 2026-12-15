@@ -2,7 +2,7 @@
   "arxiv_id": "2612.12470",
   "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-10T04:58:35.703095+00:00",
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Let $c_n$ count $n$-step self-avoiding walks from the origin in the square lattice, and let $\\mu$ be the connective constant. We prove that $0\\le\\log(c_n/\\mu^n)\\le\\exp(C\\sqrt{\\log n})\\qquad(n\\ge2).$ The classical Hammersley--Welsh bound on this logarithmic correction is $O(\\sqrt n)$. Our bound is subpolynomial and holds at every length. The key is to count how many ways a bridge can be folded back on itself without creating an intersection. Reflecting the path between two possible folds creates a descent. The difficulty is to tell which descent we created. A second reflection bounds the number of possibilities. We obtain lower bounds for bridges and polygons at prescribed lengths and an error of at most $n^{-1/2+o(1)}$ in the two-step ratio limit. For each $0<\\gamma<1$, the probability of diameter greater than $n\\exp(-c_\\gamma\\sqrt{\\log n})$ is at most $\\exp(-n^\\gamma)$ for all large $n$. For walks forbidding returns at time lags at most $k$, the growth constants satisfy $\\log(\\lambda_k/\\lambda_{k+2})\\le k^{-3/2+o(1)}$ along the even integers.",
+        "abstract_url": "https://arxiv.org/abs/2612.12470v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.12470",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12470v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "ZeHua Lu",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Counting and displacement of square-lattice self-avoiding walks",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

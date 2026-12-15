@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.33549",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce FokasNets, a framework that combines Physics-Informed Neural Networks (PINNs) and operators (PINOs) with the Global Relation (GR) formulation of the Fokas method (also referred to as the Unified Transform), for mixed boundary problems. The general framework considers lifted representations of the neural network models, where the Dirichlet boundary conditions are imposed by construction and the neural network learns the interior correction. The Global Relation is used as an additional solve during training that provides the missing boundary conditions to the lifted neural network, making training more efficient and accurate in the interior and on the boundary. We develop the construction of FokasNets for elliptic and evolution PDEs (Fokas-PINNs), and the corresponding PDE solution operator problems (Fokas Operator Networks - FONets), using the Global Relation formulations for these PDE classes. Furthermore, we develop the necessary theoretical framework for FokasNets, including error and stability analysis and show that FokasNets are universal approximators. Numerical experiments using examples with manufactured solutions and literature benchmarks in two and three dimensions show that, compared to standard PINNs and Physics-Informed DeepONets and their lifted versions, FokasNets achieve significantly higher accuracy in the interior and on the boundaries, by multiple orders of magnitude for solution operators, and that Gauss-Newton training with the implicit Jacobian of the completion reaches a given accuracy nearly two orders of magnitude faster than a standard PINN.",
+        "abstract_url": "https://arxiv.org/abs/2611.33549v3",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.33549",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.33549v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Kyriakos C. Georgiou, Khemraj Shukla, Athanassios S. Fokas, George Em Karniadakis",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "FokasNets: Completing missing boundary data in Physics-Informed Neural Networks and Operators via the Global Relation",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.19413",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A gradient-index (GRIN) lens bends rays inside the material, which allows even a flat-faced lens to transform some light source into a prescribed irradiance pattern. We present a method for the design of such lenses with an index that varies in three dimensions. For collimated or point-source illumination, we first use optimal transport to assign a target point to each ray. These endpoints are joined by curves, which are fitted simultaneously with an optical path length until they are normal to the wavefronts (the level surfaces of the path length). The index is then the magnitude of the path-length gradient. We use neural networks to correct the initial curves and the path length to satisfy this so-called normality condition, as well as to minimize the required refractive index contrast. Unlike differentiable ray tracing methods, this method requires no ray tracing during optimization. A 10 mm slab is designed in about 4-19 s on a single GPU. Across five initializations, independent ray tracing gives estimated image errors below 0.11% on one screen, and below 0.41% if one lens is used to produce different images on two screens. For an example with an extended source that has an RMS angular spread of 24.5 mrad, we refine the zero-\\'etendue design using differentiable ray tracing, and obtain an image error of about 2.8%. We also consider the design of GRIN lenses with freeform faces. For an assumed index range, our best GRIN design in this case (for a particular source and target) is 8.1% shorter than the best homogeneous double-freeform design we found, and 32.1% shorter if the face tilts of both designs are limited to 20 degrees.",
+        "abstract_url": "https://arxiv.org/abs/2612.19413v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19413",
+        "authors": null,
+        "categories": [
+          "physics.optics",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19413v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Roel Hacking, Lisa Kusch, Martijn Anthonissen, Wilbert IJzerman",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inverse design of three-dimensional gradient-index beam shapers with neural ray congruences",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

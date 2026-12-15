@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.21304",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this paper, we consider strongly monotone quasilinear elliptic equations with gradient- dependent fluxes. Nonlinear static condensation reduces the number of globally coupled finite element unknowns, but requires repeated local nonlinear solves as the interface values change. To reduce this computational cost, we propose learned local-map static condensation (LMSC), a static condensation method that approximates these local solves using a neural operator trained on local finite element data. The learned map takes prescribed subdomain boundary values as input and predicts the interior nodal values. It preserves the boundary values exactly. Adjacent subdomains share interface nodal values, so their local reconstructions define a conforming global finite element function. To determine these shared interface values, we derive an interface equation by testing the local finite element residuals against variations of the learned reconstruction with respect to those values. On matching Cartesian meshes, we prove that exact local solution maps recover the fine-grid finite element solution computed with the same quadrature rule. For learned maps, we establish a conditional energy-norm error estimate that provides sufficient conditions for mesh convergence. Numerical experiments with potential fluxes demonstrate accuracy close to fine-grid FEM, with fewer globally coupled unknowns and online speedups at matched discretizations. Further experiments show that frozen local maps retain accuracy close to fine-grid FEM for unseen boundary data at fixed physics, while a coefficient-conditioned map also supports interpolation and modest extrapolation without retraining.",
+        "abstract_url": "https://arxiv.org/abs/2612.21304v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.21304",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21304v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Junhao Huang, Tak Shing Au Yeung, Eric T. Chung, Charles Cheung, Simon See",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning Local Solution Maps for Nonlinear Finite Element Static Condensation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

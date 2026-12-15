@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.20712",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Column generation (CG) is a powerful technique for solving combinatorial optimization problems; however, it often suffers from dual instability that slows convergence. A common remedy is to add a penalty term to the objective that discourages dual solutions from straying too far from a good estimate. In this paper, we leverage this idea by formulating dual prediction as a regression problem and employing machine learning for this task. To further improve the effectiveness of machine learning predictions, we design a refinement mechanism that adjusts any infeasible prediction so that it becomes feasible in the current dual space. Specifically, when a machine learning prediction is infeasible, we project it onto the boundary of the feasible dual region, thereby obtaining the closest feasible alternative. In addition, we develop an adaptive strategy whose stabilization strength is bounded by the optimality gap, reflecting the current progress of CG. We evaluate our approach, termed Refined Column Generation (RCG), on three combinatorial optimization problems, comparing two machine learning models. Computational results demonstrate that RCG can substantially accelerate CG and perform competitively against several state-of-the-art stabilization methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.20712v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.20712",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20712v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Hongjie Xu, Yuan Sun, Xiaodong Li, Andreas Ernst, Kalyanmoy Deb",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stabilizing Column Generation via Dual Solution Prediction and Refinement",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

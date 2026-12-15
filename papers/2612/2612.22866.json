@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.22866",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Explicit finite volume schemes for conservation laws are stable under a Courant-Friedrichs-Lewy (CFL) condition involving the Lipschitz constant of the flux on the range of the numerical solution. For stochastic scalar conservation laws with locally Lipschitz fluxes of polynomial growth, including the Burgers flux, and linearly growing multiplicative noise, such as $u\\,\\mathrm{d}W$, with coefficients neither bounded nor compactly supported, no pathwise $L^\\infty$ bound is available for the numerical solution, so a deterministic CFL condition cannot be imposed directly. We overcome this obstruction by truncating the arguments of the monotone numerical fluxes at a level $\\lambda_\\delta=h^{-\\varrho}\\to+\\infty$. Under $\\Delta t\\le c\\,h^{1+\\gamma}$, $\\gamma>0$, the truncated scheme satisfies a deterministic CFL condition and has mesh-uniform moments of all orders. A union bound over cells and time steps shows that the truncation level is reached with probability tending to zero, so the truncated and original schemes coincide with probability tending to one. The truncated scheme converges to the unique kinetic solution of the Cauchy problem in $L^p(\\Omega\\times\\mathbb{T}^N\\times(0,T))$ for every $p<\\infty$, while the original scheme converges to the same solution in probability. The argument also provides a constructive proof of existence of a kinetic solution to the Cauchy problem, in the every-time sense, and is a hyperbolic counterpart of truncated and tamed explicit schemes for stochastic differential equations and parabolic stochastic partial differential equations.",
+        "abstract_url": "https://arxiv.org/abs/2612.22866v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22866",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.AP",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22866v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Sylvain Dotti",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Convergence of explicit finite volume schemes for stochastic scalar conservation laws with superlinear flux and linearly growing multiplicative noise",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

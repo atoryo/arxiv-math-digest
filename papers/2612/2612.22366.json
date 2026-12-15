@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.22366",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose and analyze a two-level Dirichlet-Neumann preconditioner for conforming $P_1$ and Crouzeix-Raviart discretizations of scalar elliptic equations with highly discontinuous coefficients. On a uniform square coarse mesh, cells containing high coefficient values are colored black and the remaining cells red. The method combines Neumann solves on connected black components with a novel coarse space based on interface averages for individual black cells adjoining the interface. The coarse functions are constructed through compatible Neumann problems, without local eigenvalue problems. For coefficients constant on each coarse cell, we establish the condition-number bound $1+C\\varepsilon(1+\\log(H/h))^2$, where $H$ and $h$ denote the coarse and fine mesh sizes, and $\\varepsilon\\leq1$ is the ratio of the largest red-cell coefficient to the smallest black-cell coefficient. Thus, for fixed $H/h$, the condition number approaches one as $\\varepsilon\\to0$, so the preconditioner benefits from large jumps of the coefficient. This extends earlier checkerboard results to arbitrary red-black arrangements within a unified framework for both discretizations. For coefficients varying within coarse cells, the same method satisfies the contrast-independent bound $C(1+\\log(H/h))^2$. In both cases, $C$ is independent of the mesh sizes, the coefficient, and the number, shapes, and diameters of the black components. Numerical experiments support these estimates. In particular, in the resolved case, the preconditioned conjugate gradient method converges in two iterations at the largest contrast tested.",
+        "abstract_url": "https://arxiv.org/abs/2612.22366v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22366",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22366v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Qigang Liang, Chupeng Ma, Zhiwen Wu, Xuejun Xu",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Dirichlet-Neumann Preconditioner for Finite Element Discretizations of Elliptic Problems with Highly Discontinuous Coefficients",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

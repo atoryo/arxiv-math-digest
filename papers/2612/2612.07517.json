@@ -2,7 +2,7 @@
   "arxiv_id": "2612.07517",
   "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-08T04:19:27.113334+00:00",
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Randomised heuristics are restarted on many instances, each keeping its best solution. How should a shared restart budget be split, and when does adaptivity beat equal allocation? For independent restarts whose laws are known up to location, the best any policy can do without knowing the optimal values, however adaptive, is approached by a static budget split with per-instance stopping. This no-information ceiling needs only a finite mean; in a Weibull scale model it is bracketed by a heterogeneity part (scales differ) and a realisation part (draws reveal closeness to the optimum). For exponential outcomes of equal scale, equal allocation is exactly optimal at every integer budget, whereas knowing the optimal values halves the cost asymptotically; for uniform outcomes the unknown optimum costs exactly a factor 4/3 once u >= 2. We price imperfect estimates of the optimum exactly; our guarded rule, by default, is never worse than equal allocation of half the budget, whatever the estimate. Replays of stored runs (routing, job shops, black-box optimisation, 33 language-model pools; then TSP, assignment, MIPLIB, 104 hard job shops) place most adaptive gains where the theory predicts. For practice: invest in guarded estimates of the best value restarts reach, not in schedulers.",
+        "abstract_url": "https://arxiv.org/abs/2612.07517v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.07517",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07517v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Jinhyung Bae",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Allocating Restarts Across Instances: The No-Information Ceiling and the Value of Knowing the Optimum",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

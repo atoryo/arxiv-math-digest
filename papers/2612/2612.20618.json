@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.20618",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Neural joint source-channel coding (JSCC) enables efficient wireless image transmission, yet methods optimized for pixel-wise distortion often produce overly smooth reconstructions under limited bandwidth. Although diffusion-based JSCC improves perceptual quality, existing methods incur high decoding latency and offer limited rate flexibility. To address these limitations, we propose OSD-JSCC-P, a progressive JSCC framework that supports multiple transmission rates with a single encoding pass and reconstructs images in a single diffusion step. Specifically, a signal-to-noise ratio (SNR)-adaptive JSCC encoder maps latent features extracted by the variational autoencoder (VAE) of a pretrained diffusion model into a sequence of independently power-normalized layers, thereby enabling rate adaptation by varying the number of sequentially transmitted layers. At the receiver, a rate- and SNR-aware JSCC decoder uses any number of layers received so far to estimate the latent features, which are then refined in a single denoising step with adaptive strength before VAE decoding. Moreover, we introduce a three-stage multi-rate training strategy with low-rank adaptation to enhance perceptual quality across different transmission rates. Simulations show that a single OSD-JSCC-P model outperforms baselines in perceptual quality across six channel bandwidth ratios from $1/768$ to $1/48$, achieving a $48\\times$ decoding speedup over DiffJSCC. Furthermore, we develop, to the best of our knowledge, the first real-time diffusion-based JSCC prototype using software-defined radios, where a lightweight variant of OSD-JSCC-P achieves an end-to-end latency of 38 ms while retaining significant over-the-air perceptual gains.",
+        "abstract_url": "https://arxiv.org/abs/2612.20618v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.20618",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20618v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Shunpu Tang, Qianqian Yang",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "OSD-JSCC-P: Progressive Joint Source-Channel Coding with One-Step Diffusion",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

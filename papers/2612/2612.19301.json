@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.19301",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Flow matching has proven to be a highly efficient technique for generative modeling of complex data. It learns the velocity field of a continuous normalizing flow by least-squares regression on simple displacement labels. Most existing theoretical analyses of flow models assume that the velocity has already been approximated to a certain accuracy, and then use this a priori bound to control the error of generation. We provide a quantitative understanding of the whole generation process, from training to sampling. Given $n$ observations from a target on $[0,1]^d$, we pair each target and training time with an independent Gaussian source and run full-batch gradient descent on every weight and hidden bias of a fully connected ReLU network of any fixed depth. The trained network generates samples by explicit Euler integration. For fixed $d>4$, the root-mean-square terminal Wasserstein-2 error of this sampler is $O_d(n^{-1/d})$. Our bound separates the contributions of optimization, finite width and training grid, target estimation, stopping time, and Euler discretization. We also show that vanishing training loss can coexist with a large terminal error for a bias-free network trained only in its hidden layers.",
+        "abstract_url": "https://arxiv.org/abs/2612.19301v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19301",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.CV",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19301v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Emile Anand, Archer Wang, Marin Solja\\v{c}i\\'c",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Gradient-Descent Based Convergence, Error Analysis, and Sampling Guarantees for Flow Matching in Deep ReLU Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.22679",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop polytopal discontinuous Galerkin (PolyDG) methods for geophysical fluid dynamics on general polygonal grids, using the nonlinear rotating shallow water equations in vector-invariant form. The scheme penalizes only the normal component of the mass-flux jump, with face penalties in the energy variables, and leaves the tangential jump to an upwind weak-curl reconstruction of the vorticity. On any polygonal mesh it conserves mass and total absolute vorticity exactly; it is energy stable and preserves a discrete geostrophic balance in the linear regime, and its face penalties dissipate energy, up to projection errors, in the nonlinear regime.\n  We test the methods on bi-periodic Voronoi meshes that reproduce the irregularity of the quasi-uniform spherical grids of modern atmospheric and oceanic dynamical cores, where low-order finite-volume schemes in current use are sensitive to grid irregularities. Using polynomials of degree p up to four, the depth errors decrease at the formal rate p+1 on irregular quasi-uniform and locally refined meshes. The errors change little when the cells are further distorted, and local refinement leaves no visible imprint on an unstable jet. These results support high-order, geometrically flexible PolyDG discretizations for weather and climate models on polygonal spherical grids, with local-in-space representations amenable to massively parallel computing.",
+        "abstract_url": "https://arxiv.org/abs/2612.22679v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22679",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22679v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Pedro S. Peixoto, Felipe A. V. B. Alves, Ivan Fumagalli, Paola F. Antonietti",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Polytopal discontinuous Galerkin methods for the rotating shallow water equations on polygonal grids",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

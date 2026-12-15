@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.22719",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Reed--Muller (RM) codes achieve capacity on the binary erasure channel (BEC), but how quickly their rate can approach capacity as the blocklength grows has remained open. This speed is measured by the scaling exponent $\\mu$: at a fixed error probability, the gap to capacity of a code of length $N$ decays as $N^{-1/\\mu}$. The optimal value is $\\mu=2$, attained by random linear codes. We prove that RM codes achieve a scaling exponent arbitrarily close to two under maximum a posteriori (MAP) decoding: for every $\\mu>2$, when an RM code of fixed rate $R\\in (0, 1)$ is transmitted over the BEC with erasure probability $1-R-N^{-1/\\mu}$, the MAP decoder recovers the correct codeword with probability tending to one. This shows that the gap to capacity at any fixed error probability scales as $N^{-1/2+o(1)}$, proving that RM codes are optimal also at finite blocklengths. Earlier work showed that the block error probability of RM codes has a transition of almost optimal width, but did not locate it relative to capacity. In contrast, we are able to locate it through bounding the variance of the EXIT function by $N^{-1+o(1)}$. The proof proceeds by induction along the Plotkin decomposition, and its key step uses Fourier analysis to show that the two component codes are only weakly correlated, since their EXIT functions cross $1/2$ at locations farther apart than the widths of their transitions. When the rate tends to zero or one, the same variance bound still gives a polynomial gap to capacity, thus proving a conjecture of Blasiok, Lou, Rosen and Sudan.",
+        "abstract_url": "https://arxiv.org/abs/2612.22719v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22719",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22719v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Hamed Hassani, Shrinivas Kudekar, Marco Mondelli, R\\\"udiger Urbanke",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal finite-length scaling for Reed-Muller codes on the BEC",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

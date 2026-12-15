@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.22421",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A key objective in learning flow maps for large Hamiltonian lattices from trajectory data is to preserve symplectic structure while enabling transfer across lattice sizes. Global symplectic networks typically have fixed input dimensions, and local kinetic--potential splitting requires a separable Hamiltonian. We propose a weighted patch-splitting method for separable and non-separable systems. Spatial weights divide the Hamiltonian into decoupled patch Hamiltonians and complementary interactions. We learn local symplectic maps from global trajectories by composing H{\\'e}non networks or structured site and bond shears in a Strang-type scheme. For fixed patch width, local model size and substep count, the parameter count is independent of the number of sites $N$ and each step costs $O(N)$. Under suitable regularity, bounded-state and step-size conditions, we establish size-uniform error bounds in a normalised $\\ell^2$ norm for splitting with exact subflows. On periodic nearest-neighbour lattices, assigning only interpatch bonds to the complementary Hamiltonian (weight B) gives a one-step bound of $O(h^3P^{-1/2})$ for step size $h$ and patch width $P$. For this splitting we derive conditional bounds on the propagation of local approximation errors in one-dimensional separable chains. At fixed spacing, the models retain comparable finite-time accuracy on sixteen times as many sites without retraining in one and two dimensions. On three separable chains, the structured model with weight B yields median relative state errors below $6\\times10^{-4}$ at $t=20$ after transfer from $64$ to $1024$ sites.",
+        "abstract_url": "https://arxiv.org/abs/2612.22421v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22421",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22421v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Yongsheng Chen, Wei Guo, Xinghui Zhong",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Weighted Patch-Splitting Method for Learning Symplectic Flow Maps on Hamiltonian Lattices",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

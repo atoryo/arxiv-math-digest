@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2611.12766",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In nonlinear model predictive control a robot updates its planned trajectory whenever a new measurement arrives. Even a small change in the measured state can alter which constraints are active. We develop a Riemannian sequential quadratic programming method that uses the previous trajectory and its multipliers to compute the next control. The method builds a quadratic model in the tangent space and follows a piecewise affine path from an auxiliary problem with a known solution to the target quadratic program. When several working sets represent the same solution, the algorithm can follow their paths in parallel. It maps the candidates back to the manifold and compares their optimality residuals in the nonlinear problem. We derive a local tracking bound accounting for prediction errors and changes of working set. We test a Rust implementation in MuJoCo on drone navigation around an obstacle and robotic pick-and-place. The flight experiments show how preserving the geometry improves the consistency of the predicted motion. The manipulation experiments identify the cost of long prediction horizons as the main limitation on feedback speed.",
+        "abstract_url": "https://arxiv.org/abs/2611.12766v3",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.12766",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.12766v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Vyacheslav Kungurtsev",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Riemannian Real-Time Optimization for Robotics: Active Set SQP Parametric Pathfollowing",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.20136",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Conservative semi-Lagrangian schemes combine the large time steps allowed by the characteristic based treatment of transport with the conservation properties of finite volume methods. Retaining both features beyond one space dimension and for nonlinear problems is, however, far from being straightforward. In this work, we build on the SCOUT approach to devise a genuinely two-dimensional semi-Lagrangian finite volume scheme for nonlinear advection-diffusion problems that is conservative by construction and free of any CFL stability restriction. The governing equations are integrated over space-time control volumes bounded by the true characteristics issued from each cell face, so that the departure regions become curved polygons and the control volumes become three-dimensional objects in space and time. Gauss theorem then turns the numerical flux into two contributions: the integral of the solution over the region swept by the face, which is computed exactly by polygon clipping on the computational Cartesian mesh, and a flux across the characteristic surface, which vanishes for linear transport and is evaluated with a Simpson rule along a parabolic foot edge in the nonlinear case. No dimensional splitting is involved. Diffusion is incorporated through a characteristic-based Crank-Nicolson discretization with vertex-based gradient operators, which leads to a symmetric positive definite system solved by a matrix-free conjugate gradient method. A wide set of benchmarks, ranging from rigid body rotation and swirling deformation flows to inviscid and viscous Burgers equations with curved shocks, demonstrates second order of accuracy, strict conservation and robustness with time steps well beyond the stability limit exhibited by explicit methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.20136v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.20136",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20136v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Silvia Preda",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "SCOUT beyond the line: Semi-Lagrangian COnservative and Unconditionally sTable schemes for nonlinear advection-diffusion problems on two-dimensional domains",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

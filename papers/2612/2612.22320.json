@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.22320",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Electric vehicle (EV) charging scheduling has become increasingly important, with exact solution methods predominantly relying on mixed-integer programming (MIP). Constraint programming (CP) has received less attention in this domain, despite its strengths in scheduling. We develop a CP formulation based on interval variables and cumulative resource functions for an EV charging scheduling problem with charger and grid capacity constraints, adjustable charging power, and time-dependent electricity tariffs. We compare it with a recent arc-flow MIP formulation, strengthening both with valid inequalities and lower bounds. To enhance CP, we use a Lagrangian relaxation of the arc-flow formulation and exploit linear programming (LP) dual information to derive additional constraints that enable reduced-cost propagation in CP without introducing arc-flow variables or requiring dedicated propagators. We compare this compact approach with one that explicitly embeds the arc-flow network in CP. Computational experiments show that standalone CP performs well under makespan minimization but struggles to prove optimality under cost minimization. In this setting, compact propagation is more effective than embedded propagation and yields substantial gains beyond those of the initial arc-flow LP bound, allowing CP to outperform arc-flow MIP on most instances, although the latter solves more instances overall.",
+        "abstract_url": "https://arxiv.org/abs/2612.22320v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22320",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22320v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Daniel Yam\\'in, Willem-Jan van Hoeve",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Arc-Flow-Based Cost Propagation in Constraint Programming for Electric Vehicle Charging Scheduling",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

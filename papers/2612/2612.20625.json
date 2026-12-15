@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.20625",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Multi-antenna payloads expand the throughput and coverage of low Earth orbit (LEO) satellite networks, but conventional fully-digital arrays require a dedicated radio-frequency chain per element, imposing heavy power, mass, and thermal loads. Stacked flexible intelligent metasurfaces (SFIMs) offer a low-power alternative by combining multi-layer wave-domain processing with mechanical surface morphing, eliminating bulky digital precoders while shaping the aperture in three dimensions. We study a downlink multi-user Ka-band LEO satellite equipped with an SFIM under directional beam roll-off, Shadowed-Rician fading, joint channel estimation errors and Doppler-induced channel aging, user mobility, and hardware impairments. To balance user fairness against strict onboard power limits, we maximize the minimum per-user energy efficiency (MM-EE) by jointly optimizing downlink transmit power, multi-layer SFIM phase shifts, and terminal-layer morphing. To solve this non-convex fractional problem, we develop a hybrid offline--online framework. Offline, a two-tier generalized Dinkelbach and block coordinate descent solver computes provably convergent solutions at ground gateways to build an expert dataset. Online, this dataset trains an off-policy meta-softmax deep double deterministic policy gradients agent that adapts rapidly to unseen orbital passes for real-time onboard control. Simulations under imperfect and aged channels, high-speed mobility, and hardware impairments show that our method closely tracks the offline solver with sub-millisecond inference latency, outperforms model-free reinforcement learning baselines, and achieves higher MM-EE and lower communication power than rigid stacked metasurface, single-layer flexible metasurface, and beamspace designs.",
+        "abstract_url": "https://arxiv.org/abs/2612.20625v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.20625",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20625v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Hosein Zarini, Seyed Mohsen Kazemi",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "3D Beamforming in Space: Stacked Flexible Intelligent Metasurface for Satellite Communications",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.20187",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Replenishment lead times are a defining characteristic of inventory systems and a fundamental obstacle to learning-based control. The temporal separation between ordering decisions and their consequences makes it difficult to identify the extent to which past orders are responsible for observed outcomes. Standard model-free reinforcement learning algorithms rely on temporal proximity to propagate reward signals, a heuristic that often leads to an undifferentiated attribution of causal relations in delayed environments. For single-item, periodic-review lost-sales systems with deterministic lead times, we propose BEPG($\\lambda$), a family of policy gradient estimators that instead reads the credit structure off the inventory balance equations. The construction modifies only the return and therefore applies to any score function method. Under an exact critic, the estimators are unbiased, their variance reduction over Monte Carlo grows with the lead time, and the parameter $\\lambda$ requires no tuning. In simulations across lead times, demand distributions, and cost ratios, BEPG(0) with a state-dependent baseline outperforms REINFORCE with the analogous baseline on every instance, needs 2.83 times fewer interactions to reach the same cost, and reduces the gradient variance by more than three orders of magnitude at long lead times. It matches generalized advantage estimation with its best constant trace, without a trace parameter to tune.",
+        "abstract_url": "https://arxiv.org/abs/2612.20187v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.20187",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20187v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Nele H. Amiri, Maximiliano Udenio",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Delay-Aware Credit Assignment for Policy Gradient Methods in Inventory Control",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

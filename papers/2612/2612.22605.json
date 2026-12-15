@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.22605",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a continuous finite element method for the compressible Euler equations in which two stabilisation mechanisms act on the same nodal state. A continuous interior penalty (CIP) on the gradient jumps of the high-order approximation controls dispersion in smooth regions, with a degree-dependent coefficient informed by dispersion analysis. A nonlinear graph viscosity on a low-order subgrid, whose vertices are the high-order nodes, captures shocks: a power-law gradient-jump sensor with a compression gate concentrates it at sharp features, and the penalty is reduced where it is active. The formulation admits arbitrary polynomial degree. On quadrilaterals and hexahedra, including curved elements, we use Gauss--Lobatto--Legendre collocation with an entropy-conservative two-point flux. Formulated in entropy variables, the penalty gives a global semidiscrete entropy inequality. On triangles we use Gaussian quadrature and consistent mass. Robustness is obtained without limiting or repair of the solution: a Runge--Kutta step that produces an inadmissible density or pressure at a node or quadrature point is repeated with the viscosity augmented on a local patch, which is subcycled on quadrilaterals. The numerical assessment uses one fixed parameter set for each element family, degrees one to four on quadrilaterals, curvilinear quadratic elements in three dimensions and triangles of degree one to three. It includes a test that isolates dispersion pollution from a remote discontinuity and calculations with up to $3.6\\times10^7$ unknowns. Accuracy and computing time are compared with the continuous and discontinuous Galerkin options of the production code \\texttt{ryujin}.",
+        "abstract_url": "https://arxiv.org/abs/2612.22605v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22605",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22605v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Erik Burman",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Continuous finite elements for compressible Euler flow: high-order dispersion control and augmented subgrid viscosity",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

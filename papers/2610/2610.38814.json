@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2610.38814",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A deep lid-driven cavity has strong motion beneath the lid and a stack of much weaker eddies below it, so agreement in bulk velocity is an incomplete test of a computed flow. We examine data-free physics-informed neural networks (PINNs) for this steady two-dimensional flow and compare velocity, pressure and vorticity region by region with spectral/$hp$ and steady finite-volume solutions that use the same smoothed lid. With an established hard-constrained stream-function formulation, the PINNs reproduce the eddy stack of a cavity five widths deep for Reynolds numbers from 100 to 1000, but an error of several per cent remains, almost all of it within a tenth of a width of the two lid corners, and changes to the training move it by at most a factor of two. The cause is the polynomial factor that imposes the wall conditions. Near the lid it is proportional to the distance from the lid divided by the depth, so in a deep cavity it is small exactly where the flow is most demanding. Trained in the same way, this factor is as accurate as any other in a square cavity, degrades with Reynolds number at depth two, and fails at $\\mathrm{Re}=1000$ at depth five and at $\\mathrm{Re}=250$ at depth ten.",
+        "abstract_url": "https://arxiv.org/abs/2610.38814v4",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.38814",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.38814v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Ehsan Roohi, Christopher J. McDevitt",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Regional accuracy of physics-informed neural networks in deep lid-driven cavities",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

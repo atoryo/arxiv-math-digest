@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.19710",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Scientific imaging and simulation produce arrays that are large, multi-dimensional and costly to store, and the redundancy worth exploiting runs across all of their axes at once. Quantum-inspired methods such as matrix product states (MPS) are emerging as compressors for such data, but the existing MPS encodings inherit a restrictive geometry from their origin in quantum physics, typically requiring power-of-two dimensions. Real measurements rarely have such dimensions and must be padded before they can be compressed this way, which wastes much of what the method saves. Here we overcome this restriction and introduce the Generalized Hierarchical Block Encoding (G-HBE), which factorizes each axis into primes and assembles a balanced hierarchy of blocks, mapping an array of any shape and any number of axes onto an MPS. We benchmark it on 2D, 3D and 4D magnetic resonance data against classical compressors. Compressing a four-dimensional fMRI image as a single tensor reaches compression ratio 21.6 at matched image quality, against 3.1 when the same block is compressed volume by volume, and the gain grows with each axis kept whole. G-HBE passes zfp on all three datasets and SZ3 on the four-dimensional series, while trailing JPEG 2000 in two dimensions and TTHRESH in three and four, at compression ratio 100 by 0.09 in structural similarity in three dimensions and by 0.05 in four, so that the gap nearly halves with the added axis. Quantum-inspired compression therefore becomes available to data of any shape with G-HBE, and the advantage grows with every axis that is in the data.",
+        "abstract_url": "https://arxiv.org/abs/2612.19710v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19710",
+        "authors": null,
+        "categories": [
+          "physics.data-an",
+          "cs.IT",
+          "math.IT",
+          "physics.med-ph",
+          "quant-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19710v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Max G. Richter, Myron Theocharakis, Alan Piovesana, Aaron Sander",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Generalized Hierarchical Block Encoding for Matrix Product State Compression of Arbitrary-Dimensional Data",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

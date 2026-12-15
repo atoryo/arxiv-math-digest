@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.19349",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Entropic inequalities are a standard tool for bounding the worst-case size of join results and the intermediate results of query execution. For queries with projections, the output size OUT adds an output inequality: the output variables carry at most log OUT bits. However, existing entropic frameworks cannot fully exploit the constraint to obtain output-sensitive evaluation algorithms.\n  In this paper, we introduce recoupling, which uses the structure of the join query and given a fixing of the join variables (the separators), makes the two sides of a separation conditionally independent given their shared variables. Combined with tree decompositions, recoupling yields the cut inequalities, which are simple linear constraints that hold for every conjunctive query. By choosing the set of variables and tree decomposition(s) carefully, we obtain a hierarchy of recouplings that give increasingly tight bounds on the output size. We show that cut inequalities give tight bounds for acyclic queries when the input relations have equal cardinalities. More generally, applying the output bound to every way of re-pairing the input tuples determines the exponent of the tightest worst-case bound. We organize the inequalities into a strict hierarchy of five levels, and show that even the strongest level defined by Shannon inequalities can overestimate the worst case, even for an acyclic query.\n  Guided by the cut inequalities, we present a novel algorithm for evaluation of acyclic queries where the input can have unequal relation sizes. Our algorithm recovers the output-optimal bounds for acyclic queries with equal relation input sizes up to polylogarithmic factors, and is able to obtain provable improvements for queries (such as the four-cycle query with diagonal variables as the output) over the state-of-the-art.",
+        "abstract_url": "https://arxiv.org/abs/2612.19349v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19349",
+        "authors": null,
+        "categories": [
+          "cs.DB",
+          "cs.DS",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19349v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Hangdong Zhao, Shaleen Deep, Simon Frisk, Paraschos Koutris",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Output-sensitive Entropic Inequalities and Algorithms",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

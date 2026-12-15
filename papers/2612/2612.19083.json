@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.19083",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Physics-informed neural networks (PINNs) solve partial differential equations without a mesh, but their smooth approximations struggle with the sharp gradients and discontinuities of hyperbolic conservation laws. This study examines that difficulty on the shallow-water equations, using the one-dimensional flow-over-a-hump, the one-dimensional Stoker's dam break, and the two-dimensional radial dam break. The non-conservative and fully conservative formulations are compared in terms of field accuracy, mass conservation, and training stability. Three training strategies are proposed: a novel block Gauss-Seidel sweeping iteration over sequence-to-sequence time windows, which reduces the error accumulated across windows; and two adaptations of artificial viscosity to the shallow-water residual, a vanishing-viscosity curriculum and a compression-switched shock-capturing viscosity. In full double precision, the conservative form trains stably and gives the lowest mass-conservation error of the study ($0.0077\\%$). On the flow-over-a-hump, combining the curriculum with block Gauss-Seidel sweeping reduces the velocity error from $6.37\\%$ to $2.68\\%$ relative to a mono-domain baseline. On the dam break, the error remains concentrated at the shock across hyperparameters. However, pairing the conservative formulation with the shock-capturing viscosity is effective: it reduces the velocity error from $8.33\\%$ to $3.09\\%$ at matched depth and is the only pairing free of instability on the swept formulation-viscosity type grid. With a shock-thickness continuation during training, the same pairing reaches a depth error of $1.58\\%$ on the radial dam break, measured against a finite-volume reference. This article improves on one of the main limitations of PINNs in shock-dominated problems: the concentration of errors at the shock front.",
+        "abstract_url": "https://arxiv.org/abs/2612.19083v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.19083",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19083v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mehdi Yahiaoui, Mathieu Mullins, Azzeddine Soula\\\"imani",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Space-Time Treatment of Shock Errors in Physics-Informed Neural Networks for Dam-Break Flows with Artificial Viscosity and Block Gauss-Seidel Sweeping",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

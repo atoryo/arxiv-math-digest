@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2605.12878",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop Adam-SHANG by semi-implicitly discretizing the Adam-HNAG flow with stochastic gradients. The resulting method combines accelerated momentum, adaptive diagonal preconditioning, and gradient correction. Lagged preconditioning and coupled parameters yield a Lyapunov decay estimate for the projected method on smooth convex objectives under a weighted additive--multiplicative noise condition. The analysis gives a computable spectral stepsize and a trace-ratio alternative requiring two sums over diagonal entries, without evaluating the full gradient. Both rules adapt to the evolving metric without an external learning-rate schedule. Without additive noise, we prove an accelerated expected objective-gap bound for the spectral rule and admissible trace steps with a fixed positive safety factor. With additive noise, the bound retains an accumulated-noise term whose growth determines the rate. Convex benchmarks show fast objective reduction, and an online stress test supports the stability of lagged preconditioning. A practical extension to nonconvex neural-network training achieves lower validation loss than Adam and AdamW with a Transformer on text8. It gives faster initial progress and competitive final accuracy with ResNet-50 on CIFAR-100. The practical methods use the trace-ratio rule without an external learning-rate schedule.",
+        "abstract_url": "https://arxiv.org/abs/2605.12878v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2605.12878",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.12878v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Yaxin Yu, Long Chen, Minfu Feng",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adam-SHANG: A Convergent Adam-Type Method for Stochastic Smooth Convex Optimization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

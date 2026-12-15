@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.22162",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the count-constrained maximum-weight monophonic-convex set problem on a chordal graph $H$ with $n$ vertices. Given a designated vertex set $A\\subseteq V(H)$ and vertex weights, the goal is to compute the maximum weight of a monophonically convex set at every possible intersection size with $A$. We give an exact dynamic program on a rooted clique tree. Its boundary-compressed states retain only vertices that appear in parent or child separators; private vertices are optimized through count-indexed weight profiles. The maximum boundary size $\\beta$ is independent of the clique tree and its rooting, and equals the clique number of the subgraph induced by the non-simplicial vertices. The algorithm runs in $O(2^\\beta n^3)$ time and $O(2^\\beta n^2)$ space. Its recurrence combines child profiles by max-plus convolution and uses the fact that at most one child can be active, allowing sequential aggregation without prefix--suffix recombination. The recurrence computes the profile exactly. Any exact representation preserving all external-completion responses can require $2^\\beta(s+1)$ distinct state classes, where $s$ is the number of designated private vertices. For exact child-profile aggregation, we establish $\\Omega(n)$-bit one-way communication lower bounds, even on paths with $\\beta=2$. The fixed-cardinality decision problem is NP-complete on split graphs with nonnegative integer weights, while scalarization can miss an arbitrarily large fraction of profile entries, even on equal-weight paths. Exhaustive comparisons and exact-weight tests assess the implementation, while controlled experiments and scalability studies examine clique-tree shape and boundary size. We compare the method with the existing algorithm for unconstrained maximum-weight monophonic-convex set optimization. The project is available at https://github.com/T98764321/weighted-monophonic-convex-chordal",
+        "abstract_url": "https://arxiv.org/abs/2612.22162v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.22162",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22162v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Tian Zhang, Xiaonan Fang, Zhirong Su",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Weighted Monophonic-Convex Optimization on Chordal Graphs via Clique-Tree Dynamic Programming",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

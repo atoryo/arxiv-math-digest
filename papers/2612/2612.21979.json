@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.21979",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Deep learning methods have shown promising results in solving integer linear programming (ILP) problems. However, the widespread adoption of these data-driven methods critically depends on the availability of labeled data. Existing approaches for obtaining such data typically rely on a ``generate-then-solve\" pipeline, whose computational cost becomes prohibitive as problem size increases. To address this issue, we propose OAEG-ILP, an optimality-aware evolutionary generator that jointly produces ILP instances and high-quality candidate solutions by incorporating solution optimality into the generation process. Specifically, OAEG-ILP first constructs initial instance-label pairs from totally unimodular constraints, and then evolves the instances using two customized mutation operators, namely rotation and translation. The rotation operator tightens the feasible region and enriches the constraint structure, while the translation operator shifts these constraints to adjust instance difficulty. We establish theoretical guarantees for label optimality under strict conditions. Empirical and heuristic strategies further improve generation efficiency by replacing per-instance guarantees with empirically high optimality-preservation rates. Through instantiations for Block-Structured Integer Programming and the Maximum Independent Set problem, OAEG-ILP shows competitive performance across multiple evaluation dimensions, supporting its effectiveness and practical utility. Experiments on MIPLIB instances additionally support its extensibility to general-purpose ILPs. However, OAEG-ILP does not yet support automated operator design for broader problem classes, which will be a focus of future work.",
+        "abstract_url": "https://arxiv.org/abs/2612.21979v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21979",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21979v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Ning Li, Angi Li, Yan Liu, Congying Han, Wenzhao Liu, Tiande Guo",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimality-Aware Evolutionary Generator for Integer Linear Programming",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

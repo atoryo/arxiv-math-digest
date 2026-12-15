@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2605.01671",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Estimating the mean counterfactual outcome under a treatment rule is a central problem in causal inference and policy evaluation. Standard estimators, including inverse probability weighting (IPW), augmented IPW (AIPW), and targeted maximum likelihood estimation (TMLE), can become unstable under practical positivity violations because their targeting or weighting steps depend on inverse propensity scores. We apply the adaptive TMLE (A-TMLE) framework to this problem using a data-adaptive working model for the conditional average treatment effect (CATE), which induces a projected policy-value parameter. We derive the efficient influence function of the projected parameter and construct a one-dimensional A-TMLE fluctuation whose targeting direction is the L2 projection of the standard TMLE clever covariate onto the score space induced by the CATE working model, avoiding direct inverse propensity weighting in targeting. In simulations, A-TMLE improves finite-sample stability under practical positivity violations while remaining competitive under strong overlap. When the treatment rule is learned from the estimated CATE, cross-validated A-TMLE reduces bias and mean squared error relative to cross-validated TMLE and AIPW under weak overlap. Diagnostics show that undersmoothing reduces the discrepancy between the projected and nonparametric targets, while the Monte Carlo variance is comparable to the nonparametric efficiency bound, without persistent super-efficiency.",
+        "abstract_url": "https://arxiv.org/abs/2605.01671v3",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2605.01671",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.01671v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Yichen Xu, Mark J. van der Laan",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive Targeted Maximum Likelihood Estimation of the Mean Potential Outcome under a Treatment Rule",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

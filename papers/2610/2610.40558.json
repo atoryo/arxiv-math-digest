@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2610.40558",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Mining pools share block rewards among their members according to a payout scheme. Under block-dependent schemes, where members are paid only when the pool finds a block, a pool member can increase its revenue by withholding the blocks it finds (block withholding) or by moving its hashpower in and out of the pool (pool hopping). The most advanced withholding attacks, which adjust the hashpower devoted to the pool while withholding, such as Power Adjusting Withholding (PAW) and its generalization (T-PAW), have so far been analyzed only under a global-reset version of the proportional scheme (GRP) that pools do not use. We analyze T-PAW under the schemes used in practice: Pay-Per-Last-N-Shares (PPLNS), Proportional (PROP) and exponential-decay (EXP), and derive its exact revenues under each scheme. We show that GRP is not a reliable proxy: it overstates the gain under PROP by up to more than an order of magnitude and understates it under EXP for the original slush decay rate. We further introduce Power Adjusting Hopping (PAH), where an adversary of any size adjusts its hashpower in the pool according to the age of the current round without withholding any block, and derive its revenues in closed form. PROP is highly vulnerable to hopping, with gains close to $28\\%$ for a small adversary. EXP faces a trade-off: a slow decay invites hopping and a fast decay invites withholding. PPLNS is the most robust scheme: it is immune to hopping and yields the smallest withholding gain. Monte Carlo simulations verify our results.",
+        "abstract_url": "https://arxiv.org/abs/2610.40558v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.40558",
+        "authors": null,
+        "categories": [
+          "cs.CR",
+          "cs.DC",
+          "cs.IT",
+          "math.IT",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.40558v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mustafa Doger, Sennur Ulukus",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Power Adjusting Games Under Block-Dependent Pool Payout Schemes",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

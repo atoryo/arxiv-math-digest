@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2603.09923",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The Exponential Moving Average (EMA) is central to adaptive optimizers such as Adam. However, existing Adam-style methods exhibit suboptimal convergence rates in the zero-noise regime, rely on open-loop schedules, or require prior knowledge of smoothness constants. We propose OptEMA, a unified framework combining Adam-style first- and second-moment EMAs with corrected AdaGrad-Norm-type stepsizes for noise-adaptive convergence through trajectory-dependent feedback. It features three variants: OptEMA-F fixes both EMA coefficients, OptEMA-M adapts the first-moment coefficient, and OptEMA-V adapts the second-moment coefficient. Their stepsizes depend on the observed trajectory and do not use the noise level, smoothness constant, or iteration budget for tuning. Under smoothness and lower-boundedness of the expected objective and an unbiased oracle with conditional variance bounded by $\\sigma^2$, OptEMA-F and OptEMA-M achieve the global noise-adaptive rate $\\widetilde{\\mathcal O}(T^{-1/2}+(\\sqrt{\\sigma}+\\sigma)T^{-1/4})$, while OptEMA-V achieves $\\widetilde{\\mathcal O}(T^{-1/2}+\\sqrt{\\sigma} (1+\\sigma)T^{-1/4})$ for the expected average gradient norm without assuming bounded stochastic gradients. In the zero-noise regime, all three variants attain $\\widetilde{\\mathcal O}(T^{-1/2})$.",
+        "abstract_url": "https://arxiv.org/abs/2603.09923v5",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2603.09923",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2603.09923v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Ganzhao Yuan",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "OptEMA: Adaptive Exponential Moving Average for Stochastic Optimization with Zero-Noise Optimality",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

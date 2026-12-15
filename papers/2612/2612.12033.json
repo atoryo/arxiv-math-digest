@@ -2,7 +2,7 @@
   "arxiv_id": "2612.12033",
   "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-10T04:58:35.703095+00:00",
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We construct, for every $1 < p < \\infty$, a quasinilpotent bounded linear operator $T$ of norm at most $1$ ($\\lim_{k \\to \\infty} \\|T^{k}\\|^{1/k} = 0$, equivalently $\\sigma(T) = \\{0\\}$) on the complex Lebesgue space $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ whose only closed invariant subspaces are $\\{0\\}$ and the whole space. This generalizes the recent Hilbert-space ($\\ell^{2}$) counterexample of Anthropic to all reflexive Lebesgue spaces $1 < p < \\infty$, recovering the $\\ell^{2}(\\mathbb{N},\\mathbb{C})$ result as a special case when $p = 2$. The core of the proof adapts the finite-dimensional perturbation step (the Step Lemma) to $\\ell^{p}$-product blocks $(K^{D}, S)$ using Banach-space duality and $L^{p}$/$L^{q}$ averaging inequalities in place of Hilbert-space inner products. Iterating this step produces a tower of finite-dimensional $\\ell^{p}$-blocks whose strong limit in $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ is realized via dyadic cell bisection and row-wise Radon--Nikodym duality. By explicit isometric transport, the same quasinilpotent result holds on the standard Lebesgue space $L^{p}([0,1], \\mathbb{C})$ for all $1 < p < \\infty$, and a spectral-shift argument via Runge's theorem yields bounded operators without non-trivial closed invariant subspaces on the real spaces $L^{p}([0,1], \\mathbb{R})$ ($1 < p < \\infty$) and $\\ell^{2}(\\mathbb{N}, \\mathbb{R})$. The main complex $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ theorem and its Hilbert-space and $\\ell^{2}(\\mathbb{N},\\mathbb{C})$ corollaries have been formally verified in Lean-4 using only standard foundational axioms (the transport to $L^{p}([0,1],\\mathbb{C})$ and the real-space corollaries are proved only on paper); the formalization is publicly available at https://github.com/DaidipyaMathur/ISP-LP .",
+        "abstract_url": "https://arxiv.org/abs/2612.12033v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.12033",
+        "authors": null,
+        "categories": [
+          "math.FA",
+          "cs.LO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12033v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Daidipya Mathur, Devansh Gupta",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Quasinilpotent Counterexamples to the Invariant Subspace Problem on Reflexive $L^{p}$ Spaces",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

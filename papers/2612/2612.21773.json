@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.21773",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Byzantine fault-tolerant (BFT) consensus protocols use deterministic quorum rules, but the time at which a quorum forms is governed by stochastic network delays and by the timeouts that trigger retries. We introduce Stochastic Threshold Clocks (STCs), a timing abstraction in which a validator's clock ticks when it has collected a threshold of distinct round replies. An STC is specified by a request schedule and a per-peer reply distribution. Under one-shot broadcast at round entry, quorum formation is an order statistic: in the BFT scaling, with all peers eligible and reply probability $p>2/3$, the tick time concentrates at a quantile of the per-peer reply distribution, while silent Byzantine peers can force a validator to wait for every remaining reply. We then study retries with initial timeout $\\theta$ and backoff factor $b$, which multiplies successive waiting intervals. Retries add traffic, which can make replies less likely or slower. We model this feedback at equilibrium and cap the effective load at a prescribed request-rate budget. Under continuity, finite-mean, and minimum-delay assumptions, the Critical Timeout Theorem gives a boundary $\\theta_c(b)$. Below this timeout boundary, generated request traffic meets or exceeds the budget at every equilibrium. Above it, at least one equilibrium has a request rate below the budget. When the load cap exceeds $m/d_0$, where $m$ is the number of peers and $d_0$ is the minimum round-trip time, we give an explicit timeout bound sufficient to keep the equilibrium load below the cap; for periodic retries, we also prove an explicit lower bound on the critical timeout. We compare predicted quorum waiting times, request counts, and equilibrium request rates with agent-based simulations. Analysis of one-way delay measurements illustrates how to choose retry timeouts from the predicted time to collect a quorum.",
+        "abstract_url": "https://arxiv.org/abs/2612.21773v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21773",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21773v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Sebastian M\\\"uller, Alexandre Reiffers-Masson",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stochastic Threshold Clocks: Quorum Quantiles and Critical Retry Timeouts",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

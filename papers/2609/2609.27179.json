@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2609.27179",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the challenging problem of distribution-free sequential changepoint detection for independent observations with unknown and \\emph{completely unrestricted} pre- and post-change laws. For over two decades, the primary existing solution for this problem has employed Vovk's conformal test martingales and associated CUSUM/SR detectors, which control the probability of false alarm (PFA) and the average run length (ARL) respectively. The majority of these works focus on validity, with statistical efficiency usually left for simulations. We develop a comprehensive theory of how conformal p-values behave under non-exchangeable data with a changepoint at an unknown time $T$. We use this to analyze the post-change growth and resulting detection delays, and find that existing methods are provably suboptimal, and can lead to delays that are $\\Omega(T)$ and $\\Omega(\\sqrt{\\text{ARL}})$ for PFA and ARL control respectively. We construct new conformal e-processes and e-detectors with learned scores and show that for any distribution pair with positive finite KL divergence, our methods asymptotically achieve $\\log T/\\mathrm{KL}$ delay for PFA control and $\\log\\mathrm{ARL}/\\mathrm{KL}$ delay (with a sharp leading constant of 1) in a suitable double-array framework, which are both proven to be minimax optimal. Simulations illustrate the large empirical benefits of our new approach.",
+        "abstract_url": "https://arxiv.org/abs/2609.27179v3",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.27179",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.ME",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.27179v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Swapnaneel Bhattacharyya, Aaditya Ramdas",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal distribution-free sequential change detection with conformal martingales",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

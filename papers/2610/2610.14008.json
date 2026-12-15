@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2610.14008",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This study investigates generalized boundary representations and transfer learning for physics-informed neural-network (PINN) estimation of spatially varying convective heat transfer coefficients (HTCs) in jet impingement cooling. Piecewise-linear (PWL) and neural-network boundary estimators are inferred from transient interior-temperature measurements and evaluated against two-dimensional slot-jet CFD-CHT reference HTC profiles at Reynolds numbers of 5000, 10000 and 15000. A discrete Adjoint-FEM formulation with $H^1$-seminorm gradient regularization provides an independent benchmark. Transfer learning is investigated between noise levels at the same Reynolds number and from a controlled Gaussian-profile problem to CFD-CHT targets at different Reynolds numbers. Noisy cases were repeated over three noise realizations and three seeds. For the Re = 5000 target with 5% noise, quadratic, PWL, and neural-network PINNs achieve HTC-profile errors of 12.9 +/- 0.5%, 4.6 +/- 0.6%, and 4.1 +/- 0.3%, and the generalized PINNs reach 3.8-4.2% at Re = 10000 and 15000. They are more accurate than the PWL Adjoint-FEM reconstruction (5.4-5.5%) but need 1.4-4.1 times its computing time. Transfer learning reduces the mean PINN target-training time by 48-59% for fixed-Reynolds-number transfer, with lower errors than scratch training, and by 46-78% for Gaussian-to-CHT transfer, with errors within 0.6 percentage points; every transferred PINN reaches the Adjoint-FEM error within 520 s, less than the 724-928 s of Adjoint-FEM. Tests with reduced-model data and with a flow-cooled side wall show that the remaining Adjoint-FEM error is due mainly to regularization and sparse data rather than to the reduced model. Generalized PINN representations thus accommodate spatially varying HTC profiles without a prescribed quadratic form, and transfer learning substantially reduces the cost of repeated inverse estimation.",
+        "abstract_url": "https://arxiv.org/abs/2610.14008v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.14008",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.CE",
+          "cs.NA",
+          "math.NA",
+          "math.OC",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.14008v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Pradipan Maitra, Jariful Hassan, Arijit Hazra",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Generalized PINN-Based Inverse Estimation of Spatially Varying Heat Transfer Coefficients with Transfer Learning",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.20602",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Frank-Wolfe provides a simple way to optimize over a convex hull without projecting onto the constraint set, yet it can require many iterations even for well-conditioned objectives. Its interpretation as an approximation to Broximal Gradient Descent [1, 2] suggests improving the local feasible region used to choose an update. Building on this idea, we introduce Projected-Vertex Descent (PVD) for smooth convex optimization over the convex hull of explicitly available points. At each iteration, the method projects these points onto a norm ball and selects a projected endpoint minimizing the linear model. The radius is chosen by maximizing a guaranteed objective decrease, which can be computed together with the endpoint in a single scan. Our analysis connects the resulting progress to the geometry of points representing the solution, refining earlier solution-geometry bounds [3] to obtain an $O(1/k)$ rate in any norm without dependence on the global diameter. Under strong convexity, projected-hull coverage yields linear convergence, both when the minimizer is supplied and when supplied points adequately surround it. In the supplied-minimizer case, on a constructed simplex family, PVD reaches a prescribed accuracy in $O(\\log d)$ updates while ordinary Frank-Wolfe requires at least $d$, even with exact line search. The dependence on solution geometry is essential: matching examples exhibit sublinear convergence, and further counterexamples show that radius selection alone cannot always restore a linear rate. Numerical comparisons on the constructed examples and regularized experimental design problems examine how these theoretical advantages translate into observed performance.",
+        "abstract_url": "https://arxiv.org/abs/2612.20602v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.20602",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20602v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Hanmin Li, Laurent Condat, Peter Richt\\'arik",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "From Frank-Wolfe to Projected-Vertex Descent",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

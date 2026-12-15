@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.19607",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Many natural materials resist the nucleation and growth of cracks and keep carrying load once cracks have formed. Designing engineered structures that do the same is a perilous game, because their fracture response is sensitive to small changes in geometry and material. Unfortunately, the adjoint gradients that guide computational design are blind to competing crack patterns, so improving a design to resist one pattern can cause another to emerge. Nor do they account for the work gained by delaying the sudden force drops that cracks cause. We introduce Memory-Aware Gradient Enhancement (MAGE), which addresses both without additional simulations or surrogate objectives. MAGE remembers the gradients of recently simulated crack patterns, so that a design update does not trade one pattern for another, and adds to the gradient an estimate of the work gained by delaying each force drop. Across three benchmarks, MAGE designs improve the worst-case work of fracture by 31 to 72% over designs optimized with adjoint gradients alone, under up to one hundred random strength fields on body-fitted meshes. All three delay force drops, by postponing the first crack, arresting a crack in a void or carrying load through a second path. In one benchmark, the MAGE design delays its first crack until the material strength is reached at five sites rather than one, and the strength fields then select among the resulting crack patterns.",
+        "abstract_url": "https://arxiv.org/abs/2612.19607v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19607",
+        "authors": null,
+        "categories": [
+          "cs.CE",
+          "cond-mat.mtrl-sci",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19607v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Igor Kuszczak, Gawe{\\l} Ku\\'s, Federico Bosi, Miguel A. Bessa",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Memory-aware gradient enhancement for fracture-resistant topology optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

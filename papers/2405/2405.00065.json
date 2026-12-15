@@ -1,0 +1,54 @@
+{
+  "arxiv_id": "2405.00065",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A function class is upper-linearizable if, after a suitable action is played at the current point, the reward of every comparison point is bounded by a linear function built at that point, up to an approximation factor. Concave functions and many classes of up-concave and DR-submodular functions have this property, and it reduces online maximization of such rewards to online linear maximization. We develop this framework when the played action may be random and the rewards may take either sign. One transfer theorem converts the regret of any online linear learner whose guarantee holds for all comparator sequences at once into approximation regret for the original rewards. It holds against adversaries that react to past actions and observations, for comparators chosen in hindsight, and for static, dynamic, interval, and offline benchmarks. We then describe the observations that each construction requires and obtain regret bounds under first-order, zeroth-order, semi-bandit, and bandit feedback. A projected base learner adapts at once to the horizon, the path length of the comparator, the scale of the gradients, and heavy-tailed noise. The examples include concave functions, monotone and non-monotone up-concave functions, DR-submodular functions over down-closed sets with random actions, quadratic and cubic DR-submodular polynomials, weakly $\\theta$-up-concave functions, and tilted-convex functions with rewards of either sign. We also show that the nonnegativity assumption of the DR-submodular examples cannot be dropped in general, and we give a baseline-relative guarantee that covers signed rewards in those classes.",
+        "abstract_url": "https://arxiv.org/abs/2405.00065v5",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2405.00065",
+        "authors": [
+          "Mohammad Pedramfar",
+          "Vaneet Aggarwal"
+        ],
+        "categories": [
+          "math.OC",
+          "cs.CC",
+          "cs.LG",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2405.00065v5",
+        "primary_category": "math.OC",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mohammad Pedramfar, Vaneet Aggarwal",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2024-04-27T06:19:30Z",
+        "title": "From Linear to Linearizable Online Optimization: Random Actions, Adaptive Adversaries, and Feedback Models",
+        "updated_at": "2026-12-12T08:18:24Z",
+        "version": 5
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

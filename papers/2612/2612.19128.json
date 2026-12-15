@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.19128",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "How many bits must a trained sequence model store to predict well? We define the finite-bit predictive capacity $C_\\varepsilon(n,k)$ as the smallest number of stored bits $W$ for which the minimax excess log-loss rate of a predictor trained on $n$ tokens is at most $\\varepsilon$, over stationary order-$k$ Markov sources on $V$ symbols whose transition probabilities are at least $\\eta$. The family has dimension $d=V^k(V-1)$. We conjecture that the minimax excess rate is of order $\\min\\{\\log V, d/n+2^{-2W/d}\\}$, which places the storage threshold at $W\\approx(d/2)\\log_2(n/d)$ bits: the Shannon form of $d$ dimensions at signal-to-noise ratio $n/d$. Numerical experiments support the conjecture. An explicit lattice scheme reproduces both terms and the threshold for $d$ from 1 to 48, and for binary independent sources an exact Bayes lower bound and a worst-case upper bound agree within a factor of 3.5. For transformers whose context window equals the source order, lower bounds for the core problem carry over unchanged, and a compiled construction is expected to match them within $O(d)$ bits. Trained, uniformly quantized transformers instead store 120 to 7,300 times more bits than the lattice scheme at equal risk, a factor that falls as the training set grows and is about 1.4 to 3.6 times their parameter count divided by $d$. The rate is stated as a conjecture with a proof outline. The results concern a declared source family and do not determine the entropy rate of natural language or the capacity of a deployed model.",
+        "abstract_url": "https://arxiv.org/abs/2612.19128v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.19128",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19128v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mustafa Ergen",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Finite-Bit Predictive Capacity for Sequential Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.19098",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Providers watermark the outputs of large language models partly so that a model distilled from those outputs inherits a detectable trace. We ask what happens when a student is distilled from several watermarked teachers, each holding an independent secret key: do the watermarks superpose, and can each still be detected? We give a model in which the question has a sharp answer. Independent keys never interfere: in the student, teacher $i$'s signal is its single-teacher signal scaled by the weight $\\alpha_i$ the student gives to teacher $i$. All $K$ watermarks therefore remain detectable, and the only cost is dilution, whose size depends on the watermark and on the student. (i) For red--green watermarks with bias $\\delta$ and a common base model, a token-mixing student needs $\\Theta(\\log(1/\\eta)/(\\alpha_i^2\\delta^2))$ tokens at false-positive rate $\\eta$ and constant power; with $K$ equal teachers the cost is quadratic in $K$. (ii) For every watermark and every student in our class, $\\Omega(\\log(1/\\eta)/(\\alpha_i H))$ tokens are necessary, where $H$ is the per-token entropy; under token mixing, $\\Omega(\\log(1/\\beta)/\\alpha_i)$ are also necessary for miss rate $\\beta$. (iii) When the per-token min-entropy is large, a distortion-free watermark (the Gumbel scheme) with a tail-count detector attains these bounds up to constants, so it dilutes linearly, not quadratically. (iv) A perfect student, which reproduces the mixture of the teachers' document distributions, does not superpose the watermarks but segregates them: each document carries one full-strength watermark, no detector finds teacher $i$ in a single document with probability much above $\\alpha_i$, and the total cost is linear in $1/\\alpha_i$ up to a logarithm. Thus $n$ student tokens can identify $\\Theta(\\sqrt{n})$ equally weighted red--green teachers under token mixing, up to logarithms, against nearly $n$ for Gumbel teachers.",
+        "abstract_url": "https://arxiv.org/abs/2612.19098v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19098",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.CR",
+          "cs.IT",
+          "math.IT",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19098v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Jiayu Li",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

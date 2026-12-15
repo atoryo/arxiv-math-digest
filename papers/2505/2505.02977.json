@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2505.02977",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Incomplete Cholesky (IC) is a common memory-efficient preconditioner for large graph Laplacian systems, but classical IC can break down on irregular graphs. Approximate Cholesky (AC) addresses this with randomized dropping that is provably breakdown-free. Its stochastic fill-in pattern, however, resists static parallelization, creating a \"setup bottleneck.\" We present ParAC, which parallelizes the AC sampling rule of Gao, Kyng, and Spielman using dynamic dependency tracking and architecture-aware memory management to execute it efficiently on CPUs and GPUs while preserving its numerical updates. Total time-to-solution speedups over deterministic IC reach $57.3\\times$ on CPU and $52.2\\times$ on GPU. Algebraic multigrid (AMG) generally remains preferable on structured PDE discretizations. On the irregular graph Laplacians tested, ParAC is up to $7.2\\times$ faster than AMG on CPUs and $6.0\\times$ faster on GPUs. On 200 heterogeneous SDDM systems, ParAC converges on every instance, whereas the AMG solvers fail on 15 and 19, on CPU and GPU, respectively.",
+        "abstract_url": "https://arxiv.org/abs/2505.02977v5",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2505.02977",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "cs.DS",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2505.02977v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Tianyu Liang, Chao Chen, Yotam Yaniv, Hengrui Luo, David Tench, Xiaoye S. Li, Aydin Buluc, James Demmel, Jie Chen",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Tackling Parallelization Challenges of Randomized Preconditioners With Dependency Tracking",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

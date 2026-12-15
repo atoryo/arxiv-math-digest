@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.20362",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "People who write proofs, or learn to write them, rarely get feedback on each step. Proof assistants give it, but the proofs they check are often hard to read. Kurt is a proof language in which a proof is readable, structured and checked at the same time. Each line states one claim. Blocks for assumptions, cases, arbitrary objects and witnesses are indented, so the structure of the argument is visible on the page. Kurt checks every line and reports why it holds. The author of the proof does not have to write these reasons, but may add them as comments. When a line does not follow, Kurt says which premise is missing. The rules of logic and mathematics are plain-text theory files written in Kurt. Even the grammar is declared there. The logic is classical, order-sorted first-order natural deduction with schematic rules and a few extensions. A search finds each step and records a certificate, which a separate kernel checks again. The implementation is tested with adversarial regression files, a differential run of search against kernel, a semantic oracle in random order-sorted models and an export of whole proofs to Lean 4. In Lean with Mathlib, 380 of the 381 axioms of Kurt's standard theories are proved (the missing one is about Riemann integrals). We argue that as machines get better at finding proofs, it matters more that people can read and understand them, one step at a time. Kurt is made for this reader, whether the proof comes from a person or a machine. The author has developed Kurt since 2016, up to a working checker with the proof blocks, the search and some of the theory files. Since September 2026, AI coding agents have extended it together with the author, adding the kernel, the sorts and the editor support, among other things. We close with ten open problems for readers, from Zorn's lemma to algebraic geometry.",
+        "abstract_url": "https://arxiv.org/abs/2612.20362v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.20362",
+        "authors": null,
+        "categories": [
+          "cs.LO",
+          "cs.PL",
+          "math.HO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20362v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Stefan Harmeling",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

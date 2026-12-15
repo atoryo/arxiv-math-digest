@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.20131",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Nonconvex quadratically constrained quadratic programs (QCQPs) arise throughout power systems, control, signal processing, and machine learning, yet remain expensive to solve globally because initial convex relaxations can be weak and branch-and-bound trees can be large. This work proposes Learning-Augmented Partitioning (LAP), a hierarchical framework that learns effective instance-specific variable-domain partitioning policies. LAP first predicts variable-importance scores that induce sparse refinement patterns and then uses a policy-conditioned surrogate to score candidate policies according to their predicted effect on the initial relaxation bound. At test time, LAP selects and applies one policy before downstream optimization begins, strengthening the initial relaxation while avoiding repeated solver evaluations. On generic bilinear and QCQP benchmarks with up to 50 variables and 262 quadratic terms, LAP reduces the root-node effective optimality gap by up to $19.2\\times$ and end-to-end runtime by up to $3.38\\times$ relative to the solver's default configuration. LAP is further evaluated on AC optimal power flow benchmark networks containing up to 1,813 variables and 2,234 distinct quadratic terms. On IEEE 118-bus instances, LAP reduces the optimality gap at the solver time limit from $23.7\\%$ to $10.9\\%$. These results demonstrate the effectiveness of learned partitioning for both generic and large, structured nonconvex optimization problems.",
+        "abstract_url": "https://arxiv.org/abs/2612.20131v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.20131",
+        "authors": null,
+        "categories": [
+          "cs.AI",
+          "cs.SY",
+          "eess.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20131v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Dekang Meng, Harsha Nagarajan, Mathieu Tanneau, Russell Bent, Pascal Van Hentenryck",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "LAP: Learning-Augmented Partitioning for Accelerating Global Optimization of Nonconvex QCQPs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2607.20378",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Kolmogorov-Arnold networks (KANs) mitigate the spectral bias of multilayer perceptrons, because their spline activations are aligned with the piecewise-polynomial bases of classical discretisations. However, the way an equation is cast into a loss is as decisive as the choice of approximator: strong-form residuals require high-order derivatives, the energy form is restricted to self-adjoint operators, and boundary-integral forms require a known fundamental solution. We propose PG-KINN, a Petrov-Galerkin formulation in which the trial space is a KAN and the test space is an independent continuous finite-element space. Its key ingredient is the loss: the weak residual is measured in the discrete dual norm of the test space, which for symmetric problems equals the energy norm of the Galerkin projection of the error. A lagged tangent Gram matrix extends this loss to finite elasticity as a Newton decrement, an unfitted test space treats complex domains without body-fitted meshing, and a regularised optimal test norm sharpens coefficient identification, where we prove the loss immune to the trivial-solution collapse of energy-based formulations. On benchmarks spanning crack singularities, stress concentration, Neo-Hookean hyperelasticity, a bi-material interface, complex geometries and the identification of conductivity and Darcy permeability fields, PG-KINN consistently outperforms state-of-the-art KAN-based strong- and energy-form solvers at identical network sizes, with gains reaching an order of magnitude; on non-self-adjoint advection-diffusion it surpasses the Galerkin finite-element solution on the same mesh. Ablations identify the dual norm as the source of these gains. These results establish Petrov-Galerkin KANs as a robust and accurate route for AI-based computational mechanics.",
+        "abstract_url": "https://arxiv.org/abs/2607.20378v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2607.20378",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2607.20378v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Amirhossein Sadr, Nima Soltani, Sima Naraghi, Vahideh Moghtadaiee, Aida Pakniyat, Dara Rahmati, Saeid Gorgin, Kourosh Parand",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "PG-KINN: A Physics-Informed Petrov-Galerkin Kolmogorov-Arnold Network for Solving Forward and Inverse PDEs",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

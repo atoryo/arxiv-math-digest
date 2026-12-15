@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2603.18938",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study contextual bandits with finitely many actions in which the conditional mean reward of each arm follows a single-index model with an unknown arm-specific index direction and a nonparametric link function. Our goal is to quantify uncertainty in the index directions, which describe how covariates influence arm-specific rewards, and in the conditional mean rewards associated with different actions and covariate profiles. Statistical inference is challenging because rewards are observed selectively under adaptive allocation, resulting in dependent observations and potentially diminishing information about individual arms. We propose K-SIEGE, a kernelized $\\varepsilon$-greedy algorithm that combines Stein-based index estimation with inverse-propensity-weighted kernel ridge regression for the unknown link functions. At prespecified horizons and with a known context score, we establish asymptotic normality and confidence regions for the index directions, along with finite-sample estimation error bounds. For the link functions, we develop asymptotically valid confidence intervals, under explicit conditions on the regularization sequence, for fixed evaluations and other prespecified functionals, accounting for the uncertainty introduced by estimating the indices and its dependence on kernel regression. We also establish confidence intervals for conditional mean rewards at fixed covariate profiles. Simulations and a real-data application illustrate the finite-sample performance of the proposed methods.",
+        "abstract_url": "https://arxiv.org/abs/2603.18938v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2603.18938",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2603.18938v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Sakshi Arya, Satarupa Bhattacharjee, Bharath K. Sriperumbudur",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Kernel Single-Index Bandits: Estimation, Inference, and Learning",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

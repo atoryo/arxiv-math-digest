@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2608.02406",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce a unified framework for the error analysis of generative diffusion models based on the entropy production rate of a forward and backward diffusion process pair. Using continuous-time marginal equations, the rate admits a closed velocity form identity whose time integral decomposes the terminal Kullback--Leibler (KL) divergence into an initialization error, a score approximation error, and a time discretization error. Via strong backward error analysis, our framework yields a sharp convergence rate of $\\mathcal{O}(n h^2)$ for the Euler--Maruyama sampler in dimension $n$ with step size $h$, improving upon the $\\mathcal{O}(n h)$ rates typically obtained from Girsanov path-space analyses and reducing the iteration complexity to $\\mathcal{O}(\\sqrt{n})$. Furthermore, our framework unifies score-based SDEs, probability flow ODEs, flow matching, and stochastic interpolants by varying the sampler diffusion within a single inequality, revealing the trade-off between deterministic and stochastic sampling. Numerical experiments confirm the predicted scaling with step size, dimension, score error, and terminal time.",
+        "abstract_url": "https://arxiv.org/abs/2608.02406v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.02406",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.02406v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Han Wu, Zhiwen Zhang",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Unified Kullback--Leibler Divergence Analysis of Generative Diffusion Models via Entropy Production Rate",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.19924",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We analyze a two-point zeroth-order stochastic gradient descent (ZOSGD) method for minimizing a smooth objective function when only the noisy function values can be queried, where the variance of the observation noise may depend on the query point. We approximate the ZOSGD iterates by a stochastic differential equation (SDE) whose coefficients are determined by the bias of the gradient estimate and the variance of the observation noise. We bound the distance between their marginal laws on finite horizons in terms of the bounded Lipschitz metric. With suitable regularity conditions, we show that the laws of their paths are also close under this metric, and the long-term behavior of the ZOSGD is characterized by the limiting distribution of the same SDE, which is easier to analyze. Conversely, by tuning coefficients of the SDE to satisfy a desired property, we can determine how to tune the step sizes and perturbation radius for ZOSGD so that the latter enjoys the same property. In particular, the SDE can be chosen as the gradient flow or as the overdamped Langevin dynamics, so that the ZOSGD iterates converge to the minimizer or to a Gibbs distribution.",
+        "abstract_url": "https://arxiv.org/abs/2612.19924v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.19924",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19924v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Yanwei Jia, Du Ouyang",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "SDE Approximation of Zeroth-Order Stochastic Gradient Descent: Finite-Time Error Bound and Long-Time Agreement",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

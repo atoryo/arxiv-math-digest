@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.22749",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Merton's optimal consumption-investment problem under Heston stochastic volatility admits no known closed-form solution when the risk premium is held constant and intermediate consumption is considered. Using Bellman's principle of optimality, we reformulate the problem as a Hamilton--Jacobi--Bellman (HJB) equation with a terminal condition. We then approximate its solution with neural networks (NNs), trained in a physics-informed manner to satisfy the HJB equation and its terminal condition. Unlike existing neural HJB solvers, our method requires neither trajectory-based sampling nor artificial boundary conditions on the truncated domain. We instead use the distributional properties of the variance process to restrict it to a bounded region where the lack of a boundary condition has negligible effect on the solution. The resulting solution is valid across a range of initial volatility states rather than at a single fixed state. Alongside a standard multilayer perceptron, we employ the Fourier Learning Machine, an NN architecture that represents a non-harmonic Fourier series with learnable frequencies. On the two special cases that have exact solutions, both architectures approximate the ground truth accurately. On the general problem the NN approximation and Monte Carlo-simulated results agree very closely, indicating a self-consistent solution. Our approximated solution suggests that volatility strongly affects the risk-taking but weakly affects the consumption rate, for both a risk-tolerant and a risk-averse investor.",
+        "abstract_url": "https://arxiv.org/abs/2612.22749v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22749",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22749v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mominul Rubel, Adam Meyers, Gabriel Nicolosi",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Merton's consumption-investment problem under Heston stochastic volatility: a physics-informed neural solution",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

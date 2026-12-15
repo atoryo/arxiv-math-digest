@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.21154",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Average precision, the area under the precision-recall curve, is routinely reported for scoring classifiers, usually without a measure of uncertainty. We view the value computed by software such as scikit-learn as the plug-in estimator of a functional of the joint distribution of score and label. This view gives three tools. Confidence intervals: under continuity of the score and a prevalence strictly between 0 and 1, the estimator is asymptotically normal with an explicit influence function, and the plug-in interval has asymptotic coverage $1-\\alpha$. Test-set sizes: for an i.i.d. test set, $0.4\\{\\Phi^{-1}(1-\\alpha/2)/\\varepsilon\\}^2$ expected positives give half-width at most $1.19\\varepsilon$ for every distribution; no such rule exists in the sample size $n$ alone, because the variance grows like $1/\\pi$ as the prevalence $\\pi\\to0$. Computation: the standard error costs $O(n\\log n)$ operations, 250-800 times faster than a bootstrap with 1000 replications. The theory is new for average precision with continuous scores. The functional is not Hadamard differentiable; we truncate at a small recall level and let the level go to zero. For the worst-case factor $\\Psi_1=\\sup(\\pi\\times\\mathrm{variance})$ we prove $0.3537\\le\\Psi_1\\le9/16$ and conjecture $\\Psi_1<0.40$. In simulations the intervals cover 94.3-95.3% at the planned sizes; a bank telemarketing example illustrates the rule.",
+        "abstract_url": "https://arxiv.org/abs/2612.21154v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21154",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21154v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Wenxin Jiang",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Statistical Views on Average Precision: Confidence Intervals and Test-Set Sizes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

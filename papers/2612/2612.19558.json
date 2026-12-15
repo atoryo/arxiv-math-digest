@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.19558",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Constrained optimization hides an underlying discrete structure known as the active set, the subset of inequality constraints that hold as equalities at the solution. We present a quadratic unconstrained binary optimization (QUBO) framework for the identification of this active set. The formulation has two useful properties in the context of quantum optimization. First, the constraints do not enter the QUBO as a soft penalty for violation, so there are no penalty parameters to tune. Second, binary encoding is applied exclusively to the dual variables (Lagrange multipliers), while the primal variables remain continuous, thereby preserving the precision of an accepted solution. The dual variables obtained from QUBO indicate the active set. The exact primal-dual solution is then recovered by a linear solve and verified against the KKT conditions of the original quadratic program (QP). The framework also extends to nonconvex and nonlinear programs (NLP) through difference-of-convex and sequential quadratic programming (SQP). We test the framework on a set of constrained QP benchmark problems with up to 514 constraints, support vector machines, Lasso and Huber regression, and model predictive control (MPC) problems. All experiments use simulated annealing as the QUBO solver. All 111 benchmark problems were certified optimal. Random active sets drawn with the same budget did not reproduce these results. This shows that exploiting the active set information offers a promising pathway toward scalable quantum optimization without requiring the discretization of primal variables or the introduction of penalty terms.",
+        "abstract_url": "https://arxiv.org/abs/2612.19558v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.19558",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19558v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Deepshika Dutta, M. M. Faruque Hasan",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Penalty-Free QUBO for Constrained and Continuous Quantum Optimization using Active Sets",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

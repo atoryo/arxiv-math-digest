@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.19111",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Recovering information stored in DNA requires clustering noisy sequencing reads by their originating strands before consensus reconstruction. At archive scale, hundreds of millions of reads must be grouped despite insertion, deletion, and substitution errors, making exhaustive pairwise comparisons infeasible and individual similarity representations susceptible to missed matches. We introduce GACHA, an adaptive randomized clustering algorithm that discovers complementary same-source relationships through repeated, independently randomized similarity orderings. In each pass, GACHA samples representatives from current clusters, constructs error-tolerant multi-strobe keys, and examines only nearby representatives after sorting. A cluster-size-dependent neighborhood budget prioritizes smaller, potentially incomplete clusters, while a cascade of blocked k-mer signatures and thresholded edit-distance verification limits expensive comparisons. Accepted matches are merged through union-find, progressively reducing the search space in subsequent passes. This combination of repeated randomized candidate discovery and size-adaptive agglomeration avoids exhaustive pairwise search and supports efficient GPU parallelization. Across four real Illumina and Nanopore DNA storage datasets, GACHA achieves median Accuracy(0.95) of at least 0.978 and a 14-fold geometric-mean speedup over the fastest competing method for each dataset. On a synthetic 1 GB retrieval benchmark comprising approximately 370 million reads, it completes the clustering stage in 44 seconds, 762 times faster than the fastest completed baseline, while maintaining at least 99.99% clustering accuracy. These results demonstrate that adaptive randomized neighborhood search provides an effective algorithmic foundation for accurate, large-scale clustering of noisy DNA reads.",
+        "abstract_url": "https://arxiv.org/abs/2612.19111v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19111",
+        "authors": null,
+        "categories": [
+          "q-bio.GN",
+          "cs.ET",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19111v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Puru Sharma, Hugo Maximus Lim, Zhenhao Gu, Care Greene Lee, Quinn Chua, Gary Goh Yipeng, Weng-Fai Wong",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "GACHA: Adaptive Randomized Neighborhood Search for Clustering Noisy DNA Storage Reads",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

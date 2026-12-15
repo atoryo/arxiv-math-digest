@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.21871",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Coordinating flexibility from energy communities (ECs) in low-voltage distribution networks (LV-DNs) to address congestion and voltage issues in medium-voltage DNs (MV-DNs) requires aligning EC objectives with network needs. This paper proposes a bilevel coordination model in which the MV-DN operator sets flexibility remuneration prices to incentivize ECs to adjust their operation. The upper level minimizes MV-DN operating costs, including flexibility procurement to manage congestion and reduce PV curtailment, while each EC minimizes its net operating cost by scheduling demand, PV generation, and battery storage, accounting for grid exchanges, remuneration, user flexibility costs, and LV-DN constraints. To handle discrete lower-level decisions, we develop a logic-based Benders decomposition (LBBD) method using affine optimality cuts derived from lower-level value functions and optimal flexibility responses, without relying on duality. For larger systems, two scalable LBBD formulations (I-II) introduce DN approximations to reduce computational complexity while preserving the bilevel coordination structure. We evaluate the methods on IEEE 13- and 33-bus MV-DNs connected to the CIGRE 18-bus system and reduced IEEE European LV-DNs, respectively. Across 30 scenarios varying EC configurations and congestion conditions, the LBBD method converges in a finite number of iterations while preserving discrete decisions. Both scalable formulations reduce computation time while maintaining small objective deviations relative to the formulation, with LBBD-II achieving the greatest computational savings. The comparison with bid-based, ADMM, and nodal pricing approaches shows that similar objective values can conceal differences in flexibility pricing and provision patterns, whereas the bilevel framework endogenously captures the interdependence between remuneration decisions and optimal EC responses.",
+        "abstract_url": "https://arxiv.org/abs/2612.21871v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.21871",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21871v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Fernando Garc\\'ia-Mu\\~noz, Jos\\'e Pablo Chaves-\\'Avila, Matteo Troncia",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Decomposition Algorithm for Bilevel Price-Flexibility Coordination Between a Distribution System Operator and Energy Communities with a Mixed-Integer Follower",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

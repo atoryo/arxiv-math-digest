@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.20297",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Wireless decentralized federated learning (DFL) is fundamentally limited by heterogeneous neighborhood links. Multicast is throttled by the weakest receiver, while private-only transmission leaves weak neighbors with stale model coordinates and undermines consensus formation. In this work, we develop a learning-aware rate splitting framework for DFL in which each device sends a common coordinate set to all scheduled neighbors and private refinements to selected receivers. A rotating common-stream reservation guarantees bounded coordinate staleness under regular scheduling, while the private streams target the remaining stale coordinates according to learning and mixing importance. Robust rates determine the delivered coordinate counts, and reversible mixing weights satisfy detailed balance with respect to the data weights, preserving the data-weighted network average. We derive the link priorities from the marginal reduction in communication error and establish a convergence bound that isolates optimization, quantization, and staleness effects. The analysis yields an explicit stability condition coupling the residual missing fraction, refresh interval, and graph spectral gap. Numerical experiments verify that our scheme obtains significant improvements in the learning-efficiency tradeoff.",
+        "abstract_url": "https://arxiv.org/abs/2612.20297v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.20297",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20297v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mehdi Karbalayghareh, David J. Love, Christopher G. Brinton",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

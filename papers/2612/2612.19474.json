@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.19474",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper studies network utility maximization under restless Markovian bandit feedback. The system consists of a collection of mutually interfering channels, each associated with a queue. In every time slot, a controller admits data into the queues and selects a single channel for service. The service provided by the selected channel is unknown when the scheduling decision is made and is observed only after that decision. Each channel state evolves according to an independent restless Markov chain with unknown transition dynamics and continues to evolve even when the channel is not selected. The objective is to maximize a concave utility function of the long-term admission-rate vector while maintaining queue stability. We develop a UCB-based algorithm that combines Lyapunov drift-plus-penalty optimization with regenerative-cycle sampling. The algorithm learns the stationary mean service rates without estimating the full transition matrices and incorporates these estimates into queue-aware admission and scheduling decisions. Over a horizon of $H$ slots, the algorithm achieves an $\\mathcal{O}(\\log(H)/\\sqrt{H})$ utility gap, relative to the optimal stationary state-oblivious stabilizing policy, and a deterministic queue size bound of $\\mathcal{O}(\\sqrt{H})$, which implies rate-stability. The algorithm does not require knowledge of the stationary mean service rates or transition matrices, but uses a known positive lower bound on the spectral gaps of the Markov chains.",
+        "abstract_url": "https://arxiv.org/abs/2612.19474v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.19474",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19474v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mevan Wijewardena, Michael J. Neely, Bhaskar Krishnamachari",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Network Utility Maximization under Restless Markovian Bandit Feedback: State-Oblivious Learning with Queue Stability",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

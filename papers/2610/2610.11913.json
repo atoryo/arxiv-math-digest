@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2610.11913",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the problem of formally verifying the computation of the vertices of a polyhedron using a proof assistant. Rather than proving the correctness of the implementation of a vertex-enumeration algorithm, we develop a method that certifies that the points returned by existing enumeration software are exactly the vertices of the polyhedron.\n  The cornerstone of our method is a new criterion to check that no vertex is missing, based on an abstract simplicial complex that generalizes a triangulation of the normal fan of the polyhedron. Numerical computations are often the most expensive part of computations in proof assistants. A significant advantage of our criterion is to reduce numerical computations essentially to testing membership of the computed points to the polyhedron, while the other steps are cheap combinatorial tests.\n  We implement the certification method and prove its correctness in the proof assistant Rocq. We experiment with it on a variety of polyhedra, including Birkhoff polytopes, cross-polytopes, cubes, permutahedra, hypersimplices, and high-dimensional polytopes involved in the disproof of the Hirsch conjecture. Our experiments show that certification is typically 1.5x to over 5x faster than vertex enumeration by the state-of-the-art C implementation lrslib of the reverse search method.",
+        "abstract_url": "https://arxiv.org/abs/2610.11913v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.11913",
+        "authors": null,
+        "categories": [
+          "cs.LO",
+          "math.CO",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.11913v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Xavier Allamigeon, Yazid Id-Sahra, Pierre-Yves Strub",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Formally certifying the vertex set of a polyhedron faster than vertex enumeration",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

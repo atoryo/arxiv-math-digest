@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.21411",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a hybrid quantum inverse scattering transform (HQ-IST) for isospectral Ablowitz-Kaup-Newell-Segur (AKNS) flows with the compact reduction $r=-q^*$ and rapidly decaying initial data. Compatible flows share a spatial spectral problem and a Gelfand-Levitan-Marchenko (GLM) formulation, while their spectral dispersions determine the time evolution. We establish conditions for unitary spatial propagation and construct a midpoint Strang direct-scattering circuit with second-order accuracy on a fixed spatial interval. For $N_s$ spatial slices and an $m$-qubit spectral register, it retains the $O(N_s m)$ high-level rotation count of Lie-Trotter splitting without additional propagation ancillas. For polynomial dispersions of fixed degree $d_\\Omega$, our temporal phase circuits require $O(m^{d_\\Omega})$ high-level phase gates. We compute and evolve discrete scattering data classically and use quantum singular value transformation (QSVT) to solve the discretized GLM systems after classical assembly and any required preconditioning. Ideal statevector simulations cover the focusing nonlinear Schrodinger (NLS) and real modified Korteweg-de Vries (mKdV) equations. For a single NLS soliton at $N_s=1024$, midpoint Strang reduces the maximum spurious reflection by a factor of about 120 relative to Lie-Trotter splitting. Across four reflectionless benchmarks, the maximum final-time relative $L^2$ error against exact soliton solutions is $6.21\\times10^{-5}$. Three real mKdV benchmarks with nonzero reflection resolve left-going radiation alone or alongside right-moving solitons. The largest final-time relative $L^2$ discrepancies from independent numerical PDE solutions are $2.33\\times10^{-4}$ over the full profiles and $2.37\\times10^{-4}$ over the radiation windows.",
+        "abstract_url": "https://arxiv.org/abs/2612.21411v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21411",
+        "authors": null,
+        "categories": [
+          "nlin.SI",
+          "math-ph",
+          "math.MP",
+          "quant-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21411v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Hongjuan Tian, Jiaxi Peng, Hu Jin",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Hybrid quantum inverse scattering for soliton and radiation dynamics in reduced AKNS systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

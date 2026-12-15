@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.21274",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We use singular-weight interpolating moving least squares (SWIMLS) with Hermite-Birkhoff data (arXiv:2612.08061) as the trial space of a collocation method for second-order boundary value problems. The unknowns are nodal values and first derivatives; an optional \"embedded\" variant stores the second derivative given by the equation, so that the equation holds exactly at every node. With compactly supported weights and two collocation points per interval the system is square and banded, with no quadrature or mesh. Under a stability hypothesis that we reduce to unit-grid conditions and a condition at each end, we prove that the nodal error is $-h^{m-1}\\beta v+O(h^m)$ with an explicit constant $\\beta$ that vanishes for even degree $m$ and symmetric collocation points, so symmetric points give $O(h^{2\\lfloor m/2\\rfloor})$. We give a counting condition for the support at the ends that, where it binds, predicts the smallest working support in our tests, and prove locality and stability: on the infinite grid for constant coefficients through a Fourier criterion, and on a finite interval through an exact factorization into two half-line problems, which exposes a winding-number obstruction that no square end treatment can remove. At grid-scale boundary layers, Gauss points have no symbol singularity at $\\theta=0,\\pi$ for any $\\omega>0$ with our supports. In the experiments the method reaches the round-off floor with few unknowns: on a disk, degree 6 reaches an error of $10^{-10}$ 9 to 17 times faster than cubic finite elements with 54 to 120 times fewer unknowns, and up to about twice as slow as quartic elements (higher-order and $p$-version elements are faster on this smooth problem); the construction extends to three dimensions with high observed rates; in our tests strong-form Galerkin on the same trial space does not pay for its quadrature, and one deferred-correction step gains an order.",
+        "abstract_url": "https://arxiv.org/abs/2612.21274v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.21274",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21274v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "David Figueiras-Garcia",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Collocation with singular-weight moving least squares for boundary value problems: parity, stability and resonances",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

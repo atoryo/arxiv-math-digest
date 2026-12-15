@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.20100",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Accurate simulation of gas flows spanning continuum, slip-flow, transitional, and rarefied regimes remains challenging due to the multiscale nature of the Boltzmann equation and the computational cost of kinetic solvers. We develop a Physics-Informed Kolmogorov-Arnold Neural Operator (PIKANO) for the spatially one-dimensional Boltzmann equation, explicitly incorporating the Knudsen number as a conditioning parameter. Two Kolmogorov-Arnold Network (KAN) edge-basis variants, based on Chebyshev polynomials and B-splines, are implemented within a unified architecture and trained using an automatically differentiated Bhatnagar-Gross-Krook (BGK) residual, sparse supervision from a discrete-velocity BGK solver, and prescribed initial and boundary conditions. The resulting operator generalizes to previously unseen Knudsen numbers without retraining. Performance is assessed for the Sod shock tube, steady normal shock, and shock-density-wave interaction, demonstrating accurate reproduction of macroscopic and kinetic trends across multiple flow regimes. Predictions are further validated against independent published discrete-velocity solutions and argon shock-tube experiments. Held-out Knudsen-number tests, ablation studies, baseline comparisons, and matched-hardware benchmarking against the discrete-velocity BGK solver evaluate generalization, robustness, and computational efficiency. The B-spline KAN achieves lower errors across all reported fields, whereas the Chebyshev KAN provides substantially faster training and inference, revealing an accuracy-efficiency trade-off between the two bases. These findings demonstrate the potential of KAN-based neural operators for multi-regime kinetic simulation and highlight the importance of edge-basis selection in balancing predictive accuracy and computational efficiency.",
+        "abstract_url": "https://arxiv.org/abs/2612.20100v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.20100",
+        "authors": null,
+        "categories": [
+          "physics.comp-ph",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20100v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Mohammad E. Heravifard, Kazem Hejranfar",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Unified Physics-Informed Kolmogorov-Arnold Neural Operator for Multi-Regime Boltzmann-BGK Simulation Using Chebyshev and B-Spline Bases",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

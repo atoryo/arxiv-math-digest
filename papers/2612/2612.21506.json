@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.21506",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In flash-based processing-in-memory (PIM), practically useful quantization resolutions are typically realized by representing each operand jointly across multiple flash memory cells, since each cell provides only a limited quantization resolution. In this multi-cell representation, reconstruction distortion depends jointly on source quantization, index assignment, and the write/read margins. We formulate the multi-cell joint design problem under a reconstruction MSE criterion and develop an alternating optimization framework. Even with a fixed quantizer and index assignment, the write/read margin subproblem is generally nonconvex owing to the product-form multi-cell transition probabilities. We derive a first-order approximation based on dominant single-cell error events and express it using aggregated excess-distortion weights. The resulting surrogate separates across cells and is convex when these weights are nonnegative. This formulation enables closed-form cell-specific margin updates and a common margin solution characterized by one-dimensional root searches. We integrate these updates with channel-aware quantization and the binary switching algorithm into an alternating optimization procedure. Experiments on Gaussian source reconstruction, ResNet-18 image classification, and Llama 3.2-1B language modeling demonstrate substantial improvements in reconstruction quality and downstream inference robustness, particularly in noisy channel regimes.",
+        "abstract_url": "https://arxiv.org/abs/2612.21506v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.21506",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21506v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Donggyun Ryu, Yuval Cassuto, Yongjune Kim",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Joint Optimization of Multi-Cell Representation and Flash Channels for Processing-in-Memory",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

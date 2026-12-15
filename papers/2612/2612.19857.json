@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.19857",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Lov\\'asz's Conjecture (1969) in its Cayley-graph form asserts that every connected undirected Cayley graph $\\mathrm{Cay}(G,S)$ on a finite group $G$ ($|G| \\ge 3$) is Hamiltonian. Settled for abelian groups, $p$-groups, and orders $kp$ ($k < 48$), it remains open for non-solvable groups. We establish two infinite-family lifting theories backed by exhaustive computation and standalone Lean 4 formalization:\n  (1) Borel Coset Lifting on $\\mathrm{PSL}(2,q)$: For prime powers $q \\ge 7$ and symmetric generating sets $S$ with $S \\cap B_q$ generating a Borel subgroup $B_q$, we construct a 1-pass lifted Hamiltonian cycle under a weakened Torus-Coset Reachability Criterion. We show $B_q$ admits bipartite Cayley graphs iff $q \\equiv 1 \\pmod 4$, derive the Bridge Parity Cocycle Law, and build a universal $\\mathbb{F}_p$-basis boustrophedon ordering. We unconditionally remove the fiber hypothesis for primes $p \\ge 7$ with $S \\cap U_p \\neq \\emptyset$, and for $q = p^f \\ge 7$ with $\\langle S \\cap U_q \\rangle = U_q$.\n  (2) Direct Products $Q \\times \\mathbb{Z}_{p^k}$: For $Q \\in \\{A_5, \\mathrm{SL}(2,5), \\mathrm{PSL}(2,7), \\mathrm{SL}(2,7), A_6\\}$ and every odd prime power $p^k$, every connected undirected Cayley graph on $Q \\times \\mathbb{Z}_{p^k}$ is Hamiltonian. Of 419 $\\mathrm{Aut}(Q)$-orbits, 415 have single-cycle winding-lattice SNF odd part 1; the 4 obstructed $A_5$ orbits are explained via Maschke-Planar Stokes Duality and resolved unconditionally via Zero-Voltage 2-Factor Merging.\n  (3) Baseline & Lean 4: We exhaustively verify all 25 non-solvable groups of order $< 480$ plus 5 order-144 groups (30 groups, 10,113 orbits, 1,973,115 MSGS, 0 counterexamples), and formalize core lifting, splicing, SNF, and cocycle theorems in standalone Lean 4.33.1 (72 theorems, zero imports, zero sorry).",
+        "abstract_url": "https://arxiv.org/abs/2612.19857v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.19857",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "math.GR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19857v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Dongrun Xiao, Zhixin Zhong",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Two Hamiltonian Lifting Theories for Non-Solvable Cayley Graphs: Borel Coset Parity Cocycles, Multi-Cycle Voltage Splicing, and Formal Verification",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

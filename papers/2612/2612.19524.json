@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.19524",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When we minimize a Euclidean convex function $f:\\mathbb{R}^d\\to\\mathbb{R}$ over a learned Riemannian manifold $(M,g)\\subset\\mathbb{R}^d$, classical Riemannian optimization theory and algorithms can fall short. Recent advances in scalable learning of Euclidean pullback structures make manifold mappings practical to compute (arXiv:2410.01950, arXiv:2505.08087). Nevertheless, changing the learned map on the manifold alters its metric. The resulting changes in search directions and the Euclidean speeds of geodesics can impair optimization. Furthermore, Euclidean convexity and smoothness need not carry over to geodesic convexity and $L$-smoothness, so standard convergence guarantees may not apply. To address these issues, Diepeveen and Weber (arXiv:2510.21033) develop an iso-Riemannian framework based on a non-trivial connection. Their iso-Riemannian descent (IRD) combines the tangent-projected Euclidean gradient with steps along learned geodesics at constant Euclidean speed. Within this framework, we develop iso-Riemannian Newton's method (IRN) to simplify step-size selection near a solution and refine IRD warm starts to tighter stationarity. Under local assumptions, we prove that IRN steps are well defined and that the iterates converge quadratically in the ambient Euclidean norm to a zero of a tangent vector field. We apply IRN to minimization over Euclidean pullback submanifolds using the projected Euclidean gradient field. In one dimension, IRN reduces to Newton's method in Euclidean arclength. This shows that its iterates are invariant under reparametrization of a fixed curve and identifies when IRN has a smaller local error constant than Riemannian Newton. Synthetic case studies illustrate these conditional advantages. In MNIST denoising, IRD supplied warm starts more reliably than Riemannian descent, and IRN refinement achieved tighter stationarity than continued IRD.",
+        "abstract_url": "https://arxiv.org/abs/2612.19524v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.19524",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "math.DG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19524v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Ruiyao Zhou, Willem Diepeveen, Melanie Weber",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Iso-Riemannian Newton's Method",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.21818",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Gradient evaluations often dominate the computational cost of first-order optimization. A simple way to make further progress without additional evaluations is to extrapolate along the displacement accumulated over several gradient descent (GD) steps. We study how much this free step is worth and how its value depends on when it is taken. For smooth convex objectives, we measure the gain by the number of additional steps ordinary GD would need to match the worst-case gradient norm guarantee. We show that the optimal gain from extrapolating once along the full displacement vanishes in two or more dimensions as the gradient budget grows. Even deterministic postprocessing of the entire GD trajectory can guarantee only a bounded gain. Extrapolating during the run, however, changes where subsequent gradients are evaluated. We establish conditions under which the gains from successive extrapolations add exactly, eventually surpassing the limits of postprocessing. This leads to a periodic extrapolation algorithm that provably improves upon GD at the same step size without prior knowledge of the gradient budget.",
+        "abstract_url": "https://arxiv.org/abs/2612.21818v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21818",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21818v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Kang Liu",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Terminal and Periodic Extrapolation in Gradient Descent",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

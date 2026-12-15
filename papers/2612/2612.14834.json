@@ -2,7 +2,7 @@
   "arxiv_id": "2612.14834",
   "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-11T04:50:10.415990+00:00",
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Every extended formulation of the spanning tree polytope of the complete graph $K_n$ has $\\Omega(n^3/\\log^7n)$ inequalities, without any symmetry assumption. This matches the $O(n^3)$ formulations of Wong and Martin up to a polylogarithmic factor. The bound holds already for the nonnegative rank of the slack matrix of the subtour inequalities of a single size $s$, for any $n/16\\le s\\le n/8$. Support-based covering bounds cannot give such a lower bound: by a separate double-broom argument, we show that the subtour slack matrix with all row sizes has rectangle covering number, and even fractional rectangle covering number, $\\Theta(n^2\\log n)$. Our proof uses the values of the slack matrix. Given a nonnegative factorization, we choose a single spanning tree and compare, term by term, rows that omit one vertex with rows that omit two adjacent vertices. The exact slacks of these rows have a surplus that no factorization with few terms can reproduce. Through clique minors, the bound transfers to sparse graphs, giving $\\Omega(N^{3/2}/\\log^7N)$ for explicit subcubic graphs on $N$ vertices with strongly sublinear separators. The near-cubic and the double-broom lower bounds for $K_n$ are formalized in Lean 4.",
+        "abstract_url": "https://arxiv.org/abs/2612.14834v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.14834",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14834v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Nico Pelleriti, Sebastian Pokutta",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Near-Cubic Lower Bound on the Extension Complexity of the Spanning Tree Polytope",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

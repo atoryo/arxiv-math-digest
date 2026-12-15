@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.19393",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A sequence can be represented by the vector of its distances to fixed comparison sequences, called anchors. Such distance embeddings feed standard learning and data-mining algorithms, and metric indexes store the same vectors for similarity search. The embedding is lossless only if the sequence can be reconstructed from the vector of distances, which raises the question of how many anchors are needed when the inputs are binary sequences of length at most a known bound $n$. Hu et al. (ITCS 2023) answered this for adaptive queries: $n+O(1)$ suffice for both edit distance and dynamic time warping (DTW), the latter with one auxiliary character outside the binary input alphabet. An anchor embedding, however, requires the queries to be fixed in advance, so only non-adaptive bounds apply, and their non-adaptive constructions required quadratically many queries when restricted to $\\{0,1\\}$ for edit distance or to a single auxiliary character for DTW. Hu et al. asked whether these two constrained-alphabet bounds could be reduced to linear. We resolve this question with $2n+2$ edit-distance queries of length $2n$, which use no auxiliary character, and at most $3n$ DTW queries of length at most $n$, using only the auxiliary character $1/2$. Both bounds come within a logarithmic factor of the $\\Omega(n/\\log n)$ counting lower bound. The two constructions share one design, an alternating query prefix followed by a constant suffix. We prove that an optimal alignment splits at an input prefix selected by a simple rule, so the answers reveal character counts or equal-adjacent-pair counts in input prefixes. Differences of these counts recover successive bits or two-bit blocks. The method also gives recovery results for weighted edit costs, insertion--deletion and longest common subsequence oracles, edit distance with real penalty (ERP), and $p$-DTW for fixed finite $p$.",
+        "abstract_url": "https://arxiv.org/abs/2612.19393v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19393",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19393v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Zhuangfei Hu, Xinda Li, David Woodruff, Hongyang Zhang, Shufan Zhang",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Near-Optimal Non-Adaptive Recovery for Edit Distance and Dynamic Time Warping",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.22032",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this paper, we propose a thermodynamically compatible finite volume scheme for an extended Godunov-Peshkov-Romenski (GPR) model of continuum mechanics with torsion, describing elastic solids and viscous heat-conducting fluids within a unified first-order hyperbolic system. In addition to the distortion field and thermal impulse of the original GPR model, the extended version incorporates the spatial and temporal parts of the torsion tensor. These two additional tensor fields account for small-scale material heterogeneities, introducing 18 extra evolution equations with nonconservative products and potentially stiff reversible and irreversible relaxation source terms. Our numerical scheme combines a central numerical flux and a central discretization of nonconservative products with an Abgrall-type correction to achieve discrete thermodynamic compatibility. A vanishing numerical viscosity and its compatible discrete entropy production allow proper shock-wave capturing, while the source-term discretization is thermodynamically compatible by construction. Because entropy is evolved as a primary variable, a discrete cell entropy inequality holds automatically for symmetric, positive semi-definite energy Hessians, and the semi-discrete scheme satisfies a total energy conservation law as a consequence of the compatible discretization of the remaining equations. Time integration employs an explicit seventh-order Runge-Kutta method for non-stiff regimes and implicit-explicit IMEX-SSP3(4,3,3) and ARS(2,2,2) schemes for stiff relaxation terms, such as the Navier-Stokes limit. We validate the method in the fluid and solid limits and against planar-wave dispersion relations, including a two-distortion-field model exhibiting a frequency band gap, finding strong agreement with exact and reference solutions.",
+        "abstract_url": "https://arxiv.org/abs/2612.22032v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22032",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22032v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Alessia Lucca, Ilya Peshkov, Michael Dumbser",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A thermodynamically compatible finite volume scheme for continuum mechanics with torsion",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

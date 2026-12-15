@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.22669",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Multi-point finite volume schemes, in which conservation is ensured around each mesh node by a nodal solver rather than across each face, have been shown to be much less prone to the carbuncle phenomenon and to odd-even decoupling than classical two-point schemes, but they were so far limited to second order of accuracy. This paper presents a high-order extension of the subface-based multi-point finite volume scheme for the Euler equations on two-dimensional unstructured meshes. The key ingredient is a Gauss--Lobatto quadrature of the face fluxes: since its end-points coincide with the mesh vertices, the multi-point nodal solver provides the fluxes at the face end-points, while a two-point flux is used at the face midpoints, so that conservation holds both around the nodes and across the faces. Combined with a CWENOZ reconstruction, a physical admissibility check of the reconstructed values and a third-order SSPRK time integration, this yields a third-order scheme, together with a quasi-fourth-order variant in space. The scheme is assessed on a test suite ranging from smooth flows to a Mach 20 flow past a cylinder, including a comparison with experimental visualizations of a shock wave diffracting around a sharp wedge. The expected third order is recovered on quadrangular and triangular meshes, at the price of a slightly larger numerical dissipation than the two-point scheme of the same order on smooth solutions. The robustness of the low-order multi-point schemes is preserved: no carbuncle or odd-even decoupling is observed, and the cylindrical symmetry of the Sedov blast wave is maintained. For a given computational cost, the third-order scheme resolves small-scale flow features markedly better than the second-order multi-point scheme.",
+        "abstract_url": "https://arxiv.org/abs/2612.22669v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22669",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22669v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Silvia Preda, Vincent Delmas, Rapha\\\"el Loub\\`ere, Pierre-Henri Maire, Matteo Semplice",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "High-order multi-point explicit CWENO finite volume Godunov-type scheme on unstructured meshes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

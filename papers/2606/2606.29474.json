@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2606.29474",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Numerical approximations of fully coupled forward--backward stochastic differential equations (FBSDEs), such as Picard-type iteration, may involve evaluating the forward coefficients using an auxiliary input $U$ in place of the backward approximation $Y$. We call their difference $U-Y$ the control mismatch. Under suitable monotonicity and regularity assumptions, we derive continuous and discrete a posteriori upper bounds for decoupled neural approximations of this form. For approximations computed with an auxiliary input $U$, these bounds account for the implemented residuals, the terminal mismatch, and a forward-coefficient defect, measuring the discrepancy between the forward coefficients evaluated at $U$ and at $Y$. Numerical experiments on a linear--quadratic system with $100$ independent scalar components and a Burgers-type FBSDE show that smaller terminal-plus-residual indicators can accompany larger trajectory errors. In both examples, the coefficient defect exposes the forward-coefficient differences omitted by the terminal-plus-residual indicator. It also decreases over the linear--quadratic Picard iterates as the solution error decreases. The Burgers test illustrates this diagnostic mechanism outside the global monotonicity assumptions.",
+        "abstract_url": "https://arxiv.org/abs/2606.29474v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2606.29474",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.AI",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.29474v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Xichuan Zhang",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Posteriori Error Analysis for Decoupled Neural Approximations of Fully Coupled FBSDEs with Control Mismatch",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

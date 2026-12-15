@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2607.11726",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the interaction between reduction rules and upper-bound functions for the Maximum Clique Problem (MCP). We strengthen classical core and truss reductions by replacing local size conditions with upper-bound tests, obtaining the $(k,\\omega^u)$-core and the $(k,\\omega^u)$-truss. We introduce a new generalization, the $(k,d,\\omega^u)$-truss, where $d$ controls the trade-off between reduction strength and computational cost. We prove clique-preservation properties, correctness of the corresponding peeling algorithms, and running-time bounds. We introduce a general framework for improving MCP upper-bound values, with instantiations using truss and core reductions, repeated struction, and their combination. Experiments on 73 benchmark graphs show substantial improvements in upper-bound values. With a DSatur-based upper-bound function, the combined instantiation often reaches the initial semidefinite programming (SDP) upper-bound value faster than direct SDP computation, including every tested graph with edge density below 0.7. We also compare our algorithms with sequential implementations of three existing upper-bound improvement methods from the literature and show that our framework produces a tighter upper bound for nearly every test instance. Using truss and core reductions with the SDP upper-bound function, we improve the previously best certified integer upper-bound values for three difficult DIMACS instances whose exact clique numbers are unknown: from 83 to 73 for C500.9, from 122 to 115 for C1000.9, and from 177 to 168 for C2000.9.",
+        "abstract_url": "https://arxiv.org/abs/2607.11726v2",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "replace",
+        "arxiv_id": "2607.11726",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "cs.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2607.11726v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Alja\\v{z} Krpan, Janez Povh",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Improving Upper Bounds for the Maximum Clique Problem Using Reduction Rules",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

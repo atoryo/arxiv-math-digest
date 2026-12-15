@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.21874",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Transformers are the dominant architecture in machine learning, yet a comprehensive mathematical model that explains their structure and gives their parameters an interpretation is still missing. We propose a geometric framework for attention mechanisms and transformers, built on the geometry of vector bundles and mean curvature flows, that works in both smooth and discrete settings. The starting point is to read a set of token feature vectors as samples of a section of a vector bundle. We define self-attention on Riemannian manifolds and prove that, for short diffusion times, it approximates the mean curvature flow of an immersion, with inverse temperature $\\beta = 1/(4t)$. We then extend this construction to vector bundle self-attention (VBSA), introduce a natural notion of mean curvature flow for bundle sections and show that VBSA approximates the corresponding flow operator. Discretizing VBSA on exponential graphs gives voltage attention. This is a variant of softmax dot-product attention in which the query, key and value matrices are replaced by a single matrix-valued edge parameter, the voltage, which is a discrete version of the bundle connection. Using this framework, we define vector bundle transformer layers, relate them to area minimization under spherical constraints and derive their discrete counterpart, the voltage transformer. Restricting to voltages that are constant up to gauge transformations and replacing such gauge transformations with position-wise networks gives a neural parametrization. Under this parametrization, the familiar alternation of attention blocks and feedforward blocks follows directly from the geometry, with voltage attention in place of QKV-attention. This positions the parameters of transformers in the setting of gauge theory and voltage graphs.",
+        "abstract_url": "https://arxiv.org/abs/2612.21874v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.21874",
+        "authors": null,
+        "categories": [
+          "math.DG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21874v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Jonas Cassel, Fabio Schlindwein, Peter Albers, Christoph Schn\\\"orr",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Vector Bundle Attention: A Geometric Framework for Attention and Transformers",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

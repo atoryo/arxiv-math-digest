@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.22890",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Learning from previously optimized structures offers a means of constructing reusable design representations, but layouts generated under deterministic conditions need not perform well under uncertainty. This study develops a physics-factorized design representation that separates structural coordinates from explicit loading and material descriptors while retaining their interactions through a differentiable decoder. A conditional variational autoencoder is trained on deterministic optimal topologies, and robust designs are synthesized by optimizing the reduced coordinates using finite element sensitivities propagated through the decoder and a volume matched projection. In particular, a virtual load modifies the layout without altering the underlying physical uncertainty model, and starting the optimization from virtual loads spread over the uncertainty range reaches layouts that differ from the nominal design. Numerical studies involving 520 robust design problems across two- and three-dimensional examples demonstrate the effectiveness of the proposed framework with 10 to 18 times fewer online finite element solves. The results highlight the importance of explicit physical conditioning, training coverage, and multi-start initialization in the reduced space, while demonstrating the utility of element-space refinement when the training designs cover the condition space sparsely. The proposed framework thus enables the computationally efficient reuse of deterministic design knowledge for robust design synthesis, with the offline computational cost amortized over repeated design queries.",
+        "abstract_url": "https://arxiv.org/abs/2612.22890v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22890",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22890v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Maryam Maghazeh, Subhayan De",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Physics-Factorized Design Representations for Robust Topology Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

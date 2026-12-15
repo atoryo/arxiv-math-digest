@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.21518",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The generalized Riemann problem GRPm is the initial value problem for a hyperbolic system whose initial data are two polynomials of degree m separated by a jump. Computing the Taylor coefficients of its exact solution is a challenge: to our knowledge, no exact solver for a nonlinear system goes beyond the second time derivative.\n  We present a solver for strictly hyperbolic conservation laws that, under suitable conditions, computes the Taylor expansion of the exact solution near the origin of the x-t plane to any order. The system enters only through its conserved variables, quasilinear matrix and flux function, so that a single solver works for many systems. The output is a power series for every smooth region, wave path and rarefaction fan. Once the classical Riemann problem is solved, each order requires one linear system, whose known terms are evaluated by Taylor-mode automatic differentiation.\n  We verify the solver on dozens of problems for the Euler and shallow-water equations. The coefficients at x=0 agree to ten digits or more with the closed-form solutions of six non-trivial generalized Riemann problems for the Euler equations and with a closed formula for the shallow-water equations, up to order 16. Two independent implementations agree. In the test of Castro and Toro, the exact series matches a fine-grid simulation. Round-off errors can limit the attainable accuracy at high orders. Five further systems, among them a van der Waals gas and planar ideal MHD, are solved in an appendix by the same programs.",
+        "abstract_url": "https://arxiv.org/abs/2612.21518v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.21518",
+        "authors": null,
+        "categories": [
+          "physics.comp-ph",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21518v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Yucheng Zhang, Digvijay Wadekar, Clint Dawson",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An exact generalized Riemann problem solver of arbitrary order for strictly hyperbolic systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

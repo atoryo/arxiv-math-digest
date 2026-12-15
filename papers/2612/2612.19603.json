@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.19603",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We investigate the joint recovery of the sound-soft obstacle and spatially varying random-source intensity from passive near-field correlations within a Bayesian framework. When the unknown source intensity is position-dependent, classical Helmholtz--Kirchhoff-based methods relying on spatially uniform random illumination are no longer applicable. In this work, we construct the likelihood directly from the correlation forward map, which depends on both obstacle geometry and source intensity. A Whittle--Mat\\'ern-type Gaussian shape prior is introduced to allow greater flexibility in low-frequency shape variations, while a hierarchical Gaussian model is adopted for the source intensity. The observation model employs a Gaussian likelihood with a data-driven covariance accounting for statistical fluctuations in finite-sample correlation observations. To simplify joint posterior inference, we exploit the linearity of the correlation map in source intensity and analytically marginalize the source coefficients, reducing the sampling dimension while allowing subsequent Gaussian posterior sampling after each update to preserve posterior information about the intensity. Building on this marginalization, we develop a Hessian-informed MCMC method incorporating local posterior curvature to enable more efficient shape updates. We further establish prior regularity, posterior well-posedness and Hellinger stability under perturbations in the observed correlations, error covariance and source-prior calibration scale. Numerical experiments in two and three dimensions demonstrate effective reconstruction and uncertainty quantification for both unknowns, i.e., obstacle geometry and spatially varying source intensity, together with substantial improvements in sampling efficiency.",
+        "abstract_url": "https://arxiv.org/abs/2612.19603v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.19603",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19603v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Zhiqi Sun, Yiwen Lin",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Bayesian Recovery of Obstacle Geometry and Source Intensity from Passive Correlation Data",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

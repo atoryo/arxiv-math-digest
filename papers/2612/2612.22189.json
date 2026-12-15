@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.22189",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Cross-validation estimates prediction risk using models trained on subsets of the available observations. In the proportional high dimensional regime, where both the number of observations $n$ and dimension of parameter $p$ grow to infinity with $\\gamma_n=n/p\\to\\gamma\\in(0,\\infty)$, the resulting discrepancy in training sample size can substantially affect its accuracy as an estimator of the prediction risk of the full-data fit. We develop a general, non-asymptotic stability framework that characterizes the bias and variance of $k$-fold cross-validation through two distinct notions of observation-deletion stability: prediction-risk stability and centered prediction-loss stability. In the proportional high dimensional regime, for a broad class of smooth, strongly convex regularized empirical risk minimizers, we show that the bias and estimation error variance of $k$-fold cross-validation is $\\tilde{O}(k^{-1})$ and $\\tilde{O}(n^{-1})$ respectively, yielding a mean squared error of $\\tilde{O}(k^{-2}+n^{-1})$, where $\\tilde{O}$ suppresses logarithmic factors. Matching lower bounds for high-dimensional ridge regression demonstrate the sharpness of these polynomial rates. The analysis exploits directional Hessian stability to characterize prediction-risk perturbations despite non-vanishing parameter perturbations, and the requisite conditions are verified for a class of generalized linear models. Unlike in classical fixed-dimensional settings, choosing a dimension-independent $k$ in high dimensions can therefore lead to inconsistent risk estimation even when its estimation-error variance vanishes. Up to logarithmic factors, $\\sqrt{n}$ is the critical polynomial scale of $k$ for attaining the worst-case $n^{-1}$ mean squared error rate. These results clarify the impact of the number of folds in the accuracy of $k$-fold cross validation in high-dimensional settings.",
+        "abstract_url": "https://arxiv.org/abs/2612.22189v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.22189",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22189v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Haolin Zou, Kamiar Rahnama Rad, Arian Maleki",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Stability Theory of Cross-Validation: Bias and Variance in High Dimensions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

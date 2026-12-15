@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.20519",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a localized orthogonal decomposition (LOD) method for heterogeneous Maxwell equations at large wavenumber with perfect electric conductor (PEC), perfect magnetic conductor (PMC), or impedance boundary condition. Our method uses the local commuting projection of Chaumont-Frelet and Vohral\\'ik (CFV, Numer. Math. 156 (2024), 2293-2342). Under the stated resolution, stability, and oversampling conditions, the error of the LOD solution $\\mathbf{u}_{H,\\mathrm{ms}}^{\\ell,h}$ relative to the fine-grid solution $\\mathbf{u}_h$ in the energy norm satisfies \\begin{equation*}\n  \\left\\lvert\\!\\left\\lvert\\!\\left\\lvert \\mathbf{u}_h-\\mathbf{u}_{H,\\mathrm{ms}}^{\\ell,h}\\right\\rvert\\!\\right\\rvert\\!\\right\\rvert \\lesssim H\\left\\lVert\\mathbf{f}\\right\\rVert_{\\mathbf{H}(\\mathrm{div};\\Omega)} +H^{1/2}\\left\\lVert\\mathbf{f}\\cdot\\mathbf{n}\\right\\rVert_{L^2(\\Gamma_b)} +\\frac{\\delta_{\\ell,h}}{\\kappa\\gamma(\\kappa)}\\left\\lVert\\mathbf{f}\\right\\rVert_{L^2(\\Omega)} . \\end{equation*} Here $\\gamma(\\kappa)$ is the inf--sup stability scale and $\\delta_{\\ell,h}$ measures the localization error, and $\\Gamma_b = \\partial \\Omega$ for PMC or impedance boundary condition while $\\Gamma_b = \\emptyset$ for the PEC boundary condition. Sufficient oversampling then gives first-order convergence in $H$ even for sources with nonzero normal trace. We also prove exponential decay of the ideal element correctors. For PEC or PMC boundary condition, the CFV projection gives a uniform decay rate. For impedance conditions, our bound for the CFV projection depends on the choice of smallest $H$. The projection of Ern, Guzm\\'an, and Potu (EGP, arXiv:2604.28103) gives a uniform rate in this case. We propose a low-bandwidth preconditioner for the multiscale stiffness matrix and give sufficient conditions for a GMRES convergence rate independent of the wavenumber and mesh sizes. Numerical experiments illustrate the results.",
+        "abstract_url": "https://arxiv.org/abs/2612.20519v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "new",
+        "arxiv_id": "2612.20519",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20519v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Zihao Su, Dinghang Tan, Huangxin Chen, Haijun Wu",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Localized Orthogonal Decomposition for the Time-Harmonic Maxwell Equations with large wavenumbers",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

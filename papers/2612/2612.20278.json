@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.20278",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Gordon's Gaussian min-max theorem compares $\\min_R\\max_L[\\operatorname{tr}(L^\\top XR)+f(L,R)]$, with $X$ a Gaussian matrix, to an auxiliary problem driven by independent Gaussian vectors. One direction holds on arbitrary compact sets; the other (CGMT) needs convexity. We study the matrix version, in which $L\\in\\mathbb{R}^{n\\times k}$ and $R\\in\\mathbb{R}^{p\\times k}$ are coupled through a full $k\\times k$ Gram matrix, as in multi-index models and time-discretised training trajectories. We assume neither convexity nor anything about the optimisers.\n  Our main tool is a two-level nested Gibbs measure, a soft-max over $L$ inside a soft-min over $R$, a Ruelle cascade in min-max form. On Gram shells the interpolation derivative is exactly $\\frac{\\beta nm}{2}\\mathbb{E}\\langle\\Pi\\rangle$, where $\\Pi$ pairs solutions with different outer replicas, weighted by the product of their displacements. For $k=1$ this reproves Gordon's inequality on arbitrary compact sets, with an exact gap formula and an equality criterion. For $k>1$, $\\Pi$ has a skew part with no sign. Within a single basin it is $O(1)$ under concentration hypotheses; distinct saddle points contribute through a temperature-independent level-crossing formula. Perturbing the outer level and using Panchenko's synchronization of Ghirlanda-Guerra arrays, we show that the skew part vanishes asymptotically, giving an asymptotic matrix Gordon inequality on Gram shells for every $k$. An explicit example shows that no finite-$n$ version exists for $k\\ge2$. The inequality extends to general compact sets with the inner Gram matrix maximised outside; an exact off-shell identity explains why it cannot be moved inside. All rigorous results are formalised in Lean 4, with Panchenko's synchronization theorem as an explicit hypothesis.",
+        "abstract_url": "https://arxiv.org/abs/2612.20278v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.20278",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20278v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "David Bosch",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Matrix Gordon Inequality for Non-Convex Min-Max Problems via Nested Gibbs Measures",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

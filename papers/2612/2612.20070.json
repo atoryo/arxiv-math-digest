@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.20070",
+  "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-15T10:11:00.989902+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-15T00:00:00-05:00",
+          "item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The standard Gaussian mechanism does not satisfy pure differential privacy (DP), while Laplace mechanisms can incur substantial error in high dimensions. We introduce the Quasi-Gaussian Exponential Mechanism (Q-GEM), which satisfies pure DP for every input by clipping individual alignment scores. Q-GEM statistically simulates the Gaussian mechanism in the sense that, for independent centered sub-Gaussian observations, its conditional output law is close in total variation to that of the Gaussian mechanism, on average over the data. This shows that Q-GEM inherits the statistical benefits of the Gaussian mechanism while preserving pure DP.\n  We apply Q-GEM to two covariance estimation problems. For vertically partitioned sub-Gaussian data with feature dimensions $p$ and $q$ and privacy budgets $\\varepsilon_X$ and $\\varepsilon_Y$, we establish the minimax sample complexity $\\widetilde\\Theta\\left(\\frac{d}{\\alpha^2} (\\frac{p}{\\varepsilon_X^2}+\\frac{q}{\\varepsilon_Y^2})\\right)$ for normalized expected operator-norm error $\\alpha$, where $d=p+q$. In the centralized setting, localized Q-GEM achieves sample complexity $\\widetilde \\Theta(d/\\alpha^2+d^{3/2}/(\\alpha\\varepsilon)+d^2/\\varepsilon)$ for Hanson--Wright data, whereas $\\widetilde\\Theta(d/\\alpha^2+d^2/(\\alpha\\varepsilon))$ samples are necessary over the general sub-Gaussian class. In comparison, for an equal privacy budget, our vertical sample complexity is reduced to $\\widetilde\\Theta\\left(\\frac{d^2}{(\\alpha\\varepsilon)^2}\\right)$, which is strictly larger than the sample complexity of centralized covariance estimation even for the broader class of sub-Gaussian data. We prove the tightness of the results in the vertical setting by utilizing a conditional strong data processing inequality for certain mixed Gaussian channel to find bounds matching the upper bounds up to logarithmic factors.",
+        "abstract_url": "https://arxiv.org/abs/2612.20070v1",
+        "announcement_date": "2026-12-15",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.20070",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.CR",
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-15T10:11:00.989902+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20070v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-15T10:11:01.136520+00:00",
+        "rss_creator": "Raoof Zare Moayedi, Mohammad Hossein Yassaee, Paniz Halvachi, Amir Najafi",
+        "rss_item_pub_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Tight Bounds for Vertically Distributed Differentially Private Covariance Estimation via a Quasi-Gaussian Exponential Mechanism",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
