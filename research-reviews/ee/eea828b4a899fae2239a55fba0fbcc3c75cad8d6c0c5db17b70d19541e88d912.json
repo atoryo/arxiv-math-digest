@@ -1,7 +1,160 @@
 {
+  "arxiv_id": "2612.18603",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "eea828b4a899fae2239a55fba0fbcc3c75cad8d6c0c5db17b70d19541e88d912",
+  "comparison_key": "b343d810eddf7fa22cbe95729de396fb5008ea864483a0497ac924c65295e175",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:59:27.514797+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "e54e3473701909665d63217ce53996b83073ca8d30f950a8f1187ea8ea75a15d",
+  "issues": [],
+  "key": "2612.18603v1",
+  "legacy_input_hash": "6cde7007d78cce77daca2fd7d1b47d37e4f1677660ebd2a5bc9420e413154d69",
+  "legacy_key": "e7b69085c3e677d4f21157efbe9710cb826a8d023202ec9e89136d96f7e15940",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18603",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "The local Langlands correspondence for tamely ramified groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "338b64376aa54defac0c15d8e537e833",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3,
+        6
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        6
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.18603",
+    "evidence_spans": [
+      {
+        "end": 68,
+        "id": 1,
+        "start": 0,
+        "text": "Let $G$ be any connected reductive group over a $p$-adic field $F$. "
+      },
+      {
+        "end": 237,
+        "id": 2,
+        "start": 68,
+        "text": "When $p$ is sufficiently large relative to the absolute root datum of $G$, we construct a local Langlands correspondence in Kaletha's formulation for rigid inner forms. "
+      },
+      {
+        "end": 468,
+        "id": 3,
+        "start": 237,
+        "text": "For each rigid inner twist defining $G$, this gives a bijection between the isomorphism classes of all irreducible smooth complex representations of $G(F)$ and the conjugacy classes of relevant rigid enhanced Langlands parameters. "
+      },
+      {
+        "end": 796,
+        "id": 5,
+        "start": 509,
+        "text": "After aligning the reciprocity conventions and the rigid characters, it agrees with Solleveld and Xu on non-singular depth-zero blocks and, in the exhaustion range, with a compatible choice of Kaletha's parametrization of non-singular supercuspidals using the twisted Yu construction.\n  "
+      },
+      {
+        "end": 1077,
+        "id": 6,
+        "start": 796,
+        "text": "Building on our construction of rigid enhanced cuspidal Langlands parameters from Galois-side Yu data and our correspondence for tame supercuspidal representations, we extend the latter correspondence to entire Bernstein blocks by the method of Aubert, Baum, Plymen and Solleveld. "
+      }
+    ],
+    "inference": "ガロワ表現やp進局所体上の代数群を扱うため、算術幾何学およびガロワ表現の分野と深く接続する。",
+    "rationale": "p進体上の連結還元群に対する局所ラングランズ対応の構成と、ガロワ表現・表現論的な対応の拡張が主結果。算術幾何学やガロワ表現に関連するが、p進コホモロジーやモチーフ等の主要対象そのものではなく、表現論が主であるためR=50。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "supporting"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "局所ラングランズ対応における幾何学的コホモロジー理論（エタールやp進コホモロジー）との直接的な結合の詳しさはアブストラクトからは不完全。",
+    "unknowns": [
+      "幾何学的L-packetの構成にp進コホモロジーやモティーフが用いられているか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
