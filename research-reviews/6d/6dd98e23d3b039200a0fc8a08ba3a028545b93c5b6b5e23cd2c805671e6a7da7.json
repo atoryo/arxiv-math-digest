@@ -1,7 +1,108 @@
 {
+  "arxiv_id": "2612.18507",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "6dd98e23d3b039200a0fc8a08ba3a028545b93c5b6b5e23cd2c805671e6a7da7",
+  "comparison_key": "aeb3d6d48ea638426190e09eb8b59dfe496376c078b93cbbd1528dcd8da1a3f2",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:58:25.745866+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "f86656a8c3b8ad14e3f9911cd5a13ed306c59384e840a6f1f318bf06c9081e79",
+  "issues": [
+    {
+      "code": "schema_validation",
+      "path": [
+        "papers",
+        0,
+        "roles",
+        1,
+        "interest"
+      ]
+    }
+  ],
+  "key": "2612.18507v1",
+  "legacy_input_hash": "6a0991885e1ed1c41a5064cf7b6d54b644b0b2e6b40a68259a5f88e7ff7d52c5",
+  "legacy_key": "a7deb97e487e8381da21425521ef9bdac595d6a0a76f238a8ffcb0cdf2242018",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18507",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "title",
+        "points": 100,
+        "terms": [
+          "motives"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motives"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory",
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 100
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "On modularity of totally real rank 2 hypergeometric motives and Darmon's program",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "schema_validation",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "74ea858325ba4f7cbcca7f6c044457c9",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

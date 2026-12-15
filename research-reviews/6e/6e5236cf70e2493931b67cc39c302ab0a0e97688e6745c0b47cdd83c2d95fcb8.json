@@ -1,7 +1,131 @@
 {
+  "arxiv_id": "2612.18342",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "6e5236cf70e2493931b67cc39c302ab0a0e97688e6745c0b47cdd83c2d95fcb8",
+  "comparison_key": "fd79d2b2c342bf00b5c21405f2b41372a78d366e721fcbbd6ca0ac35f225a480",
+  "data_commit": "c9caae0d1b9e917626df99a9af44150ca2d0bc59",
   "day": "2026-12-14",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-15T03:58:25.745866+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "9a42d0cef675ec5ef7d9dbecc2dc1b98d6a0627bc837610cb146b78010da918c",
+  "issues": [],
+  "key": "2612.18342v1",
+  "legacy_input_hash": "5f9bee4d6f41981fe9acc1ae0a8d1ae3bf546f1ca954ba60b7af7f72cbb3e80f",
+  "legacy_key": "c6151e7d01c2f7f82eb3fd885337516043c3c8d4fec00d515ad5fd89763541a8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18342",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-15T03:58:19.138514+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Geometric Classification of Types for Supercuspidal Representations of Inner Forms of GLN",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "74ea858325ba4f7cbcca7f6c044457c9",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.18342",
+    "evidence_spans": [
+      {
+        "end": 401,
+        "id": 2,
+        "start": 96,
+        "text": "For positive-depth supercuspidal representations of $G$ associated with separable maximal parameter fields and satisfying suitable hypotheses on their defining simple-type data, we establish a geometric classification of their archetypes in terms of orbits of stable vertices in the Bruhat-Tits building. "
+      },
+      {
+        "end": 946,
+        "id": 5,
+        "start": 739,
+        "text": "Finally, an explicit tame example for $GL_3(D)$ within the range of the classification theorem has exactly four archetypes and disproves two conjectures of Latham and Nevins concerning maximal-compact types."
+      }
+    ],
+    "inference": null,
+    "rationale": "GL_Nの内形の超カプスダル表現のタイプの幾何学的分類を扱っており、モティーフやp進コホモロジーとの直接の接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
