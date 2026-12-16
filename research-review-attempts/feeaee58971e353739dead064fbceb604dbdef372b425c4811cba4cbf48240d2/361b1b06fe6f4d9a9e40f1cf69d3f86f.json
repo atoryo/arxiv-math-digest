@@ -1,0 +1,181 @@
+{
+  "arxiv_id": "2612.23598",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "feeaee58971e353739dead064fbceb604dbdef372b425c4811cba4cbf48240d2",
+  "comparison_key": "6eb35a573cad2e3a8008c3b24575af1dca2c5623dab7799c9920608c8531b2b8",
+  "data_commit": "a99908d063d3b5902ca445e32c8c80d7e2fe965d",
+  "day": "2026-12-16",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-16T22:54:36.516945+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "8694d59c00d233789f9130c646eade41cb0df78e13e3bc3ad5fbdafdd6597ff3",
+  "issues": [],
+  "key": "2612.23598v1",
+  "legacy_input_hash": "880e23bc40dcfb63c9adc28b5968b754292a3f6e081c1ef744ec23ac7466707d",
+  "legacy_key": "f0e1ea412e4af526b9bbd4893c87b9426b355252746c7eabf1726150f76dd248",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23598",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-16T22:54:17.229659+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motive"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 89,
+    "title": "Hilbert Modularity of Finite-Field Hypergeometric Functions with Odd Denominators",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "361b1b06fe6f4d9a9e40f1cf69d3f86f",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4,
+        7
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        7,
+        8
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.23598",
+    "evidence_spans": [
+      {
+        "end": 169,
+        "id": 2,
+        "start": 34,
+        "text": "We study Hilbert modularity of the rank-two hypergeometric motive attached to $HD_{N,m}=(\\{m/N,1-m/N\\};\\{1,1\\})$ over $\\Q(\\zeta_N)^+$. "
+      },
+      {
+        "end": 296,
+        "id": 3,
+        "start": 169,
+        "text": "An integral Euler-sum congruence compares residual representations whose denominators differ by a complete prime-power factor. "
+      },
+      {
+        "end": 445,
+        "id": 4,
+        "start": 296,
+        "text": "Combining this congruence with residual monodromy, quadratic descent and modularity lifting, we establish a block-lowering criterion for automorphy. "
+      },
+      {
+        "end": 922,
+        "id": 7,
+        "start": 774,
+        "text": "For $N=3\\ell^a$ with $\\ell>37$ prime, we prove modularity at every nonsingular rational parameter except three explicitly determined CM parameters. "
+      },
+      {
+        "end": 1061,
+        "id": 8,
+        "start": 922,
+        "text": "The prime-power terminal theorems of Paper~II further give infinitely many automorphic rational specializations for every odd denominator. "
+      }
+    ],
+    "inference": "ランク2超幾何モティーフのガロア表現に対するモジュラリティ定理の確立により、特殊値予想や付随するL関数の研究への基盤を提供する。",
+    "rationale": "hypergeometric motiveのHilbert modularityを証明し、ガロア表現のモジュラリティ持ち上げや有限体超幾何関数への応用を与えており、登録関心であるモティーフやガロア表現、代数的数論と強く関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "motives",
+        "role": "main"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
