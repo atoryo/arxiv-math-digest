@@ -1,7 +1,167 @@
 {
+  "arxiv_id": "2612.18897",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "254fdefb91118e137fd3c255738d74853119071da1f83672ae4c119d2f8c0844",
+  "comparison_key": "df838bb00fb8484693ababc5b2e2a039d90e9bf58fdb10f43fa975db12a8ff2d",
+  "data_commit": "b9d9c87d1fe2395af1058a47e79b8989fe49356a",
   "day": "2026-12-15",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-16T02:59:16.847423+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "3dcc61f5e90bc3597dfd5acf9876dfb743ff24a64492a5afd82b231235f38397",
+  "issues": [],
+  "key": "2612.18897v1",
+  "legacy_input_hash": "c5b0cf5265173d7c3e31733a046068123dd1a39fbcf2ea8a10285f599f8121e6",
+  "legacy_key": "b2f84d3d2415ecee7eab676d74ef84c67b563fa2c538cc7bd3faaee1194cbbfc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18897",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-16T02:59:06.716672+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields",
+          "quadratic fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "New Algebraic Points on Curves II",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "089633715f2c452b8f5600ef81041c38",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        5,
+        6,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.18897",
+    "evidence_spans": [
+      {
+        "end": 89,
+        "id": 1,
+        "start": 0,
+        "text": "Let $C/\\mathbb{Q}$ be a smooth projective absolutely irreducible curve of genus $\\ge 2$. "
+      },
+      {
+        "end": 320,
+        "id": 2,
+        "start": 89,
+        "text": "For a number field $L$, define the set of $L$-new points on $C$ as $C(L)_{\\mathrm{new}}=\\{P \\in C(L) \\; : \\; \\mathbb{Q}(P)=L\\}$; this is the set of points on $C$ defined over $L$, but not over any strictly smaller subfield of $L$. "
+      },
+      {
+        "end": 642,
+        "id": 5,
+        "start": 490,
+        "text": "In this paper, we prove a general theorem that gives sufficient conditions for the conjecture to follow from the ABC conjecture and Malle's conjecture. "
+      },
+      {
+        "end": 808,
+        "id": 6,
+        "start": 642,
+        "text": "The following are corollaries of our theorem, under the assumption of these two conjectures.\n  (i) Let $C/\\mathbb{Q}$ be a hyperelliptic curve of genus at least $4$. "
+      },
+      {
+        "end": 931,
+        "id": 7,
+        "start": 808,
+        "text": "Then $C(L)_{\\mathrm{new}}=\\emptyset$ for $100\\%$ of quadratic fields $L$.\n  (ii) Let $C=X_0(N)$ with $N=22$, $28$ or $50$. "
+      }
+    ],
+    "inference": "数論的代数幾何学の文脈に属するが、特定のコホモロジーやモチーフ理論そのものを扱うわけではない。",
+    "rationale": "有理数上の代数曲線上の新しい有理点に関する予想と、ABC予想・Malle予想からの十分条件についての一般定理を証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "証明で使われる具体的な数論的手法の詳細はアブストラクトから不明"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
