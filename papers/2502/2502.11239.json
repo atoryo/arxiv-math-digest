@@ -1,0 +1,61 @@
+{
+  "arxiv_id": "2502.11239",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quantum computing, a prominent non-Von Neumann paradigm beyond Moore's law, can offer superpolynomial speedups for certain problems. Yet its advantages in efficiency for tasks like machine learning remain under investigation, and quantum noise complicates resource estimations and classical comparisons. We develop a framework that connects algorithmic resource estimation, fault-tolerant compilation, hardware assumptions, and energy modeling to classical performance comparisons. As a case study, we provide a detailed estimation of space, time, and energy resources for fault-tolerant superconducting devices running the Harrow-Hassidim-Lloyd (HHL) algorithm, a quantum linear system solver relevant to linear algebra and machine learning. Excluding memory and data transfer, possible quantum advantages over the classical conjugate gradient method could emerge at $N\\approx2^{33.8}$ for runtime and $N\\approx2^{49.1}$ for energy or even lower, requiring approximately $10^5$ physical qubits, $10^{11}$ Joules, and $10^4$ seconds in the fixed-parameter benchmark under surface code fault-tolerance with three types of magic state distillation (15-1, 116-12, 225-1). Key parameters include condition number, sparsity, and precision $\\kappa, s\\approx{O}(10\\sim100)$, $\\epsilon\\sim0.01$, and physical error $10^{-5}$. Our resource estimator adjusts $N, \\kappa, s, \\epsilon$, providing a map of quantum-classical boundaries and revealing where a practical quantum advantage may arise. Our work quantitatively determines how advanced a fault-tolerant quantum computer should be to achieve possible, significant benefits on problems related to real-world.",
+        "abstract_url": "https://arxiv.org/abs/2502.11239v3",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2502.11239",
+        "authors": [
+          "Yue Tu",
+          "Mark Dubynskyi",
+          "Min Chen",
+          "Mohammadhossein Mohammadisiahroudi",
+          "Ekaterina Riashchentceva",
+          "Jinglei Cheng",
+          "Dmitry Ryashchentsev",
+          "Tamás Terlaky",
+          "Junyu Liu"
+        ],
+        "categories": [
+          "quant-ph",
+          "cs.AI",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2502.11239v3",
+        "primary_category": "quant-ph",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Yue Tu, Mark Dubynskyi, Min Chen, Mohammadhossein Mohammadisiahroudi, Ekaterina Riashchentceva, Jinglei Cheng, Dmitry Ryashchentsev, Tam\\'as Terlaky, Junyu Liu",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-02-16T19:12:32Z",
+        "title": "Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy",
+        "updated_at": "2026-12-15T04:01:56Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

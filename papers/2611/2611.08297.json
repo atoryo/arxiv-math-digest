@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2611.08297",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper is devoted to the study of a broad class of models labeled as simple bilevel optimization, where the objective functions at both lower and upper levels depend on the same variable. The main contribution is proposing and developing a generalized Newtonian method to compute an optimal solution; this seems to be the first second-order method specifically designed for simple bilevel optimization. Our approach is based on a vanishing-penalty reformulation, which gives rise to a sequence of penalized problems the penalty parameter tending to zero. Employing tools of variational analysis and generalized differentiation, we design and investigate regularized inexact Newton methods under a weak assumption on the metric subregularity of the subgradient mapping associated with the convex objective at the lower level. However, this general property doesn't ensure a uniform error bound for the penalized problems as the penalty parameter vanishes, thus creating significant difficulties in conducting convergence analysis. To address this challenge, we first analyze a local regularized proximal Newton step by exploiting the specific structure of simple bilevel problems to provide desired local estimates that underpin superlinear convergence. Building on this local analysis, we propose a novel SiB-Newton method, which incorporates the proximal Newton step into a globalization strategy. We establish convergence guarantees for the proposed SiB-Newton algorithm and show that, under suitable local conditions, Newton steps are eventually accepted and the iterates converge at a superlinear rate. Numerical experiments on synthetic examples verify a high performance of the designed Newtonian method.",
+        "abstract_url": "https://arxiv.org/abs/2611.08297v2",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.08297",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.08297v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Xiaoning Bai, Boris S. Mordukhovich, Shangzhi Zeng, Jin Zhang",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Regularized Inexact Proximal Newtonian Methods for Simple Bilevel Optimization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

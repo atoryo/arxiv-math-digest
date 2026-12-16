@@ -2,7 +2,7 @@
   "arxiv_id": "2612.21366",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -41,6 +41,46 @@
         "title": "When Predictive Loss Misranks Models: Model Selection and the Geometry of Decision Regret in Contextual Optimization",
         "updated_at": null,
         "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In contextual optimization, practitioners often select predictive models on the basis of their validation accuracy. The operational cost of a prediction error, however, depends on both the parameter being predicted and the sensitivity of the optimal decision to that parameter. Under covariate shift, the relative accuracy of competing models may also change between validation and deployment. We study how these factors affect the selection of trained predictive models. We characterize decision regret according to whether predictions enter the objective or the constraints and whether the solution is interior, lies at a vertex, or involves recourse. For a fixed evaluation distribution and constant nonzero curvature, we show that mean squared error (MSE) and local quadratic regret rank every candidate pool identically if and only if curvature is isotropic. We examine both dimensions computationally. In a covering problem, the excess regret from selecting by target-period MSE amounts to 0.18% of the perfect-information cost when predicting objective coefficients and 121.8% when predicting demand in the covering constraint. In taxi assignment, holding the data and predictions fixed, the rank correlation between MSE and regret decreases from $-0.14$ for a vertex solution under bipartite matching to $-0.92$ for an interior solution under regularized optimal transport. We then evaluate alternative selection strategies under covariate shift. On a covering mixed-integer linear program, importance weighting, pseudo-label scoring, and forecast averaging each reduce the excess regret of historical validation MSE by approximately 90%.",
+        "abstract_url": "https://arxiv.org/abs/2612.21366v2",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.21366",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21366v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Gal Neria",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "When Predictive Loss Misranks Models: Model Selection and the Geometry of Decision Regret in Contextual Optimization",
+        "updated_at": null,
+        "version": 2
       },
       "metadata_status": "pending",
       "summary_status": "pending"

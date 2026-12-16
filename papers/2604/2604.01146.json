@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2604.01146",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "```text Approximating multivariate periodic functions in weighted Korobov spaces via rank-1 lattices is limited by frequency aliasing. We propose a deterministic multiple-shift lattice algorithm. First, we develop a simplified multiple shift framework for aliased frequency fibers that reduces sampling costs. Second, leveraging the Chinese Remainder Theorem and the Weil bound, we introduce an adaptive hybrid construction that algebraically guarantees the full rank and bounded condition number of the reconstruction matrix. Given the theoretically prescribed frequency set, the precomputation bound is linear in the base lattice size $N$ up to logarithmic factors for fixed problem parameters. We establish deterministic worst-case $L_\\infty$-approximation error bounds and randomized root-mean-square $L_2$-approximation error bounds that attain the optimal convergence rates up to logarithmic factors and arbitrarily small positive losses in the exponents, with the $L_2$ result applying to a randomly shifted version of the algorithm using an additional uniform global shift.\n  Furthermore, we extend this framework to non-periodic, half-period cosine spaces via the tent transformation. By establishing a projection equivalence, we prove that the algorithm also attains near-optimal algebraic approximation orders for deterministic $L_\\infty$ and randomized $L_2$ errors in the half-period cosine space. This yields a structured spectral method for the Poisson equation with homogeneous Neumann boundary conditions on $[0,1]^d$. Numerical experiments corroborate the theoretical bounds, demonstrating an order-of-magnitude reduction in sampling complexity over the standard probabilistic lattice-shift baseline~\\cite{cai2025} in the tested configurations while maintaining bounded Gram-matrix condition numbers. ```",
+        "abstract_url": "https://arxiv.org/abs/2604.01146v4",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace",
+        "arxiv_id": "2604.01146",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2604.01146v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Jiarui Du, Josef Dick",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A deterministic multiple-shift lattice algorithm for function approximation in Korobov and half-period Cosine spaces",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

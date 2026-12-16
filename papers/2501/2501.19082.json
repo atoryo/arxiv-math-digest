@@ -1,0 +1,56 @@
+{
+  "arxiv_id": "2501.19082",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Decentralized stochastic optimization algorithms can process large-scale data sets in parallel. Unlike centralized stochastic gradient descent (CSGD), the convergence behavior of decentralized algorithms is influenced by the network sparsity, which amplifies the impact of stochastic noise and data heterogeneity, leading to a longer transient time required to achieve linear speedup. In this paper, we propose a momentum-accelerated decentralized stochastic gradient algorithm, termed Exact-Diffusion with Momentum (EDM), which mitigates the bias induced by data heterogeneity and incorporates momentum techniques to enhance convergence performance. We analyze the convergence properties of the algorithm under both general nonconvex objectives and those satisfying the Polyak-Lojasiewicz (PL) condition. Our theoretical results show that the proposed method can eliminate the effects of data heterogeneity and reduce the additional stochastic variance introduced by decentralization. Specifically, our theory not only matches the optimal upper bounds established for the original algorithm but also explains how momentum, in the decentralized setting, mitigates the impact of network sparsity on stochastic-gradient noise. As a consequence, the transient time is reduced from $\\mathcal{O}(n^3(1-\\lambda)^{-2})$ to $\\mathcal{O}(\\max\\{n^{5/3}(1-\\lambda)^{-4/3}, n(1-\\lambda)^{-2}\\})$ in the nonconvex case, and from $\\widetilde{\\mathcal{O}}(n(1-\\lambda)^{-1})$ to $\\widetilde{\\mathcal{O}}(\\max\\{n^{1/3}(1-\\lambda)^{-2/3}, (1-\\lambda)^{-1}\\})$ under the PL condition. We further validate our theoretical findings through simulation.",
+        "abstract_url": "https://arxiv.org/abs/2501.19082v3",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2501.19082",
+        "authors": [
+          "Yuchen Hu",
+          "Xi Chen",
+          "Weidong Liu",
+          "Xiaojun Mao"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.DC",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2501.19082v3",
+        "primary_category": "cs.LG",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Yuchen Hu, Xi Chen, Weidong Liu, Xiaojun Mao",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-01-31T12:15:58Z",
+        "title": "A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration",
+        "updated_at": "2026-12-15T14:06:52Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

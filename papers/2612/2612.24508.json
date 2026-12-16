@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.24508",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In vertex-weighted graph burning, recently introduced by Abdoli Masinan, Ataiy, Mehrabiun, and Rahmani (arXiv:2612.02839), each vertex $v$ of an $n$-vertex connected graph $G$ has a positive integer transmission delay $w(v)$ with maximum delay $w_{\\max}$. At most one inactive source is activated per round, and a vertex activated in round $t$ transmits to its neighbors in round $t + w(v)$. For the vertex-weighted burning number $b_w(G)$, Abdoli Masinan et al. proved $b_w(G) < 2\\sqrt{n w_{\\max}}$, showed $b_w(G) \\le (1+o(1))\\sqrt{n w_{\\max}}$ when $w_{\\max} = o(n)$, and conjectured (Conjecture 3.3) that $b_w(G) \\le \\lceil\\sqrt{n w_{\\max}}\\rceil$.\n  We disprove this conjecture for every $w_{\\max} \\ge 5$, starting at $n = 20, w_{\\max} = 5$ where $b_w(G) = 11 > 10 = \\lceil\\sqrt{100}\\rceil$. Exhaustive verification over all unlabeled trees with $n \\le 20$ shows that $n = 20$ is the exact minimum counterexample order, with precisely two non-isomorphic tree counterexamples. Extending to $q$-legged trees ($q \\ge 2$), we prove: (i) $\\limsup_{n, w_{\\max} \\to \\infty} b_w(G)/\\sqrt{n w_{\\max}} \\ge 4/\\sqrt{15} \\approx 1.0328$, showing that $w_{\\max} = o(n)$ in the $(1+o(1))\\sqrt{n w_{\\max}}$ bound is essential; and (ii) even when $w_{\\max} = \\Theta(n^\\alpha) = o(n)$ for any $\\alpha \\in (1/3, 1)$, $b_w(G) - \\lceil\\sqrt{n w_{\\max}}\\rceil$ can be arbitrarily large.\n  On the positive side, we prove the elementary bound $b_w(G) \\le \\lceil(\\sqrt{8 n w_{\\max} + w_{\\max}^2} - w_{\\max})/2\\rceil \\le \\lceil\\sqrt{2 n w_{\\max}}\\rceil$. Balancing this with a spanning-tree subdivision rounding lemma yields $b_w(G) \\le \\frac{\\sqrt{66} + 2\\sqrt{3}}{9}\\sqrt{n w_{\\max}} + 1 \\approx 1.2876\\sqrt{n w_{\\max}} + 1$ for all $n, w_{\\max} \\ge 1$, and an unconditional asymptotic upper bound of $\\frac{\\sqrt{7}+1}{3} \\approx 1.2153$.",
+        "abstract_url": "https://arxiv.org/abs/2612.24508v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.24508",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "cs.DM",
+          "cs.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24508v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Tianxing Yu",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Disproving the Vertex-Weighted Graph Burning Conjecture and Tighter General Upper Bounds",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.23771",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Many inverse problems allow the same measurement to be repeated, and averaging the repeated data reduces the noise even when its level is unknown. We propose SDIR, a statistical denoiser-driven iterative regularization method for nonlinear inverse problems that exploits such data. Each iteration combines a gradient step on the averaged data with a denoising step whose weight adapts to the current data misfit, and the iteration is stopped by a statistical discrepancy principle in which the unknown noise level is estimated from the spread of the measurements. Unlike existing regularization theory for denoiser-based methods, our analysis does not require the denoiser to be differentiable, to have a symmetric Jacobian or to be contractive. It only requires the denoiser to be pseudo-contractive, a mild monotonicity condition that can be enforced when training neural network denoisers. We prove the monotonicity of the iterates, pathwise and mean-square stability and show that the method terminates with probability tending to one and that its output converges as the number of measurements grows, without knowledge of the noise level. We also show that the denoiser need not leave the exact solution unchanged, provided that its influence decays over the iterations. Numerical experiments on image deblurring with a learned denoiser, phaseless tomography and an eikonal travel-time problem show that SDIR is as accurate as the same method given the exact noise level. This improves on the use of a single measurement, and matches fixed-weight denoiser methods with far fewer iterations.",
+        "abstract_url": "https://arxiv.org/abs/2612.23771v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.23771",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23771v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Harshit Bajpai, Neil K. Chada, Laurent Mertz",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Pseudo-Contractive Denoising in Iterative Regularization with Statistical Early Stopping",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

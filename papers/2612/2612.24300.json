@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.24300",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In the porous medium equation (PME), the diffusion coefficient vanishes at zero density, allowing compactly supported solutions with an unknown moving interface separating positive density from vacuum. The density can lose smoothness across this interface, and its gradient may become unbounded as the interface is approached from the positive-density side. Both effects pose challenges for neural-network approximation. In this work, we introduce the support boundary as an augmented free boundary in space-time that defines the evolving support and develop a coupled framework that uses the random feature method (RFM) to approximate the pressure and the augmented free boundary separately. This formulation exploits the improved regularity of the pressure variable on the interior side of the free boundary and relates the normal velocity of the free boundary to the one-sided pressure gradient through Darcy's law. Furthermore, we incorporate a mass-normalization layer into the pressure representation, enforcing mass conservation as a hard constraint regardless of the errors in the computed pressure and free-boundary position. For changes in support topology, we use an event-driven formulation that treats the event time as an additional unknown and imposes the corresponding event condition at that time. We use Gauss--Newton iterations to solve the resulting nonlinear least-squares problem jointly for the output coefficients of the pressure and free-boundary representations and, when present, the event time.",
+        "abstract_url": "https://arxiv.org/abs/2612.24300v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.24300",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24300v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Siyuan Lang, Zhiyue Zhang",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Pressure-Driven Random Feature Method for Porous Medium Equations with Free Boundaries",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

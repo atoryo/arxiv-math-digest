@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.24076",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "How many simulator calls are required to estimate the optimal discounted return starting from a given state? We examine a Markov decision process with two actions on the $d$-dimensional unit cube. The rewards are known, lie within the interval $[0, 1]$, and are 1-Lipschitz continuous with respect to the maximum norm. For both actions, the Wasserstein distance between the distributions of the successor states is at most equal to the initial distance. Let $H=1/(1-\\gamma)$ be the effective horizon, given a discount factor $1/2 \\le \\gamma < 1$. For a small absolute error $\\varepsilon$, let $N$ be the expected number of simulator calls in the minimax sense. We prove that $\\log(1+N)$ is of the order $\\min\\{d, H\\} \\log(H/\\varepsilon)$. This lower bound holds even for deterministic dynamics, and even when queries can be made at arbitrary points within the cube. Our algorithm achieves the upper bound even in the presence of stochastic transitions; it specifies how many decisions are to be simulated before intermediate values are stored on a grid. Furthermore, we derive corresponding bounds for the case where the error is measured as a fraction of the total range of possible returns.",
+        "abstract_url": "https://arxiv.org/abs/2612.24076v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.24076",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24076v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Denis Belomestny",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Cost of Solving a Discounted Bellman Equation at One State",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

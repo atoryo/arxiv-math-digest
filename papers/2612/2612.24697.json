@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.24697",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We prove that two tasks for the Gaussian binary perceptron have the same load threshold. The first is to find a solution using $o(N^2)$ adaptive exact linear measurements. The second is to select a solution that remains predictable whenever the noise level vanishes. Given a noisy copy of the matrix, the predictor must recover all but a small fixed fraction of the selected signs. We require high probability of success in both tasks. Even with unlimited computation, the common threshold is the regular capacity (about $0.7624$) derived in our companion paper (arXiv:2612.20896).\n  A solution is a vector of $N$ signs satisfying $M$ homogeneous linear inequalities with independent standard Gaussian coefficients. At fixed positive loads $M/N$ below the threshold, the optimal cost is $M\\log^*N+O(N)$ scalar measurements or $2\\log^*N+O(1)$ matrix-vector products, where $\\log^*$ is the iterated logarithm. For each fixed positive error tolerance, a single polynomial-time solver attains both bounds with a fixed positive margin and remains predictable under vanishing noise.\n  Between the regular and storage capacities, finding a solution requires a constant fraction of the queries needed to read the matrix. Even if the solver sees the entire matrix, prediction undergoes a sharp transition at noise level $1/N$. Write $\\delta$ for one minus the entrywise correlation. For any sufficiently small fixed error tolerance, the optimal joint probability of solving and predicting tends to one when $N\\delta\\to0$, stays bounded away from zero and one when $N\\delta$ tends to a positive constant, and decays as $\\exp[-\\Theta(N\\delta)]$ when $N\\delta\\to\\infty$. This transition persists even if the predictor can make $\\beta MN$ adaptive exact linear measurements before seeing the noisy copy, for any sufficiently small fixed $\\beta>0$.",
+        "abstract_url": "https://arxiv.org/abs/2612.24697v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.24697",
+        "authors": null,
+        "categories": [
+          "cs.CC",
+          "cs.DS",
+          "cs.LG",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24697v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Dong Zhang, Hao Sun",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Query Complexity and Noise Sensitivity Share a Threshold in the Binary Perceptron",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

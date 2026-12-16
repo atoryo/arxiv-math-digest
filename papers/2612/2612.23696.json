@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.23696",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Biophysical systems often evolve under unknown time-varying influences. Learning such non-autonomous dynamics from limited and sparsely sampled observations is particularly challenging, as it requires not only reconstructing nonlinear state dynamics but also resolving how the dynamics themselves change over time. To address this challenge, we combine Koopman theory, which represents nonlinear dynamics as linear evolution in a function space, with hierarchical representation learning. The proposed method, Koopman Identification of Non-autonomous Dynamics (KIND), linearizes and then autonomizes the dynamics across state, Koopman, and latent spaces. This hierarchy yields interpretable low-dimensional representations of non-autonomous dynamics and reconstructs continuous trajectories from a single initial condition. This continuous reconstruction works even over time horizons beyond the training window, as KIND learns the underlying governing dynamics rather than merely interpolating between discrete measurements. We demonstrate the effectiveness of KIND on nonlinear and chaotic systems, including a non-autonomous Lorenz attractor, where it consistently achieves lower reconstruction errors than baseline methods. Finally, we apply KIND to mouse electroencephalography recordings across sleep-state transitions. KIND reveals pronounced non-autonomy during non-rapid eye movement (NREM)-to-REM transitions, which may serve as a macroscopic marker of the progressive shift in cortical activity toward occipital regions. This pattern is consistent across two independent cohorts, supporting its robustness to batch-related variability. Together, our work highlights the potential of combining the flexibility of deep learning with the physical interpretability of Koopman embeddings to characterize non-autonomous dynamics.",
+        "abstract_url": "https://arxiv.org/abs/2612.23696v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.23696",
+        "authors": null,
+        "categories": [
+          "math.DS",
+          "q-bio.QM",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23696v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Geonhee Ryu, Hyunmin Lee, Hiromasa Funato, Masashi Yanagisawa, Staci J. Kim, Hyukpyo Hong, Dae Wook Kim",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

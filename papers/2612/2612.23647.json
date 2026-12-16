@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.23647",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We describe two numerical methods for computing the density and flux of particles undergoing spatially heterogeneous anomalous diffusion. Numerical methods for the spatially homogeneous case can exploit the fact that the fractional time derivative commutes with the spatial derivatives, a property that breaks down if the fractional exponent is permitted to be a function of position.\n  Our first method uses direct stochastic simulation of the underlying continuous-time random walk, and is computationally expensive even at low resolutions but provides an independent comparator for our second method. The latter works with the continuum description of anomalous diffusion in the form of a coupled pair of partial differential equations. A mixed finite element method discretises this system in space to yield a large, sparse and stiff system of ordinary integro-differential equations that is reduced, via Laplace transformation, to a system of algebraic equations, some of whose coefficients are functions of the transform variable. The density and flux are then recovered at selected times using a quadrature approximation to the Laplace inversion formula. Thus, for each quadrature point in the complex plane, a linear system must be solved to obtain the transforms of the density and flux.\n  Several numerical examples in one and two dimensions demonstrate the effectiveness of our mixed finite element scheme. The flux is approximated using lowest-order Raviart--Thomas elements, and the density with piecewise constants (that is, discontinuous $P_0$ elements). Local conservation of mass holds and the scheme is robust to jumps in the fractional exponent and equation coefficients across element boundaries. Such jumps generally cause the density to be discontinuous across the same interfaces, making the use of discontinuous elements advantageous.",
+        "abstract_url": "https://arxiv.org/abs/2612.23647v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.23647",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23647v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Daniel Han, William McLean",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Monte Carlo and Mixed Finite Element Schemes for Heterogeneous Subdiffusion",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "arxiv_id": "2409.04078",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Best-response dynamics can cycle in integer programming games (IPGs) even when a pure Nash equilibrium exists. We establish complexity results and structural convergence guarantees for round random-restart best-response dynamics (RRR-BRD), which solves one player's integer program per update. Independent restarts with a fixed positive round limit and a full-support distribution find an equilibrium almost surely whenever one exists. However, for general IPGs, computing an attempt's exact success probability within a round limit is #P-hard, already for uniformly random starts and two-player games. We define an effective influence graph that records whether one player's decisions can change another's set of best responses. Acyclic influence guarantees convergence within explicit round bounds under strictly improving, round-based updates. We demonstrate and extend these guarantees for an edge-weighted budgeted maximum coverage (EBMC) game for county watercraft inspections, motivated by decentralized aquatic invasive species prevention. In selfish EBMC games, budget and traffic data identify decisions that become fixed, and convergence is then guaranteed whenever the remaining influence graph is acyclic, even if the original graph contains cycles. RRR-BRD finds equilibria on 128 of the 135 considered benchmark instances, compared with 33 for the exact zero-regret method within reported time limits. On the 84-county Minnesota game, RRR-BRD finds an equilibrium within ten minutes, while the exact method finds none within an hour. The Minnesota game yields two managerial insights: every selfish equilibrium loses at least 2.9% of the planner's optimal welfare, whereas crediting counties for protecting lakes in other counties makes the planner's optimum an equilibrium.",
+        "abstract_url": "https://arxiv.org/abs/2409.04078v4",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2409.04078",
+        "authors": [
+          "Hyunwoo Lee",
+          "Robert Hildebrand",
+          "Wenbo Cai",
+          "İ. Esra Büyüktahtakın"
+        ],
+        "categories": [
+          "cs.GT",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2409.04078v4",
+        "primary_category": "cs.GT",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Hyunwoo Lee, Robert Hildebrand, Wenbo Cai, \\.I. Esra B\\\"uy\\\"uktahtak{\\i}n",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2024-09-06T07:38:12Z",
+        "title": "Best-Response Dynamics for Integer Programming Games: Complexity, Convergence, and Decentralized Invasive Species Management",
+        "updated_at": "2026-12-15T00:49:47Z",
+        "version": 4
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

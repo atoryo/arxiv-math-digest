@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.24227",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In the planar bicircular restricted four-body problem, two-impulse Earth-Moon transfers exhibit multiple dynamical families. Conventional differential evolution (DE) often converges prematurely to locally optimal families. We propose FADE (Family-Archive Differential Evolution), combining an archive indexed by flight time and departure angle, an adaptive DE with seven strategies, a geometry-based sample pool, and population renewal episodes that preserve the archive. The arrival condition is satisfied within each evaluation by adjusting the departure speed. FADE is compared with nine DE-based methods on six Earth-Moon transfer problems, including lunar orbit insertion, distant retrograde orbits (DROs), and periodic orbits in 2:1 resonance. Each method performs 48 independent runs per problem with 400,000 evaluations per run. The best solutions are independently re-integrated. FADE achieves the lowest median $\\Delta v$ in all six problems, with statistically significant differences in all 54 paired comparisons. For the 100 km lunar orbit, FADE achieves a median of 3771.8 m/s, versus 3818.5-3831.9 m/s for competitors. In 21 of 48 runs, FADE reaches the published benchmark of 3769.3 m/s, compared with none of the 432 competing runs. Its flight-time $\\Delta v$ front also reaches a previously published transfer of 3764.2 m/s at 92.5 days. For the 2:1 DRO benchmark, 45 of 48 runs finish within 1% of the published minimum. Removing the archive increases median paired $\\Delta v$ differences by 36-84 m/s. These results demonstrate the effectiveness of archive-based search in recovering competitive Earth-Moon transfers while using local root-finding to satisfy arrival conditions.",
+        "abstract_url": "https://arxiv.org/abs/2612.24227v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.24227",
+        "authors": null,
+        "categories": [
+          "astro-ph.EP",
+          "math.OC",
+          "physics.space-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24227v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Gabriel A. Carit\\'a, Safwan Aljbaae, Let\\'icia C. S. de Souza, Antonio F. B. A. Prado",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Family-archive differential evolution for two-impulse Earth-Moon transfers in the bicircular four-body",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

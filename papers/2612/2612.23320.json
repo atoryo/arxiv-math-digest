@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.23320",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Neural operators learn the solution maps of parametric partial differential equations (PDEs), and their training relies on solver data for supervision. Purely physics-informed, i.e., label-free, training minimizes the residual of the discretized PDE instead, and one of its major bottlenecks is the ill-conditioning of this loss, under which a small residual is not a small error. Manually designed preconditioners remove this bottleneck for certain PDEs, but they face two challenges: (1) each design is specific to one PDE, and (2) even for a known PDE, a fixed preconditioner cannot follow conditioning that changes with the state. In this paper, we propose an online automatic preconditioning method in which a two-level preconditioner is learned jointly with the neural operator. Unlike offline training approaches, it does not rely on the generalization of a trained neural network to new PDE instances. It is therefore agnostic to the PDE, and it adjusts to state-dependent conditioning without an iterative solver inside the training loop. We demonstrate the method on five PDEs: the Helmholtz, nonlinear diffusion, Burgers, Allen--Cahn and steady Navier--Stokes equations. The learned preconditioner substantially improves label-free training. (1) Where a manually designed preconditioner is available, the learned one performs comparably. (2) Where no cheap one exists, it brings label-free training to the accuracy of supervised training. (3) It also lets label-free training truly exploit its unlimited training data, so that on some PDEs it even outperforms supervised training. Overall, this work provides an initial exploration of general-purpose, problem-agnostic and automatic preconditioners for the physics-informed training of neural operators.",
+        "abstract_url": "https://arxiv.org/abs/2612.23320v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.23320",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23320v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Chang He, Shancong Mou",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Online Automatic Preconditioning for Physics-Informed Training of Neural Operators",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

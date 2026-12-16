@@ -2,7 +2,7 @@
   "arxiv_id": "2611.24607",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "schema_version": 1,
   "versions": {
     "3": {
@@ -45,6 +45,46 @@
         "version": 3
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In lossless source coding and statistical prediction, $D(P\\|Q)$ quantifies the expected excess ideal codelength and logarithmic loss, respectively, incurred by using $Q$ instead of the true distribution $P$. For probability mass functions with common support, the ordered chi-squared divergences $\\chi^2(P\\|Q)$ and $\\chi^2(Q\\|P)$ are the variances of $P/Q$ under $Q$ and $Q/P$ under $P$, respectively. For $A,B>0$, we derive sharp upper bounds on $D(P\\|Q)$ and $D(Q\\|P)$ under the joint constraints $\\chi^2(P\\|Q)\\leq A$ and $\\chi^2(Q\\|P)\\leq B$, and construct two Bernoulli pairs, each attaining both bounds. Thus, for sequences $\\{P_n\\}$ and $\\{Q_n\\}$ on a common finite or countably infinite alphabet, both relative entropies vanish if one ordered chi-squared divergence tends to zero and the other is uniformly bounded. Without uniform boundedness, $\\chi^2(Q_n\\|P_n) \\to 0$ need not imply $D(P_n\\|Q_n) \\to 0$. Under the exact constraints $\\chi^2(P\\|Q)=A$ and $\\chi^2(Q\\|P)=B$, $D(P\\|Q)$ is uniquely determined and strictly positive on binary alphabets, whereas its infimum on any finite or countably infinite alphabet of size at least three is zero and unattained. In lossless source coding, we use tensorization of relative entropy, chi-squared divergence, and squared Hellinger distance to bound the expected reduction in ideal codelength from replacing the product measure $Q^n$ with the blockwise mixture $\\lambda P^n+(1-\\lambda)Q^n$ when $P^n$ generates the block. For fixed $n$ and $\\lambda\\in(0,1]$, the lower bound depends only on $D(P\\|Q)$. The upper bound is the minimum of three terms, the first depending only on the ordered chi-squared divergences and the other two depending only on $D(P\\|Q)$ and the squared Hellinger distance $d_{\\mathrm{H}}^2(P,Q)$. For distinct sources with finite ordered chi-squared divergences, the first term improves on the forward Jensen bound for every $\\lambda \\in (0,1]$.",
+        "abstract_url": "https://arxiv.org/abs/2611.24607v4",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.24607",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.24607v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Igal Sason",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Relative Entropy under Ordered Chi-Squared Constraints: Sharp Bounds and Extremizers",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

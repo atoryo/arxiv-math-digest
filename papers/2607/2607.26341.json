@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2607.26341",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop and analyze a Cartesian grid method for advection--diffusion equations with Robin boundary conditions on moving domains. The moving-domain problem is recast as an interface problem on a fixed box, with an unknown interface density introduced to enforce the boundary condition. The bulk equation is discretized by standard finite differences, while local correction functions supply the jump information needed at stencils cut by the moving interface. The corrections modify only the right-hand side of the discrete equations, so that the standard Cartesian bulk operator is retained and can be combined directly with fast solvers. A main contribution is a convergence analysis for a fully discrete one-dimensional version of the method. We establish stability through a discrete maximum principle and prove first-order convergence in time and second-order convergence in space. The main difficulty is that the truncation errors associated with the interface correction and the moving boundary are larger than the usual bulk truncation errors. We show that these errors do not reduce the global accuracy: interface errors are spatially localized, while the additional errors produced when the moving boundary crosses grid points occur only at a controlled number of time steps. Numerical examples in one and two dimensions, including manufactured solutions and an active transport problem without an exact solution, demonstrate the accuracy and efficiency of the method.",
+        "abstract_url": "https://arxiv.org/abs/2607.26341v2",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace",
+        "arxiv_id": "2607.26341",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2607.26341v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Han Zhou, Yoichiro Mori, Lingxing Yao",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Cartesian grid method for advection-diffusion equations with Robin boundary conditions on moving domains",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

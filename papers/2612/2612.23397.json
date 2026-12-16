@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.23397",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Predicting flow in fractured geologic networks requires resolving fracture structures across many length scales, because large fractures enable large fluid fluxes while small and intermediate fractures can alter connected pathways and strongly affect quantities of interest (QoI) such as percolation thresholds, leakage risk and effective permeability. These multiscale discretizations lead to large, ill-conditioned linear systems that are difficult to solve with classical methods at the resolutions needed for high fidelity hydrological modeling. Quantum linear system algorithms open a promising avenue to more scalable simulation, but their advantage depends critically on effective quantum preconditioning. In this work, we study a Bramble--Pasciak--Xu (BPX) frame quantum preconditioner for the 3D heterogeneous Poisson equation with fractal fracture permeability coefficients. For high contrast coefficients, combining a finite element method with a quantum adapted BPX preconditioner reduces the system size dependence of the quantum solver conditioning from $O(N^{1/3})$ to $O(\\log N)$, enabling a potential exponential improvement in the linear system solve complexity. We compare preconditioned and unconditioned quantum singular value transformation (QSVT) approaches, demonstrating that preconditioning substantially reduces the mesh dependent QSVT step count, while high coefficient contrast remains a key obstacle for resource efficient quantum simulation of highly heterogeneous fracture networks.",
+        "abstract_url": "https://arxiv.org/abs/2612.23397v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.23397",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.NA",
+          "math.NA",
+          "physics.comp-ph",
+          "physics.geo-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23397v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "John Kath, Austin Pechan, Daniel O'Malley",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Quantum Finite Element Method for the 3D Heterogeneous Poisson Equation Applied to Fracture Flow",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

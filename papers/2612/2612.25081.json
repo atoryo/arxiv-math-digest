@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.25081",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a sampling algorithm for independent sets on random regular graphs that reaches the density attained by the best known search algorithms. Our starting point is our recent sampling algorithm for colourings, which builds the graph one edge at a time and updates the configuration locally. While the approach extends naturally to other CSPs with uniform marginals, for general models such as independent sets the marginals can change substantially as edges are added, making the local updates much harder to control.\n  Here we generalise the approach to sampling on random regular graphs for models with non-uniform marginals. The key idea is to homogenise the edge insertions via a completion measure that averages the hard-core weights over the possible regular completions of the current partial graph. This keeps local marginals approximately stable throughout the insertion process, allowing us to adapt the local resampling used for colourings. The main new difficulty is that the completion measure introduces dependencies between the resampling neighbourhoods, requiring significantly more delicate estimates in the underlying planted arguments.\n  We hence obtain a sampling algorithm for the hard-core model on the random $d$-regular graph with TV error $n^{-\\omega(1)}$ in expected time $n^{3/2+o_d(1)}$. The algorithm applies at every $\\lambda$ for which the hard-core model on the $d$-regular tree is non-reconstructible; this covers in particular all $\\lambda<\\frac{(\\log d)^2}{2\\log_2\\log d}$ (modulo lower order terms), extending the previous sampling range $\\lambda=O(\\frac{1}{\\sqrt{d}})$ and reaching average independent-set density $\\frac{\\log d}{d}$. As a further application of our general theorem, we also obtain a sampling algorithm for $q$-colourings on random $d$-regular graphs for sufficiently large $d$ when $q\\geq d/\\log d$.",
+        "abstract_url": "https://arxiv.org/abs/2612.25081v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.25081",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.DM",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25081v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Andreas Galanis, Xusheng Zhang",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sampling independent sets on random regular graphs throughout non-reconstruction",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

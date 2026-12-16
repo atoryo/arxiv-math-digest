@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2609.01956",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Kolmogorov-Arnold Networks (KANs) learn functions on their edges. inKAN 0.5.2 represents these functions with uniform cubic B-splines and evaluates each basis function using a symmetric piecewise polynomial. The classical truncated-power identity gives the same spline in exact arithmetic. Evaluating the polynomial pieces directly avoids cancellation near the edge of the spline's support. On a uniform grid, at most four basis functions contribute per input coordinate. The layer can assemble dense features for a matrix multiplication or gather the corresponding spline coefficients directly. For a two-dimensional tensor-product surface, the latter uses sixteen coefficients per output and sample. Across five grids with 5 to 200 intervals, the largest observed deviation of the float32 basis sum from one was $1.19\\times10^{-7}$ on CPU. We also compare individual basis values with a float64 Cox-de Boor reference and verify agreement of outputs, gradients, and input Hessians across the tested contraction paths.",
+        "abstract_url": "https://arxiv.org/abs/2609.01956v4",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.01956",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.01956v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Naveen Mysore (University of California, Santa Barbara)",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "inKAN: B-Spline KANs via Piecewise Polynomial Evaluation",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

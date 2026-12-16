@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2612.23604",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose the distributional additive semigraphoid model (DASG), a nonparametric framework for graphical modeling of random distributions on function spaces, motivated by resting-state functional magnetic resonance imaging (rsfMRI). In this setting, existing functional graphical models often summarize each region of interest by its mean signal trajectory, thereby discarding within-region variability and distributional features beyond the mean. Our approach instead treats each node as a random probability measure on a function space and employs a two-layer kernel construction. The first layer represents each distribution through its kernel mean embedding in a reproducing kernel Hilbert space, while the second layer enables the modeling of additive conditional dependence through nonlinear features of the embedded distributions. We introduce the mean additive precision operator (MAPO) and establish that, under suitable conditions, its vanishing off-diagonal blocks characterize additive conditional independence among distribution-valued nodes. We develop estimation and graph recovery procedures and derive uniform error bounds that account for both between-subject and within-distribution sampling. We establish a convergence rate for the MAPO estimator and graph-selection consistency while allowing the number of nodes to increase with the number of subjects. Simulations demonstrate the advantages of our approach over existing functional graphical models when dependence is encoded in distributional features beyond regional means. An application to the ADHD-200 rsfMRI dataset identifies group-specific connectivity patterns distinct from those obtained using regional mean trajectories.",
+        "abstract_url": "https://arxiv.org/abs/2612.23604v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.23604",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "cs.LG",
+          "math.ST",
+          "stat.AP",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23604v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Dianjun Lin, Kuang-Yao Lee, Qi Zhang, Bing Li, Lingzhou Xue",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Nonparametric Graphical Models for Distributional Random Objects",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

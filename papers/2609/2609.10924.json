@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2609.10924",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Data assimilation (DA) is, traditionally, a cycling process that relies on time-dependent priors to propagate information from past observations to future cycles. Using denoising diffusion generative modeling for DA is tempting but challenging. Many approaches avoid cycling and instead use a fixed training data set and a static prior, which ignores past observations and leads to larger posterior errors than fully cycling DA systems. Motivated by linear systems theory---where the dependence of Kalman filter predictions on past observations decays exponentially---we condition diffusion models on short windows of past observations. Specifically, we describe training procedures for two frameworks: a diffusion DA system predicting the current state, and a diffusion ``direct observation prediction'' (DOP) system predicting future observations, both conditioned on a window of past observations. Using a canonical linear system, we show that both frameworks can approximate the minimal posterior error of a fully cycled DA/DOP system, provided the observation windows are long enough. Our linear setup ensures analytical tractability, avoids confounding neural network training errors, and confirms that conditioning on observation windows is an effective strategy for accurate diffusion-based DA or DOP. Our findings further suggest that generative AI models may relax the need for iterative cycling in ensemble DA. Iterative cycling is partly required to keep innovations small, ensuring nearly linear dynamics and approximately Gaussian statistics. Because AI models do not require nearly linear dynamics or Gaussian statistics, longer observation windows without cycling offer a practical alternative.",
+        "abstract_url": "https://arxiv.org/abs/2609.10924v2",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.10924",
+        "authors": null,
+        "categories": [
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.10924v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Matthias Morzfeld, Daniel Hodyss",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Why we should condition denoising diffusion generative models on windows of past observations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

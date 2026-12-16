@@ -2,7 +2,7 @@
   "arxiv_id": "2611.13428",
   "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-10T04:58:35.703095+00:00",
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "schema_version": 1,
   "versions": {
     "3": {
@@ -46,6 +46,47 @@
         "version": 3
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "With single-copy measurements, every mixed fermionic Gaussian state on $m$ modes, pure modes included, is learned to trace distance $\\epsilon$ from $\\Theta(m^3/\\epsilon^2)$ copies, against $\\Theta(m^2/\\epsilon^2)$ for collective measurements; this resolves Conjecture 10.1 of arXiv:2609.23189. With blocks of $k$ copies, the covariant highest-weight measurement of arXiv:2611.07271 with the Weyl-shift estimator is exactly unbiased for every state and learns fermionic Gaussian states at a fixed distance from the pure boundary, and quadratic Hamiltonians from their Gibbs states, from $\\Theta(\\max\\{m^3/k,m^2\\}/\\epsilon^2)$ copies. Bosonic states with bounded covariance and occupations $n_1\\le\\dots\\le n_m$ are learned from $O((m^2+r^3+\\sum_{i,j>r}1/(n_i+n_j))/\\epsilon^2)$ single copies, $r$ the largest index with $r\\,n_r\\le2$, the minimax rate on dyadic-interval classes. Non-Gaussian measurements remove every bound on energy and squeezing: $O(\\epsilon^{-2})$ single copies for one centred mode, $O(m^2/\\epsilon^2)$ for centred pure states, $O(m^3/\\epsilon^2)$ in blocks of $4m+6$. Blocks of $k$ copies learn bosonic states with $\\Sigma\\succeq(\\frac12+\\nu)I$, $1/m\\le\\nu\\le1$, any squeezing and displacement, from $\\Theta((m^2/\\epsilon^2)(1+\\min\\{1/\\nu,\\sqrt{m/(\\nu k)}\\}))$ copies, and occupation profiles with at least one photon per band from $\\Theta_K((m^2+\\sum_bm_b^2\\min\\{1/\\nu_b,\\sqrt{m_b/(\\nu_bk)}\\})/\\epsilon^2)$, up to a pilot cost, also with unknown displacement and, for $k\\ge2$, unbounded squeezing. A band of $r$ modes with $n<1$ photons per copy costs $\\Theta((nr^2+r^3\\min\\{n,\\sqrt{n/k}\\})/\\epsilon^2)$, and on a two-band family its cross term with a band of about one photon per copy is part of the rate for every block size. Heterodyne detection on a Howe block factorises, which gives a new proof of the second-moment identity of the debiased Keyl estimator.",
+        "abstract_url": "https://arxiv.org/abs/2611.13428v4",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.13428",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.13428v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Ron Rubin (AlbertSI Technologies, Inc.)",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sample complexity of learning fermionic and bosonic Gaussian states with single-copy and entangled measurements",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

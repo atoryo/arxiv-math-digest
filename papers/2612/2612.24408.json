@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.24408",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Modern overparameterized models interpolate their training data, a regime known to accelerate first-order SGD. We study mini-batch zeroth-order SGD (ZO-SGD) under interpolation, with two-point estimators that give each sampled component its own random direction, and measure cost in function evaluations (NFE). With constant step sizes, ZO-SGD converges at an $\\mathcal{O}(d/k)$ rate for smooth convex objectives and linearly for strongly convex and Polyak-Lojasiewicz (PL) objectives, matching first-order interpolation rates up to a factor $d$. For strongly convex and PL objectives, our NFE guarantees depend on the batch size $m$, up to a constant factor, only through $DL_{\\mathrm{ES}} + (m-1)B$, where $D = \\Theta(d)$ and $L_{\\mathrm{ES}}$ is an expected-smoothness constant. When $L_{\\mathrm{ES}} \\le nL$, which holds for convex components, this yields a critical batch size $m_{\\mathrm{crit}} = DL_{\\mathrm{ES}}/B$, below which the guaranteed NFE barely depends on $m$ and above which it grows linearly. The single-sample choice $m = 1$ is a safe default: its guarantee is within a factor $1+(4d)^{-1}+\\mathcal{O}(d^{-2})$ of that of the best batch size, and within $d/(d-1)$ when $L_{\\mathrm{ES}} > nL$, whereas that of the full batch can be $1+\\Theta(n/m_{\\mathrm{crit}})$ times worse, a penalty that a worst-case lower bound shows to be intrinsic to constant-step ZO-SGD, up to a constant factor, in the strongly convex case. Without interpolation, the guarantee of $m = 1$ stays within a factor $d/(d-1)$ of that of the best batch size in the strongly convex case. We also show that sharing a single direction across the mini-batch, as in MeZO, divides the critical batch size of our guarantees by $D$. Experiments on synthetic problems, including a non-convex PL objective, are consistent with these predictions.",
+        "abstract_url": "https://arxiv.org/abs/2612.24408v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.24408",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24408v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Killian Guillaume, Julien Chhor",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

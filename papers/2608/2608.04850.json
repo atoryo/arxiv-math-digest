@@ -2,7 +2,7 @@
   "arxiv_id": "2608.04850",
   "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-11T04:50:10.415990+00:00",
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "schema_version": 1,
   "versions": {
     "4": {
@@ -48,6 +48,49 @@
         "version": 4
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In isolated quantum systems, the Lanczos algorithm allows us to quantify operator spreading along a Krylov chain. In dissipative systems, the Gorini-Kossakowski-Sudarshan-Lindblad (GKSL) generator is generally non-Hermitian. The bi-Lanczos algorithm yields a tridiagonal matrix in biorthogonal bases. Arnoldi iteration allows long-range backward hopping but produces an orthonormal basis. In the Hermitian case, the Lanczos coefficients obey the Toda lattice equations as the initial operator, or seed, evolves in imaginary time. We extend this correspondence to non-Hermitian systems. As the seed evolves in complex time under a fixed finite-dimensional generator, the two-dimensional Toda equations close on the diagonal entries and forward hopping amplitudes of the Arnoldi matrix. Krylov entropy peaks signal the localization transition in a quasiperiodic Hatano-Nelson chain and both boundaries of the gapless phase in a non-Hermitian Chern insulator. We compute Krylov complexity from Toda $\\tau$ functions without constructing the basis explicitly. For a single bosonic mode, the complexity equals the mean occupation when the creation operator generates the basis from the vacuum. On a semi-infinite chain, we assume uniform power-law scaling for nearby seeds. The Toda equations then bound the growth exponents of the Arnoldi coefficients, constraining extensions of the universal operator growth hypothesis to dissipative systems.",
+        "abstract_url": "https://arxiv.org/abs/2608.04850v5",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2608.04850",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cond-mat.stat-mech",
+          "math-ph",
+          "math.MP",
+          "nlin.SI"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.04850v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Urei Miura",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Non-Hermitian Krylov geometry and complexity from the two-dimensional Toda-Arnoldi correspondence",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

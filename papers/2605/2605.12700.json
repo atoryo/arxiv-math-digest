@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2605.12700",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Can the learned relation among representations in distinct domains itself realize a neural operator? We introduce cross-domain operator learning (CDOL), a principle that makes this relation itself an object of learning. Two elements define the relational operator: an explicit cross-domain operation and dynamic relational parameters that govern how it acts. The representations remain in their respective domains and jointly determine these parameters. We call the resulting family of neural operators domain-unification-free operators (UFOs).\n  UFO-Phase is a minimal two-domain instantiation of CDOL. Channel-wise multiplication couples a spectral representation of the input function with a spatial representation of the query. These same representations jointly determine a dynamic phase that modulates the products.\n  On controlled PDE benchmarks, UFO-Phase resolves high-frequency structures induced by discontinuities, retains recognizable oscillatory patterns under extreme global shifts, and tracks nonlinear solution deformation beyond the training range. Ablations isolate the contribution of dynamic conditioning by comparing it with a fixed phase and with no phase modulation. In multispecies reactive transport, UFO-Phase accurately predicts coupled concentration dynamics for initial mineral concentrations outside the training range. It captures localized reaction fronts and preserves spatial consistency across species in pyrite oxidation and arsenic release, even when extrapolating in both initial concentration and reaction time.\n  Beyond phase modulation, CDOL offers a way to design neural operators by specifying which representations to retain, which operation connects them, and how they jointly govern its action.",
+        "abstract_url": "https://arxiv.org/abs/2605.12700v2",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2605.12700",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.12700v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Hanli Qiao, George Em Karniadakis, Muhammad Muniruzzaman",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "UFO: A Domain-Unification-Free Operator Framework for Generalized Operator Learning",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.24121",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study samplewise monotonicity for optimally tuned ridge regression, i.e., whether the optimal expected prediction risk is nonincreasing in the training sample size. For isotropic Gaussian covariates, samplewise monotonicity holds at every sample size; for more general designs, the limiting optimal risk is known to be nondecreasing in the aspect ratio $\\gamma = \\lim d/n$ when the dimension $d$ and sample size $n$ grow proportionally. We prove eventual monotonicity in each fixed linear model with Gaussian covariates of positive definite covariance $\\Sigma$, regression vector $\\beta \\neq 0$, and noise variance $\\sigma^2 > 0$. The decrease in optimal risk from $n$ to $n+1$ observations is $\\sigma^2 d/n^2 + o(n^{-2})$, and we give an explicit threshold $N$ in terms of the model parameters such that the decrease is strict for every $n \\geq N$. The proof uses a uniform second-order risk expansion and identifies the limiting optimal penalty (for the ridge formulation that sums rather than averages squared residuals) as $\\sigma^2 \\mathrm{tr}(\\Sigma^{-1})/(\\beta^\\top \\Sigma^{-1} \\beta)$. We obtain the same leading risk decrease for a class of generalized ridge penalties whose matrices may depend on the training covariates. Since feature dropout induces a diagonal penalty in this class, we obtain an eventual version of the analogous dropout conjecture: the expected prediction risk of optimally tuned dropout strictly decreases for all sufficiently large $n$. We also extend the ordinary-ridge result to data-dependent tuning by generalized cross-validation and to a class of non-Gaussian designs satisfying moment and small-ball conditions. While it remains open whether the optimal ridge risk is nonincreasing at every sample size for general Gaussian designs (Conjecture 1 of Nakkiran et al. (2021)), we disprove their Conjecture 2, a matrix condition they proposed as a route to Conjecture 1.",
+        "abstract_url": "https://arxiv.org/abs/2612.24121v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.24121",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.LG",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24121v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Leonardo Dusini, Pratik Patil",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Eventual Samplewise Monotonicity of Optimal Ridge Regression",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

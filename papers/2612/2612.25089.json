@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.25089",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper proposes a reinforcement learning framework for condition-based maintenance of load-sharing k-out-of-n systems subject to multi-state stochastic degradation. Components deteriorate through healthy, degraded, and failed states. Because both failures and degradation reduce the effective capacity of the system, load is redistributed among the remaining components, accelerating their deterioration. This coupling is captured by a bivariate continuous-time Markov chain that tracks the numbers of failed and degraded components, with transition intensities governed by capacity-weighted load-sharing acceleration factors. A production-shortfall penalty links the cost objective to operational performance. The maintenance problem is formulated as a semi-Markov decision process (SMDP) with event-driven decision epochs and holding-time-dependent costs, in which the controller selects among four preventive and corrective actions. A tabular Double Q-learning algorithm with elapsed-time discounting is developed for this SMDP, decoupling action selection from evaluation to reduce overestimation bias near the failure boundary. In a 3-out-of-6 pump-station case study, the learned policy performs within 1% of a value-iteration benchmark computed on a discretized decision-time approximation, substantially outperforms heuristic policies, and exhibits a state-dependent structure that a single threshold rule cannot represent. A scaling study shows that this accuracy is maintained as the state space grows, while the runtime grows more slowly than that of value iteration. Sensitivity analyses show that the learned policy avoids system failure in every scenario while adapting its structure to the operating and economic conditions.",
+        "abstract_url": "https://arxiv.org/abs/2612.25089v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "new",
+        "arxiv_id": "2612.25089",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25089v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Maryam Arabzadeh Jamali, Hoang Pham",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Reinforcement Learning for Condition-Based Maintenance of Load-Sharing k-out-of-n Systems with Multi-State Degradation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

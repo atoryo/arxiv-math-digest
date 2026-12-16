@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.23003",
+  "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Most channel charting methods use channel state information unavailable in commodity 5G terminal logs. We investigate charting from the sparse reference signal received power (RSRP) measurements reported by these terminals. A recurrent encoder maps five-frame windows of normalized RSRP and observed-cell masks to a two-dimensional chart. Training uses temporal smoothness, variance and covariance penalties,and a gyroscope turn-angle loss, without position labels in the optimization objective. Experiments use two indoor 5G datasets collected with a commodity phone. In the larger scene, the median error after global chart alignment is 2.53 m, compared with 3.21 m for principal component analysis. A leave-day-out evaluation gives 2.46 m, although data from those days had already informed preliminary design choices. Comparisons with matched input windows identify temporal smoothness as the main source of improvement: linear slow feature analysis reaches 2.96 m, and a multilayer perceptron trained with the same objective performs similarly to the recurrent encoder.Replacing the gyroscope targets with zeros yields essentially the same results, indicating that the turn loss mainly regularizes smoothness in these datasets. The observed-cell mask improves accuracy in the hall but slightly worsens it in the office. These results support RSRP-based charting while showing that the benefits of sensor information and missingness features depend on the measurement setting.",
+        "abstract_url": "https://arxiv.org/abs/2612.23003v1",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.23003",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.AI",
+          "cs.IT",
+          "math.IT",
+          "stat.AP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23003v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Jiqin Zhang, Zihan Zhang, Mingxing Gu, Kun Zhao",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Self-Supervised Channel Charting from RSRP-Only Measurements of Commodity 5G Terminals",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "arxiv_id": "2612.14908",
   "first_seen_at": "2026-12-10T06:58:48.649763+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-11T04:50:10.415990+00:00",
+  "last_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-16T00:00:00-05:00",
+          "item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose two approaches to constructing fair simultaneous confidence bands for functional means, based on discrete threshold crossings and a multiplier bootstrap, respectively. Both achieve uniform asymptotic validity without requiring smooth error paths or a functional central limit theorem. The crossing approach requires no resampling for calibration, needing only estimates of the correlations between neighbouring grid points. It recovers Gaussian Kac-Rice calibration under suitable regularity conditions. Its bands have parametric width if and only if the associated standardized Gaussian process has finite length in its canonical metric, whereas Gaussian boundedness suffices for the multiplier bands. Simulations illustrate this distinction and demonstrate substantial computational savings for the crossing approach.",
+        "abstract_url": "https://arxiv.org/abs/2612.14908v2",
+        "announcement_date": "2026-12-16",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.14908",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-16T05:50:55.630799+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.14908v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-16T05:50:55.672936+00:00",
+        "rss_creator": "Patrick Bastian",
+        "rss_item_pub_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fair confidence bands for rough functional data",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }
