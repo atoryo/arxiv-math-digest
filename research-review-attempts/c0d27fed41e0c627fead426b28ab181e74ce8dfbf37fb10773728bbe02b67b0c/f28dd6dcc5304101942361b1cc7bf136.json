@@ -1,0 +1,178 @@
+{
+  "arxiv_id": "2612.24599",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "c0d27fed41e0c627fead426b28ab181e74ce8dfbf37fb10773728bbe02b67b0c",
+  "comparison_key": "bcc769e48409f02233bfa55b4763fe4020023589538ea90b37b30bce79a1c069",
+  "data_commit": "a99908d063d3b5902ca445e32c8c80d7e2fe965d",
+  "day": "2026-12-16",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-16T22:54:48.157896+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "f7af49c0a62dcb361c01a5f364300633103beef13e08abb57be401099f26937a",
+  "issues": [],
+  "key": "2612.24599v1",
+  "legacy_input_hash": "dcc144c0d2560fe7bee44d9bf109a57756514d330587b7de51101990bef8f23d",
+  "legacy_key": "027e30f1eb8c54d51050fd029687cc0ead808d85a634a2c321d07035ea6b4843",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24599",
+    "categories": [
+      "cs.IT",
+      "math.CO",
+      "math.IT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-16T22:54:17.229659+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curve",
+            "rational points"
+          ],
+          [
+            "elliptic curves",
+            "rational points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 80,
+    "title": "Exact Maximal Lengths of MDS Elliptic Codes over All Finite Fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f28dd6dcc5304101942361b1cc7bf136",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.24599",
+    "evidence_spans": [
+      {
+        "end": 285,
+        "id": 1,
+        "start": 0,
+        "text": "Let $\\mathrm{MEC}(k,q)$ denote the maximal length of a nontrivial $q$-ary maximum distance separable (MDS) elliptic code of dimension $k$, and let $\\mathrm{MEC}^*(k,q)$ denote the corresponding maximum when the defining divisor is supported entirely on $\\mathbb{F}_q$-rational points. "
+      },
+      {
+        "end": 419,
+        "id": 2,
+        "start": 285,
+        "text": "In this paper, we determine both $\\mathrm{MEC}(k,q)$ and $\\mathrm{MEC}^*(k,q)$ for every finite field and every admissible dimension. "
+      },
+      {
+        "end": 566,
+        "id": 3,
+        "start": 419,
+        "text": "Let $N_{\\max}^{\\mathrm{even}}(q)$ denote the maximal even value of $|E(\\mathbb{F}_q)|$ as $E$ ranges over all elliptic curves over $\\mathbb{F}_q$. "
+      },
+      {
+        "end": 824,
+        "id": 4,
+        "start": 566,
+        "text": "For $q\\ge47$ and $3\\le k\\le N_{\\max}^{\\mathrm{even}}(q)/2-3$, we prove that $\\mathrm{MEC}(k,q)=N_{\\max}^{\\mathrm{even}}(q)/2$, while $\\mathrm{MEC}^*(k,q)$ equals $N_{\\max}^{\\mathrm{even}}(q)/2$ for odd $k$ and $N_{\\max}^{\\mathrm{even}}(q)/2-1$ for even $k$. "
+      },
+      {
+        "end": 1037,
+        "id": 5,
+        "start": 824,
+        "text": "Moreover, every evaluation set attaining length $N_{\\max}^{\\mathrm{even}}(q)/2$ in this dimension range is a coset of an index-two subgroup on an elliptic curve with $N_{\\max}^{\\mathrm{even}}(q)$ rational points. "
+      },
+      {
+        "end": 1361,
+        "id": 7,
+        "start": 1233,
+        "text": "Exhaustive computations for $q<47$ complete the classification and identify exactly five exceptional pairs $(q,k)$ with $k\\ge3$."
+      }
+    ],
+    "inference": "楕円曲線の有理点数やグループ構造を利用しているが、p進コホモロジーやモティーフ、算術幾何学の主要な深化には直接つながらない。",
+    "rationale": "楕円曲線上のMEC(maximum distance separable)符号の最大長に関する具体的な値をすべての有限体と次元について完全に決定している。代数幾何符号や有限体上の楕円曲線の有理点に関する結果であるが、純粋な符号理論の論文である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "符号理論以外の代数幾何学的な深遠な理論への応用の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
