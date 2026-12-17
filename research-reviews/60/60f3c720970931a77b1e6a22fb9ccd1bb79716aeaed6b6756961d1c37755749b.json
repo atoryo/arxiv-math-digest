@@ -1,7 +1,154 @@
 {
+  "arxiv_id": "2612.27100",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "60f3c720970931a77b1e6a22fb9ccd1bb79716aeaed6b6756961d1c37755749b",
+  "comparison_key": "513d077d89425930ea009fcc5416c3dc5fe06d6ec81a5c64b6c743501c7b041a",
+  "data_commit": "5ec70a6c0cf455cbce6ab34e66bcfc710b505b5b",
   "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T22:54:05.200212+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "8752a55ea114dbce819f123062fc89b7429124c0a537c2feb889dcdef14f8e46",
+  "issues": [],
+  "key": "2612.27100v1",
+  "legacy_input_hash": "a48e2735931f6f311b93b06241611123b4beb976c728b4916e201a32111f21c2",
+  "legacy_key": "51db84ae050fd126ac219f21802626182abed06540cd8b232ada8ffb94664def",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27100",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T22:53:29.657322+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "del pezzo surface"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Unirationality of del Pezzo surfaces of degree $2$ from ramification points",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5307c238deff4cf5ab83ccb39f5d4448",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.27100",
+    "evidence_spans": [
+      {
+        "end": 103,
+        "id": 1,
+        "start": 0,
+        "text": "Let $X$ be a smooth del Pezzo surface of degree $2$ over a field of characteristic different from $2$. "
+      },
+      {
+        "end": 283,
+        "id": 2,
+        "start": 103,
+        "text": "We prove that $X$ is unirational if the branch quartic of the anticanonical double cover has a rational point that is neither a hyperflex nor fixed by an involution of the quartic."
+      }
+    ],
+    "inference": "分岐四次曲線の有理点を用いた構成法は、代数曲面の有理性問題に対する典型的な手法である。",
+    "rationale": "次数2のデルペッソ曲面の非有理性・有理性に関する具体的な条件を証明している。代数幾何学の範囲に含まれる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "標数2の場合への一般化の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

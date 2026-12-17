@@ -1,0 +1,143 @@
+{
+  "arxiv_id": "2612.26965",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "671231db1207351a7e4d9b349218cdb0cca9984fd2f9e414c3fb0c14a9602476",
+  "comparison_key": "6561690862a4d558fd500851c2b4aff8ce67bf0ec199ec3ff67fb1fda0e8ae23",
+  "data_commit": "5ec70a6c0cf455cbce6ab34e66bcfc710b505b5b",
+  "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T22:54:05.200212+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "7337576cc84cf06fa4c99ff7143b2ce7a90d891e66dc000579245bedeb20b5f1",
+  "issues": [],
+  "key": "2612.26965v1",
+  "legacy_input_hash": "91b2d294c2d17ae420d02702d140ed3ab0ee49b8191571dbef8740380a51afa5",
+  "legacy_key": "ba09b05f3c753844c5674ad7f3dce928b12b7c0b3088eb5ea57df9e40c60b79a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26965",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T22:53:29.657322+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Supports for Moduli Spaces of Curves of Genus 1",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "5307c238deff4cf5ab83ccb39f5d4448",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.26965",
+    "evidence_spans": [
+      {
+        "end": 150,
+        "id": 1,
+        "start": 0,
+        "text": "Let $f_{m,n}: \\overline{\\mathcal M}_{1,m}\\rightarrow \\overline{\\mathcal M}_{1,n}$ be the morphism forgetting the last $m-n$ markings, where $n\\geq1$. "
+      },
+      {
+        "end": 363,
+        "id": 2,
+        "start": 150,
+        "text": "We determine exactly which stable-graph strata occur as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module $f_{m,n,+}\\mathbb{Q}_{\\overline{\\mathcal M}_{1,m}}[m]$."
+      }
+    ],
+    "inference": "ホッジ加群や分解定理の枠組みは代数幾何学の標準的道具である。",
+    "rationale": "モジュライ空間の分解定理におけるホッジ加群のプッシュフォワードの厳密な台（strict supports）を決定している。代数幾何学・モジュライ空間に関連するが、p進コホモロジーやモチーフとの直接の接続はない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "他の係数系や高次元への拡張可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
