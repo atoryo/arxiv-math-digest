@@ -1,7 +1,139 @@
 {
+  "arxiv_id": "2612.25347",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "540c6e3416a23197901d7136c8b2bd2c6528bab20b502bf55134217e92982a2f",
+  "comparison_key": "40565d3d85f7729d10b26e38974e49c189552bb4ae09e464a6fe4b227b414dcc",
+  "data_commit": "39add9d2e08d3a39eca8ad77a006485a87713f5f",
   "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T23:51:32.255057+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "8268e8ac8d14e2711c6f93b87d3a531f2262002f5fa30921dc54d45dd580957d",
+  "issues": [],
+  "key": "2612.25347v1",
+  "legacy_input_hash": "198887d08aadce6267c73b7b68f78bd51ec4bcd8c01c07cc8cf04b8622c658a9",
+  "legacy_key": "21d5a2673ffbd9c56d04eb09d46b19a53f478df9ab7e094771d3a1265db3c3f1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25347",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T23:50:58.733126+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Decidability of the Skolem Problem from Vojta's Conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "91cecd0b0a1241eea00effcf71ce7e2c",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.25347",
+    "evidence_spans": [
+      {
+        "end": 79,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that the Skolem problem is decidable for rational linear recurrences. "
+      },
+      {
+        "end": 473,
+        "id": 5,
+        "start": 361,
+        "text": "On each remaining class, we use an effective form of Vojta's inequality to compute how far to search for zeros. "
+      },
+      {
+        "end": 534,
+        "id": 6,
+        "start": 473,
+        "text": "We give a short proof of this result and its Lean adaptation."
+      }
+    ],
+    "inference": "ヴォイタ予想の算術的結果の応用を通じてディオファントス幾何学的手法と接続する可能性がある。",
+    "rationale": "ヴォイタ予想の有効形を用いて線形漸化式のSkolem問題を解決したとする結果であり、算術幾何学やディオファントス幾何学の周辺に位置するが、主要な関心であるp進コホモロジーやモチーフなどとは直接的な主題の共有がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
