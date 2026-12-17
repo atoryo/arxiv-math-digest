@@ -1,0 +1,157 @@
+{
+  "arxiv_id": "2612.25555",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "2d6caca898e1f01afc645fc75b276c0610b8310c0b39f8348964c106e3e2e143",
+  "comparison_key": "c8ff6989e0f27bd340f8df5c369a69228b2af46f018233411ebb1bd841b1004e",
+  "data_commit": "5ec70a6c0cf455cbce6ab34e66bcfc710b505b5b",
+  "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T22:54:41.592599+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "7ee6f327ad7241aec60b105e6ca9e8a39cfdafc5ff4dcf913070ce9e0cd4b071",
+  "issues": [],
+  "key": "2612.25555v1",
+  "legacy_input_hash": "8849461f73be41e339311226528e4ab246599bbcc1b0914615068088b396cdd8",
+  "legacy_key": "ba19308130ac6e31271e3a6ff0649e41cae3350cc3dbc55e06c1e6805498e123",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25555",
+    "categories": [
+      "math.AG",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T22:53:29.657322+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "toric varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "homological algebra"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry",
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Homological mirror symmetry for the Cox category",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "0da57736b27949d4ad425136a070364e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.25555",
+    "evidence_spans": [
+      {
+        "end": 140,
+        "id": 1,
+        "start": 0,
+        "text": "The Cox category was recently introduced as a natural home for uniform homological algebra on toric varieties that share the same Cox ring. "
+      },
+      {
+        "end": 256,
+        "id": 2,
+        "start": 140,
+        "text": "We prove the conjectural homological mirror symmetry equivalence that motivated the definition of the Cox category. "
+      },
+      {
+        "end": 442,
+        "id": 3,
+        "start": 256,
+        "text": "In fact, we provide three independent proofs of this equivalence that each elucidate different properties of the equivalence and how it interfaces with toric homological mirror symmetry."
+      }
+    ],
+    "inference": null,
+    "rationale": "トーリック多様体上のCox圏に関するホモロジカルミラー対称性の証明を扱っており、算術幾何やp進コホモロジーとの接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "具体的な環論的・圏論的詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

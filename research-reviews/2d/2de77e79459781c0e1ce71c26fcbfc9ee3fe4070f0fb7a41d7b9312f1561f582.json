@@ -1,7 +1,139 @@
 {
+  "arxiv_id": "2612.25674",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2de77e79459781c0e1ce71c26fcbfc9ee3fe4070f0fb7a41d7b9312f1561f582",
+  "comparison_key": "9f6619af1d61ffabb6ee06ddc75b126d8ac8f79fc5f7f68c31dfe63c05db2c79",
+  "data_commit": "5ec70a6c0cf455cbce6ab34e66bcfc710b505b5b",
   "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T22:54:41.592599+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "057be66b0854be87fbcdf059e687b86c843c82eda9d70b4e555d02f954c52c61",
+  "issues": [],
+  "key": "2612.25674v1",
+  "legacy_input_hash": "6f3c0f9f0652b9dd07401c6926270d7e53e5d4e3a6e987dbcf0cd9d89237e5da",
+  "legacy_key": "13b910461d833c352658d0bcbff8a80f591d9e371d38d53ec7f21c8217e55b44",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25674",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T22:53:29.657322+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "A converse theorem for $\\mathrm{GL}(2)$ with unramified twists",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "0da57736b27949d4ad425136a070364e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.25674",
+    "evidence_spans": [
+      {
+        "end": 150,
+        "id": 1,
+        "start": 0,
+        "text": "We prove a converse theorem for $\\mathrm{GL}(2)$ assuming only unramified twists over a number field that is not $\\mathbb{Q}$ or imaginary quadratic. "
+      },
+      {
+        "end": 297,
+        "id": 2,
+        "start": 150,
+        "text": "This substantially generalizes previously known results over the relevant fields in that the hypotheses on ramified twists are removed completely. "
+      }
+    ],
+    "inference": "L関数や保型形式とガロア表現の対応といった背景が想定されるが、Abstractからは明示されていない。",
+    "rationale": "数論的体上のGL(2)に対する逆定理を扱っているが、動機やp進コホモロジー、ガロア表現への直接の言及はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "対応するガロア表現やL関数の構築方法の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
