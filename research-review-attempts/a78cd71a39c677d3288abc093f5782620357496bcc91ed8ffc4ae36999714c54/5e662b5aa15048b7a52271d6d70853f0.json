@@ -1,0 +1,143 @@
+{
+  "arxiv_id": "2612.26222",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "a78cd71a39c677d3288abc093f5782620357496bcc91ed8ffc4ae36999714c54",
+  "comparison_key": "3270ff1114c9d18586d65b24a37cccb181cf36b57274155444201f89545ff669",
+  "data_commit": "5ec70a6c0cf455cbce6ab34e66bcfc710b505b5b",
+  "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T22:54:16.372901+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "a38e3284b660901083f78fd528271e68ce0f57b61ef3597d0fab1a483ffe6d2d",
+  "issues": [],
+  "key": "2612.26222v1",
+  "legacy_input_hash": "3d6376455f6db8ba53c97321419b41ce0a49ee6d67fd5527d3db4f1665f12809",
+  "legacy_key": "d836c06121f51d23b85dfc413224ef6d157b2437a6792649bd988693084cc9d9",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26222",
+    "categories": [
+      "math-ph",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T22:53:29.657322+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "A Moment Map for the Twisted Wild Moduli Spaces $\\mathcal{M}_{K,N}$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "5e662b5aa15048b7a52271d6d70853f0",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26222",
+    "evidence_spans": [
+      {
+        "end": 200,
+        "id": 1,
+        "start": 0,
+        "text": "We compute a moment map for the $U(1)$-action on the smooth locus of Fredrickson--Neitzke's twisted wild moduli spaces $\\mathcal{M}_{K,N}$, for relatively prime positive integers $K,N$ with $K\\geq2$. "
+      },
+      {
+        "end": 951,
+        "id": 5,
+        "start": 569,
+        "text": "We prove that the regularized Higgs-field norm\n  $$\\mu_{\\textit{FN}}(\\mathcal{E},\\varphi,h)=\\lim_{R\\to\\infty}\\frac{\\mathrm{i}}{\\pi}\n  \\int_{|z|<R} \\mathrm{Tr} \\left(\\varphi \\wedge \\varphi^{*_h}\n  -\\mathrm{Id} |z|^{2N/K} d z\\wedge d\\bar z\\right) $$ is a moment map for the $U(1)$-action with respect to the real symplectic form $\\omega_I$ on the smooth locus of $\\mathcal{M}_{K,N}$. "
+      },
+      {
+        "end": 1046,
+        "id": 6,
+        "start": 951,
+        "text": "This proves Fredrickson--Neitzke's moment-map conjecture under the stated analytic assumptions."
+      }
+    ],
+    "inference": null,
+    "rationale": "モ moduli 空間上のモーメント写像の計算と Fredrickson--Neitzke 予想の証明を扱う論文であり、代数幾何学的な側面はあるものの、登録された主要な数論的あるいは幾何学的コホモロジー理論やモチーフの枠組みとの直接的な接点はないため研究関連性は低い。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
