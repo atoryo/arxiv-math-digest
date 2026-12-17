@@ -1,7 +1,154 @@
 {
+  "arxiv_id": "2612.20802",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "1bfe24fa151b42c9b672bdaba8835a519338b8e7a5bbd983e98f11c308161c65",
+  "comparison_key": "bf2f5f3d4c6a4b85a28667665406d1542300f27cf93bae816b08d1f94132bf86",
+  "data_commit": "fe06a11da101f374006b1102b7887659cabb2d6d",
   "day": "2026-12-16",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-17T03:01:33.589465+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "5a858981c7b24f34fcacf6bb395fe626fa2e3221445f2b0e6d5904562aae54fe",
+  "issues": [],
+  "key": "2612.20802v1",
+  "legacy_input_hash": "278f8bda131e427af3ed06d18c42f0e7cd821c75b4552b5caafc9a0f4e4967c0",
+  "legacy_key": "97844e2cdc597843af1dd0ee988a6b04e34a1d4a09c24bb26b36dd8bb4793f49",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.20802",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T03:01:23.344626+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motives"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 93,
+    "title": "Stably irrational varieties with full exceptional collections",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "1e429f43106c4882be0ed57b9845e159",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5,
+        6
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.20802",
+    "evidence_spans": [
+      {
+        "end": 145,
+        "id": 2,
+        "start": 99,
+        "text": "We construct two stably irrational fourfolds. "
+      },
+      {
+        "end": 456,
+        "id": 5,
+        "start": 314,
+        "text": "Taking products with projective spaces disproves Orlov's conjecture and one direction of Lunts's conjecture in every dimension at least four. "
+      },
+      {
+        "end": 570,
+        "id": 6,
+        "start": 456,
+        "text": "Both fourfolds have integral $K$-motives of unit type, but their integral Chow motives are not of Lefschetz type. "
+      }
+    ],
+    "inference": "多様体のChowモティーフやK理論モティーフの構造に関する結果であり、モティーフ理論の基礎的・構造的性質に関連する。",
+    "rationale": "Orlovの予想に対する反例として安定不合理な四次元多様体を構成し、その積分的ChowモティーフがLefschetz型ではないことを示している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "motives",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
