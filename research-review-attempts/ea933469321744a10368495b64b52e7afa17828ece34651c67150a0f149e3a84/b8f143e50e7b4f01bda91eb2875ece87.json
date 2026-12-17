@@ -1,0 +1,159 @@
+{
+  "arxiv_id": "2612.26538",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ea933469321744a10368495b64b52e7afa17828ece34651c67150a0f149e3a84",
+  "comparison_key": "565dcf73ab864227ae8d7e2c84962d9ec582362b741f0a0611facebb478b1d78",
+  "data_commit": "5ec70a6c0cf455cbce6ab34e66bcfc710b505b5b",
+  "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T22:53:53.927711+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "eb0ddf8a911f625d8f4fcb863a7be79ec90551381d64b8a9ea82054985cafc9e",
+  "issues": [],
+  "key": "2612.26538v1",
+  "legacy_input_hash": "f88c3e01dc97197c36d427042e17ce784db6db63043718853c72a222847bb2a5",
+  "legacy_key": "61c897e1f7560d80acfa603f5205073de9db40f0f115d3b0d03a01b9c19c49f7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26538",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T22:53:29.657322+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "The 2-class group of certain families of imaginary multiquadratic number fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "b8f143e50e7b4f01bda91eb2875ece87",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.26538",
+    "evidence_spans": [
+      {
+        "end": 398,
+        "id": 2,
+        "start": 164,
+        "text": "We determine the $2$-rank of the $2$-class group of the imaginary multiquadratic field $K=k(\\sqrt\\ell)$ of degree $16$, which is the first layer of the cyclotomic $\\mathbb{Z}_2$-extension of $\\mathbb{Q}(\\sqrt{-1},\\sqrt p,\\sqrt\\ell)$. "
+      },
+      {
+        "end": 675,
+        "id": 3,
+        "start": 398,
+        "text": "Since the class number of $k$ is odd, Chevalley's ambiguous class number formula reduces the problem to the explicit determination of a fundamental system of units of $k$ and to the evaluation of quadratic norm residue symbols of these units at the primes of $k$ above $\\ell$. "
+      },
+      {
+        "end": 887,
+        "id": 4,
+        "start": 675,
+        "text": "We prove that $rk_2\\mathcal{C}l(K)\\in\\{5,6,7\\}$ if $\\ell$ splits completely in $k$, and $rk_2 \\mathcal{C}l(K)\\in\\{1,2,3\\}$ otherwise, with explicit criteria in terms of quadratic and biquadratic residue symbols. "
+      },
+      {
+        "end": 1035,
+        "id": 5,
+        "start": 887,
+        "text": "As an application, we characterize the fields $\\mathbb{Q}(\\zeta_8,\\sqrt p,\\sqrt d)$, $d$ an odd squarefree integer, whose $2$-class group is cyclic."
+      }
+    ],
+    "inference": "代数的整数論における数体のイデアル類群の構造決定に関する結果であり、代数的数論の一般的な技法や結果の具体例として位置づけられる。",
+    "rationale": "虚数多重二次体の2-クラス群の2-ランクを計算し、Chevalleyの曖昧クラス数公式やノルム剰余記号を用いて明示的な基準を与えている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
