@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2512.20582",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We show that the output of a ReLU neural network can be interpreted as the value of a zero-sum, turn-based, stopping game, which we call the ReLU net game. The game runs in the direction opposite to that of the network, and the input of the network serves as the terminal reward of the game. In fact, evaluating the network is the same as running the Shapley-Bellman backward recursion for the value of the game. Using the expression of the value of the game as an expected total payoff with respect to the path measure induced by the transition probabilities and a pair of optimal policies, we derive a discrete Feynman-Kac-type path-integral formula for the network output. This game-theoretic representation can be used to derive bounds on the output from bounds on the input, leveraging the monotonicity of Shapley operators, and to verify robustness properties using policies as certificates. Moreover, training the neural network becomes an inverse game problem: given pairs of terminal rewards and corresponding values, one seeks transition probabilities and rewards of a game that reproduces them. Finally, we show that a similar approach applies to neural networks with Softplus activation functions, where the ReLU net game is replaced by its entropic regularization.",
+        "abstract_url": "https://arxiv.org/abs/2512.20582v2",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2512.20582",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.GT",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2512.20582v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Stephane Gaubert, Yiannis Vlassopoulos",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Relu and softplus neural nets as zero-sum turn-based games",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

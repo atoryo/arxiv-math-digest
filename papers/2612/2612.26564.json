@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.26564",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Large-scale linear systems arising from high-dimensional problems, such as discretized partial differential equations and queueing models, are increasingly prevalent in scientific computing and engineering applications. However, the size of the solution vector for such systems often grows exponentially with the dimension, making classical iterative methods impractical in terms of storage and computation. Recently, low-rank tensor methods have attracted attention, but classical discrete tensor methods still incur substantial computational costs for finely discretized high-dimensional problems. To address this challenge, we propose a functional tensor solver (FT solver) for extremely large-scale linear systems, which delivers accurate and compact approximations of the solution even when classical methods become infeasible. The driving force behind this solver is a kernel-based functional tensor-train (TT) representation, which factorizes the tensor function underlying the solution into univariate cores parameterized by fixed kernels and a small number of coefficients. To efficiently determine these coefficients, we develop a sketched alternating least-squares algorithm with a tailored leverage-score sampling strategy, which updates each core by solving a small least-squares problem constructed from the sampled equations. Theoretically, we establish a solution-error bound for the proposed FT solver and provide convergence guarantees for the developed algorithm under mild conditions. Numerical experiments on Poisson, Helmholtz, and Riesz fractional diffusion equations and an overflow queueing model demonstrate the advantages of the proposed solver over existing methods in accuracy and computational efficiency, especially on systems with up to $10^{24}$ unknowns for which classical iterative methods become infeasible.",
+        "abstract_url": "https://arxiv.org/abs/2612.26564v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26564",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26564v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Zhi-Long Han, Ting-Zhu Huang, Xi-Le Zhao, Chuan Wang, Michael K. Ng",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Functional Tensor Solver for Extremely Large-Scale Linear Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.26822",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Computational benchmarks of optimization solvers typically use solving time to compare performance. However, solving time depends on the computational work performed by the solver as well as hardware, system load, and the compiler used. Counts such as simplex iterations or branch-and-bound nodes provide additional insight, but capture only part of a solver's work. We therefore propose counting loop iterations across solver components, using these loop counts as a deterministic, hardware-independent measure of computational work. To obtain these counts, we developed rucks, a tool that parses source code into syntax trees to identify loops, automatically inserts counters, and efficiently aggregates their counts during execution. We evaluate its behavior on linear and mixed-integer programming solvers, where loop counts track running-time differences more closely than simplex iteration and node counts, both across instances and between solvers. Within individual solvers, their tracking accuracy exceeds that of SCIP's and CP-SAT's native work measures and, in MIP experiments, is comparable to that of Xpress's native work units. The instrumentation adds less than 5% overhead on average. Within a solver, loop counts can also serve as a deterministic clock for imposing work limits or coordinating parallel search. We demonstrate the latter by using accumulated loop counts to determine when concurrent SCIP workers exchange information. Compared with SCIP's native work-based clock, this reduces solve time by 16.6 % and, on instances solved by all settings, waiting time per synchronization by 72.7%.",
+        "abstract_url": "https://arxiv.org/abs/2612.26822v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26822",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26822v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Mohammed Ghannam, Dominik Kamp, Gioni Mexi, Marc Pfetsch, Sebastian Pokutta",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Automatic Deterministic Work Measure for Optimization Solvers",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

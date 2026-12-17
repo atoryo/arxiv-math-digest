@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.26901",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "An AI assistant given an underspecified request can ask a clarifying question or act on an assumption. Published rules weigh the value of the answer against a fixed cost per question. We let that cost depend on history: unneeded questions raise a user-annoyance state, which recovers over time and makes later questions costlier. We formulate a Markov decision process with an imperfect ambiguity detector and prove that the optimal rule is the static value-of-information rule plus a state-dependent price of future annoyance. We give the exact loss of any other rule, show that thresholds rise with annoyance when all questions annoy equally or recovery is fast, give an explicit condition under which the static rule suffices, and price a miscalibrated detector in closed form when the cost of a question is constant. An assistant that learns an unknown user tolerance can be locked out, never asking, never learning; we give a necessary and sufficient condition, bound action-gap regret under a stronger one, and show that posterior sampling or passive observations of behavior remove lock-out. On a parameter grid with published benefits and detector error rates and assumed annoyance dynamics, the static rule is within 0.01% of optimal in 63-84% of scenarios, and a single policy burdens both tolerant and sensitive users.",
+        "abstract_url": "https://arxiv.org/abs/2612.26901v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.26901",
+        "authors": null,
+        "categories": [
+          "cs.AI",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26901v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Tammar Shrot",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

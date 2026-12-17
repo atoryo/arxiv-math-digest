@@ -1,0 +1,54 @@
+{
+  "arxiv_id": "2503.22779",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study long-run mean-variance team stochastic games (MV-TSGs), in which agents act independently while sharing a long-run mean-variance objective. Solving MV-TSGs poses two challenges: (1) the dependence of the variance-adjusted one-step reward on the long-run mean renders standard Bellman optimality equations inapplicable; and (2) simultaneous policy updates by all agents make it difficult to guarantee monotonic policy improvement. To address these challenges, we propose a mean-variance multi-agent policy iteration (MV-MAPI) algorithm that combines sensitivity-based optimization with sequential policy updates. We establish monotonic convergence of MV-MAPI to a first-order stationary point and characterize when such points are local Nash equilibria (NEs) or non-equilibrium breakpoints. We then develop a modified MV-MAPI algorithm that escapes breakpoints and provably converges to a local NE by exploiting a pathwise mean-variance invariance property. We also prove that strict local NEs coincide with strict joint local maxima. For large-scale MV-TSGs with unknown environment dynamics, we extend trust-region optimization to the multi-agent mean-variance setting and develop a reinforcement learning algorithm with a theoretical performance improvement lower bound for each joint policy update. Numerical experiments on cooperative energy management across multiple microgrids demonstrate the effectiveness of the proposed algorithms. To the best of our knowledge, this is the first work to develop algorithms with rigorous theoretical guarantees for MV-TSGs.",
+        "abstract_url": "https://arxiv.org/abs/2503.22779v4",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2503.22779",
+        "authors": [
+          "Junkai Hu",
+          "Li Xia"
+        ],
+        "categories": [
+          "cs.MA",
+          "cs.GT",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2503.22779v4",
+        "primary_category": "cs.MA",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Junkai Hu, Li Xia",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-03-28T16:21:05Z",
+        "title": "Mean-Variance Team Stochastic Games: Policy Optimization and Multi-Agent Reinforcement Learning",
+        "updated_at": "2026-12-16T14:11:34Z",
+        "version": 4
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

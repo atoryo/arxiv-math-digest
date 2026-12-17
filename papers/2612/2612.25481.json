@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.25481",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider semi-supervised survival regression, in which right-censored outcomes are available only for a subset of subjects (the labelled sample), whereas potentially biased event-time predictions from large language models or other black-box predictors are available for all subjects. We leverage these predictions to improve efficiency under possible model misspecification. Developing prediction-assisted inference for Cox regression presents distinct challenges, as the conventional partial-likelihood estimator under model misspecification targets a parameter that depends on the censoring distribution and the duration of follow-up. We therefore adopt a censoring-independent Cox projection over a prespecified time window, which coincides with the true Cox regression coefficient under correct model specification. Using safe and adaptive data aggregation, we develop robust and safe prediction-assisted Cox regression. The proposed estimator augments an inverse probability of censoring weighted partial-likelihood score with labelled-unlabelled contrasts of ordinary partial-likelihood scores based on predicted event times. We establish asymptotic normality and inference, together with efficiency dominance over labelled-only estimation, regardless of prediction quality. We further characterise the sources of efficiency gains in relation to model misspecification and auxiliary prognostic information. Simulation studies demonstrate satisfactory estimation accuracy and confidence interval coverage with moderate labelled sample sizes, and show that the proposed method can yield substantial efficiency gains when informative auxiliary predictions are available. A proof-of-concept analysis of mortality data from the National Health and Nutrition Examination Survey illustrates the potential of large language model predictions to improve efficiency in survival regression.",
+        "abstract_url": "https://arxiv.org/abs/2612.25481v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.25481",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25481v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Zian Zhuang, Jiwei Zhao, Gang Li",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Robust and safe prediction-assisted inference for Cox regression with right-censored data",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

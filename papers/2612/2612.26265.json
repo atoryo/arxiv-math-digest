@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.26265",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper studies a continuous-time exploratory equilibrium mean-variance portfolio problem with the risky-asset position restricted to [0,L], where the position constraint applies to the support of the policy distribution. An entropy term in the criterion encourages exploration, while the equilibrium formulation accounts for the time inconsistency of mean-variance preferences. We derive the constrained extended HJB system, show that its local entropy-regularized optimization problem admits a unique truncated-Gaussian optimizer, and provide a semi-analytical expression for the optimizer. This characterization guides the construction of an actor-critic algorithm with a B-spline location actor and two neural-network critics. In a Gaussian mean-return model, the learned policy is close to an independently computed constrained equilibrium benchmark. We compare polynomial, B-spline, radial basis function (RBF), and neural-network representations of the Gaussian location function, along with stage-wise refinements initialized from the polynomial actor. The polynomial, B-spline, and RBF representations achieve comparable accuracy, while polynomial initialization improves the performance of the neural-network actor. We also examine the effects of the position upper bound, exploration weight, and risk-aversion coefficient on the learned policy and portfolio.",
+        "abstract_url": "https://arxiv.org/abs/2612.26265v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26265",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26265v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Kun Wang, Fu Zhang",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning Exploratory Equilibrium Mean-Variance Strategies under Position Constraints",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

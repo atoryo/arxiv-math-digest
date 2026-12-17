@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2511.07684",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce a Nemytskii neural operator framework for nonlinear model reduction of parametrized steady-state partial differential equations. The method generalizes reduced basis approaches by replacing linear combinations of basis functions with a structured nonlinear mapping realized through a pointwise Nemytskii operator acting on fixed feature functions. The feature functions are learned offline from the POD modes of high-fidelity snapshots, the solution is represented by monotone scalar functions of linear combinations of the features with a small number of reduced coordinates, and an encoder predicts these coordinates from the model parameters. In the online stage, the reduced coordinates are refined by minimizing physics-informed weak residuals, which are evaluated with an empirical quadrature rule so that the online cost does not depend on the size of the high-fidelity mesh. The Nemytskii structure preserves analytical regularity and enables efficient evaluation of derivatives with respect to the spatial variables and the reduced coordinates, leading to fast online adaptation. In numerical experiments for Burgers' equation, a Darcy-Forchheimer flow and a three-dimensional nonlinear heat conduction problem, the proposed method is more accurate than the nonlinear reduced model CoLoRA and, after online adaptation and except for the smallest training set, than the optimal linear projection onto the same number of POD modes, and an online solve is more than 2000 times faster than a high-fidelity solve.",
+        "abstract_url": "https://arxiv.org/abs/2511.07684v3",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "replace",
+        "arxiv_id": "2511.07684",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2511.07684v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Jingye Li, Alex Bespalov, Jinglai Li",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Nemytskii neural operator: a nonlinear model reduction method for parametrized partial differential equations",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

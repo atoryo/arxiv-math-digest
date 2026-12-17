@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.26289",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Cholesky QR is well suited to GPUs, but forming the Gram matrix can compromise orthogonality or cause failure on ill-conditioned inputs. We present BSCQR-BMGS and BSCQR-BCGS2 for tall-skinny matrices, using one modified or two classical block Gram-Schmidt sweeps, respectively. Both discard a projected block if its norm is negligible relative to the input block norm. Within each surviving block, SVQB selects directions by a relative Gram eigenvalue cutoff. Cholesky QR then refines the retained basis globally or in blocks. For full rank inputs with equal block widths and no truncation, we give sufficient conditions for final spectral orthogonality and relative normwise reconstruction errors of order $u$, the unit roundoff. In double precision tests with condition numbers up to $10^{15}$, both variants retain full rank, with Frobenius orthogonality errors below $1.5\\times10^{-14}$ and relative reconstruction errors below $1.1\\times10^{-15}$. Both recover every prescribed rank in tests with duplicate columns. Among the implementations meeting the accuracy tolerance, BSCQR-BMGS is fastest in all 42 timing tests on the A100 and 34 of 36 on the RTX 4090D. At 200 columns and condition number $10^6$, its speedup over two passes of Cholesky QR (CholQR2) ranges from $1.14$ to $1.35$ on the A100 and from $1.65$ to $1.69$ on the RTX 4090D.",
+        "abstract_url": "https://arxiv.org/abs/2612.26289v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26289",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26289v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Zhen Wang, Zhaotong Guo, Hehu Xie",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Block SVQB-Cholesky QR Algorithms for Tall-Skinny Orthogonalization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

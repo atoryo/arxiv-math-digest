@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.26266",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present an FFT-based method for evaluating periodic Green's function (PGF) sums at nonuniform, collocated sources and observers in one, two, or three periodic directions. A single uniform grid represents all periodic images. We construct the complete kernel table using direct formulas for on-axis, on-plane, and self-potential entries, including the no-phase static limit. Bloch phase compensation makes the convolution cyclic in each periodic direction, reducing the FFT array size by factors of up to two, four, and eight for one, two, and three periodic directions, respectively. Local corrections replace the interpolated contributions of nearby images with their exact free-space contributions, including the Bloch phases. We derive truncation estimates and bound the effect of table errors on the computed potentials. After preprocessing, each evaluation costs $\\mathcal{O}(N\\log N)$ for $N$ sources, fixed interpolation order, $\\mathcal{O}(N)$ grid nodes, and $\\mathcal{O}(N)$ near interactions. In a triply periodic Laplace problem with 20 million sources on two concentric spheres, the cyclic embedding accelerates GPU potential evaluation by a factor of 4.1 and reduces additional solver memory by a factor of 3.5 relative to a padded FFT on the same physical grid.",
+        "abstract_url": "https://arxiv.org/abs/2612.26266v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26266",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26266v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Fangzhou Ai, Jiawei Duan, Vitaliy Lomakin",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Error-controlled singular periodic Green's function tables for reduced-embedding FFT superposition",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

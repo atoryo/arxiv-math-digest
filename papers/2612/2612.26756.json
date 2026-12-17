@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.26756",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Probing is an important presolving technique in mixed-integer programming: it tentatively fixes a binary variable to each of its values, propagates each fixing iteratively, and considers the resulting bounds to deduce variable fixings, unconditional bound tightenings, aggregations, and implications. However, standard probing is computationally expensive, as it requires two full domain propagations per probed binary variable. We introduce a projection view in which every probing deduction on a variable pair follows from two intervals enclosing the projection of the feasible set onto that pair. While standard probing computes such intervals by propagating each fixing iteratively across all variables, any enclosing intervals give valid deductions. At the single-constraint extreme of this projection view, we propose light probing: a fast method computing closed-form projections of individual linear constraints onto pairs of a binary anchor and a partner variable. We enhance light probing with an impact threshold, whose prefix property guides the anchor selection, a lock-based pair score, and publication filters. Implemented in SCIP and evaluated on a MIP benchmark, light probing alone recovers part of the benefit of standard probing at a small share of presolving time. Added to standard probing, it finds a share of the fixings and aggregations first while the total reductions of all presolvers barely change, so that standard probing stops earlier. On the instance-seed pairs solved by both compared configurations, light probing alone saves 4.7% solving time, and on top of SCIP's default standard probing it saves 3.1%. This research also motivated a restriction of probing that now applies in SCIP by default.",
+        "abstract_url": "https://arxiv.org/abs/2612.26756v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26756",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26756v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Liding Xu, Dominik Kamp, Gioni Mexi",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Projection View of Probing in MIP: A Computational Study",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

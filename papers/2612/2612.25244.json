@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.25244",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A double-pipe heat exchanger whose annulus is filled with a phase change material (PCM) is modelled by a hyperbolic transport equation for the water coupled with a nonlinear effective-heat-capacity equation for the PCM. The water-side heat-transfer coefficient is taken from a Nusselt--Reynolds law previously identified on the same exchanger, and four PCM-side parameters are identified from sparse measurements (inlet and outlet water temperatures and three embedded PCM sensors): the heat-transfer coefficient with solid and liquid PCM, the fraction of the PCM capacity that takes part in the exchange, and the apparent width of the melting range. Two modeling strategies are compared: an output-error criterion on an implicit finite-difference simulator, and a physics-informed neural network (PINN) in which the parameters are trained jointly with the network. A structural analysis shows that the PCM sensors mainly determine the ratio of the PCM-side coefficient to the active capacity, and that writing the PINN physics residual in conservative form creates a degenerate direction that biases the estimates, whereas the rate form does not. A synthetic twin experiment with known parameters confirms these results, and the rate-form PINN estimate agrees with the output-error estimate along the identifiable direction. On an independent heating--cooling experiment, the model identified by the output-error method reduces the error on the two downstream PCM sensors during heating from 5.7 and 5.5\\,K (initial model) to 2.5 and 2.3\\,K, and the model with the PINN estimates to 3.0 and 2.7\\,K, while exposing a model deficiency during solidification.",
+        "abstract_url": "https://arxiv.org/abs/2612.25244v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.25244",
+        "authors": null,
+        "categories": [
+          "physics.app-ph",
+          "math-ph",
+          "math.MP",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25244v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Shashwtee Deb Urmi (GIPSA-INFINITY), Emmanuel Witrant (GIPSA-INFINITY), Xavier Laval (GIPSA-Services), Dominic Groulx",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Physics-Informed Neural Network Identification of a Phase-Change-Material-Enhanced Heat Exchanger",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

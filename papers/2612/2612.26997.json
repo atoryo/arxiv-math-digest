@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.26997",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Recovering a generating dictionary from unlabeled noisy mixtures is a central problem in blind source separation and sparse recovery. However, nearly coincident atoms can make calibration severely ill-conditioned. We therefore study how the minimax recovery rate depends on atom separation and whether it can be attained without knowing the separation. We observe $N$ independent mixtures of a fixed, known number $m$ of Bernoulli--Gaussian sources. The shared activation probability and Gaussian noise covariance are unknown. On compact parameter classes with atom gains bounded above and away from zero, a fixed finite bank of cosine features yields a uniform inverse stability bound with exponent $1/m$. The bound controls recovery up to column signs and permutations, even for overcomplete or rank-deficient dictionaries with repeated atoms. Our estimator and confidence region adapt to the unknown factor separation, defined as the minimum pairwise Frobenius distance among the rank-one factors $d_jd_j^\\top$. The region provides uniform finite-sample coverage over the full parameter space. Suppose the admissible noise covariances include a positive definite matrix. For dictionaries with factor separation at least $\\Delta$, the minimax expected estimation error is of order $\\min\\{N^{-1/(2m)},\\,N^{-1/2}\\Delta^{-(m-1)}\\}$, uniformly for sufficiently small $\\Delta>0$. The minimax expected diameter of honest confidence regions is of the same order at any fixed confidence level above $1/2$. We prove the matching lower bounds using moment-matched angular dictionaries. The sample complexity for worst-case expected error at most $\\tau$ is of order $\\min\\{\\tau^{-2m},\\,\\tau^{-2}\\Delta^{-2(m-1)}\\}$ for sufficiently small $\\tau>0$. Numerical experiments at fixed recovery distance illustrate how greater separation improves distinguishability even under low-order moment matching.",
+        "abstract_url": "https://arxiv.org/abs/2612.26997v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.26997",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26997v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Guan-Ju Peng",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

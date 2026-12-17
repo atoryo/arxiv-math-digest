@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.26090",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Massive datasets are often stored across heterogeneous machines with unequal sample sizes, and heavy-tailed errors or outliers make likelihood-based inference unreliable. We propose a distributed jackknife convoluted rank-based empirical likelihood (DCREL) method for massive data. Convolution smoothing of the rank loss yields a smooth objective, and jackknife pseudo-values enable empirical likelihood inference without estimating the error density or the sandwich covariance. A multi-round distributed algorithm computes the Lagrange multiplier by exchanging only low-dimensional summaries, so raw observations never leave the machines. Under regularity and bounded-heterogeneity conditions, we establish geometric contraction of the multiplier, asymptotic normality of the coefficient estimator, and chi-square limits for the full and profile empirical likelihood ratios, with logarithmically many communication rounds. Simulation studies show that DCREL attains the nominal coverage with shorter intervals and smaller mean squared errors than its competitors under heterogeneous machines. In an application to 108,185 mortgage loans from 248 lending institutions in New Jersey, it yields the shortest confidence intervals and identifies significant effects of the loan amount, income, loan-to-value and debt-to-income ratios on interest rates that are consistent with mortgage risk pricing.",
+        "abstract_url": "https://arxiv.org/abs/2612.26090v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26090",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26090v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Jing Lv",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Distributed Empirical Likelihood Inference for Convoluted Rank Regression",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.26426",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a fast matrix-free prewavelet finite element method for the integral fractional Laplacian on full and sparse Cartesian grids. Our starting point is the heat semigroup formula for the fractional Laplacian as presented by Stinga. Since the Gaussian heat kernel factors by coordinate, we evaluate stiffness entries on both grids using one-dimensional heat kernel pairings and a common quadrature in time. The prewavelet basis yields a well-conditioned stiffness matrix, which can be efficiently solved by FFT combined with conjugate gradient on full grids. On sparse grids, we exploit the rapid decay of far-field interactions induced by the two vanishing moments of interior prewavelets to screen basis function pairs geometrically before quadrature. We prove that at most $O(N)$ candidate pairs remain for $N$ unknowns. Pairs related by a common translation share a single stencil coefficient. The resulting compressed stiffness matrix can be applied directly in prewavelet coordinates with $O(N)$ storage and $O(N)$ operations per matrix-vector product. In representative fine-grid tests at $s=1/2$, the sparse-grid solver uses fewer unknowns than the full-grid FFT solver at comparable relative $L^2$ accuracy. The corresponding speedups for setup and one solve are $11.6\\times$ on the square, $16.2\\times$ on the L-shaped domain and $4.8\\times$ on the cube. Finally, we combine spherical harmonics with radial Fourier--Mellin quadrature on a polar sparse grid to solve fractional Laplacian on a 5D ball.",
+        "abstract_url": "https://arxiv.org/abs/2612.26426v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26426",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26426v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Yihanqi Hu, Yuwen Li",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A fast prewavelet method for the integral fractional Laplacian",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

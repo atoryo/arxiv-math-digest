@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2611.37131",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The quadratic assignment problem (QAP) is one of the most difficult problems in combinatorial optimization. It is NP-hard even to approximate, and some QAPLIB instances with only $35$ facilities remain unsolved. Doubly nonnegative (DNN) relaxations give strong lower bounds for the QAP, but their $\\mathcal{O}(n^4)$ variables and constraints make them expensive at every branch-and-bound node. We propose QUADS, a branch-and-bound solver based on DNN relaxations. We solve each relaxation by an alternating direction method of multipliers (ADMM) warm started from the parent node. We derive a lower bound valid at every ADMM iterate, allowing termination as soon as the node is pruned or its bound stalls. More expensive bounds are computed only if they are likely to prune the node, as estimated from their increases at previously processed nodes of the same depth. We propose dual fixing by the DNN multiplier, which excludes assignments from the whole subtree without solving child nodes. Aggregated reformulation-linearization technique (RLT) cuts strengthen the root bounds. We exploit zero-flow facilities, symmetries, and groups of facilities with constant flow, and search the tree in parallel on CPU cores and GPUs. On one core, QUADS solves five QAPLIB instances with $25\\leq n\\leq32$ in less than two minutes each, whereas toulbar2 and Gurobi solve none of them in one hour. With $16$ cores and two GPUs, QUADS solves nug30 in about one minute and tai40b in less than five minutes, whereas the shortest published times, obtained on $1728$ cores, are close to one hour and more than a day. On every QAPLIB instance that QUADS solves and whose shortest published time exceeds five minutes, it is more than ten times faster than that time. In twelve hours on a single workstation, it improves the best lower bounds reported by H. Mittelmann of five open QAPLIB instances.",
+        "abstract_url": "https://arxiv.org/abs/2611.37131v2",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.37131",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.37131v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Di Hou, Thai P. D. Nguyen, Kim-Chuan Toh",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "QUADS: An SDP-Based Branch-and-Bound Solver for the Quadratic Assignment Problem",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

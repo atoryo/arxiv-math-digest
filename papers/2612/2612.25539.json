@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.25539",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Operating rooms are among the most resource-intensive and revenue-generating units in acute care hospitals. However, fundamental scheduling decisions such as defining block times for each operating room and assigning those blocks to surgeons, are typically addressed in isolation and without accounting for surgery-level constraints; forgoing potential gains from connecting these interdependent decisions. We develop a three-stage robust optimization framework that optimizes block and surgery schedules while accounting for uncertainty in surgical demand, procedure duration, and postoperative length of stay. Since the joint block allocation formulation is intractable at realistic hospital scales, we decompose it to a robust point-estimation problem solved via a tractable cutting-plane algorithm, followed by a deterministic block allocation problem. The first stage finds a robust point-estimate of demand for each surgeon and surgery type. The second stage formulates an integer program that defines block times and assigns them to surgeons subject to surgery-level constraints including dual occupancy, equipment availability, and surgeon preferences, to satisfy the estimated demands. The third stage schedules individual cases online so as to minimize peak inpatient census while satisfying the block schedule from the second stage and hedging against length-of-stay variability. In a simulation using data from an orthopedic institute of a large U.S. hospital, our framework reduces worst-case block over-allocation (excess block time allocated beyond actual surgery demand) by 54%, worst-case total deviation by 41%, unused block time by over 70%, out-of-block surgeries by 41%, and peak quarterly census by up to 15%, all without altering surgeons' existing workday schedules.",
+        "abstract_url": "https://arxiv.org/abs/2612.25539v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.25539",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25539v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Dimitris Bertsimas, Carol Gao, Kimberly Villalobos Carballo",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimizing Operating Room Blocks: A Robust Optimization Approach",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

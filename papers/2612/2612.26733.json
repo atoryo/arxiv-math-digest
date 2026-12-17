@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.26733",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Finite-horizon Markov decision processes (MDPs) are traditionally solved via value-based backward dynamic programming (DP). In contrast, the theoretical development of corresponding policy-based methods has received relatively limited attention, partly because of nonconvex objectives and strong coupling across decision stages. This paper analyzes policy iteration (PI) and projected policy gradient (PPG) for finite-horizon tabular MDPs. For PI, the policy improvement is conducted across all decision stages simultaneously in parallel, while the policy evaluation retains the backward induction procedure. We prove that the number of PI improvement sweeps required to reach optimality is bounded by the planning horizon and identify conditions under which its ideal stage-parallel running-time bound is smaller than that of standard DP. For PPG, under a uniform state coverage condition, we establish the global optimality of first-order stationary points using performance difference and PG formulas. With exact gradients, we further prove that PPG converges monotonically to the global optimum at a non-asymptotic linear rate for any positive constant step size and derive a finite-iteration bound based on a one-step optimality condition. We also clarify the relationship between PPG and PI and derive an additional, gap-dependent iteration bound for PI. Numerical experiments on inventory models illustrate the convergence behavior and computational performance of both methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.26733v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26733",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26733v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Junkai Hu, Zhihui Yu, Li Xia",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Policy Optimization in Finite-Horizon Markov Decision Processes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

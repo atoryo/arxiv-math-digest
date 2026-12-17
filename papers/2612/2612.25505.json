@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.25505",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Learning solution operators on varying domains requires reconciling irregular boundary observations with the regular grids used for efficient computation. Curved walls and holes carry spatially varying boundary data whose influence extends throughout the domain, yet a grid representation must convey where and how those data are prescribed. We introduce the Boundary-to-Grid Multiscale Operator (BGMO), which learns features from boundary positions, normals and values and deposits them onto each computational grid using fixed, arc-length-weighted local stencils. A multilevel convolutional network combines these boundary fields with the interior source and occupancy, learns their nonlocal response, and predicts the solution at requested points. In experiments on synthetic two-dimensional Dirichlet Poisson problems, BGMO achieves lower mean solution error than the specified boundary-to-grid Fourier neural operator (BG-FNO) and geometry-informed neural operator adaptation under common training and model selection, on both unseen domains from the training families and new geometric compositions. The results demonstrate an explicit interface between irregular boundary data and multiscale Cartesian computation, supporting solution prediction across the tested variations in geometry and boundary values",
+        "abstract_url": "https://arxiv.org/abs/2612.25505v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.25505",
+        "authors": null,
+        "categories": [
+          "cs.CE",
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25505v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Xinliang Liu",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Boundary-to-Grid Multiscale Operator Learning for Varying Domains and Boundary Conditions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

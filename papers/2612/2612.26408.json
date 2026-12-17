@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.26408",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This work presents an entropy-stable split-form discontinuous Galerkin spectral element method (DGSEM) for the compressible Navier--Stokes equations in a single rotating reference frame, written in the absolute-velocity formulation. The paper makes three contributions. First, we derive the continuous entropy balance of the rotating-frame equations and show that the Coriolis source term makes no net contribution to it. Second, we derive an entropy-conserving two-point flux of Chandrashekar type for the rotating-frame equations. Third, when this flux is used as a two-point volume flux, it leaves a residual that arises from the jump in the rotational velocity between nodes of the same element. We show that this residual makes no net contribution to the entropy balance in straight-sided hexahedral elements for the degree of polynomiality $P\\geq3$. Together, these results give a split-form DGSEM that satisfies a semi-discrete entropy inequality up to boundary terms. Viscous terms are unaffected by the change of frame and are discretized with the standard BR1 scheme. Numerical experiments demonstrate the spectral convergence of the scheme on an isentropic vortex carried by the rotation of the frame and its robustness on an under-resolved inviscid Taylor--Green vortex, for which the standard DGSEM diverges. Finally, the experiments demonstrate the validity of the formulation and of its implementation on a viscous flow past a rotating twisted blade at Reynolds $300$, computed with $5.4$ million degrees of freedom per variable on $1120$ cores.",
+        "abstract_url": "https://arxiv.org/abs/2612.26408v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26408",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26408v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Abbas Ballout, Oscar A. Marino, Gonzalo Rubio, Linyang Zhu, Esteban Ferrer",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Entropy Stable Split-Form DGSEM for the Rotating Reference Frame Compressible Navier-Stokes Equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

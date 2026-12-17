@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.26245",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Simulating three-dimensional incompressible flow on a grid of $N^3$ cells takes $\\mathcal{O}(N^3)$ memory and at least as many operations per time step. We keep the velocity components and the pressure of a staggered-grid (MAC) solver in low-rank Tucker form, with $r$ one-dimensional basis functions per direction and a small core. Dynamical low-rank approximation (DLRA) evolves these functions with the flow, and no time step forms a full-grid array. Diffusion is integrated exactly, and the pressure correction acts on the low-rank factors. Only the convection must be sampled: the interpolatory variant evaluates it at $r^3$ points and on $r$ grid lines per direction, whereas the orthogonal variant, our accuracy reference, needs it on the whole grid. For the momentum step we prove stiffness-independent error bounds, and bound the divergence left by the pressure correction. We compare both variants with a full-order model (FOM) of the same discretization. At fixed rank, the time and memory of a step grow about linearly with $N$ up to $4096^3$ cells. For the lid-driven cubic cavity at $\\mathrm{Re}=1000$, the time-mean velocity at rank $24$ is within $0.07\\%$ of the full-order model on a $256^3$ grid, at $1/28$ of its cost. On one core of a workstation, rank $24$ runs the same flow on $1024^3$ cells in $54$ minutes per unit of simulated time, against an estimated $10$ days for the full-order model. A single step at rank $16$ fits on $1.4\\times10^{17}$ cells, in $30$ GiB against $4$ EiB for the full-order fields.",
+        "abstract_url": "https://arxiv.org/abs/2612.26245v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.26245",
+        "authors": null,
+        "categories": [
+          "physics.comp-ph",
+          "cs.NA",
+          "math.NA",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26245v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Benjamin Carrel, Jan Kren",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Dynamical low-rank approximation for the 3D incompressible Navier-Stokes equations on staggered grids",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.26825",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The backward Euler time discretization of the Airy equation $u_t+u_{xxx}=0$ on the real line is a contraction in $L^2(\\R)$; after $n$ steps of size $h$ its solution operator is the convolution with the kernel $K_{n,h}$ whose Fourier multiplier is $(1-ih\\xi^3)^{-n}$. Unlike the fundamental solution $K_t$ of the Airy equation, which belongs to $L^p(\\R)$ only for $p>4$, the kernel $K_{n,h}$ belongs to $L^p(\\R)$ for every $1\\le p\\le\\infty$. We compute the exact asymptotics of $\\|K_{n,h}\\|_p$ as $n\\to\\infty$, with explicit constants, and show that the behavior changes at $p=4$. For $p>4$, $\\|K_{n,h}\\|_p\\sim\\|K_t\\|_p$ with $t=nh$. For $p=4$ there is a logarithmic correction, $\\|K_{n,h}\\|_4^4=\\frac{\\log n}{24\\pi^2hn}+O\\big(\\frac1{hn}\\big)$. For $1\\le p<4$, $\\|K_{n,h}\\|_p\\sim c_p\\,(nh)^{-\\frac13(1-\\frac1p)}\\,n^{\\frac{4-p}{12p}}$; in particular $\\|K_{n,h}\\|_1=c_1n^{1/4}+O(1)$ with $c_1\\approx0.894$ independent of $h$, so the scheme is not power bounded in $L^1(\\R)$. At a fixed time $t=nh$, $K_{n,t/n}\\to K_t$ in $L^p(\\R)$ for $p>4$ at the exact rate $n^{-\\frac{p-4}{12p}}$, while $\\|K_{n,t/n}\\|_p\\to\\infty$ for $p\\le4$. The proofs use a representation of $K_{n,h}$ as an average of the kernels $K_t$ against a Gamma density, an expansion with integrable remainder in the oscillatory region, and Carlson--Beurling inequalities. As consequences we obtain $L^q$--$L^p$ decay estimates for the homogeneous and forced problems and the large-time profile of the solutions in every $L^p(\\R)$, $1\\le p\\le\\infty$.",
+        "abstract_url": "https://arxiv.org/abs/2612.26825v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26825",
+        "authors": null,
+        "categories": [
+          "math.AP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26825v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Edgardo Alvarez, Fernando A. Gallego, Marina Murillo-Arcila",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sharp $L^p$ Asymptotics, Critical Phase Transition, and Large-Time Profiles for the Time-Discrete Airy Kernel",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

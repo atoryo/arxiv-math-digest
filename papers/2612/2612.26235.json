@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.26235",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose a scheme that iterates semi-discrete Jordan-Kinderlehrer-Otto (JKO) steps by stochastic approximation only, and analyse it for the Fokker-Planck equation, which can be seen as the Wasserstein gradient flow of the relative entropy with respect to the standard Gaussian. Each JKO step is solved through its Kantorovich semi-dual formulation, written as an expectation against the Gaussian equilibrium. When the current iterate is a uniform discrete measure supported on N points, this formulation becomes the minimisation of a smooth convex functional on R^N. We solve it by projected stochastic gradient descent, using only Gaussian samples. The next point cloud is obtained from the barycentres of the Laguerre cells, estimated by importance sampling. We bound the error of one step by its optimisation, quantisation and Monte Carlo errors. We then compare the iterates of the scheme with the solution of the Fokker-Planck equation. The error is bounded, uniformly in the number of steps, by the sum of the initial error, a time-discretisation term of order \\sqrt{\\tau}, and a space-discretisation term of order N^{-1/(2d)} at fixed \\tau, up to logarithmic factors. The space-discretisation error does not accumulate along the iterations. We also prove convergence to the equilibrium at a geometric rate, up to the same space-discretisation term. These bounds hold for explicit, polynomial sampling budgets, under a separation assumption on the point clouds, which we prove in dimension one for the exact barycentres. For a small time step, each step returns the velocity field of the Fokker-Planck equation at the computed measure, which is the target of flow matching along the variance-preserving diffusion path. Numerical experiments illustrate the flow tracking and the separation of the points along the iterations.",
+        "abstract_url": "https://arxiv.org/abs/2612.26235v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26235",
+        "authors": null,
+        "categories": [
+          "math.AP",
+          "math.OC",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26235v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Thomas O. Gallou{\\\"e}t (PARMA), Quentin Giton (PARMA), Ziad Kobeissi (DISCO)",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Iterating semi-discrete JKO steps by stochastic approximation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

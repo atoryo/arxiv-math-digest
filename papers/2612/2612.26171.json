@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.26171",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "How many bits must we append to a history to bring the normalized Solomonoff forecast for the next $H$ bits within total variation distance $\\delta$ of a target? Can one program find such a prompt for every finite history?\n  Fix a universal monotone machine $U$. First let the target be the distribution of the first $H$ bits of a computable stationary binary process $\\mu$. For each history of at most $n$ bits, take the length of its shortest successful prompt. Write $R^\\delta_{U,\\mu}(n,H)$ for the largest of these lengths.\n  We prove matching upper and lower bounds. For $0<\\delta<1/2$, all sufficiently large $n$ and every $1\\le H\\le n$ with $n/H\\ge\\log_2(H+4)$, $R^\\delta_{U,\\mu}(n,H)=\\Theta_{U,\\mu,\\delta}(H\\log_2(2+n/H))$.\n  Now fix $H\\ge1$ and any target distribution on $H$-bit strings, even a noncomputable one. Let $q_*$ be the probability of a least likely string. A prompt selection function assigns a finite prompt to each finite history. For every computable selection function, including the one that always returns the empty prompt, the supremum of the error over all histories is $1-q_*$. No finite history attains it.\n  For every fixed $0<\\delta\\le1$, there exist exactly $2^{\\aleph_0}$ prompt selection functions that succeed on every finite history.\n  If $0<\\delta<1-q_*$, all such functions are noncomputable, and no single program can compute the minimum successful prompt length for every finite history.\n  If $1-q_*\\le\\delta\\le1$, every selection function succeeds. The empty prompt always works, so the minimum length is zero.\n  We formalize both theorems and their corollaries in Lean 4.",
+        "abstract_url": "https://arxiv.org/abs/2612.26171v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26171",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26171v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Fengqi Hou",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Prompt length and computability in Solomonoff prediction over a finite horizon",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.25788",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Hyperbolic conservation laws often admit piecewise-smooth entropy solutions whose smooth branches lend themselves to local approximation. A fundamental difficulty lies in the fact that the discontinuities separating these branches can develop in finite time even from smooth initial data, with their formation times and subsequent trajectories generally unknown \\emph{a priori}. In this work, we develop an augmented moving-interface random feature method (AMI-RFM) that exploits this piecewise-smooth structure in the construction of the trial space. The central idea is to introduce a generalized moving interface with a smooth solution branch on each side. A jump occurs precisely where the two one-sided traces differ. Such an interface can precede shock formation in time and extend beyond the tips of an open shock front in space. We treat the interface geometry as an augmented unknown and approximate it jointly with the piecewise-smooth solution using random features. For scalar conservation laws, we define a consistent velocity law that continuously extends the Rankine--Hugoniot speed to the characteristic speed as the jump vanishes. This allows shocks to develop within an existing partition without prespecifying their formation times or locations. When a collision eliminates a subdomain, we further introduce the collision time as an augmented unknown to determine when the partition must be updated. Whenever the problem data determine the target mass, we embed discrete global mass conservation directly into the trial space through a common time-dependent correction that preserves every interface jump. The resulting coupled nonlinear least-squares problem is solved using a damped Gauss--Newton method.",
+        "abstract_url": "https://arxiv.org/abs/2612.25788v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.25788",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25788v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Siyuan Lang, Zhiyue Zhang, Baoshan Wang, Wai Sun Don",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Mass-Conserving Random Feature Method with Augmented Moving Interfaces for Hyperbolic Conservation Laws",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

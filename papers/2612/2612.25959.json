@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.25959",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Parallel branch-and-bound is difficult to scale because node-processing costs vary widely and coordination incurs substantial overhead. Decision diagrams (DDs) offer a promising alternative, but existing parallel DD-based approaches largely exclude general side constraints, which pose fundamental challenges for DD representations. We develop an exact parallel DD-based branch-and-cut framework for combinatorial optimization with general linear side constraints. The framework represents the combinatorial core using DDs and incorporates side constraints through two novel mechanisms: partial-path filtering, which generalizes classical arc filtering and strengthens DD relaxations by eliminating infeasible combinations of consecutive decisions, and a subgradient-based certificate search, which jointly exploits side constraints for pruning while preserving the DD network structure. These mechanisms enable graph-based bounding and pruning, while branching generates independent DD subproblems. Prescribed DD widths and processing budgets regulate computational effort across nodes, facilitating load balancing without routinely solving costly linear programs. We establish the validity of the pruning rules and prove algorithmic correctness and finite termination. Computational experiments across five benchmark problem families demonstrate near-linear scalability and substantial improvements over FiberSCIP in solution time, memory usage, and speedup on up to 32 cores. Further experiments demonstrate the robustness of parallel speedup to variations in the number and tightness of side constraints.",
+        "abstract_url": "https://arxiv.org/abs/2612.25959v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.25959",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.DC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25959v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Xiao Li, Danial Davarnia",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Scalable Parallel Branch-and-Cut for Combinatorial Optimization with Linear Side Constraints via Decision Diagrams",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

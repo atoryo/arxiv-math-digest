@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.26877",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Replicated multivariate point process data with subject-level covariates arise in longitudinal experiments, such as multiregion spike trains recorded weekly from aging mice. A central question is how the dependence among the processes varies with the covariates. However, existing graphical models for replicated point processes estimate a single graph, while covariate-dependent graphical models require directly observed variables. In this article, we propose a conditional graphical model for replicated multivariate Cox processes, in which the log-intensities are jointly Gaussian given the covariates, and their conditional precision operator encodes the graph at each covariate value. Although the intensities are unobserved, the conditional covariance of their logarithms is determined by first- and second-order intensity moments, which can be estimated from the event times. We estimate these moments by kernel smoothing over event times and continuous covariates, and obtain the graph by blockwise thresholding in truncated Karhunen-Lo\\`eve coordinates. We establish convergence rates for the moment and operator estimators and selection consistency for the estimated graph. Simulations demonstrate that the proposed method accurately recovers graphs with smoothly varying dependence structures. An application to longitudinal spike train data from tauopathy and wild-type mice illustrates how neuronal functional connectivity evolves with age and varies with behavioral state.",
+        "abstract_url": "https://arxiv.org/abs/2612.26877v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.26877",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.AP",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26877v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Jasen Zhang, Shuoxun Xu, Kuang-Yao Lee, Theodore J. Zwang, Andrew J. Holbrook, Lexin Li",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Conditional Graphical Modeling of Multivariate Cox Processes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

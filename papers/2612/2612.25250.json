@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.25250",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Cognitive digital twins (CDTs) support complex task execution by integrating semantic communication, digital twin (DT) state representation, knowledge retrieval, and contextual reasoning. In this paper, we study the joint optimization of task processing and synchronization between a physical twin (PT) and its DT in a task-driven CDT over an end-edge-cloud system. Each task is processed through semantic extraction and reconstruction, knowledge retrieval, and DT-aware candidate re-ranking, where the semantic extraction coefficient, retrieval intensity, and candidate-set size determine the quality-delay-energy tradeoff. Meanwhile, the inferred instruction is reused for DT state updating, so that task-processing reliability affects PT-DT bias evolution, while the accumulated bias and synchronization decisions influence subsequent task-processing quality. To characterize this coupling, we establish a reliability-driven PT-DT bias evolution model and derive a conservative lower bound on the conditional expected bias-aware inference-quality surrogate. We then formulate a long-term utility maximization problem that jointly optimizes task-processing and synchronization decisions under delay, quality, and long-term average energy constraints. To address the resulting mixed-integer, non-convex, and temporally coupled problem, we develop a Lyapunov-guided factorized policy-learning framework based on a queue-aware Markov decision process (QA-MDP), avoiding explicit enumeration of the complete joint action space. Simulations show that the proposed mechanism achieves a better quality-delay tradeoff than DT and exhaustive-retrieval human digital twin (HDT) baselines while approaching their quality under relaxed resource configurations.",
+        "abstract_url": "https://arxiv.org/abs/2612.25250v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.25250",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.AI",
+          "cs.IT",
+          "cs.SY",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.25250v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "An Li, Zhen Li, Haoran Gao, Jun Cai",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Bias-Aware Joint Optimization of Task Processing and Synchronization in Task-Driven Cognitive Digital Twins",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

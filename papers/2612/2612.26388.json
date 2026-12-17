@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.26388",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Optimal control problems are expensive because every optimization step requires a forward and an adjoint solve. A neural operator, trained once and then frozen, can replace the differential equation, with gradients obtained by backpropagation through it. Since the operator is approximate, the resulting control need not be optimal for the true problem, and the surrogate cost does not reveal this. Existing error bounds use the operator's state and derivative errors, which require the true solution operator and cannot be evaluated during optimization. We show that for physics-informed neural operators, the physics residual, computable at any control, bounds the state and cost error, and the gradient error up to one sensitivity term that physics-informed training does not directly penalize. We therefore propose an adjoint-corrected gradient, in which one linear adjoint solve at the predicted state replaces backpropagation and no nonlinear forward solve is needed. It applies after training to any operator, without retraining or derivative data, and leaves a gradient error bounded by the residual alone. This yields residual-based bounds on the stationarity defect and conditions under which limits of surrogate iterates are stationary points of the true problem. We illustrate the bounds for Deep Operator Networks and Fourier Neural Operators on eight control problems constrained by the Duffing oscillator, the Allen-Cahn equation, a 2-D semilinear elliptic equation and the 2-D stationary Navier-Stokes equations. At the best residual penalty of each method, the adjoint-corrected gradient reduces the control error by a factor of 4.6 to 35 relative to backpropagation in the five problems where the adjoint does not vanish. Against a classical adjoint method with the same optimizer, it reaches the same accuracy up to 2.5 times faster on the two 2-D problems, but not in every setting.",
+        "abstract_url": "https://arxiv.org/abs/2612.26388v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26388",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26388v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Oliver Lundqvist, Nuutti Hyv\\\"onen, Fabricio Oliveira",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

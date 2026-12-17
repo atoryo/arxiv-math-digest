@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.27046",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Surrogate-symbol transmission transforms co-channel interference into a potentially beneficial contribution to the desired signal through discrete phase optimization. However, the iterative nature of existing phase-optimization algorithms limits their applicability to rapidly varying wireless channels. This paper proposes DNN-MaPRIS, a learning-based realization of maximum phased-and-rotated interference support (MaPRIS) that moves the iterative optimization offline and determines all transmit phases in a single forward pass through parallel, compact deep neural networks. A compact effective-gain representation is derived, providing analytical insight into interference support, detection performance, and the coupling of phase decisions. Joint-decision neural architectures are further developed to lower the error rates, and learned phase configurations are shown to provide effective initializations for iterative optimization. Extensive simulations demonstrate substantial improvements in symbol and bit error rates over conventional transmission under various interference conditions, including fully blocked own channels. At medium interference, DNN-MaPRIS lowers the symbol error rate of conventional transmission by a factor of more than three and recovers about 80% of the gain of converged MaPRIS. In a reference implementation, it decides 12 times faster than converged MaPRIS. The results also demonstrate that this reduced decision latency can outweigh the performance advantage of converged iterative optimization on rapidly varying channels. At medium interference and a Doppler frequency of 1 kHz, the symbol error rate of DNN-MaPRIS is about half that of the best iterative search. This highlights the potential of DNN-MaPRIS for wireless networks with short channel coherence times.",
+        "abstract_url": "https://arxiv.org/abs/2612.27046v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.27046",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.27046v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Zekeriya Uykan",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "DNN-MaPRIS: Surrogate-Symbol Phase Selection in a Single Forward Pass for Short Channel Coherence Times",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

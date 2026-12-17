@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.26004",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper considers the computation of von Neumann entropy $S(A)=\\operatorname{tr}(-A\\log A)$ of a Hermitian positive semidefinite matrix $A$ with $\\operatorname{tr}(A)=1$, which can be reduced to the computation of quadratic forms $\\mathbf{b}^{\\mathrm{H}}(-A\\log A)\\mathbf{b}$. Recently, [F. Tatsuoka and T. Sogabe, JSIAM Lett., 17 (2025), pp. 97-100] proposed a method for computing $-A\\log A$ based on an integral representation and the double exponential (DE) formula, together with an estimate of the quadrature error. When applied to the computation of quadratic forms, this method requires solving tens to hundreds of shifted linear systems. However, the existing error estimate does not account for the errors arising from approximate solutions of these linear systems. The purpose of this paper is therefore to establish a method for controlling the total error, including both the quadrature error and the error arising from approximate solutions of the shifted linear systems. To this end, we derive an upper bound on the latter error and give a stopping criterion that can be computed from the approximate solutions and their residuals. Combining this criterion with the quadrature error estimate, we keep the total error below a prescribed tolerance. Furthermore, applying this result to the sum of the diagonal entries, we control the error in $S(A)$. Numerical experiments show that the proposed method computes the quadratic forms and $S(A)$ with errors within the prescribed tolerance.",
+        "abstract_url": "https://arxiv.org/abs/2612.26004v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26004",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26004v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Motohiro Otsuka, Tomohiro Sogabe, Kota Takeda, Shao-Liang Zhang",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Error control technique of quadrature-based algorithms for von Neumann entropy",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

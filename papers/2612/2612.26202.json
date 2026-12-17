@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.26202",
+  "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-17T06:25:00.484974+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-17T00:00:00-05:00",
+          "item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider the online estimation of the geometric median of a random vector in R d when observations are subject to missing coordinates. Extending complete-data stochastic approximation strategies to the incomplete-data setting is non-trivial: imputation-based schemes generally introduce estimation bias, while orthogonal projection onto the observed coordinates can compromise the identifiability, uniqueness, twice differentiability and local strong convexity of the underlying objective function. To address these issues, we formulate a stochastic gradient framework that operates directly on the observed entries without prior imputation, accommodating general missing-data mechanisms such as missing completely at random (MCAR) and missing at random (MAR). We establish sufficient conditions on the observation pattern to guarantee the existence and uniqueness of the target parameter. Under these assumptions, we prove the almost sure consistency of both the recursive estimator and its Polyak-Ruppert averaged counterpart. Furthermore, we establish higher-order moment bounds to control nonlinear remainder terms, derive explicit non-asymptotic L^2 convergence rates, and prove the asymptotic normality of the averaged estimator. Those results hold without twice differentiability and local convexity of the objective function. We also provide an explicit characterization of its asymptotic covariance matrix, highlighting how the missingness structure governs statistical efficiency. Finally, we illustrate the performance and robustness of the proposed estimators through simulation studies and an application to real data.",
+        "abstract_url": "https://arxiv.org/abs/2612.26202v1",
+        "announcement_date": "2026-12-17",
+        "announcement_type": "new",
+        "arxiv_id": "2612.26202",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-17T06:25:00.484974+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26202v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-17T06:25:00.528728+00:00",
+        "rss_creator": "Paul Guillot (LPSM), Antoine Godichon-Baggioni (LPSM), St{\\'e}phane Robin (LPSM), Laure Sansonnet (MIA Paris-Saclay)",
+        "rss_item_pub_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Geometric median and missing data",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
