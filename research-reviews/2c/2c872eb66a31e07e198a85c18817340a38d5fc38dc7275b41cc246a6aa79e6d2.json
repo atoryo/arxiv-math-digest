@@ -1,7 +1,170 @@
 {
+  "arxiv_id": "2612.26097",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2c872eb66a31e07e198a85c18817340a38d5fc38dc7275b41cc246a6aa79e6d2",
+  "comparison_key": "b7d1bf1f796896d46db65702c3d4b1bef8aad9091d9f1c0c15d20023ab3173f6",
+  "data_commit": "5ec70a6c0cf455cbce6ab34e66bcfc710b505b5b",
   "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T22:53:40.068894+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "7a6d7fa056d63d024acb1b777c5f2de8739f6974c146e97592265e7077218842",
+  "issues": [],
+  "key": "2612.26097v1",
+  "legacy_input_hash": "11ac0637b10f398e847b126a73b793d3ba38e7dc349fc5f4a11b0bb8cabde920",
+  "legacy_key": "185b34cc14d7535aa222b3090001707993ed933f2ba465ef6401f84f295e803d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26097",
+    "categories": [
+      "hep-th",
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T22:53:29.657322+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motive"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 89,
+    "title": "Gamma-integral FJRW periods and critical $L$-values",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5040dc00befc4cc7918db830281ab4b9",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.26097",
+    "evidence_spans": [
+      {
+        "end": 242,
+        "id": 1,
+        "start": 0,
+        "text": "For a difference of graded Koszul classes in the sextic Landau--Ginzburg model, the Fan--Jarvis--Ruan--Witten (FJRW) unit pairing of the Gamma-integral flat section equals $-648/(2\\pi i)^4$ times the exponential period of the primitive form. "
+      },
+      {
+        "end": 372,
+        "id": 2,
+        "start": 242,
+        "text": "At the Fermat fiber the rapid-decay cycle maps to an integral compact class with normalized period $L(f_{\\mathsf{108.4.a.c}},3)$. "
+      },
+      {
+        "end": 587,
+        "id": 3,
+        "start": 372,
+        "text": "For the sum of the same Koszul classes, the unit pairing vanishes at the Fermat point and its first derivative in the marginal flat coordinate, multiplied by $4\\pi^2i/(9\\sqrt3)$, gives $L(f_{\\mathsf{27.2.a.a}},1)$. "
+      },
+      {
+        "end": 691,
+        "id": 4,
+        "start": 587,
+        "text": "A cylinder correspondence with the Fermat cubic $F_3$ splits off $h^1(F_3)(-1)$ from the middle motive. "
+      },
+      {
+        "end": 848,
+        "id": 5,
+        "start": 691,
+        "text": "We determine the saturated lattices in both Betti planes and compute the cokernel $(\\mathbb Z/3\\mathbb Z)^2$ of the map from rapid-decay to compact homology."
+      }
+    ],
+    "inference": "ミラー対称性やFJRW理論を通じて、特定の中間モティーフの切り出しやL値との結びつきが議論されている。",
+    "rationale": "ランダウ・ギンスブルグモデルのFJRW周期とクリティカルL値・モティーフに関する具体的な計算結果と周期の等式が示されている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "motives",
+        "role": "supporting"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
