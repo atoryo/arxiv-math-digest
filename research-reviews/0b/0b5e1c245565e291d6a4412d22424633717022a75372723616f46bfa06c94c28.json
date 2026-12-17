@@ -1,7 +1,171 @@
 {
+  "arxiv_id": "2612.22835",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "0b5e1c245565e291d6a4412d22424633717022a75372723616f46bfa06c94c28",
+  "comparison_key": "fdbd0cafaaacb23e196bcb867caebc723bbf766582ea5cfc3b633cf87f8e8137",
+  "data_commit": "fe06a11da101f374006b1102b7887659cabb2d6d",
   "day": "2026-12-16",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-17T03:01:43.758751+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "ef0d87ba64557214e31cc98c0ffea0b32dc0cbe3bb7426fc245c342ba68f49c2",
+  "issues": [],
+  "key": "2612.22835v1",
+  "legacy_input_hash": "59abe17f3538af90ba30aefa309448190f5ffcf032321b56896acde696558428",
+  "legacy_key": "47f8dd9faeae7406241f8cfb55ea48f8aa0db0f9149b1580bc6367919dd0c4dc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.22835",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T03:01:23.344626+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian variety"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Mordell-Weil groups on unramified abelian extensions of complex function fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "33b2b12388bf4c51833473d449333943",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        10
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        10
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.22835",
+    "evidence_spans": [
+      {
+        "end": 110,
+        "id": 1,
+        "start": 0,
+        "text": "Let $A$ be an abelian variety over the function field $K=\\mathbb{C}(B)$ of a smooth projective complex curve. "
+      },
+      {
+        "end": 410,
+        "id": 3,
+        "start": 262,
+        "text": "We extend the Lang--N\\'eron theorem by determining the structure of the Mordell--Weil group modulo the $\\Omega_{\\mathrm{ab}}/\\mathbb{C}$-trace $T$. "
+      },
+      {
+        "end": 602,
+        "id": 4,
+        "start": 410,
+        "text": "We prove that $$ A(\\Omega_{\\mathrm{ab}})/T(\\mathbb{C})\\simeq \\mathbb{Q}^r\\oplus G_0,\\qquad r=\\mathrm{rk}\\,\\mathrm{Hom}_{\\mathbb{C}}(\\mathrm{Pic}^0(B),T), $$ where $G_0$ is finitely generated. "
+      },
+      {
+        "end": 959,
+        "id": 7,
+        "start": 863,
+        "text": "The proof combines monodromy of abelian logarithms with Frobenius on logarithmic Chern classes. "
+      },
+      {
+        "end": 1053,
+        "id": 8,
+        "start": 959,
+        "text": "For the constant part we study pullbacks of invariant differentials to the covering curves.\n  "
+      },
+      {
+        "end": 1214,
+        "id": 10,
+        "start": 1117,
+        "text": "For every non-isotrivial curve $X/K$ of genus at least two, $X(\\Omega_{\\mathrm{ab}})$ is finite. "
+      }
+    ],
+    "inference": "アーベル多様体や関数体の算術幾何学的な性質、モーデル・ヴェイユ群の階数の挙動についての研究成果である。",
+    "rationale": "関数体のアーベル拡大におけるアーベル多様体のMordell-Weil群の構造決定やMordell予想の証明が明記されている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

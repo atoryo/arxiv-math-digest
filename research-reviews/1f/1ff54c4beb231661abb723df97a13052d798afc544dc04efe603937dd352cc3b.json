@@ -1,7 +1,167 @@
 {
+  "arxiv_id": "2612.21512",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "1ff54c4beb231661abb723df97a13052d798afc544dc04efe603937dd352cc3b",
+  "comparison_key": "00d750feefff7a128edfab0044ac92fefcc255d3715b6a8b494eabee3b30512b",
+  "data_commit": "fe06a11da101f374006b1102b7887659cabb2d6d",
   "day": "2026-12-16",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-17T03:01:43.758751+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "d84a76a9bb2775d9c826033f9b1e2defa7a254ab08baeda63e4958d575071cdf",
+  "issues": [],
+  "key": "2612.21512v1",
+  "legacy_input_hash": "3d1d036b1efacd4b4716a1e2fad73913d970b7a6887300bcfe8677c24555272c",
+  "legacy_key": "4ab34f05a9e7ea300d56204336949cbfd500a56a62b20d2c02e235984ab11fba",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.21512",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T03:01:23.344626+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Automorphic Green Currents",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "33b2b12388bf4c51833473d449333943",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4,
+        6
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        6
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.21512",
+    "evidence_spans": [
+      {
+        "end": 141,
+        "id": 1,
+        "start": 0,
+        "text": "We construct harmonic automorphic Green currents on compact Shimura varieties associated with Hermitian symmetric domains of arbitrary rank. "
+      },
+      {
+        "end": 454,
+        "id": 3,
+        "start": 306,
+        "text": "Our construction is based on a family of secondary spherical functions obtained via the Laplace transform of the heat kernel on differential forms. "
+      },
+      {
+        "end": 565,
+        "id": 4,
+        "start": 454,
+        "text": "We establish their asymptotic behavior and the meromorphic continuation of the associated Poincar\\'e series.\n  "
+      },
+      {
+        "end": 717,
+        "id": 5,
+        "start": 565,
+        "text": "As an application, we establish a geometric expansion of distributions associated with archimedean local height pairings modulo coherent distributions. "
+      },
+      {
+        "end": 893,
+        "id": 6,
+        "start": 717,
+        "text": "In the setting of the arithmetic Gan-Gross-Prasad conjecture for unitary groups, we reduce a semi-global comparison of distributions to a local comparison of orbital integrals."
+      }
+    ],
+    "inference": "Shimura多様体におけるGreen電流の構成や保型形式・L関数周辺の技法は、算術幾何学および特殊値予想・局所大域的な対応の研究に資する。",
+    "rationale": "コンパクトShimura多様体上の調和的保型Green電流の構成と、アルキメデス的局所高さ対の幾何学的展開に関する主結果が明確に述べられている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
