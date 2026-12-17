@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.26421",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "7f684743c6c58c6b3fed08cbdfed10c849b1e0dedd8f8ad2251143c04316495c",
+  "comparison_key": "09930b4be4410fa51ca3abbf0c39cceaa65ba9830432bd02591a8672b80e8042",
+  "data_commit": "39add9d2e08d3a39eca8ad77a006485a87713f5f",
+  "day": "2026-12-17",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-17T23:51:18.889942+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "1a60fb3de9b7f8b70be9c6fbcfb265e59434b175e0012bb72a3108028af52b88",
+  "issues": [],
+  "key": "2612.26421v1",
+  "legacy_input_hash": "ff056b38216367ec6f0fd72cbc009bce78c41280a8118ae57c9ac8898c79c146",
+  "legacy_key": "87b6925b30c04b9fedba7b44cebcbf6181e39a1e47f70e5d228888dc861ce461",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26421",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-17T23:50:58.733126+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "A remark on the explicit local theta correspondence",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "58876eaea3394d46bb605a5a891256c6",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26421",
+    "evidence_spans": [
+      {
+        "end": 192,
+        "id": 1,
+        "start": 0,
+        "text": "We describe the local theta correspondence for symplectic-orthogonal and unitary dual pairs over a nonarchimedean local field of characteristic zero in terms of the Aubert-Zelevinsky duality. "
+      },
+      {
+        "end": 553,
+        "id": 2,
+        "start": 192,
+        "text": "More precisely, we show that the theta lift of an irreducible representation is obtained by applying the combinatorial involution of Lanard-M\\'inguez, which computes the Aubert-Zelevinsky duality, twice to a truncation of the multisegment parametrizing it, adding or removing one centered segment in between, together with a few elementary operations on signs. "
+      }
+    ],
+    "inference": null,
+    "rationale": "非アルキメデス的局所体上の局所シータ対応とAubert-Zelevinsky双対性に関する表現論の論文であり、算術幾何学やコホモロジー理論との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
