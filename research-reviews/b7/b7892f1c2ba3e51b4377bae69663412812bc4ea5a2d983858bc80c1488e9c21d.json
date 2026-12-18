@@ -1,7 +1,149 @@
 {
+  "arxiv_id": "2612.27556",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "b7892f1c2ba3e51b4377bae69663412812bc4ea5a2d983858bc80c1488e9c21d",
+  "comparison_key": "de526a368dd44f560be4c8ec0cae9f303154846e3eb0762407f5e784ecdaccec",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:54:05.665290+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "eb8cbf3cdd3072b17b962c415aff7ed81a1bbdb9886cce0daad45acb34244d7e",
+  "issues": [],
+  "key": "2612.27556v1",
+  "legacy_input_hash": "e2cdcaabbc34be514c75e8372b6f61c7a5af809048472d59b6c0f614925ce6a6",
+  "legacy_key": "deaee18f29dadedec2253a0a7aec968c76ff9d5c5f10008048b96c7cae68f4c5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27556",
+    "categories": [
+      "math.KT",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.KT",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Classes in $K_2$ of universal elliptic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "d9d6eb49434e4c2f974070dc765692c0",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.27556",
+    "evidence_spans": [
+      {
+        "end": 164,
+        "id": 1,
+        "start": 0,
+        "text": "We construct classes in $K_2$ of the universal elliptic curve over $Y(N)$ and express their regulators as Eichler-style integrals of Eisenstein series of weight 3. "
+      },
+      {
+        "end": 342,
+        "id": 2,
+        "start": 164,
+        "text": "We show that the constant terms of these Eisenstein series at cusps determine the integrality of the classes in $K_2(E)$ for rational fibers $E$ of the universal elliptic curve. "
+      },
+      {
+        "end": 591,
+        "id": 3,
+        "start": 342,
+        "text": "We apply this criterion and the formulae for the regulators to CM points and to the universal families over $Y(3)$ and $Y_1(4)$, obtaining explicit identities (theoretical and numerical) relating the Eisenstein integrals to special values $L(E, 2)$."
+      }
+    ],
+    "inference": "Eichler-style integralsやEisenstein seriesとL値の特殊値に関する研究であり、motivic L-functionsやspecial value conjecturesに近い関心を持つ。",
+    "rationale": "Universal elliptic curveのK_2の構成、レギュレーターの計算、およびL値との関係を扱っており、arithmetic geometryやalgebraic number theoryに関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
