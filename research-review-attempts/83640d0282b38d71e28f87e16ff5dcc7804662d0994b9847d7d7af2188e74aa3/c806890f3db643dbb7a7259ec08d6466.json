@@ -1,0 +1,123 @@
+{
+  "arxiv_id": "2612.27859",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "83640d0282b38d71e28f87e16ff5dcc7804662d0994b9847d7d7af2188e74aa3",
+  "comparison_key": "bfde43475ef98e9a5a71616a52e4652ebc91c10c22258f4331b598a6f0c90dce",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:54:57.201379+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "0e978690e602dd608baa149b41d29e07113d2b5f643c7d72da491d2e5dbc6410",
+  "issues": [],
+  "key": "2612.27859v1",
+  "legacy_input_hash": "cddc412ab37e281c86f47617f5d4d08461fba7abd867985ce22cd51d69ba4eb3",
+  "legacy_key": "959f7da908cf311bdac30ef6f5028f7683a302ccb6e578a31068811bebf210f0",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27859",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Testing integer tilings by counting residues",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "c806890f3db643dbb7a7259ec08d6466",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        8
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.27859",
+    "evidence_spans": [
+      {
+        "end": 124,
+        "id": 1,
+        "start": 0,
+        "text": "We give a deterministic algorithm to decide whether a finite nonempty set $A$ of integers tiles $\\mathbb Z$ by translation. "
+      },
+      {
+        "end": 567,
+        "id": 4,
+        "start": 415,
+        "text": "For each prime $p\\mid m$, the $p$-adic valuations of the nonzero differences from $\\min A$ leave at most $\\lfloor\\log_p m\\rfloor$ prime powers to test. "
+      },
+      {
+        "end": 1022,
+        "id": 8,
+        "start": 964,
+        "text": "Both decisions belong to logspace-uniform~$\\mathsf{TC}^0$."
+      }
+    ],
+    "inference": null,
+    "rationale": "整数のタイリングとCoven-Meyerowitz条件の判定に関するアルゴリズムの論文であり、p進付値の記述はあるがp進コホモロジーや算術幾何学の研究対象とは無関係である。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
