@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.27458",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "6bedc9d48bc31bb42b036adb56226077a321a2e83f991ed4c2173fa579ccecd4",
+  "comparison_key": "04a6b4d3abe1ab61eff542b62579eb8a9573e5e3e7783dfec0b4c2153215f1ef",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:53:40.146750+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "394b04c4dd8c1398ac7252ffdfa2c0ac10cc3f1d3b086f10b75baa357ca48d89",
+  "issues": [],
+  "key": "2612.27458v1",
+  "legacy_input_hash": "748bb6fbec86ddb7a8915145eb1aa9b7e54df8d978c59ca5019a68b946189265",
+  "legacy_key": "9fd8ce0ea3c37a1332187ef122a16a76bfc00aacaecdb7698e2a556d6decf281",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27458",
+    "categories": [
+      "math.AC",
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Effective boundedness of Fano varieties from global $F$-signature",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b38c543220e74c9097855316d1ebc101",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.27458",
+    "evidence_spans": [
+      {
+        "end": 115,
+        "id": 1,
+        "start": 0,
+        "text": "Let $X$ be a globally $F$-regular $\\Q$-Fano variety over an algebraically closed field of positive characteristic. "
+      },
+      {
+        "end": 313,
+        "id": 3,
+        "start": 235,
+        "text": "We prove that $m_xs(X)\\leq 1$, where $s(X)$ denotes the global $F$-signature. "
+      },
+      {
+        "end": 459,
+        "id": 4,
+        "start": 313,
+        "text": "As a consequence, globally $F$-regular $\\Q$-Fano varieties of fixed dimension with $s(X)$ bounded away from zero form a bounded family over $\\Z$. "
+      },
+      {
+        "end": 576,
+        "id": 5,
+        "start": 459,
+        "text": "We give an explicit very ample multiple of $-K_X$ and a bound on its degree, both independent of the characteristic. "
+      }
+    ],
+    "inference": "正標数特有の手法やF-regularityの理論は、p進コホモロジーの係数や特異点解消・還元理論に共通する技術的基盤を持つことがある。",
+    "rationale": "正標数の代数多様体（Fano多様体）におけるグローバルFシグネチャと有効有界性を扱っており、代数幾何学の範囲であるが、主要な関心であるp進コホモロジーやモティーフからは離れている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "混合標数への移行やp進的な応用が明示されれば評価が変わる可能性がある。",
+    "unknowns": [
+      "正標数のFシグネチャの議論が標数ゼロの双有理幾何やp進Hodge理論にどう波及するか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
