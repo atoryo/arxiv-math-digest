@@ -1,7 +1,154 @@
 {
+  "arxiv_id": "2612.28611",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "5dde3770f06d3e58c9d7f4834e29fb3c4b349fd64361f642df59e773df417627",
+  "comparison_key": "24a90b2200a67f260e41043f8c9ca1d7e8cc35201a126ddb463305aa344fbca0",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:51:57.746945+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "40ed345ed5353911dde6ef2ede46047c106bcf5952f8f115bdf62f8debc2a478",
+  "issues": [],
+  "key": "2612.28611v1",
+  "legacy_input_hash": "dcc45c314426ef3f28c933cd93cbed78873659c44b6c830abb75955998ffcdbe",
+  "legacy_key": "ebf2a1f495abd348db3312f6250d9c78a804bd230c3c6102c43f89321b014418",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28611",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "An explicit integral basis for the space of Drinfeld modular forms of level $\\Gamma_0(\\mathfrak{n})$ with $\\mathrm{deg}\\mathfrak{n}=2$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "4298b1dc76514bce90e598a0b9623775",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.28611",
+    "evidence_spans": [
+      {
+        "end": 330,
+        "id": 1,
+        "start": 0,
+        "text": "In this article, we explicitly construct a basis for the space of Drinfeld modular forms of weight $k$, type $l$ for $\\Gamma_0(\\mathfrak{n})$ consisting of Drinfeld modular forms with coefficients in $\\mathbb{F}_q[T]$, where $\\mathfrak{n}\\in\\mathbb{F}_q[T]$ is a monic polynomial of degree $2$ and $q$ is a power of an odd prime. "
+      },
+      {
+        "end": 435,
+        "id": 2,
+        "start": 330,
+        "text": "As a consequence, we prove the existence of a Victor Miller basis with coefficients in $\\mathbb{F}_q[T]$."
+      }
+    ],
+    "inference": "ドリンフェルト加群やそのモジュラー形式の理論に関連するが、p進的手法やコホモロジー的比較定理への直接的な言及はない。",
+    "rationale": "ードリンフェルトモジュラー形式の明示的な整数基底の構成とビクター・ミラー基底の存在証明を行っており、数論的・代数幾何学的対象を扱っているが、主要なコホモロジー理論やモチーブ理論とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "コホモロジー的な解釈やL関数との関係が明記されれば関連性が高まる。",
+    "unknowns": [
+      " Drinfeld modular formsのコホモロジー的解釈の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
