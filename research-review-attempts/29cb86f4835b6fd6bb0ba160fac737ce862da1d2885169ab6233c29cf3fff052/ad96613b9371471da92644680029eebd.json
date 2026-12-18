@@ -1,0 +1,154 @@
+{
+  "arxiv_id": "2612.27414",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "29cb86f4835b6fd6bb0ba160fac737ce862da1d2885169ab6233c29cf3fff052",
+  "comparison_key": "13694ab1f30578a4d6fd90db1854cb053163b2254e9a9c3cf1fa65535a56f7b5",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:51:32.038730+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "d3789a0eb7601eee54261ca1cd36a9e8b2705c59f01ccd99bf558456f18d64f7",
+  "issues": [],
+  "key": "2612.27414v1",
+  "legacy_input_hash": "1d615f4fd4ff4b1a08799f7b75ea5996d68f67fac154613eb54aea8ccf43d714",
+  "legacy_key": "121b425345b66e62db7edc426ec8dbd1688f7bb872ecab41bc97b803e653eada",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27414",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "rational points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Diophantine Chains and Elliptic Curves of Rank Two and Three",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ad96613b9371471da92644680029eebd",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        10,
+        12
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        10
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.27414",
+    "evidence_spans": [
+      {
+        "end": 208,
+        "id": 2,
+        "start": 40,
+        "text": "In a recent paper \\cite{Du26}, Dujella found a second generic point on the elliptic curves induced by the Fibonacci triples $\\{F_{2m},F_{2m+2},F_{2m+4}\\}$ for odd $m$. "
+      },
+      {
+        "end": 1473,
+        "id": 10,
+        "start": 1204,
+        "text": "The corresponding family \\[ \\{9k+3,\\;25k+5,\\;64k+16\\} \\] induces a rational elliptic surface whose Mordell--Weil group over $\\overline{\\mathbb{Q}}(k)$ is generated, modulo torsion, by two explicit sections; in particular its rank over $$\\mathbb{Q}(k)$$ is exactly $2$. "
+      },
+      {
+        "end": 1631,
+        "id": 11,
+        "start": 1473,
+        "text": "On the genus-zero subfamily where four consecutive terms of the chain form a rational Diophantine quadruple, the rank over the function field is exactly $3$. "
+      },
+      {
+        "end": 1790,
+        "id": 12,
+        "start": 1631,
+        "text": "We also present numerical data on the ranks, the $2$-Selmer ranks and the $2$-primary parts of the Tate--Shafarevich groups in the family $n=4$ for $k\\le1000$."
+      }
+    ],
+    "inference": "楕円曲線や有理数体上の代数幾何学の具体例の計算に寄与する。",
+    "rationale": "フィボナッチ数やディオファントス三重項に関連する楕円曲線のランクや有理点を考察している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

@@ -1,0 +1,156 @@
+{
+  "arxiv_id": "2612.27393",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "be2a692fca2b198b301e8855a97caff023dda21a9062d3a82e8b481b71897643",
+  "comparison_key": "5cb595877fefd7cdf2e76a0f83e96a1eada1b63fe09ca4657c6f998ead0255ad",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:51:32.038730+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "4b93d668bd9618c8104409325de46ed0eb847a083cf9abb2370191ddbff54f1c",
+  "issues": [],
+  "key": "2612.27393v1",
+  "legacy_input_hash": "104939b3c783e2c7442cf61f2d56726358287c29dc5b15e828c98541d705c7a0",
+  "legacy_key": "eda573730c7c87c31e9e0bc324c5baadb70cd3e5b8135827c0018007810a243c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27393",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian variety"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "On effectivity in the semi-abelian Mordell--Lang conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ad96613b9371471da92644680029eebd",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.27393",
+    "evidence_spans": [
+      {
+        "end": 190,
+        "id": 1,
+        "start": 0,
+        "text": "We provide effective upper bounds for the height and degree of points lying in the intersection of a curve with the division hull of a finitely generated subgroup of a semi-abelian variety. "
+      },
+      {
+        "end": 283,
+        "id": 2,
+        "start": 190,
+        "text": "The dependence on the rank of the subgroup and on the heights of its generators is explicit. "
+      },
+      {
+        "end": 393,
+        "id": 3,
+        "start": 283,
+        "text": "This implies some effective cases of Siegel's theorem for affine curves with at least two points at infinity. "
+      },
+      {
+        "end": 479,
+        "id": 4,
+        "start": 393,
+        "text": "The proofs do not make use of diophantine approximation or linear forms in logarithms."
+      }
+    ],
+    "inference": "アーベル多様体や半アーベル多様体の数論的性質、ディオファントス幾何学に関連する。",
+    "rationale": "セミアーベル多様体上の曲線におけるMordell-Lang予想の有効的上界を与え、シゲルの定理の有効的ケースを証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
