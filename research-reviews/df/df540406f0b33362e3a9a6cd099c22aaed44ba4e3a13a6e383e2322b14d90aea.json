@@ -1,7 +1,152 @@
 {
+  "arxiv_id": "2612.27923",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "df540406f0b33362e3a9a6cd099c22aaed44ba4e3a13a6e383e2322b14d90aea",
+  "comparison_key": "e641b4fb5ef5c250335db5551e2fa986b463b6dce20b66b11284bb7846f165de",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:55:36.926101+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "08ac111183ab7ef19d05a29e7358841ddf61b4f82baec7da712397cb76c5a8b6",
+  "issues": [],
+  "key": "2612.27923v1",
+  "legacy_input_hash": "2cd0d496410e7b26f9252f2d0f2aa047b72eef51ff97a01a1d28653701238bd6",
+  "legacy_key": "bc544b85a266060046fcc07a5d5f1c94ebef4378173efbed59024d79be498b1a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27923",
+    "categories": [
+      "math.AG",
+      "math.CV",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "The Nochka-Cartan theorem for divisors on projective varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b8174e1df7704d399d71e2a00e67d924",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.27923",
+    "evidence_spans": [
+      {
+        "end": 228,
+        "id": 1,
+        "start": 0,
+        "text": "It has been a long-standing open problem to establish the Nochka-Cartan type Second Main Theorem for algebraically nondegenerate holomorphic curves in projective varieties intersecting ample divisors in $m$-subgeneral position. "
+      },
+      {
+        "end": 341,
+        "id": 2,
+        "start": 228,
+        "text": "This paper gives an affirmative answer with the sharp bound $2m-n+1$, where $n$ is the dimension of the variety. "
+      },
+      {
+        "end": 399,
+        "id": 3,
+        "start": 341,
+        "text": "The corresponding arithmetic inequality is also obtained. "
+      },
+      {
+        "end": 512,
+        "id": 4,
+        "start": 399,
+        "text": "The proof uses monomial filtrations, a rank estimate for increments of Hilbert weights, and a convexity argument."
+      }
+    ],
+    "inference": "ネヴァンリンナ理論の代数多様体・算術幾何学的拡張における基礎的な結果であり、ディオファントス幾何学や代数多様体の値分布論への応用が期待される。",
+    "rationale": "射影代数多様体上の因子に対するNochka-Cartan型第二主定理を解決し、算術的不等式も得ている。代数幾何学的な対象を扱うが、p進コホモロジーやモチフ等の特定の関心事とは直接の接点が明示されていないため、研究関連性は副次的・背景的である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      },
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
