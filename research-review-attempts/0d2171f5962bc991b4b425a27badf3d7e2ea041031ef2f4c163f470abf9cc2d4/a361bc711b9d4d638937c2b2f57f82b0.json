@@ -1,0 +1,136 @@
+{
+  "arxiv_id": "2612.27704",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0d2171f5962bc991b4b425a27badf3d7e2ea041031ef2f4c163f470abf9cc2d4",
+  "comparison_key": "ddbaf4e613d977555f420618e189e4d8cccbadadaa99c5405de4c06155fda8a5",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:54:18.713455+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "9dccbcb60ba23c31715e1611f0c4c42e7cf0e9383f3942f7ab9232c7b2480723",
+  "issues": [],
+  "key": "2612.27704v1",
+  "legacy_input_hash": "f07d1aafda217bec34997a63c42c900bb06fcea032f20471a22e120dbf594ef8",
+  "legacy_key": "1d8e6dd0d337f172a84504cc43399031e30584b5101775fd24a2bb96768156e6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27704",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Arithmetic applications of second-order cusp forms",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "a361bc711b9d4d638937c2b2f57f82b0",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.27704",
+    "evidence_spans": [
+      {
+        "end": 269,
+        "id": 3,
+        "start": 188,
+        "text": "We give an explicit rational structure for the space of second-order cusp forms. "
+      },
+      {
+        "end": 431,
+        "id": 4,
+        "start": 269,
+        "text": "We also prove a second moment result for a specific sequence and a uniform sharpness result for a local coefficient valuation bound arising in quadratic Chabauty."
+      }
+    ],
+    "inference": "二次形式や保型形式周辺の算術的性質が二次シャバウティの文脈で議論されていると推測される。",
+    "rationale": "二次シャバウティ法における局所係数の付値評価に関する結果を含んでおり、数論幾何学に関連する手法の側面がある。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "二次シャバウティ法の具体的な応用範囲やp進レディカルとの関連が分かれば評価が変わりうる。",
+    "unknowns": [
+      "second-order cusp formsの厳密な定義",
+      "quadratic Chabautyへの具体的な寄与"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
