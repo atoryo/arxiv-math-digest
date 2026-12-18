@@ -44,8 +44,86 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "ba74b77d0e6e46f990e2c33b8f04be6d",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.27515",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "Weil--Deligne表現 (Weil--Deligne representation)",
+            "潜在的半安定モデル (potentially semistable model)",
+            "分解的ガロア拡大 (resolving Galois extension)"
+          ],
+          "conclusions": null,
+          "japanese_title": "半安定還元を通じた曲線のWeil--Deligne表現",
+          "main_results": "潜在的半安定モデルと分解的ガロア拡大を入力として、非アルキメデス的局所上のなめらかな射影的絶対既約曲線のWeil--Deligne表現を計算する手法を与え、これをSageMathに実装して例で示したこと",
+          "methods": "潜在的半安定モデル (potentially semistable model) と分解的ガロア拡大 (resolving Galois extension) を入力として用いる一般アルゴリズム、および射影直線の被覆 (covers of the projective line) を用いて必要な入力を得る方法",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "非アルキメデス的局所上のなめらかな射影的絶対既約曲線のWeil--Deligne表現を計算する方法を与えること",
+          "results": [
+            {
+              "assumptions": [
+                "潜在的半安定モデル (potentially semistable model) と分解的ガロア拡大 (resolving Galois extension) が入力として得られること"
+              ],
+              "conclusion": "対応するWeil--Deligne表現を計算することができる",
+              "evidence": "We give a method for computing the Weil--Deligne representation of a smooth, projective, absolutely irreducible curve over a non-archimedean local field. The input for the general algorithm is a potentially semistable model and a resolving Galois extension. We explain how covers of the projective line can provide the required input. We have implemented the method in SageMath and illustrate its use with examples.",
+              "evidence_span": [
+                0,
+                415
+              ],
+              "methods": [
+                "潜在的半安定モデルと分解的ガロア拡大を入力とする一般アルゴリズムの利用",
+                "射影直線の被覆を用いた必要入力の構成",
+                "SageMathによる実装"
+              ],
+              "name": "Weil--Deligne表現の計算手法",
+              "object": "非アルキメデス的局所上のなめらかな射影的絶対既約曲線 (smooth, projective, absolutely irreducible curve over a non-archimedean local field) のWeil--Deligne表現",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "非アルキメデス的局所上のなめらかな射影的絶対既約曲線 (smooth, projective, absolutely irreducible curve over a non-archimedean local field)",
+          "summary": "本論文では、非アルキメデス的局所上のなめらかな射影的絶対既約曲線に対し、そのWeil--Deligne表現を計算する手法を提示している。この一般アルゴリズムの入力としては潜在的半安定モデルおよび分解的ガロア拡大が用いられ、射影直線の被覆によってその入力を供給できることが説明されている。さらに、この手法はSageMathに実装され、具体例を用いてその使用法が示されている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "2b732d8483e9b3118dc59c9b08701817791260376292ead9150ffb69cad6054d",
+        "generated_at": "2026-12-18T23:56:15.688063+00:00",
+        "input_contract_hash": "928acca273b10b035c142096a53bcae1b8f0651a77af041c507438a427571648",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "ba74b77d0e6e46f990e2c33b8f04be6d",
+        "request_tokens": {
+          "candidates_token_count": 787,
+          "prompt_token_count": 596,
+          "thoughts_token_count": null,
+          "total_token_count": 1383
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
