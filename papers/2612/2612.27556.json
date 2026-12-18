@@ -44,8 +44,145 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "e4830530a1af4df3a8447096cc447711",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.27556",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "普遍楕円曲線",
+            "K2群",
+            "レギュレーター",
+            "アイクラー型積分",
+            "アイゼンシュタイン級数",
+            "整性",
+            "CM点",
+            "L関数の特殊値"
+          ],
+          "conclusions": null,
+          "japanese_title": "普遍楕円曲線の $K_2$ における類",
+          "main_results": "普遍楕円曲線の $K_2$ における類を構成し、そのレギュレーターを重さ3のアイゼンシュタイン級数のアイクラー型積分として表した。さらに、カスプにおける定数項を用いて、有理繊維 $E$ における類の整性を判定する基準を示した。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "title",
+                "latex": "$K_2$",
+                "offset": 11
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$K_2$",
+                "offset": 24
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$Y(N)$",
+                "offset": 67
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$K_2(E)$",
+                "offset": 276
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$E$",
+                "offset": 305
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$Y(3)$",
+                "offset": 450
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$Y_1(4)$",
+                "offset": 461
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$L(E, 2)$",
+                "offset": 581
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "それらの類を構成し、レギュレーターを重さ3のアイゼンシュタイン級数のアイクラー型積分として表し、カスプにおける定数項によって有理繊維 $E$ における $K_2(E)$ の整性が決定されることを示した。",
+              "evidence": "We construct classes in $K_2$ of the universal elliptic curve over $Y(N)$ and express their regulators as Eichler-style integrals of Eisenstein series of weight 3. We show that the constant terms of these Eisenstein series at cusps determine the integrality of the classes in $K_2(E)$ for rational fibers $E$ of the universal elliptic curve.",
+              "evidence_span": [
+                0,
+                341
+              ],
+              "methods": [],
+              "name": "レギュレーターの表示と整性基準",
+              "object": "$Y(N)$ 上の普遍楕円曲線の $K_2$ における類",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "アイゼンシュタイン積分と特殊値 $L(E, 2)$ を結びつける明示的な恒等式（理論的および数値的）を得た。",
+              "evidence": "We apply this criterion and the formulae for the regulators to CM points and to the universal families over $Y(3)$ and $Y_1(4)$, obtaining explicit identities (theoretical and numerical) relating the Eisenstein integrals to special values $L(E, 2)$.",
+              "evidence_span": [
+                342,
+                591
+              ],
+              "methods": [
+                "判定法とレギュレーターの公式の適用"
+              ],
+              "name": "CM点および普遍族への応用",
+              "object": "CM点ならびに $Y(3)$ および $Y_1(4)$ 上の普遍族",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "普遍楕円曲線の $K_2$ における類とアイゼンシュタイン級数のレギュレーター",
+          "summary": "本論文では、$Y(N)$ 上の普遍楕円曲線の $K_2$ における類を構成し、それらのレギュレーターを重さ3のアイゼンシュタイン級数のアイクラー型積分として表現している。さらに、カスプにおけるこれらアイゼンシュタイン級数の定数項が、普遍楕円曲線の有理繊維 $E$ における $K_2(E)$ の整性を決定することを示している。この基準とレギュレーターの公式をCM点および $Y(3)$ と $Y_1(4)$ 上の普遍族に適用し、アイゼンシュタイン積分と特殊値 $L(E, 2)$ を結びつける明示的な理論的および数値的恒等式を得ている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "c3e06faaa9b53ab63b016ed4682e4f788e3c328bd1d0129321ee9b12e3bdaa0b",
+        "generated_at": "2026-12-18T23:56:29.883353+00:00",
+        "input_contract_hash": "325814efec06a116f4784e26b6f303fe19701daa0e88fc31e878bb373179e0de",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "e4830530a1af4df3a8447096cc447711",
+        "request_tokens": {
+          "candidates_token_count": 1062,
+          "prompt_token_count": 855,
+          "thoughts_token_count": null,
+          "total_token_count": 1917
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
