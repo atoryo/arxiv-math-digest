@@ -44,8 +44,86 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "07334089e7474141b5c8702acd9d69bc",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.28902",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "モジュライ空間 A_g (moduli space A_g of principally polarized abelian varieties)",
+            "有理コホモロジー (rational cohomology)",
+            "混成ホッジ構造 (mixed Hodge structure)",
+            "保型形式 (automorphic forms)",
+            "カスプ的代数的保型表現 (cuspidal algebraic automorphic representations)"
+          ],
+          "conclusions": "A_4 の奇数コホモロジーは消滅し、A_5 の奇数コホモロジーでは H^{15}(A_5) のみが非ゼロであり、zeta(5) は H^{20}(A_5) のテイト・ツイストの周期である。",
+          "japanese_title": "A_4 と A_5 の有理コホモロジー",
+          "main_results": "A_4 の奇数次数コホモロジーが消滅すること、A_5 の奇数次数コホモロジー群の中で H^{15}(A_5) のみが非ゼロであること、および zeta(5) が H^{20}(A_5) のテイト・ツイストの周期であることを示した。",
+          "methods": "Franke の定理 (A_g のコホモロジーを保型形式に関連付ける)、Chenevier と Lannes による導手 1 で低モティーフ重みのカスプ的代数的保型表現の分類定理、および Cai, Friedberg, Kaplan による移送定理を用いた。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "次元 g = 4 および g = 5 の主偏極アーベル多様体のモジュライ空間 A_g の有理コホモロジーおよび混成ホッジ構造の計算",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "A_4 の奇数コホモロジーは消滅し、H^{15}(A_5) は A_5 の唯一の非ゼロ奇数コホモロジー群であり、zeta(5) は H^{20}(A_5) のテイト・ツイストの周期である。",
+              "evidence": "In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5). We use a theorem of Franke relating the cohomology of A_g to automorphic forms, a classification theorem of Chenevier and Lannes for cuspidal algebraic automorphic representations of conductor 1 and low motivic weight, and a transfer theorem of Cai, Friedberg, and Kaplan.",
+              "evidence_span": [
+                180,
+                638
+              ],
+              "methods": [
+                "Franke の定理を用いる手法",
+                "Chenevier と Lannes の分類定理を用いる手法",
+                "Cai, Friedberg, Kaplan の移送定理を用いる手法"
+              ],
+              "name": "A_4 と A_5 の有理コホモロジーの計算",
+              "object": "モジュライ空間 A_4 および A_5 の有理コホモロジーと混成ホッジ構造",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "次元 g が 4 および 5 の主偏極アーベル多様体のモジュライ空間 A_g の有理コホモロジーと混成ホッジ構造",
+          "summary": "本論文では、次元 g = 4 および 5 の主偏極アーベル多様体のモジュライ空間 A_g の有理コホモロジーと混成ホッジ構造を計算している。具体的には、A_4 の奇数コホモロジーが消滅すること、A_5 の奇数コホモロジー群の中で H^{15}(A_5) のみが非ゼロであること、さらに zeta(5) が H^{20}(A_5) のテイト・ツイストの周期であることを示している。手法としては、Franke の保型形式に関する定理、Chenevier と Lannes による導手 1 かつ低モティーフ重みのカスプ的代数的保型表現の分類定理、そして Cai, Friedberg, Kaplan の移送定理を利用している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "64fbd8dc58189c0675e3bdde1a6f065b50f8cdb6a147d206062ce705ce4d0147",
+        "generated_at": "2026-12-18T23:56:02.171635+00:00",
+        "input_contract_hash": "c37f01f4a4c41a8b4b8626b86c5a99c37339085396b36e5e6edecffe1324897e",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "07334089e7474141b5c8702acd9d69bc",
+        "request_tokens": {
+          "candidates_token_count": 1026,
+          "prompt_token_count": 672,
+          "thoughts_token_count": null,
+          "total_token_count": 1698
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
