@@ -1,0 +1,165 @@
+{
+  "arxiv_id": "2612.28902",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8c5989804af5d447e5af401b0d20aa0002ecce71d1633449efbe3bc7b46fd21d",
+  "comparison_key": "5778fa88e9863d27408efc2240fbd413ee3a6a26d52f1c480a9af1f3d9752ffa",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:51:44.612801+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "92e0b45d14536d81e126faa82ee997674d1d27f72eb20429efe50d7c99cbad55",
+  "issues": [],
+  "key": "2612.28902v1",
+  "legacy_input_hash": "8327ce798759bf152769a9b1a71217b8d6c452dee36d4cc9ee5adafa7391d604",
+  "legacy_key": "950e39d93932371ab64b82e5b2ae621f86fed5f5e41f2614e275c5070bb03de1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28902",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry",
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "The rational cohomology of A_4 and A_5",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "48d454dbeaef499aa61a4783deb0171b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.28902",
+    "evidence_spans": [
+      {
+        "end": 180,
+        "id": 1,
+        "start": 0,
+        "text": "We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. "
+      },
+      {
+        "end": 366,
+        "id": 2,
+        "start": 180,
+        "text": "In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5). "
+      },
+      {
+        "end": 638,
+        "id": 3,
+        "start": 366,
+        "text": "We use a theorem of Franke relating the cohomology of A_g to automorphic forms, a classification theorem of Chenevier and Lannes for cuspidal algebraic automorphic representations of conductor 1 and low motivic weight, and a transfer theorem of Cai, Friedberg, and Kaplan."
+      }
+    ],
+    "inference": "保型表現とコホモロジーの対応に関するFrankeの定理などを用いているため、算術幾何学およびモティーフ周辺への示唆がある。",
+    "rationale": "モジュライ空間A_4およびA_5の有理コホモロジーと混合Hodge構造の計算結果が明示されており、アーベル多様体や保型形式との関連が深い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
