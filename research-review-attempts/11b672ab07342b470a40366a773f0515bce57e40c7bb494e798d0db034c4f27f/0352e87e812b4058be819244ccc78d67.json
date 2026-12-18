@@ -1,0 +1,143 @@
+{
+  "arxiv_id": "2612.27465",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "11b672ab07342b470a40366a773f0515bce57e40c7bb494e798d0db034c4f27f",
+  "comparison_key": "376b93403e1dae1a717d92463ff2807e32131b5d0b3d64ddb1f3410796523692",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:53:52.589988+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "e0cb7343fe17abbdfa457c48c992e6d23ed595d8836c5b1149d726f5be7742cc",
+  "issues": [],
+  "key": "2612.27465v1",
+  "legacy_input_hash": "33cc9e589640e4f6e83f4e419436ef2e5b0d3a85f36db37b7379f71235881028",
+  "legacy_key": "6046867fca6462769a6dba08dc935f51c5c8d2551e83bc4d37f722b11cdce10c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27465",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Mixing Properties and Limit Theorems for Digit Sums of $r$-Generalized Continued Fractions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "0352e87e812b4058be819244ccc78d67",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.27465",
+    "evidence_spans": [
+      {
+        "end": 169,
+        "id": 1,
+        "start": 0,
+        "text": "The $r$-generalized continued fraction expansion, $r>0$, is a one-parameter family of continued fractions whose digits are nonnegative integers, the digit $0$ included. "
+      },
+      {
+        "end": 544,
+        "id": 3,
+        "start": 323,
+        "text": "The proof combines a distortion estimate for the Perron--Frobenius operator acting on cylinder indicators with a Gauss--Kuzmin estimate in the Lipschitz norm, which we prove for all $r>0$ by a quasi-compactness argument. "
+      },
+      {
+        "end": 660,
+        "id": 4,
+        "start": 544,
+        "text": "For $0<r\\le1$ the method gives an explicit bound for the mixing coefficients in terms of the Hurwitz zeta function. "
+      },
+      {
+        "end": 1005,
+        "id": 5,
+        "start": 660,
+        "text": "We then use this property to extend three classical results on sums of partial quotients: Khinchin's weak law of large numbers, with normalization $n\\log n$ and limit $1/\\log(1+r)$; the Diamond--Vaaler strong law for the sum with its largest digit removed; and Philipp's theorem, which rules out a strong law for every regular norming sequence. "
+      },
+      {
+        "end": 1186,
+        "id": 6,
+        "start": 1005,
+        "text": "For bounded functions of the digits we prove a central limit theorem and a large deviation principle, and we show that the asymptotic variance vanishes only for constant functions. "
+      }
+    ],
+    "inference": "フルヴィッツゼータ関数などの解析的整数論的道具が用いられているが、p進コホモロジーやモティーフなどの主要関心との接続は推論できない。",
+    "rationale": "一般化連分数展開のデジタル和に関する混合特性、極限定理、フルヴィッツのゼータ関数への言及はあるが、代数整数論や数論的幾何学の主要な対象とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

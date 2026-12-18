@@ -1,0 +1,116 @@
+{
+  "arxiv_id": "2612.27463",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8f396bdb22d930a43e8c9e27c929723c11b94b62b9f7bf6f42f9b4efc0391f96",
+  "comparison_key": "45c038b74572ce303239c98868d3e749d3ecd6f33b55699714b4253639989753",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:53:52.589988+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "bd3e920ebaec79c7dc8d3f3eb601571b81ab157b63812e3e2eca38388d09ceda",
+  "issues": [],
+  "key": "2612.27463v1",
+  "legacy_input_hash": "0a36c655475c8a1b97f012831e246f73dd48d8f20b02fa87a57470e331b3cf40",
+  "legacy_key": "05c82d66c73953b78d0ef3b240fa2ab460f45a7b4df525dbf1603f4255d46fab",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27463",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Exact values and extremal colorings for the three-color off-diagonal generalized Schur numbers S(3; 2, 2, k)",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "0352e87e812b4058be819244ccc78d67",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.27463",
+    "evidence_spans": [
+      {
+        "end": 181,
+        "id": 1,
+        "start": 0,
+        "text": "We determine the least $N$ for which every partition of $[N]$ into red, blue and green classes contains a red or blue solution of $x+y=z$ or a green solution of $x_1+\\cdots+x_k=t$. "
+      },
+      {
+        "end": 266,
+        "id": 2,
+        "start": 181,
+        "text": "For $k\\geq 2$ this number is $9k-4$ if $k\\not\\equiv 1\\pmod{5}$ and $9k-5$ otherwise. "
+      }
+    ],
+    "inference": null,
+    "rationale": "ラムゼー理論における一般化シュール数の厳密値と極値的カラーリングの分類に関する論文であり、代数幾何学や数論の主要関心とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
