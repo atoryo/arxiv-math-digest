@@ -1,0 +1,134 @@
+{
+  "arxiv_id": "2612.27895",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "abf9e34e2c375d4218a64e00969eceb3bbffa010da2bc94cb279ff8c928c8d4d",
+  "comparison_key": "49a3e7cedf9ca2554ba1aca40abe5fe20c15081de06d97b3eef14c3fd7fde546",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:55:23.338247+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "7f21e606afaeb39d872c3421dff23ae70d36f46b6622ebe800076c212705ce8a",
+  "issues": [],
+  "key": "2612.27895v1",
+  "legacy_input_hash": "8db647fbc1477ccb3ff4f72d2a2c5121fd9e2db6b0092b357e894e884ddb1847",
+  "legacy_key": "24dde804253f24b319fbbd5f0132d1a15cc2b2245c8e15a1a0b7fad9f75636f4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27895",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Small nonzero central values of Dirichlet L-functions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "7aefd30fb4054a64bab4d68f268196b6",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.27895",
+    "evidence_spans": [
+      {
+        "end": 225,
+        "id": 2,
+        "start": 64,
+        "text": "Assuming the generalized Riemann hypothesis, we give a lower bound for the number of primes $p$ with $X<8p\\le2X$ and $0<L(\\frac{1}{2},\\chi_{8p})<e^{-c\\Phi(X)}$. "
+      },
+      {
+        "end": 378,
+        "id": 3,
+        "start": 225,
+        "text": "For almost all primes $q$ we prove an unconditional analogue, counting primitive characters of each parity with $0<|L(\\frac{1}{2},\\chi)|<e^{-c\\Phi(q)}$. "
+      }
+    ],
+    "inference": "L関数の特殊値や算術的性質の文脈に寄与しうるが、保型形式やモティーフとの直接的な接続は明示されていない。",
+    "rationale": "ディリクレL関数の中心値の非零下界および下限評価に関する結果であり、代数的整数論やL関数に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "L関数の対象がモティーフ的L関数へと拡張されるかどうかの記載があれば評価が変わる可能性がある。",
+    "unknowns": [
+      "一般のL関数への一般化の可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
