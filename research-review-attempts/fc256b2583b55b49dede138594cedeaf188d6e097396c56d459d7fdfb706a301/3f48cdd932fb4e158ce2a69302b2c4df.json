@@ -1,0 +1,145 @@
+{
+  "arxiv_id": "2612.29223",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "fc256b2583b55b49dede138594cedeaf188d6e097396c56d459d7fdfb706a301",
+  "comparison_key": "14c1eaab7027e0a57d4b55aff93abfef7e6f73a1b14dd9c2362c810cb570902b",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:52:10.572783+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "7a3d8d05314ec1b51c80095a895137116f0e7a08173912d89227711efd190dc1",
+  "issues": [],
+  "key": "2612.29223v1",
+  "legacy_input_hash": "9d8431b356416b878e4a9b94380dcb861cec7bc12a16f83155f3cda1ed9c6ff4",
+  "legacy_key": "343fe281685992acaa458976ae8baf3b8a15d48f5d33743676165f80df66f156",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29223",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Existence of an integral basis for Drinfeld modular forms of level $\\Gamma_0(\\mathfrak{n})$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "3f48cdd932fb4e158ce2a69302b2c4df",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.29223",
+    "evidence_spans": [
+      {
+        "end": 246,
+        "id": 1,
+        "start": 0,
+        "text": "In this article we prove that the space of Drinfeld modular forms of weight $k$, type $l$ for $\\Gamma_0(\\mathfrak{n})$ has a basis consisting of Drinfeld modular forms whose expansion at the cusp $\\infty$ has coefficients in $A:=\\mathbb{F}_q[T]$."
+      }
+    ],
+    "inference": "関数体上の楕円曲線やDrinfeld加群の算術幾何学への間接的な応用が期待される。",
+    "rationale": "Drinfeldモジュラー形式の整基底の存在を証明しているが、p進コホモロジーやモチーフなどの直接的な関心とは直接交わらないため、背景や代数論的な関連にとどまる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "具体的な証明手法や係数環の一般化の範囲"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

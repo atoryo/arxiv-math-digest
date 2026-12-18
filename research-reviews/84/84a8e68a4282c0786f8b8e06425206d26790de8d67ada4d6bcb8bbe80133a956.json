@@ -1,7 +1,137 @@
 {
+  "arxiv_id": "2612.28619",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "84a8e68a4282c0786f8b8e06425206d26790de8d67ada4d6bcb8bbe80133a956",
+  "comparison_key": "de75d24a0a5f814b08d4df4c450c1fb9465ed67c135091bc52d85f50d9fc5672",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:52:10.572783+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "3ccfa7a21f9a1a91d619b9a63cb04b08d7f347c7f67fe0b3725123827fd18916",
+  "issues": [],
+  "key": "2612.28619v1",
+  "legacy_input_hash": "aa4ea0f64daae0bfe11f99840907379bf54770cc8fdc8a82aa14fc6e750e26e3",
+  "legacy_key": "e511f0ef7a36ca31c62c483bf7b35b50e701537ad647d08d073581160e514edc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28619",
+    "categories": [
+      "cs.IT",
+      "math.IT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "algebraic geometry"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "List Decoding of Algebraic Geometry Codes via Low-Degree Projections",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "3f48cdd932fb4e158ce2a69302b2c4df",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.28619",
+    "evidence_spans": [
+      {
+        "end": 129,
+        "id": 1,
+        "start": 0,
+        "text": "We use the full pole divisor of a separable projection of degree $\\gamma$ to list decode algebraic geometry codes of length $n$. "
+      },
+      {
+        "end": 409,
+        "id": 2,
+        "start": 129,
+        "text": "Given reduced Riemann--Roch bases and local expansions, complete decoding costs an expected $\\widetilde O(s^2\\ell^{\\omega-1}\\gamma^{\\omega-1}n)$ online field operations for multiplicity $s$, degree bound $\\ell$ in the message variable and matrix multiplication exponent $\\omega$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "代体符号のリスト復号に関する情報科学的論文であり、代数曲面やRiemann-Roch底が使われているものの、純粋数学の主要な関心事項とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "符号理論以外の純粋代数幾何学へのフィードバックの有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
