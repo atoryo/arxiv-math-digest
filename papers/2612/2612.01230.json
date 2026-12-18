@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.01230",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Minibatch optimal transport couples $k$ source samples with $k$ target samples by solving a small assignment problem, and is widely used to build couplings for flow matching. The expected batch plan differs from the population optimal plan, and the available bounds on this error are compatible with any rate of decay of the squared Wasserstein distance between $k^{-2}$ and $k^{-1/2}$. We consider a smooth log-concave source on $\\mathbb{R}^d$ satisfying an integrability condition (Gaussians included) and a finitely supported target, and determine the exact asymptotic behaviour of the error: $k^{3/2}$ times the squared 2-Wasserstein distance between the expected batch plan and the optimal plan converges to $4\\Lambda/(3\\sqrt{\\pi})$, where $\\Lambda$ is an explicit functional of the Laguerre cells of the optimal plan, the source density on their faces, and the covariance of the batch dual weights. The dimension enters only through $\\Lambda$. The limit has a practical consequence: drawing the target points of each batch (its labels) in exact proportions (stratification), rather than independently, multiplies the constant by $2^{-3/2}$. We also show that the natural \"mislabelled mass times squared distance\" functional asymptotically underestimates the error by a factor of exactly $\\sqrt{2}$. The proof combines a stability estimate for batch dual weights under replacement of one sample, a cancellation of their bias obtained from the exact marginal constraint, a Kantorovich dual certificate that depends only on the coordinate normal to the cell faces, and a multiscale Poincar\\'e argument near the junctions of cells.",
+        "abstract_url": "https://arxiv.org/abs/2612.01230v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.01230",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.LG",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.01230v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Jongha Jeon",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sharp error asymptotics for expected batch optimal transport plans: the semidiscrete case",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

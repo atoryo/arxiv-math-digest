@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.28579",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The Reformulation-Linearization Technique (RLT) is a well-established framework for solving polynomial optimization problems using linear relaxations within spatial branch-and-bound algorithms. Although linear semidefinite programming (SDP) cuts have been proposed to tighten RLT relaxations at a modest computational cost, previous studies have delivered mixed results, showing that these cuts can even degrade solver performance. We identify the structural cause of this behavior: the introduction of diagonal RLT variables $X_{ii}$ absent from the original relaxations, together with their associated bound-factor constraints. In sparse problems, the proliferation of these spurious variables may increase both the solution times of the relaxations and the size of the search tree. In light of recent results on sparse positive semidefinite cuts, this reveals an intrinsic trade-off: diagonal variables strengthen the cuts, but the improvement may be outweighed by their computational overhead. To overcome this limitation, we propose a refined approach that restricts the construction of moment matrices to variables whose quadratic terms already appear in the base relaxation. Through a comprehensive computational study on continuous and mixed-integer benchmarks using the global solver RAPOSa, we show that the resulting refined SDP cuts consistently improve solver performance in terms of solved instances, running times, and optimality gaps. Finally, we show that the same refinement principle can be successfully applied to (nonlinear) SOCP and SDP tightenings of the linear RLT relaxations.",
+        "abstract_url": "https://arxiv.org/abs/2612.28579v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.28579",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28579v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Marta Ce\\'an-Romero, Julio Gonz\\'alez-D\\'iaz, Brais Gonz\\'alez-Rodr\\'iguez",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Efficient Implementation of SDP Cuts in RLT-Based Global Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

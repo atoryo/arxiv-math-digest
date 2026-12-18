@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.28155",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Discretization of the Cahn-Hilliard equation with the Flory-Huggins potential by convex splitting leads to nonlinear systems with logarithmic singularities. We derive a primal-dual hybrid gradient (PDHG) solver by taking the Legendre-Fenchel conjugate of the mixing entropy in the fixed-mass minimization problem. Each iteration preserves mass and requires a constant-coefficient linear solve and a scalar nonlinear solve at each point. For the first-order time discretization, we prove global convergence when $\\tau \\delta < 1$. Under suitable regularity and uniform separation assumptions, initialization from the preceding time level gives a uniform bound on the dual iterates for sufficiently small time steps. This bound yields Q-linear contraction of the Lyapunov functional. For the fully discrete first-order and stabilized BDF2 schemes, the contraction bound is independent of the mesh size when $\\tau \\delta < 1$, the exact grid solutions are uniformly separated, and the time step is sufficiently small. We test the iteration under mesh refinement and compare it with ADMM and preconditioned steepest descent near the logarithmic singularities.",
+        "abstract_url": "https://arxiv.org/abs/2612.28155v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.28155",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28155v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Heyan Zhu, Hao Wu, Wenbin Chen",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Fully Decoupled, Linearly Convergent Primal-Dual Hybrid Gradient Solver for the Cahn-Hilliard Equation with Flory-Huggins Potential",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

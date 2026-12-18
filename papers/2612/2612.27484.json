@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.27484",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Fix a finite memoryless channel $W$ and a horizon $T\\ge 1$. A random deterministic prefix-causal strategy is a response tree, drawn once in advance, that specifies an output for every input prefix; it exactly realizes $T$ uses of $W$ if, for every input sequence, the outputs it produces have the joint law of $T$ independent channel uses. Let $C_T(W)$ be the least Shannon entropy of such a random strategy. If randomness may instead be drawn as the inputs arrive, simulation costs only the entropy along the realized path; a seed fixed in advance must also specify responses on branches that no single trajectory will ever visit. This creates an additional burden, but also a freedom: outputs on mutually unobservable branches may share randomness without affecting exactness. For $T=1$ the problem is the minimum-entropy coupling of the rows of $W$; for $T\\ge 2$ it appears not to have been studied in this exact, input-oblivious form. We determine the two-use value for the channel $W_0=((1/4,3/4),(1/2,1/2))$: $C_2(W_0)=13/4-(3/8)\\log_2 3=2.6556390622\\ldots$, by exhausting the vertices of a five-variable projection of the feasible polytope in exact arithmetic (the lower bound) against one explicit seven-atom strategy (the upper bound). We give in full an explicit 18-atom strategy for three uses of entropy $145/32-(27/64)\\log_2 3$, verified against all 64 defining equations in exact arithmetic; its two-use prefix is strictly costlier than the optimal two-use strategy, so an improved three-use construction can have a suboptimal two-use prefix. Subadditivity guarantees that the asymptotic rate $C_\\infty(W):=\\lim_{T\\to\\infty} C_T(W)/T$ exists. Its value remains open; the results here give $1\\le C_\\infty(W_0)\\le 145/96-(9/64)\\log_2 3$.",
+        "abstract_url": "https://arxiv.org/abs/2612.27484v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.27484",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.27484v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Santiago Maniches",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The seed entropy of exact causal channel realizations: an exact two-use value and a three-use construction",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

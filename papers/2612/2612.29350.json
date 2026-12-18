@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.29350",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Mirror randomized benchmarking (MRB) underlies several error metrics hardware developers report, such as layer error rates, layer fidelities, and errors per layered gate. Computing their uncertainty requires assuming the process polarization decays exponentially with the circuit depth. The assumption rarely holds in real-world hardware. We compute error bars that are valid without it and for a finite number of circuits. The distribution of the random circuits is also arbitrary and can be fixed in advance. We only require that the circuits are sampled independently: the device may drift during a run, and the guarantees then hold for its performance averaged over the run.\n  Focusing on MRB, we obtain our certified confidence intervals for the process polarization using a recent testing-by-betting statistical approach. The intervals hold simultaneously for every depth range. To compare with standard RB all-depth average error rates, we use the certified intervals to design a test of the exponential decay assumption. When the test rejects the assumption, we quantify the departure from an exponential decay within the certified intervals for all depths. We prove our claims theoretically and test them against traditional approaches, such as $\\chi^2$ and bootstrap, on simulations matched to, and runs on, Rigetti and IBM superconducting processors. Remarkably, we rejected the exponential-decay hypothesis in all our hardware runs, showing the practical need for assumption-free certification.",
+        "abstract_url": "https://arxiv.org/abs/2612.29350v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.29350",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "math.ST",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29350v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Nicolo Colombo",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Certified mirror randomized benchmarking without assuming exponential decay",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

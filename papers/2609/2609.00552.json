@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2609.00552",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Existing coded-computing designs do not explicitly exploit the intrinsic structure of the input data. In communication systems, redundancy in the data is typically removed by source coding before channel coding is applied. This principle does not transfer to coded computation: in many tasks, particularly in machine learning, the structure of the data is precisely what the computation exploits. Coded-computing schemes should therefore leverage this structure in their code design rather than eliminate it.\n  This observation motivates a different perspective on code construction. In channel codes such as Reed-Solomon codes, coded symbols are evaluations of a low-dimensional algebraic representation at selected points. In contrast, many high-dimensional datasets naturally concentrate near low-dimensional manifolds. We exploit this intrinsic geometry by designing coded samples that follow the manifold of the data, rather than imposing an artificial structure unrelated to the data distribution. Inspired by graph-based manifold learning, we propose a manifold-aware encoding strategy for general coded computing (GCC). It constructs a distance-weighted graph over the input batch and assigns the samples to the ordered encoder design points along a short Hamiltonian path of this graph, so that the encoder curve, and hence the coded inputs, follow the data manifold. We show that the path length controls the bending energy of the encoder and, through it, an explicit upper bound on the end-to-end GCC loss. Experiments on neural network inference and high-dimensional polynomial evaluation show that the proposed strategy consistently and significantly reduces the mean squared recovery error under straggling compared with standard GCC.",
+        "abstract_url": "https://arxiv.org/abs/2609.00552v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.00552",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.00552v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Parsa Moradi, Mohammad Ali Maddah-Ali",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "General Coded Computing on Manifolds",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

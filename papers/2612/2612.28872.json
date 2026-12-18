@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.28872",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Subspace design codes provide a unified way to transfer local properties of random linear codes to explicit constructions. An $\\mathbb{F}_q$-additive code $C \\subseteq (\\mathbb{F}_q^m)^n$ is a $(\\tau,r)$-subspace design code if, for every subspace $A \\le C$ of dimension at most $r$, the subspace of codewords in $A$ vanishing at a uniformly random coordinate has expected dimension at most $\\tau \\dim A$.\n  For every prime power $q$, integer $r \\ge 1$, and $R,\\varepsilon > 0$ with $R+\\varepsilon < 1$, we construct explicit $(R+\\varepsilon,r)$-subspace design codes of rate at least $R$ and arbitrarily large block length with alphabet dimension $m = O(r/\\varepsilon^3)$, where the implied constant is absolute. This answers a question of Goyal, Guruswami, and Hsieh (FOCS 2026), whose construction achieves $m = q^{r^2}\\operatorname{poly}(r,1/\\varepsilon)$. For fixed $q,R,\\varepsilon$, our result reduces the alphabet size from doubly exponential to singly exponential in $r$, matching the random-code benchmark $m = O(r/\\varepsilon)$ up to a factor of $O(\\varepsilon^{-2})$ in alphabet dimension.\n  Our construction uses a single application of the Alon-Edmonds-Luby (AEL) framework with a Tanner outer code and a biregular bipartite graph. Our key technical ingredient is a dimension-free adaptive sampling lemma for subspaces, which controls the average normalized intersection with a test subspace chosen after observing all the samples, with no dependence on the ambient dimension or field size. By reversing the direction of sampling in the AEL analysis and coupling the local checks of the Tanner code with the inner encoder, we obtain a right degree of $O(\\varepsilon^{-2})$, yielding the claimed alphabet dimension.",
+        "abstract_url": "https://arxiv.org/abs/2612.28872v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.28872",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28872v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Kuan Cheng, Ruiyang Wu, Zihan Zhang, Jiaqing Zhu",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Alphabet-Efficient Subspace Design Codes via Dimension-Free Adaptive Sampling",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

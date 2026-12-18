@@ -2,7 +2,7 @@
   "arxiv_id": "2612.23944",
   "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-17T04:24:53.568418+00:00",
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,45 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The star discrepancy of a finite point set in the unit cube is the largest absolute difference, over all axis-parallel boxes anchored at the origin, between the proportion of points in the box and its volume. For a prime $p$ and a dimension $s$ consider Korobov's $p$-sets $\\mathcal{P}_{p,s}=\\{(\\{n/p\\},\\{n^2/p\\},\\ldots,\\{n^s/p\\}) : 0\\le n<p\\}$, $\\mathcal{Q}_{p^2,s}=\\{(\\{n/p^2\\},\\{n^2/p^2\\},\\ldots,\\{n^s/p^2\\}) : 0\\le n<p^2\\}$ and $\\mathcal{R}_{p^2,s}=\\{(\\{k/p\\},\\{ak/p\\},\\ldots,\\{a^{s-1}k/p\\}) : 0\\le a,k<p\\}$, where $\\{x\\}$ denotes the fractional part of $x$. We show that these point sets give explicit constructions for which the (unweighted) star discrepancy is quasi-polynomially tractable: for every $s$ and every $\\varepsilon\\in(0,1)$, each of them has star discrepancy at most $\\varepsilon$ as soon as its number of points $N$ ($N=p$ for $\\mathcal{P}_{p,s}$ and $N=p^2$ for the other two) satisfies $N\\ge\\mathrm{e}^{x}$, where $x=50\\,(1+\\log s)(1+\\log\\varepsilon^{-1})$, and suitable primes exist with $N\\le16\\,\\mathrm{e}^{x}$. The proof combines bounds on the discrepancy of low-dimensional projections, which follow from the Weil bound, with a truncated inclusion-exclusion argument. We also derive a dimension-independent bound for the weighted star discrepancy under polynomially decaying product weights.",
+        "abstract_url": "https://arxiv.org/abs/2612.23944v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.23944",
+        "authors": null,
+        "categories": [
+          "math.NT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23944v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Josef Dick, Friedrich Pillichshammer",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The inverse of the star discrepancy of Korobov's $p$-sets depends quasi-polynomially on the dimension and the error",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

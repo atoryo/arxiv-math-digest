@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2510.23149",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Physics-informed statistical learning (PISL) integrates empirical data with physical knowledge to enhance the statistical performance of estimators. While PISL methods are widely used in practice, a comprehensive theoretical understanding of how informed regularization affects statistical properties is still missing. Two fundamental questions remain open: (A) what is the trade-off between soft penalties and hard constraints, and (B) what is the statistical gain of incorporating physical knowledge compared to empirical error minimisation. In this paper, we develop complexity dependent error rates based on the small-ball method for PISL in classes of functions whose convex hull satisfies a small-ball condition, under physical knowledge expressed as linear equations. We specialise them to linear classes of finite dimension $q$ in which the space of solutions of the equation has dimension $1 \\leq k < q$, for which we address these questions explicitly, and show that, when the sample size is large relative to $q$ and the projection of the target function onto the class satisfies the equation, (A) the physics-informed estimator attains the error bound of the hard-constrained empirical error minimiser whenever the penalty parameter is above an explicit threshold, and that (B) the penalty improves the error rate from $\\sqrt{q/n}$ to $\\sqrt{k/n}$ under a second moment condition on the noise only, akin to a dimensionality reduction. We also quantify how these conclusions degrade when the projection of the target function does not satisfy the equation, due to misspecified physics or to the approximation error of the class, in terms of its excess residual, in which case the penalty parameter must be chosen in a range that depends on this unknown quantity. This work establishes a theoretical framework for evaluating the statistical properties of physics-informed estimators in such classes.",
+        "abstract_url": "https://arxiv.org/abs/2510.23149v3",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2510.23149",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2510.23149v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Diego Marcondes",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Complexity Dependent Error Rates for Physics-informed Statistical Learning via the Small-ball Method",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2612.27622",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quantifying the complexity of empirical data remains fragmented across incompatible measures, while the deepest theoretical constructs---Kolmogorov complexity, logical depth, and effective complexity---are formally uncomputable. Here we invert the classical measurement program through non-equilibrium statistical mechanics: rather than applying a static estimator \\emph{to} data, we ask how much dynamical work is required to \\emph{assemble} the data from thermal equilibrium. We operationalize assembly via score-based diffusion, whose forward (data$\\to$noise) Fokker--Planck relaxation and reverse (noise$\\to$data) probability-flow transport form exact inverse arms, in analogy with differentiation and integration. From a single trained score network we extract coordinated readouts of randomness (an exact source-coding codelength), regularity (a scale-resolved mutual-information spectrum), and complexity (the excess Fisher information over the data's moment-matched Gaussian shadow). Under finite second moments, we prove that the canonical complexity functional $C_F$ obeys an endpoint-vanishing complexity criterion: it vanishes for point masses and Gaussian laws, and is strictly positive for all non-Gaussian laws (possibly infinite for singular distributions). We further establish that its integrand is the squared $L^2$ deviation of the score from affinity, and that its scale integral collapses to the negentropy $D_{\\mathrm{KL}}(p_0 \\parallel g_0)$ while its scale-resolved density $c(\\gamma)$ localizes structure across signal-to-noise ratio $\\gamma$ and extracts manifold codimension from high-$\\gamma$ scaling. Across a standardized mode-filling family, a learned score network reproduces the broad one-humped quadrature profile, peaking at ${\\sim}10\\times$ an empirically calibrated noise floor and placing both the Gaussian control and the many-mode tail near the empirical noise floor.",
+        "abstract_url": "https://arxiv.org/abs/2612.27622v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.27622",
+        "authors": null,
+        "categories": [
+          "cond-mat.stat-mech",
+          "cs.IT",
+          "cs.LG",
+          "math.IT",
+          "nlin.AO",
+          "physics.data-an"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.27622v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Nima Dehghani",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Generative Computational Calculus of Physical Complexity",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

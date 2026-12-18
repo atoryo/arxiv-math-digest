@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.28113",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Online prediction with expert advice is a fundamental problem in sequential decision making and machine learning. Over $T$ rounds with $N$ experts, standard algorithms such as multiplicative weights achieve the optimal regret $O(\\sqrt{T\\log N})$ relative to the best expert in hindsight. We ask: how many distinct experts must a learner use to achieve near-optimal regret? The learner observes the performance of all experts but may follow only those it has subscribed to, switching freely among them. Since each switch adds at most one new expert, classical results on limited switching imply that $\\widetilde{O}(\\sqrt{T})$ subscriptions suffice against an oblivious adversary.\n  We show that far fewer subscriptions suffice. We give an efficient algorithm that achieves regret $\\widetilde{O}(\\sqrt{T})$ against any oblivious adversary while subscribing to only polylogarithmically many experts, even though near-optimal regret requires polynomially many switches. We complement this with a lower bound showing that $\\Omega(\\log N)$ subscriptions are necessary even for sublinear regret.\n  As an application, we determine the optimal regret for differentially private online prediction against oblivious adversaries, up to polylogarithmic factors. We obtain an $\\varepsilon$-differentially private algorithm with expected regret $\\widetilde{O}(\\sqrt{T}+1/\\varepsilon)$, matching a lower bound that holds even for stochastic losses under approximate differential privacy. Thus, for private online prediction, oblivious adversaries are no harder than stochastic ones, even under pure differential privacy. We also achieve the same regret bound for differentially private online convex optimization in every fixed dimension, resolving its optimal rate up to polylogarithmic factors.",
+        "abstract_url": "https://arxiv.org/abs/2612.28113v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.28113",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.CR",
+          "cs.DS",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28113v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Hilal Asi, Vitaly Feldman, Satyen Kale, Tomer Koren, Mihir Singhal, Kunal Talwar",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

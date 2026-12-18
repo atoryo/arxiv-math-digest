@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.28684",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The Muon optimizer, which updates matrix parameters via orthogonalized gradient momentum, has recently surpassed the popular AdamW optimizer in pre-training large matrix-valued models. Meanwhile, its federated variants have been developed to solve distributed large models. However, these existing federated Muon algorithms still suffer from high state memory and high communication complexity in training large models. In the paper, thus, we propose a memory-efficient and communication-efficient federated Muon algorithms (FedLiMuon) algorithm for training large models. Specifically, our FedLiMuon builds on the low-rank compression of momentum to obtain reduce state memory and a bidirectional compressed communication protocol that simultaneously reduces both uplink and downlink communication of momentum from $\\mathcal{O}(mn)$ to $\\mathcal{O}((m+n)\\hat{r})$, where $\\hat{r} = \\hat{r}_1+\\hat{r}_2$, and $\\hat{r}_1 \\ll \\min(m,n)$ and $\\hat{r}_2 \\ll \\min(m,n)$ are target low ranks for the global and local momentum, respectively. Meanwhile, we proposed an accelerated variant of FedLiMuon (FedLiMuon$^+$) based on the momentum-based variance reduced technique. In theory, we provide a solid convergence analysis of our methods. In particular, we prove that for finding an $\\varepsilon$-stationary solution of non-convex optimization, our FedLiMuon$^+$ simultaneously has a lower sample complexity of $\\mathcal{O}(\\varepsilon^{-3})$, a lower communication complexity of $\\mathcal{O}((m+n)\\hat{r}\\varepsilon^{-2})$ and a lower memory of $\\mathcal{O}((m+n)\\hat{r}_2)$. Extensive experimental results on pre-training CNNs, ViT and NanoGPT validate effectiveness of our methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.28684v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.28684",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.CV",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28684v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Zijun Ye, Feihu Huang",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.28041",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "High-dimensional scientific design is central to materials discovery and formulation optimization, but often permits only tens to hundreds of expensive evaluations, making it difficult to localize promising regions from sparse initial observations. Large language models (LLMs) can provide useful semantic guidance at this stage, but such guidance may be incomplete or misleading. We introduce Bucket-TRBO, a semantic-prior-guided restart framework that preserves support over the full search space while using LLMs to propose candidate regions rather than predict objective values or make direct optimization decisions. It combines LLM-guided bucket proposals, verified objective observations, and global exploration to adaptively select restart locations. LLM guidance is limited to selecting regions to explore at initialization and restart, while surrogate modeling, acquisition optimization, and trust-region adaptation remain grounded in objective observations. We show that global exploration guarantees a lower bound on hitting probability despite misleading guidance, while score-based reweighting can improve it under score-utility alignment. Experiments on five high-dimensional scientific composition-design benchmarks show that Bucket-TRBO improves both early-stage optimization efficiency and the final solution quality over the evaluated baselines. These results demonstrate that using LLM knowledge to guide regional exploration at initialization and restarts can improve the efficiency of high-dimensional Bayesian optimization.",
+        "abstract_url": "https://arxiv.org/abs/2612.28041v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.28041",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28041v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Yuxin Li (Shanghai Artificial Intelligence Laboratory, Zhejiang University), Xinzhe Yuan (Harbin Institute of Technology, Shanghai Artificial Intelligence Laboratory), Jianshu Zhang (Shanghai Jiao Tong University, Shanghai Artificial Intelligence Laboratory), Nanyang Ye (Shanghai Jiao Tong University, Shanghai Artificial Intelligence Laboratory), Tianhang Zhou (China University of Petroleum), Qinying Gu (Shanghai Artificial Intelligence Laboratory)",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

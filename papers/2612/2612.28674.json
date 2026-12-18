@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.28674",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We address the Algorithm Selection Problem (ASP) for the Resource-Constrained Project Scheduling Problem (RCPSP). The objective is to learn a model capable of selecting, for each problem instance, the priority rule that minimizes the makespan. Our study investigates the effectiveness of graph neural networks (GNNs) that operate on the precedence graph representation in combination with precomputed instance features. We formulate the ASP as a classification task and additionally consider two cost-sensitive loss functions. We evaluate 36 GNN configurations across three message-passing mechanisms and four portfolio sizes on instances from twelve benchmark sets. Our results demonstrate that instance-specific algorithm selection consistently outperforms the strategy of applying the single best rule across all instances: every GNN configuration achieves a significantly lower mean normalized makespan, closing between 15 and 33% of the gap to the virtual best solver, depending on the portfolio size. However, the studied design choices have only a negligible effect on performance, and the GNNs improve only slightly upon tabular baseline models. Our analysis suggests that the models primarily learn to recognize which benchmark set an instance originates from, rather than exploiting instance-specific structure.",
+        "abstract_url": "https://arxiv.org/abs/2612.28674v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.28674",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28674v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Hendrik Weber, Rainer Kolisch",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Algorithm Selection with Graph Neural Networks for the Resource-Constrained Project Scheduling Problem",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

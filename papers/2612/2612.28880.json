@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.28880",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The classical cubic regularization method finds approximate second-order stationary points (SOSPs) of smooth unconstrained functions in $O(\\epsilon^{-3/2})$ iterations with efficiently computable updates (Nesterov and Polyak, 2006). Under linear constraints, however, each iteration requires solving a nonconvex constrained cubic problem. In this paper, we study the computational landscape of cubic regularization in linearly constrained optimization, using the well-established SOSP definition that tests curvature on the null space of the active constraints (Bertsekas, 1999).\n  We give a deterministic algorithm that computes a decreasing, approximately second-order stationary cubic step whenever the model Hessian has at most one negative eigenvalue on the feasible affine hull, with running time polynomial in the input length and the logarithm of the inverse accuracy. For smooth objectives whose Hessian satisfies the same spectral condition at every queried point, we recover the $O(\\epsilon^{-3/2})$ iteration bound with polynomial bit complexity per iteration. With exactly two negative eigenvalues, finding even an approximate first-order stationary point of the cubic model is CLS-hard on the unit box. This spectral distinction gives a sharp computational boundary and an efficiently implementable method on the tractable side, addressing an open question raised by Cartis et al. (2012).\n  The same algorithmic approach yields a computational separation between local and global quadratic minimization, as sought by Ahmadi and Zhang (2022). When the Hessian has at most one negative eigenvalue on the feasible affine hull, we can find an exact local minimizer in polynomial time, although finding a global minimizer is already NP-hard in this class (Pardalos and Vavasis, 1991). With exactly two negative eigenvalues, finding even an approximate KKT point on the unit box is CLS-complete.",
+        "abstract_url": "https://arxiv.org/abs/2612.28880v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.28880",
+        "authors": null,
+        "categories": [
+          "cs.CC",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28880v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Andreas Kontogiannis, Aris Pagourtzis, Ioannis Panageas",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Computational Landscape of Constrained Cubic Regularization and Quadratic Programming",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

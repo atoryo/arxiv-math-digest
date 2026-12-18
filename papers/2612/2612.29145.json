@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.29145",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The performance of retrospective motion-correction methods is known to be determined by the availability of raw ($k$-space) acquisition data and prior information, yet a formal bound on reconstruction quality remains unexplored. We present a Fisher information bound following the Bayesian Cram\\'er-Rao (van Trees) inequality, evaluated with measured or estimated coil sensitivities, noise level, and motion trajectory. Using Fisher information matrices, we formalize a lower bound on the minimum expected mean-squared error attainable given the signal model, acquisition, and prior distribution. We note this is equivalent to an upper bound on the peak signal-to-noise ratio of any estimator of the underlying image, computed from its expected squared error. We consider a variety of signal models including raw multi-coil $k$-space, the coil-combined complex image, and the magnitude image that is commonly retained in clinical archives, which discard the phase and the individual coils. Our bound quantifies the information discarded by coil combination and by the loss of the image phase. We validate the bound on six public datasets and demonstrate implementation over acquisitions with and without the complete signal model. The proposed bound applies to any estimator (biased, learned, or regularized) and is verified within a prespecified Monte Carlo tolerance across 8,946 simulated cases and 189 real-motion reconstructions. We publish our code and simulated data at https://github.com/agr78/Fisher-MoCoBound.",
+        "abstract_url": "https://arxiv.org/abs/2612.29145v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.29145",
+        "authors": null,
+        "categories": [
+          "eess.IV",
+          "cs.CV",
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29145v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Alexandra G. Roberts, Tonmoy Hossain, Mark Olchanyi, Juan Eugenio Iglesias",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

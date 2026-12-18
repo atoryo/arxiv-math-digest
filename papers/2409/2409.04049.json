@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2409.04049",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We address three challenges in distributed convex learning: slow convergence of first-order methods, limited communication and computation resources at the users, and automatic step-size selection. Our method, Curvature-Accelerated Distributed Learning (CADL), applies BFGS to the Douglas-Rachford envelope of the dual problem. From the local models uploaded by the users, the server computes the envelope gradient and updates the curvature approximation. At each iteration, the server either sets the step-size explicitly or tests a unit step; only a rejected trial requires an additional local solve per user, and we prove this can happen only for a finite number of rounds. Under standard regularity assumptions, we establish that the iterates converge globally to the envelope minimizer, with superlinear rate. On CIFAR-100, CADL demonstrated faster convergence along with communication savings over a range of baseline methods.",
+        "abstract_url": "https://arxiv.org/abs/2409.04049v3",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace",
+        "arxiv_id": "2409.04049",
+        "authors": [
+          "Yuanhang Chang",
+          "Dingran Yi",
+          "Nikolaos M. Freris"
+        ],
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2409.04049v3",
+        "primary_category": "math.OC",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Yuanhang Chang, Dingran Yi, Nikolaos M. Freris",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2024-09-06T06:45:31Z",
+        "title": "A second-order method for distributed learning based on the Douglas-Rachford envelope",
+        "updated_at": "2026-12-17T13:12:10Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

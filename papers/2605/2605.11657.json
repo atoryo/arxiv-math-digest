@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2605.11657",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Affine frequency division multiplexing (AFDM) has emerged as a promising modulation scheme for doubly selective channels, but its original wrapped-chirp realization, referred to herein as piecewise continuous AFDM (PC-AFDM), has been observed to exhibit high out-of-band emission (OOBE) whose mechanism has not been analytically characterized. This paper shows that the phase correction at frequency-wrapping instants introduces internal envelope jumps for generic chirp parameters, generating additional far-out spectral leakage beyond that due to ordinary block truncation. To eliminate these discontinuities without altering the inverse discrete affine Fourier transform (IDAFT) output sequence, we propose stepped frequency division multiplexing (SFDM). In SFDM, the instantaneous frequency is kept constant at the wrapped midpoint frequency within each sampling interval, while the phase is continuously accumulated across interval boundaries. We prove that the midpoint rule is unique among phase-continuous realizations with one constant frequency in the nominal half-open band per interval, given the IDAFT basis samples and terminal phase factor. We develop efficient, exact oversampled synthesis and a unified transceiver model. Numerical results show that SFDM reduces OOBE relative to PC-AFDM through the evaluated transmitter stages. With common filtered reception of the ideal waveforms, SFDM achieves comparable average bit error rates and lower ensemble error vector magnitude at high signal-to-noise ratios. These findings highlight the role of inter-sample trajectory design in AFDM.",
+        "abstract_url": "https://arxiv.org/abs/2605.11657v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2605.11657",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.11657v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Yewen Cao, Yulin Shao",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stepped Frequency Division Multiplexing: A Jump-Free Continuous-Time AFDM Waveform",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

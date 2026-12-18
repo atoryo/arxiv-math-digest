@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.27456",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider the Bayesian smoothing problem of inferring the initial condition of a nonlinear dynamical system from noisy measurements collected after the initial time. Sampling-based inference tools such as MCMC for this problem require repeated forward simulations for different initial conditions, making inference intractable for high-dimensional dynamical systems due to the compounding challenges of the high number of samples required to characterize the high-dimensional posterior (the curse of dimensionality) and the expense of the high-dimensional forward simulation. Likelihood-informed subspace (LIS) dimension reduction approaches mitigate the curse of dimensionality by inferring a reduced representation of the unknown parameter in a low-dimensional subspace spanned by directions that are most informed (relative to their prior uncertainty) by the data. However, dimension reduction approaches alone still require evaluations of the expensive high-dimensional forward model for parameter samples taken from the low-dimensional LIS. To further reduce costs and enable inference for large-scale nonlinear dynamical systems, we propose an inference-oriented projection-based model reduction approach that uses the LIS to obtain a low-dimensional dynamical system that enables cheap approximation of the high-dimensional forward model. Numerical experiments on a Burgers' equation smoothing problem demonstrate that our proposed approach reduces posterior sampling wall time by an order of magnitude relative to dimension reduction alone, with order-of-magnitude lower error than state-of-the-art POD-based reduced models.",
+        "abstract_url": "https://arxiv.org/abs/2612.27456v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.27456",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "stat.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.27456v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Weiting Yi, Elizabeth Qian",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

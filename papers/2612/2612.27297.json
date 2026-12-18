@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.27297",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Cell-centred mixed pressure-displacement finite-volume formulations require suitable stabilisation when applied to nearly incompressible solids. This work develops an algebraically monolithic formulation for nonlinear solid mechanics and a generalised pressure-stabilisation framework based on repeated Laplacian operators. The coupled nonlinear residual is solved using a Jacobian-free Newton-Krylov method with a compact block-structured preconditioner. A Cartesian Fourier analysis distinguishes differential order, coefficient scaling and spectral selectivity. Reference normalisation enables comparisons at a common grid-scale response, and a spectral crossover theorem characterises the relative responses of coupled and directionally split operators. For a fixed full-checkerboard response, increasing the coupled operator order reduces its response to every other non-constant mode. A periodic verification test reproduces the analytical eigenvalues and eigenmode responses with relative errors below $10^{-10}$. A manufactured-solution study on regular and irregular meshes demonstrates approximately second-order convergence of the root-mean-square displacement error on all three mesh families, while pressure exhibits near-second-order convergence in the root-mean-square error on regular meshes. Cook's membrane calculations show that coarse-mesh sensitivity depends on both pressure and momentum stabilisation, with the $m=2$ (sixth differential order) pressure operator showing comparatively low sensitivity over the tested range. Finite-strain benchmarks extend the assessment to hyperelasticity, anisotropy and active contraction at finite bulk moduli. The results establish a verified monolithic mixed finite-volume formulation and a spectral basis for comparing pressure-stabilisation operators in nonlinear solid mechanics.",
+        "abstract_url": "https://arxiv.org/abs/2612.27297v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.27297",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.27297v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Aaron Mullen-Hales, Pablo Castrillo, Philip Cardiff",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Mixed Pressure--Displacement Finite-Volume Solid Mechanics: Algebraically Monolithic Formulations with Generalised Pressure Stabilisation and Jacobian-Free Newton--Krylov Solution",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

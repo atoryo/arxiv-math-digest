@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.27303",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The coupling of multibody system simulations with spatially resolved finite-element models allows complex constitutive behavior to be considered at system level. However, repeated FE subsystem evaluations can dominate the computational effort of implicit coupling. Existing Jacobian-based semi-implicit (SI) approaches reduce this effort by locally approximating subsystem reaction forces with respect to the coupling kinematics. For history-dependent material models, this approximation becomes insufficient because both the reaction forces and the internal material state may evolve even at constant coupling kinematics. This work extends the SI coupling approach to FE subsystems with evolving internal variables. A temporal contribution is introduced into the local force approximation, while the internal variables are propagated using temporal and kinematic sensitivities. A separate history-related error indicator supplements the existing force-related criterion to control updates of the local approximation. The required derivatives are obtained by numerical perturbations without requiring access to the constitutive equations or FE matrices, but with access to the internal variables and reproducible subsystem evaluations. The approach is verified using generalized Maxwell models under relaxation, harmonic loading, and free vibration of a dynamically coupled system. Its applicability to nonlinear history-dependent subsystems is demonstrated using a 3D FE model with the Stress-Induced Restructuration Model (SIRM). For harmonic loading of the Maxwell model, the reaction-force amplitudes differ by at most 0.37 % from the fully implicit (FI) reference solutions. For the nonlinear SIRM model, the number of full FE reference evaluations is reduced by more than 96 % compared with the FI coupling, excluding the additional FE evaluations performed in parallel to construct the local approximation.",
+        "abstract_url": "https://arxiv.org/abs/2612.27303v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.27303",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.27303v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Mascha Niemeyer, Laurenz Stellmach, Elmar Woschke, Daniel Juhre",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Semi-Implicit Co-Simulation of Multibody and Finite Element Systems with History-Dependent Material Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

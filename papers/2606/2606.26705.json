@@ -2,7 +2,7 @@
   "arxiv_id": "2606.26705",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "schema_version": 1,
   "versions": {
     "2": {
@@ -52,6 +52,49 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Feedforward neural network (NN) expressivity is typically studied by emulating optimal basis expansions. This perspective ties complexity to regularity, obscuring differences between simple and complicated objects of comparable regularity, such as the square-root function and a typical Brownian path. We view NNs as both flexible basis functions and models of computation. We prove a quantitative circuit-to-NN compilation theorem: if $f:[-1,1]^d\\to\\mathbb{R}$ is computable to accuracy $\\varepsilon>0$ by a real-valued circuit over a prescribed elementary gate language, then an NN computes $f$ to comparable accuracy, with explicit depth, width, and non-zero-parameter bounds controlled by the circuit's depth, width, gate count, and gate language. We then show that any definable feedforward NN model satisfying a natural parallelization condition, allowing multivariate nonlinearities such as attention or layer normalization, is a universal approximator if and only if it contains a non-affine nonlinearity. This extends universality characterizations beyond shallow multilayer perceptrons, where the criterion is non-polynomiality of the componentwise activation. Applications include universal approximation of continuous functions, minimax-optimal approximation of Besov classes, logarithmic-error complexity for holomorphic functions, and emulation of Newton-Raphson root finding and power iteration, without architecture-specific arguments. For shortest-path computation on $k$-vertex graphs, compiling the tropical dynamic-programming circuit yields NNs with $O(\\log(1/\\varepsilon))$ non-zero parameters for fixed $k$, compared with the generic $\\widetilde{O}(\\varepsilon^{-c k^2})$ Lipschitz-approximation scale, for an absolute constant $c>0$.",
+        "abstract_url": "https://arxiv.org/abs/2606.26705v3",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2606.26705",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.LO",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.26705v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Anastasis Kratsios, Simone Brugiapaglia, Bum Jun Kim, Gregory Cousins, Haitz S\\'aez de Oc\\'ariz Borde",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Algorithmic Foundations of Deep Learning: Complexity-Theoretic Rates and a Characterization of Universal Approximation",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

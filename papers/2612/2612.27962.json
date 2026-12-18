@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.27962",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study terminal value problems for viscous Hamilton--Jacobi equations with a constant positive diffusion coefficient and periodic boundary conditions. Some mean field game algorithms solve these equations repeatedly, so both the cost per grid update and the number of time steps matter. Standard semi-Lagrangian (SL) schemes minimize over controls at each update, interpolating for each trial control. Explicit centered differences for diffusion typically restrict the time step $\\Delta t$ to $\\mathcal{O}((\\Delta x)^2)$ for spatial mesh size $\\Delta x$. Our explicit scheme combines a numerical Hamiltonian with a diffusion approximation inspired by SL schemes. With a Lax--Friedrichs numerical Hamiltonian, we can take $\\Delta t=c\\Delta x$ for sufficiently small $c>0$ independent of the diffusion coefficient. The scheme is then monotone on grid functions with prescribed slope bounds. In optimal control, the Hamiltonian $H$ can arise as the Legendre transform of the Lagrangian (the running cost). Our scheme is particularly useful when this transform yields $H$ in closed form, since no minimization is required at any grid point or time step. The scheme also applies when minimization is needed. We prove a first-order maximum-norm error bound for sufficiently smooth solutions. For Lipschitz terminal data, we establish uniform convergence to the viscosity solution under suitable assumptions. One-dimensional experiments compare accuracy and computational cost.",
+        "abstract_url": "https://arxiv.org/abs/2612.27962v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.27962",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.27962v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Haruka Nakamura",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Monotone Semi-Lagrangian-Type Scheme for Viscous Hamilton--Jacobi Equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

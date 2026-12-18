@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2606.26777",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We solve the open problem of constructing a Bayes-optimal iterative signal recovery algorithm for linear-Gaussian \\emph{multiuser} communication systems with random precoding at the transmitters. Specifically, we consider the received signal model $\\yv = \\sum_{u} \\Hm_u {\\Xim}_u \\sv_u + \\nv$, where $\\nv$ is white Gaussian noise, $\\{\\Hm_u \\in \\mathbb{C}^{L \\times L}\\}$ are discrete-time channel matrices --- modeling a wide class of generally time-varying and dispersive linear channels with possibly multiple antennas --- and the precoding matrices $\\{{\\Xim}_u \\in \\mathbb{C}^{L \\times N_u}\\}$ are drawn independently from a right-unitarily invariant random matrix ensemble. We consider generic \\emph{non-separable} (coded) systems where the users' signals $\\{\\sv_u\\}$ follow general (non-factorizing) distributions. For this model, we introduce a novel orthogonal/vector approximate message passing (OAMP/VAMP)-type framework, including an algorithm and its high-dimensional analysis. From an algorithmic standpoint, the proposed method can be interpreted as an \\emph{interpolation} between Minka's expectation propagation (EP)---a widely used method in machine learning---and OAMP. Our main theoretical contribution is the explicit finite-sample analysis of the proposed algorithm. Furthermore, we analyze the associated inference problem via a replica-symmetric (RS) ansatz. Both the (rigorous) high-dimensional analysis of the algorithm and the RS ansatz reveal the same decoupling principle, establishing, under the validity of the RS ansatz, that the proposed algorithm is asymptotically Bayes-optimal when the RS fixed-point equations admit a unique solution.",
+        "abstract_url": "https://arxiv.org/abs/2606.26777v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace",
+        "arxiv_id": "2606.26777",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.26777v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Burak \\c{C}akmak, Hao Yan, Alexander Fengler, Giuseppe Caire, Lei Liu",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Orthogonal Approximate Message Passing Framework for Multiuser Communications",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

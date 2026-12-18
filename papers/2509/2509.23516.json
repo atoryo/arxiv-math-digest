@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2509.23516",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Early congestion warning is possible when upstream queue telemetry contains precursor information before a target queue crosses an operational limit. The challenge is to retain this information and communicate timely warnings through sparse event signalling. We introduce the Network-Optimised Spiking (NOS) unit, a new bounded queue-state spiking neural unit designed for network telemetry. Its evidence and recovery states remain distinct from the physical packet queue. One NOS unit is associated with each monitored queue, while graph coupling allows upstream evidence to influence downstream warnings. The formulation combines a training-only observation map, bounded state dynamics and explicit warning delays. We specify canonical event-reset and Pullback forms, alongside a separate smooth approximation for local stability analysis. Evaluation combines controlled packet experiments, matched-input ns-3 studies and a local-only assessment on external measured queue traces. In controlled packet-level simulations across leaf--spine and fat-tree networks under multiple traffic loads, Pullback Graph NOS achieves 98.55% recall, 0.188 false alarms per monitored queue-hour and a 1.0-second median warning lead. The adaptive LIF achieves higher recall (99.74%) and the same median lead; NOS produces approximately 75% fewer false alarms and half as many source warnings. At a one-second warning deadline, NOS covers 82.4% of events, compared with 78.6% for matched-input adaptive LIF and 82.0% for the dense GRU reference. Removing graph coupling sharply reduces recall and shifts the median warning after onset, demonstrating the contribution of upstream precursor information. Under the evaluated workloads and stated telemetry interface, these results establish a favourable early-warning operating point: propagate route-specific evidence, combining high recall and sparse warning-message communication.",
+        "abstract_url": "https://arxiv.org/abs/2509.23516v5",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2509.23516",
+        "authors": null,
+        "categories": [
+          "cs.NE",
+          "cs.LG",
+          "cs.NI",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2509.23516v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Muhammad Bilal",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Network-Optimised Spiking Neural Network for Topology-Mediated Early Congestion Warning",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

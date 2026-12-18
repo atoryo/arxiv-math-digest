@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.28818",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "An alternative to ensuring convergence of the stochastic gradient method by a diminishing step size is to decrease the variance of the gradient estimate by drawing more samples. This paper introduces a stochastic gradient method, SP-SGD, in which this variance is selected adaptively by the self-piloted principle: it is set from past observations before new samples are drawn, so every estimate is conditionally unbiased and its variance follows the observed gradient norms. Previous approaches increase the number of samples by a prescribed schedule or choose it by a statistical test on the samples just drawn; the convergence analyses of the latter assume an unbiased estimate with variance of the order of the squared gradient norm, which no such test can guarantee, or rest on a growing prescribed minimum number of samples. The convergence of SP-SGD is instead proved directly, without a prescribed minimum number of samples or an oracle that no statistical test can realize. The constructive proof determines the step size $(1-\\gamma)/L$ that maximizes the guaranteed decrease, independent of the Polyak-{\\L}ojasiewicz (PL) constant, and establishes linear convergence in the number of updates under the PL condition and an $O(1/K)$ ergodic rate for smooth nonconvex functions. The expected number of samples is of the order of the lower bound for smooth functions, and under the PL condition of the order of SGD with a step tuned to the PL constant. A stopping rule based on the selected variance terminates almost surely under the PL condition and bounds the expected suboptimality of the returned point. The method is tested numerically, and several extensions are outlined.",
+        "abstract_url": "https://arxiv.org/abs/2612.28818v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.28818",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28818v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Bogdan Jastrz\\k{e}bski",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Stochastic Gradient Method with Self-Piloted Sample Sizes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

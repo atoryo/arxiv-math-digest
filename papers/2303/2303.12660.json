@@ -1,0 +1,55 @@
+{
+  "arxiv_id": "2303.12660",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Modern production systems are increasingly defined by dense networks of multi-tier sourcing dependencies, where localized upstream disruptions can cascade into system-wide collapses. While managers prioritize supply chain resilience, we still lack theoretically grounded, reliable, analytical metrics that can distinguish inherently resilient architectures from fragile ones. To address this gap, we develop a structural resilience framework and a novel metric, defined as the maximum supplier failure rate that a network can withstand while maintaining a specified aggregate production level with high probability. Using node percolation theory and branching processes, we identify the structural determinants of resilience: the number of raw materials, the number of finished goods, sourcing requirements, direct downstream dependencies, and supply chain length. Our analysis reveals two distinct regimes: \"top hat\" architectures, in which raw materials have extensive downstream reach, allowing a single disruption to affect a large fraction of the network and making these architectures inherently fragile; and \"rolling pin\" structures, which maintain limited length and connectivity, allowing them to absorb non-trivial shocks. To operationalize these insights, we formulate resilience computation as a scalable linear program that approximates the sizes of cascading failures in large-scale networks with cycles, heterogeneous suppliers, and operational buffers that limit disruption propagation. Furthermore, we extend our framework to account for correlated failures, such as those arising from geographic or geopolitical factors that can undermine traditional supplier and input diversification strategies. We validate our theoretical results using multi-echelon supply chain data. These tools can inform network design, supplier diversification, and inventory planning to proactively reduce systemic risk.",
+        "abstract_url": "https://arxiv.org/abs/2303.12660v5",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2303.12660",
+        "authors": [
+          "Marios Papachristou",
+          "M. Amin Rahimian",
+          "Arash Azadegan"
+        ],
+        "categories": [
+          "cs.SI",
+          "math.PR",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2303.12660v5",
+        "primary_category": "cs.SI",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Marios Papachristou, M. Amin Rahimian, Arash Azadegan",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2023-03-22T15:38:31Z",
+        "title": "Structural Measures of Resilience for Supply Chains",
+        "updated_at": "2026-12-17T01:43:56Z",
+        "version": 5
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

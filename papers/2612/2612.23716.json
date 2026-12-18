@@ -2,7 +2,7 @@
   "arxiv_id": "2612.23716",
   "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-17T04:24:53.568418+00:00",
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We analyze a time-filtered BDF2-GSAV scheme for the incompressible Navier-Stokes equations with no-slip boundary conditions in two and three dimensions. Each step consists of a linear Stokes solve, a GSAV correction, and a time filter; pressure is recovered separately. For zero forcing, we prove an unconditional augmented-energy dissipation law and velocity bounds in $\\ell^\\infty(H)\\cap\\ell^2(V)$ controlled by the starting histories. Under suitable strong-solution regularity and starting-accuracy conditions, we establish third-order temporal error estimates for the predictor and numerical velocities in $\\ell^\\infty(H^1)\\cap\\ell^2(H^2)$ and the postprocessed pressure in $\\ell^2(H^1)$ for sufficiently small time steps. Two-dimensional numerical experiments illustrate temporal convergence, unforced energy dissipation, and transient regularized cavity flow.",
+        "abstract_url": "https://arxiv.org/abs/2612.23716v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.23716",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.23716v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Xiao Li, Weilong Wang",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stability and Error Analysis of a Time-Filtered GSAV Scheme Based on BDF2 for the Navier-Stokes Equations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

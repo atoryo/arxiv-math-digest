@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.28994",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study unregularized optimal transport between discrete measures on metric spaces, with particular attention to point clouds concentrated near low-dimensional sets. We introduce Multiscale Metric Optimal Transport (MuMOT), which uses transport plans and dual potentials on successive partitions to select pairs of cells and certify the cost of a feasible plan on the original atoms. For cost $\\rho^p$, where $\\rho$ is a metric and $p\\ge1$, we bound the difference between the $p$th roots of the plan cost and the optimum by the primal--dual gap on the complete cell problem in the same units plus twice the sum of the marginal $L^p$ quantization errors. At fixed requested accuracy, we give conditions under which the cascade stops before the finest level with $O(N\\log^2(2N))$ work and $O(N)$ storage, where $N$ is the total number of atoms. For squared Euclidean cost and two-sided quadratic bounds on the population dual slack, the expected squared $W_2$ error relative to the population plan is of the order of the marginal sampling error once the expected certified cost gap is at most of that order; we also derive a score that selects the product refinement with least Kullback--Leibler divergence to the entropic optimizer among the plans saved at successive levels, therefore tying MuMOT multiscale approximations to regularized entropic optimizers. In comparisons with CPU and GPU solvers across problem sizes and requested accuracies, MuMOT accounts for much of the high-accuracy portion of the empirical time--accuracy Pareto frontiers at fixed problem size. On the S-surface to Swiss roll transport problem with $2^{30}$ points per cloud, MuMOT++ certifies a relative cost gap of $8.49\\times10^{-3}$ in $2.5$ hours on an Apple M3 Ultra, using $311$ GiB of peak resident memory.",
+        "abstract_url": "https://arxiv.org/abs/2612.28994v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.28994",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28994v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Mauro Maggioni",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multiscale Metric Optimal Transport (MuMOT): scalable computation with certified cost accuracy for intrinsically low-dimensional distributions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

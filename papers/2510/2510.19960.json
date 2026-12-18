@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2510.19960",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A kernel density estimate is the density of an observation drawn from the empirical distribution plus independent noise. Building on this convolution identity, we study SHIDE (Simulation and Histogram Interpolation for Density Estimation): every observation is perturbed $m$ times by noise from a polynomial kernel with bounded support, the pseudo-data are binned on a grid whose width is tied to the bandwidth, and the histogram is interpolated by a cubic spline. Pseudo-observations that share a parent are dependent, and we treat this dependence exactly by conditioning on the data. This yields closed-form finite-sample expressions for the mean, variance and mean integrated squared error (MISE) for every $m$, and shows that the simulation can be integrated out: the limit $m=\\infty$ is available in closed form, is deterministic, and has smaller risk than every simulated version by the Rao-Blackwell argument. We prove non-asymptotic bias bounds and an MISE expansion that holds uniformly in $m$, with no relation required between the bandwidth and the bin width. With the bin width proportional to the bandwidth, SHIDE attains the $n^{-4/5}$ rate with a constant slightly smaller than that of the kernel estimator with the same kernel. For densities on a half-line or a compact interval, pseudo-data are generated on a transformed scale and binned on the original scale; the mean squared error is then of order $n^{-4/5}$ uniformly up to the boundary. Bandwidths are obtained from any standard selector by a canonical rescaling. Exact MISE calculations, simulations and three real data examples support the theory and show where the method helps and where it does not. The closed form extends to several dimensions as a product-kernel estimator, although the size of the spline grid confines it in practice to two or three dimensions.",
+        "abstract_url": "https://arxiv.org/abs/2510.19960v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2510.19960",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2510.19960v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Nicholas Tenkorang, Kwesi Appau Ohene-Obeng, Xiaogang Su",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Kernel Density Estimation and Convolution Revisited",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

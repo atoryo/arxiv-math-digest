@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2606.07619",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This study investigates which structural features of Cayley graphs carry predictive information about finite-group solvability under a fixed generating-set protocol. A two-layer graph convolutional network (GCN) is compared with classifiers using explicit graph-level features. On the original structurally matched dataset, the GNN and enhanced logistic regression achieved mean balanced accuracies (BAs) of 0.7395 and 0.7952, respectively, compared with 0.5263 and 0.5517 under common generating-set sampling. Experiments on 300 groups consider four settings: S-reserved, A-reserved, SL2-reserved, and PSL2-reserved. The corresponding families are excluded from training and validation, while test sets also include non-reserved groups. Logistic regression using normalized growth series and other structural features achieved higher mean BAs than the GNN in all four settings and on the original matched dataset. Across 40 random seeds using isomorphism-controlled splits, the GNN achieved mean BAs of 0.9383, 0.8864, 0.9409, and 0.9143, respectively. Corrected resampled paired t-tests with Holm adjustment detected significant GNN advantages over basic baselines, but no significant differences relative to enhanced baselines in any setting. Isomorphism-controlled cross-protocol experiments yielded mean BA ranging from 0.5244 to 0.8529, revealing generating-set dependence. Evaluation on structurally matched solvable and non-solvable pairs revealed sensitivity to hyperparameter selection and reduced GNN performance. Generalization to unseen group families remains limited by the small number of distinct reserved groups. Under the protocols and datasets studied, no structural predictor robust to generating-set construction was identified.",
+        "abstract_url": "https://arxiv.org/abs/2606.07619v4",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2606.07619",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.GR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.07619v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Tal Weissblat",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Do Cayley Graph Features Predict Finite-Group Solvability? Evidence of Generating-Set Dependence",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

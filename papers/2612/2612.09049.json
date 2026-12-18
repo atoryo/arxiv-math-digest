@@ -2,7 +2,7 @@
   "arxiv_id": "2612.09049",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-15T03:50:31.790167+00:00",
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -179,6 +179,48 @@
         "version": 4
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A few very large observations can decide a sample average. In the records of an online shop, one percent of the invoices carry 19.24% of gross billings, so the average of a sample depends heavily on how many of them it happens to catch. They are real sales and cannot simply be dropped. Lee and Valiant showed that, assuming only a finite variance, another estimator can be almost as accurate as the average is for Gaussian data. Their guarantee is a limit, however, and does not say how large the error can be for the sample in hand. We prove bounds that do. They hold for Sun's estimator, which fits the mean and the scale together and does not need to know the variance, and our tables start at 100 observations. With probability at least $1-\\delta$ the error is at most $K\\sigma\\sqrt{2\\log(1/\\delta)/N}$, where $\\sigma$ is the population standard deviation. For $N=5{,}000$ and $\\delta=.05$ we get $K=1.4402$, and $K$ tends to one, the Gaussian value, as $\\delta\\to0$ with $\\log(1/\\delta)=o(N)$. For several means a joint fit bounds all linear comparisons at once, so one may look at the data first and then choose what to compare. As $\\delta\\to0$, the Gaussian constant can be reached in Euclidean distance, uniformly over distributions, if and only if the dimension is small compared with $\\log(1/\\delta)$ and $\\log(1/\\delta)$ is small compared with $N$. This condition was in the previous version and we keep it here. In a test on resamples of the shop's invoices, where the true mean is known, the fits of Sun and of Lee and Valiant gave the two shortest calibrated intervals among seven methods. When the truth is unknown, our bounds give an interval once we have a cap on the variance or information about the tail. Finite variance alone does not suffice.",
+        "abstract_url": "https://arxiv.org/abs/2612.09049v5",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.09049",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.DS",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09049v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Bogdan Rubtsov",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "How much should a large observation count? Sharp mean estimation with a fitted scale",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

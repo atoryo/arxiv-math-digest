@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.29353",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Given lists $S_x\\subseteq\\mathbb F_q$ for $x\\in\\mathbb F_q$, Andreev's problem asks whether a polynomial $f$ of bounded degree satisfies $f(x)\\in S_x$ for all $x$. We resolve Johnson's 1986 question by proving NP-completeness under deterministic many-one reductions at the strict degree bound $\\deg f<\\frac{1}{2}\\sqrt{q/\\log_2 q}$. Counting such polynomials is $\\#\\mathrm{P}$-complete under deterministic parsimonious reductions. Both results hold even over prime fields.\n  Given a Boolean circuit of size $s\\ge 2$ and any finite field of order $q\\ge Cs^2\\log^3 s$, we construct the lists deterministically in time polynomial in $q$. We encode computations by graph colorings and use the degree bound to force all local comparisons to come from a single coloring. The fitting polynomials correspond bijectively to the accepting inputs.\n  Each input bit can be read in a separate row of the table of lists. Weighting these rows turns the count into a sum of monomials, one per accepting input. This yields VNP-completeness of the full-length Nisan-Wigderson family indexed by successive primes, at the same degree bound, over every coefficient field under nonuniform $p$-projections, answering a question of Gupta and Saha.\n  A single table can represent every circuit of size at most $s$ by varying only designated switch rows. At Johnson's degree bound, suppose we may choose the field and each data row uses one symbol per bit value. If each switch fixes one trace bit, the optimal field size is $\\Theta(s^2\\log s)$, matching the worst case for a separate table per circuit. If each switch fixes an entire field element, the optimum rises to $\\Theta(s^2\\log^3 s)$.",
+        "abstract_url": "https://arxiv.org/abs/2612.29353v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.29353",
+        "authors": null,
+        "categories": [
+          "cs.CC",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29353v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Alexey Dolotov, Dmitrii Gorev",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Programmable Polynomial Graphs: NP-Completeness of Andreev's Problem and VNP-Completeness of the Full-Length Nisan-Wigderson Family",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

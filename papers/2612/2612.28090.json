@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.28090",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Under local differential privacy, each person randomizes their data before sharing it, so no report reveals much about them. We ask how to choose the randomizing rule, called a channel, when one report must tell an analyst which of several hypotheses holds and the utility is an $f$-divergence of the report's distributions, such as the probability of a correct guess or the mutual information. For two hypotheses, the best channel is known to rank the data values by their likelihood ratio and report a randomized label for a block of the ranking. With three or more hypotheses no such ranking exists. In its place, we show that each output of some optimal channel favors the data values on one side of a hyperplane in likelihood-ratio space. For a fixed number of hypotheses, this geometry gives a polynomial-time algorithm within any additive error of the optimal utility. We bound the optimal utility of an $f$-information at every privacy level, within factors independent of the hypotheses, by a power of the $\\infty$-to-$p$ norm of a matrix of the hypotheses and prior, where $f$ leaves its tangent at one to order $p$. Through a related quadratic form, the polynomial-time factor for the mutual information under a uniform prior tends to $2/\\pi$ as privacy strengthens, which is optimal unless NP = RP. Reporting block labels can lose more than $1/e$ of the optimal utility, yet the best one keeps at least half for guessing under a uniform prior and at least $(1-e^{-2})/2\\approx 0.43$ for the mutual information.",
+        "abstract_url": "https://arxiv.org/abs/2612.28090v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.28090",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.CC",
+          "cs.CR",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28090v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Nikhil Ravi",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Structure and Complexity of Optimal Locally Private Channels for M-ary Hypothesis Testing",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

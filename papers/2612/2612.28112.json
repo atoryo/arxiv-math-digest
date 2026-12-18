@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.28112",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose an empirical likelihood (EL) method for inference on selected coefficients in distributed high-dimensional expectile regression. For each candidate model size, we retain the predictors most frequently selected across workers and refit the resulting model using the full data. A high-dimensional Bayesian information criterion determines the final model. We use the selected fit to design a Poisson subsample for inference. The sampling design accounts for unequal worker sample sizes and minimizes the total conditional variance of a one-step approximation to the weighted coefficient estimator, subject to the expected subsample size and bounds on inclusion probabilities. Under the stated conditions, the selection procedure consistently recovers the active set. With a fixed number of active predictors, we establish asymptotic normality of the inverse probability weighted estimator and chi-square limits for the full and profile EL statistics. To avoid a separate constrained model fit for each candidate parameter value, we construct pseudo-observations from a single fit to the observed subsample and form the projected EL statistic by constraining their weighted mean to the candidate value. The same bootstrap refits calibrate signed-root intervals for individual coefficients and joint confidence regions for prespecified groups of coefficients. The coverage probabilities of both the marginal intervals and the joint regions converge to the nominal level. We evaluate the method in simulations and apply it to superconductivity data to examine how associations between elemental composition and critical temperature vary across expectile levels and to prioritize candidate materials for screening.",
+        "abstract_url": "https://arxiv.org/abs/2612.28112v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.28112",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28112v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Chaohui Guo, Tingting Li",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Empirical Likelihood Inference for Distributed Sparse Expectile Regression via Poisson Subsampling",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

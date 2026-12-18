@@ -2,7 +2,7 @@
   "arxiv_id": "2612.21395",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "An agent's maximin share (MMS) is the most they can guarantee by dividing the goods into one bundle per agent and choosing last. Can we give everyone this much by copying one good? We show that no fixed number of extra copies suffices, even if we may copy the same good repeatedly for different agents. For every sufficiently large $n$, we divide $n$ agents into two nearly equal groups with additive valuations on $3n$ goods. Both groups rank the goods in the same order, allowing ties, and value each good arbitrarily close to one third. Each group can divide the goods into $n$ triples worth exactly one apiece. Yet meeting all these shares requires $\\Omega(\\log^* n)$ extra copies, where $\\log^*$ is the iterated logarithm. We adapt two competing trees from OpenAI's work on bin packing to force more triples into one group than it has agents. For every fixed integer $h\\geq 1$, we also give examples where no disjoint allocation meets the shares computed with $n+h$ bundles. When each agent has an MMS partition into triples, we prove an upper bound of $O(\\log n)$ extra copies for the original shares, with at most one extra copy per good.",
+        "abstract_url": "https://arxiv.org/abs/2612.21395v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.21395",
+        "authors": null,
+        "categories": [
+          "cs.GT",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21395v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Saman Farhat",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Maximin shares can require arbitrarily many extra copies",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

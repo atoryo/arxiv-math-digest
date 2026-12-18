@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.28741",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Relaxed decision diagrams certify lower bounds for discrete optimization by merging states under a per-layer width cap. Bound quality depends on which states remain separate, a decision made by hand-designed ranking rules. We study learning this ranking for the traveling salesman problem with a drone. The natural approach ranks states by accumulated cost plus a cost-to-go predicted by a model fitted to backward values from a wider relaxed diagram. We show these targets are systematically biased: a relaxed node inherits the most optimistic completion of every state it represents, so its value reflects the relaxation beneath the node rather than the quality of the state, and more data of the same kind does not remove the bias. Exact targets do not close the gap either: a policy of the same form, trained directly on the bound, beats exact-target imitation by $1.88$ and $3.27$ points at the size where exact targets are computable and at a larger one. We therefore discard targets and optimize a $22$-parameter ranking policy against the bound compilation produces, which needs no solved instances and preserves validity for every policy. Averaged over optimizer seeds, it improves over the model fitted to relaxed targets by $4.4$--$5.8$ gap points and over the hand-designed $f{+}h$ rule it corrects by $6.1$--$8.8$, on at least $99$ of $100$ test instances in every configuration from $15$ to $25$ customers, and by $11.8$--$15.7$ over root distance. A model-free self-guided baseline needs about three times the arcs to match it. Frozen and applied to an independently defined distribution, it is not overtaken by root distance at five times its arcs in three of four configurations.",
+        "abstract_url": "https://arxiv.org/abs/2612.28741v1",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "new",
+        "arxiv_id": "2612.28741",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28741v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Abdelouahed Ben Mhamed, Hanane Ajaoud, Assia Kamal-Idrissi, Amal El Fallah-Seghrouchni",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning to compile relaxed decision diagrams by optimizing the bound",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

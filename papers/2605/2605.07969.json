@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2605.07969",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Diffusion models sample high-dimensional data in few steps. Yet existing discretization bounds scale with an intrinsic dimension of the data or, for Gaussian mixtures, with the squared logarithm of the number of components. We show that what matters instead is the information the data carry at the target resolution. For the posterior-mean exponential integrator with $K$ steps, the time-discretization error in total variation is $O(I_\\Gamma L/K)$. Here $I_\\Gamma$ is the mutual information between the data and their Gaussian observation at the terminal signal-to-noise ratio, and $L$ is the log-SNR range. The bound is linear in $L/K$, whereas Pinsker's inequality applied to information-theoretic KL bounds gives only $\\sqrt{L/K}$. We bound $I_\\Gamma$ by the rate-distortion function of the data. Up to a constant, it is at most the metric entropy of the support, and for Gaussian mixtures it is at most the label entropy, so our bound improves on both. This also holds for data close in total variation to a Gaussian mixture, the setting of earlier dimension-free analyses. The implication: as far as discretization is concerned, diffusion in pixel space pays for the code of the data and for the information its reconstruction residual carries at the target resolution, not for the number of pixels; when the residual is close to white Gaussian noise, it pays only for the code.",
+        "abstract_url": "https://arxiv.org/abs/2605.07969v2",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2605.07969",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.07969v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Ahmad Aghapour, Erhan Bayraktar",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Why Diffusion Sampling Can Ignore Ambient Dimension: Rate-Distortion Bounds in KL and TV",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

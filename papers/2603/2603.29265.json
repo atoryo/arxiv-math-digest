@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2603.29265",
+  "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-18T06:19:33.101317+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-18T00:00:00-05:00",
+          "item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Model predictive control (MPC) is widely used in hierarchical architectures that separate system-level decision-making from real-time plant control. When such architectures are cast as bilevel optimization problems, standard KKT-based reformulations introduce nonconvex structures that are undesirable for verifiable real-time control. This paper studies a bilevel MPC (BMPC) architecture in which an upper layer selects a reference sequence tracked by a lower-level linear MPC. We derive a single-level representation that avoids these nonconvex structures and, under a verifiable block-matrix nonsingularity condition, reproduces the feasible input trajectories and optimal value of a corresponding centralized MPC through the lower-level interface. We also connect BMPC to standard hierarchical MPC (HMPC) via move-blocking, yielding an interpolation framework with optimal-value ordering and inexpensive a posteriori degradation certificates to quantify trade-offs between performance and computational efficiency. Finally, we establish conditions for stability inheritance from centralized MPC and develop a hierarchical design that preserves the lower-level MPC's stability guarantee. In a quadrotor case study, the stability-preserving move-blocked controller satisfies upper-level constraints violated by conventional HMPC at a 5.6% increase in mean trial-wise maximum execution time and achieves convergence not attained by unstabilized full BMPC at a 4.2% increase in realized cost.",
+        "abstract_url": "https://arxiv.org/abs/2603.29265v3",
+        "announcement_date": "2026-12-18",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2603.29265",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-18T06:19:33.101317+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2603.29265v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-18T06:19:33.144557+00:00",
+        "rss_creator": "Ryuta Moriyasu, Carmen Amo Alonso, Marco Pavone",
+        "rss_item_pub_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Bilevel MPC for Linear Systems",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
