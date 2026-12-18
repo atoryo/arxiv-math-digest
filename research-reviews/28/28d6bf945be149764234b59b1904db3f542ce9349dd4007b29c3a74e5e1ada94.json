@@ -1,7 +1,117 @@
 {
+  "arxiv_id": "2612.27782",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "28d6bf945be149764234b59b1904db3f542ce9349dd4007b29c3a74e5e1ada94",
+  "comparison_key": "dc364cde6734dcfe37f59120220d296bbf482a4277eecd442b94788f42f662b7",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:54:44.612426+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "07d16e7665db3ecef60e8e91b0f1dd902c2a920fef7f2e1585b7730790b6478f",
+  "issues": [],
+  "key": "2612.27782v1",
+  "legacy_input_hash": "f0859ba36d3dacb6d2a9708a72372d2a0db79d572d01b3817a20abfe701dab6f",
+  "legacy_key": "95fc93ed23f7728211fdb7e858fdd43908a8059ba60934bf87033a4660cd0177",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27782",
+    "categories": [
+      "math.AG",
+      "math.CA",
+      "math.DS"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "On the Invariant Straight Line Conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "9c7c45ddca6041aab294bc83ff7d4573",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.27782",
+    "evidence_spans": [
+      {
+        "end": 484,
+        "id": 3,
+        "start": 370,
+        "text": "In this paper, we prove that $\\alpha(n)\\leq 3n-3$ for every $n\\geq6$, improving the classical upper bound $3n-1$. "
+      },
+      {
+        "end": 608,
+        "id": 4,
+        "start": 484,
+        "text": "Together with previously known lower bounds, we obtain $\\alpha(6)=15$, $\\alpha(7)=18$, $\\alpha(9)=24$, and $\\alpha(11)=30$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "実平面多項式微分系の不変直線に関する力学系・実代数幾何の結果であり、登録関心に関連する主題はないため。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
