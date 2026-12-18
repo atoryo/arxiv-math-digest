@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.28058",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "59845aa9c1b04fdfece07e8d84c40493d411cfcd48efb6f0dacf3b87406eb095",
+  "comparison_key": "130ffbffdbbaf0fa6d54e3047de78c32fccae733182b6290a8af7afb02ff668c",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:53:26.673841+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "40489fcefd839d47f4b9337a3881d0cf1f6c19193ed2a076118e713ca2e329a1",
+  "issues": [],
+  "key": "2612.28058v1",
+  "legacy_input_hash": "e995f12728d02d8defb243d8272f9717ba66be46272d424daefa775f787a99cd",
+  "legacy_key": "79175554cdfd9a4de952e9fdec44d8ca4fee0e900c8a75656d40cd778add3bd6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28058",
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "math.CT",
+      "math.MP",
+      "math.QA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "category theory",
+          "higher category"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "4D Topological Quantum Field Theory, part IV: (Twice) Extended Theories",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "49d1c8b0aede471d8e366aa14772d092",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.28058",
+    "evidence_spans": [
+      {
+        "end": 325,
+        "id": 2,
+        "start": 234,
+        "text": "We construct the trifunctor Bord_{4,3,2,1}\\to3Vect explicitly, describing every component. "
+      },
+      {
+        "end": 564,
+        "id": 3,
+        "start": 325,
+        "text": "We provide a pair of independent constructions: a manifestly topological one (through higher skein theory), and a manifestly finite one (through combinatorial decompositions of manifolds), together with an explicit equivalence of the two. "
+      },
+      {
+        "end": 684,
+        "id": 4,
+        "start": 564,
+        "text": "To our knowledge, this is the first explicit construction of twice-extended TQFTs in globular higher category theory.\n  "
+      }
+    ],
+    "inference": null,
+    "rationale": "4次元トポロジカル量子場理論の2回拡張された理論の明示的構成を扱っており、代数幾何やコホモロジー理論との接点は示されていない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "高次圏論の数論的トポロジーへの応用可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

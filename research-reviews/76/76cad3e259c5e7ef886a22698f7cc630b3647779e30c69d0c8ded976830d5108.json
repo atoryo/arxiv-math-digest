@@ -1,7 +1,143 @@
 {
+  "arxiv_id": "2612.27654",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "76cad3e259c5e7ef886a22698f7cc630b3647779e30c69d0c8ded976830d5108",
+  "comparison_key": "7bd0cf4105c7e427fafdd8d70dc3e05cf222cca21e426c464de2fb910abc2043",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:53:26.673841+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "ddd2e3ae9e1e0c27aa307f6af684ae3f3498ab41fe4416271ac4a1d9076a8267",
+  "issues": [],
+  "key": "2612.27654v1",
+  "legacy_input_hash": "c1483112e1d79396df6c06abbf2faaf4c2bc1d149bcbd4ac1eff5f971e01e2c4",
+  "legacy_key": "1c3a05d1fe71088ab68b0f751815ff75309fa4ac44e7b110ea30ae3ee82bfcf3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27654",
+    "categories": [
+      "math.CT",
+      "math.RA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "monoidal category"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT",
+      "math.RA"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "The multiplicative tensor product of n-fold matrix factorization of polynomials",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "49d1c8b0aede471d8e366aa14772d092",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.27654",
+    "evidence_spans": [
+      {
+        "end": 661,
+        "id": 2,
+        "start": 137,
+        "text": "In fact, in this paper, we first construct for each $n\\geq 2$, three bifunctorial operations $\\widetilde{\\otimes}_{n}$, $\\overline{\\otimes}_{n}$ and $\\widetilde{\\otimes}_{n}'$ which are such that if $X$ (respectively $Y$) is an $n-$fold matrix factorization of $f\\in K[x_{1},x_{2},\\cdots, x_{r}]$ (respectively $g\\in K[y_{1},y_{2},\\cdots, y_{s}]$), then both $X\\widetilde{\\otimes}_{n} Y$ and $X\\widetilde{\\otimes}_{n}' Y$ are $n-$fold matrix factorizations of $fg\\in K[x_{1},x_{2},\\cdots, x_{r},y_{1},y_{2},\\cdots, y_{s}]$. "
+      },
+      {
+        "end": 1007,
+        "id": 4,
+        "start": 813,
+        "text": "We call $\\widetilde{\\otimes}_{n}$ the multiplicative tensor product of $n-$fold matrix factorizations, $\\overline{\\otimes}_{n}$ its refined version and $\\widetilde{\\otimes}_{n}'$ its variant.\n  "
+      },
+      {
+        "end": 1213,
+        "id": 6,
+        "start": 1062,
+        "text": "Moreover, we show that for each $n\\geq 2$, $\\widetilde{\\otimes}_{n}$ can readily be used to construct a \\textit{semi-unital semi-monoidal category}.\n  "
+      }
+    ],
+    "inference": null,
+    "rationale": "多項式のn重行列因子分解の乗法的テンソル積の構成とその半単位半モノoidal圏の構築を扱っており、算術幾何学やp進コホモロジー等の関心領域とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "特異点論やミラー対称性等への応用上の繋がり"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
