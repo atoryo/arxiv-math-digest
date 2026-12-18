@@ -1,0 +1,109 @@
+{
+  "arxiv_id": "2612.18845",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8def3428830993cf23a5b589653fdbcd977372e0c67ae354360fa5d93a324b9a",
+  "comparison_key": "3b0cc4fafca44ab2cd4f1cd52a0839707f0e89fd723a15d9356e9387ec37929c",
+  "data_commit": "6a82842deeec1548711be6a8bfff0af2ff34a79d",
+  "day": "2026-12-17",
+  "digest_date": "2026-12-15",
+  "evaluated_at": "2026-12-18T03:04:35.932845+00:00",
+  "first_candidate_date": "2026-12-15",
+  "input_hash": "a72e1ccd5436182f58c91daa07cad05e048c111eefb5dd9b7827e6090377e248",
+  "issues": [],
+  "key": "2612.18845v1",
+  "legacy_input_hash": "0b8d9700294659320a7907f483832d134a31d5c23f39fa0d4daf7fd6df8a3a50",
+  "legacy_key": "ae76f1f90f1de70cf4fe74a253a8cacceb81edb02110c68bb666d4b077874bbd",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.18845",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T03:04:02.565242+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Sums of four squares of primes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "a64e3130eb0646ea8772c6e4fe7f5c0c",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.18845",
+    "evidence_spans": [
+      {
+        "end": 110,
+        "id": 1,
+        "start": 0,
+        "text": "We show that every sufficiently large $N \\equiv 4$ mod $24$ may be written as $p_1^2 + p_2^2 + p_3^2 + p_4^2$."
+      }
+    ],
+    "inference": null,
+    "rationale": "素数の和に関する加法数論の論文であり、代数幾何学やコホモロジー理論、モティーフ等の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
