@@ -1,7 +1,145 @@
 {
+  "arxiv_id": "2612.28860",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "82b3b2e6dc03a7e45792b4a0fb8d7a8f409c120c0f933c04339fe91bf1b95274",
+  "comparison_key": "908e0409b7ee53b949cd052bcc25ac28bb2581e0e6a92973bb71be8b1e0f6408",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:53:13.791573+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "052d406da196d11ab22fa1443a05590f5e73d3511897490293aab31fdbc0541b",
+  "issues": [],
+  "key": "2612.28860v1",
+  "legacy_input_hash": "f8080734df85b084cea3c13616e17b3d504fa2f8bb2c9b0ffba5554ae58081ed",
+  "legacy_key": "c94afb02ed1b00b44a2ba6f7494507acc1186c506c3e7796e29dbe8651239e6e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28860",
+    "categories": [
+      "math-ph",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Divergence of the Witten-Kontsevich generating series via the DVV equation",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "1e5009d32e9d4f058813a487c59c81be",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.28860",
+    "evidence_spans": [
+      {
+        "end": 200,
+        "id": 1,
+        "start": 0,
+        "text": "We study the convergence of the Witten--Kontsevich generating series $F(t_0, t_1, \\ldots)$ of intersection numbers of $\\psi$-classes on the compactified moduli spaces $\\overline{\\mathcal{M}}_{g, n}$. "
+      },
+      {
+        "end": 383,
+        "id": 2,
+        "start": 200,
+        "text": "After setting all but finitely many variables to zero, the resulting series converges in a neighborhood of the origin if and only if the remaining variables belong to $\\{t_0, t_1\\}$. "
+      },
+      {
+        "end": 601,
+        "id": 4,
+        "start": 472,
+        "text": "Here we give a short direct proof via the DVV equation and obtain an explicit lower bound for the relevant intersection numbers. "
+      }
+    ],
+    "inference": null,
+    "rationale": "モジュライ空間上の交点数と生成関数の収束性に関するものであり、代数幾何学のモジュライ空間に言及があるが、主要な関心とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
