@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.27711",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "8ef386188eea670db5e4ca4723f34ef629536e34f83329336c5d7569c7816fdf",
+  "comparison_key": "04dc69075f93d714411387c59e981f37c3ba7d143969ccf8272daf55181e0a1c",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
   "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:54:32.096385+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "0c97407b73b4c521b65856c0b7029eac92fdec3ba963c8d5560253fbde91b244",
+  "issues": [],
+  "key": "2612.27711v1",
+  "legacy_input_hash": "ee7e2e3f76de6b624f74dd5cacce06c8b36f5bbb428132ec6067c29835c963c2",
+  "legacy_key": "12daee29f4714ecb7497131fad5420f65dc948965e336b4b6cdcc08b065e42fc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27711",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Point estimates for generalized fully triangular and Markoff-Hurwitz equations over finite fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "c5a2fc5ffe0640358a043b0ba3cc4a9b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.27711",
+    "evidence_spans": [
+      {
+        "end": 58,
+        "id": 1,
+        "start": 0,
+        "text": "Let $\\mathbb{F_q}$ be the finite field with $q$ elements. "
+      },
+      {
+        "end": 321,
+        "id": 2,
+        "start": 58,
+        "text": "We study the number of rational zeros of generalized fully triangular polynomials of the form \\[F=a_1T_1+\\cdots+a_nT_n+a-bX_1\\cdots X_n,\\qquad T_i=X_1^{d_{1i}}\\cdots X_i^{d_{ii}},\\] where $a,a_1,\\ldots,a_n\\in\\mathbb F_q^*$, $b\\in\\mathbb F_q$, and $d_{ji}\\geq 1$. "
+      },
+      {
+        "end": 540,
+        "id": 3,
+        "start": 321,
+        "text": "We establish sufficient conditions for the absolute irreducibility of these polynomials using two approaches: an analysis of the singular locus of the associated hypersurfaces and a criterion based on Newton polytopes. "
+      },
+      {
+        "end": 735,
+        "id": 4,
+        "start": 540,
+        "text": "As a consequence, we derive explicit estimates for the number of rational zeros, with error term of order $q^{n-3/2}$, and obtain sufficient conditions for the existence of rational solutions.\n  "
+      }
+    ],
+    "inference": "有限体上の代数多様体の有理点数評価はétale cohomology等の道具の背景にあるが、本論文では初等的な代数幾何的手法（特異点解析やニュートン多面体）を用いているため接点は希薄である。",
+    "rationale": "有限上の代数多様体の有理点や特異点・ニュートン多面体を扱う代数幾何・数論の話題であるが、p進コホモロジーやモティーフといった特定の中核対象との直接的結びつきはない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

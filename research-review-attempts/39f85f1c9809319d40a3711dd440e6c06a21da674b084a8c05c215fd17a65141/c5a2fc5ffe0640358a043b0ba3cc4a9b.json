@@ -1,0 +1,117 @@
+{
+  "arxiv_id": "2612.27707",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "39f85f1c9809319d40a3711dd440e6c06a21da674b084a8c05c215fd17a65141",
+  "comparison_key": "a9fd817bf6e01edf3c0686990aae3242ae88af8c522d83187ff0ad4239e1cfc3",
+  "data_commit": "a14ada980b7280a7c17064082bed37d42693f4ed",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-18T23:54:32.096385+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "c300a307de39e076efa0f984cbb8c81273c2903113e929f656f9b85ad3ac5a4a",
+  "issues": [],
+  "key": "2612.27707v1",
+  "legacy_input_hash": "f99b265ead64b3733e5a63ff4743fff39f513184bf7d50f61949f3cb0bb3be93",
+  "legacy_key": "f5a9f6548d7e91fbebf30c5a70d07350788f2a282f8e24cb1b55fced197ee9c2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27707",
+    "categories": [
+      "math.DS",
+      "math.GR",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-18T23:51:23.390397+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Rational Functions with Large Iterated Monodromy Groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "c5a2fc5ffe0640358a043b0ba3cc4a9b",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.27707",
+    "evidence_spans": [
+      {
+        "end": 511,
+        "id": 3,
+        "start": 304,
+        "text": "We give sign conditions on a fractal group $G\\leq\\mathrm{Aut}(T)$ with $G_1\\cong S_d$ that determine the order of every level $G_n$, with $G=\\mathrm{Aut}(T)$ exactly when the conditions hold at every level. "
+      },
+      {
+        "end": 836,
+        "id": 4,
+        "start": 511,
+        "text": "When they hold for $G^{\\mathrm{geom}}$ up to a level $\\ell<\\infty$, we show that $G^{\\mathrm{geom}}$ has index at most $2$ in $G^{\\mathrm{arith}}$, with index $2$ exactly when a discriminant condition holds, and that both groups are explicit groups defined by matching parities of the action on the descendants of each node. "
+      }
+    ],
+    "inference": null,
+    "rationale": "有理関数の反復と木構造上のガロア群（arboreal Galois group）に関する論文であり、数論的力学系を扱うため登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
