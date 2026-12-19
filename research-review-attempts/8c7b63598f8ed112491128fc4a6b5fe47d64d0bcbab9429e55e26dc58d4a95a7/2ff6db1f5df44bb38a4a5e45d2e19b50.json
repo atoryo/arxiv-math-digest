@@ -1,0 +1,169 @@
+{
+  "arxiv_id": "2612.24728",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8c7b63598f8ed112491128fc4a6b5fe47d64d0bcbab9429e55e26dc58d4a95a7",
+  "comparison_key": "15f476c6d2d050e2dc099e1aa74a91dddae2afbc8608dfa05eed9a4d019f16b1",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:00:33.881100+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "ca2973abf153b0b6ef7dc146ce05939724948131420c49ca641636e9f92a71e1",
+  "issues": [],
+  "key": "2612.24728v1",
+  "legacy_input_hash": "5f69be0d4aabfd241822eac7f317c25f578b8dfcedb27a762f121dc075929033",
+  "legacy_key": "e83ebb2ce496e12df38073aef0163f74162f66eac687e2e635e29a41e8c33bb8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24728",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Towards mod $p$ local-global compatibility for partial weight one Hilbert modular forms",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2ff6db1f5df44bb38a4a5e45d2e19b50",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.24728",
+    "evidence_spans": [
+      {
+        "end": 409,
+        "id": 3,
+        "start": 101,
+        "text": "We prove local-global compatibility at $v$ for mod $p$ Hilbert modular eigenforms of prime-to-$p$ level and weight $(k,l)$, with $1\\leq k_\\tau\\leq p+1$ for each $\\tau: F_v \\hookrightarrow \\overline{\\mathbf{Q}}_p$, assuming compatibility in regular weights for Hilbert and certain quaternionic modular forms. "
+      },
+      {
+        "end": 577,
+        "id": 4,
+        "start": 409,
+        "text": "We also obtain a Hecke-algebra-valued version of local-global compatibility as well as an unconditional result in the case of parallel weight one at a place above $p$. "
+      },
+      {
+        "end": 756,
+        "id": 5,
+        "start": 577,
+        "text": "Our methods give explicit descriptions of the intersections of reduced special fibers of crystalline loci of $p$-bounded Hodge types in the Emerton--Gee stack for $\\mathrm{GL}_2$."
+      }
+    ],
+    "inference": "p進モジュラー形式の局所大域両立性と結晶的局所の性質を通じて、p進ホッジ理論やp進コホモロジーの理解を深める。",
+    "rationale": "p進Hodge理論、結晶的コホモロジー、および局所大域両立性を扱っており、算術幾何学の中心的なテーマに直接関わる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "main"
+      },
+      {
+        "interest": "crystalline cohomology",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

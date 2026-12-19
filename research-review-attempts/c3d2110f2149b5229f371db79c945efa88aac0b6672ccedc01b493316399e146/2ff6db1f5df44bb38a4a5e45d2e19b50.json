@@ -1,0 +1,168 @@
+{
+  "arxiv_id": "2612.24443",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "c3d2110f2149b5229f371db79c945efa88aac0b6672ccedc01b493316399e146",
+  "comparison_key": "b79e897647050a564dc48a6a1667a363fbfc0fcb9fb44ad61b709e106200f459",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:00:33.881100+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "c28c76d413c3f23b9d1af97dec7d141f241f84f41d3528d9589dc5fc97f6ce66",
+  "issues": [],
+  "key": "2612.24443v1",
+  "legacy_input_hash": "ae712978b453f5597151d9e01dc9751a3ae0df373828e7028c77f315b0fc5ee3",
+  "legacy_key": "b410bd794ada4bb2ecbf8fc5fc9850d97e8e7cd9642469c9d51e121b104b77c2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24443",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Massey products with restricted ramification over number fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2ff6db1f5df44bb38a4a5e45d2e19b50",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.24443",
+    "evidence_spans": [
+      {
+        "end": 190,
+        "id": 1,
+        "start": 0,
+        "text": "We introduce a new cohomological method for eliminating local-global obstructions in unipotent Galois embedding problems, which yields uniform control of ramification in Massey vanishing.\n  "
+      },
+      {
+        "end": 414,
+        "id": 2,
+        "start": 190,
+        "text": "For a number field $K$ containing the $p$-th roots of unity, we establish a criterion on a set of primes $S$ such that the cochain algebra $\\mathcal{C}^{\\cdot}(G_{K,S},\\mathbb{F}_p)$ satisfies the Massey vanishing property. "
+      },
+      {
+        "end": 531,
+        "id": 3,
+        "start": 414,
+        "text": "In particular, Massey products vanishing property holds whenever the Dirichlet density of $S$ exceeds $1-(p-1)/p^2$. "
+      },
+      {
+        "end": 658,
+        "id": 4,
+        "start": 531,
+        "text": "We also constructed a special set of primes $S$ of density zero such that the Massey vanishing property holds for $G_{K,S}$.\n  "
+      }
+    ],
+    "inference": "数論的体上のガロア群のコホモロジーにおけるマッシー積の消滅と制限された分岐に関する結果であり、ガロア表現の構造研究に応用できる。",
+    "rationale": "ガロア表現と数論的コホモロジーに関するマッシー積の消滅条件を扱っており、数論的幾何学やガロア表現の文脈と関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
