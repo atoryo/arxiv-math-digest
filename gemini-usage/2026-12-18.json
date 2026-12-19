@@ -2008,6 +2008,14 @@
     },
     "d1280d28298c4d9991f766560169d878": {
       "day": "2026-12-18",
+      "diagnostic": {
+        "finish_reason": "STOP",
+        "issues": [],
+        "reason": null,
+        "request_id": "d1280d28298c4d9991f766560169d878",
+        "retry_of": null
+      },
+      "finished_at": "2026-12-19T03:04:30.313846+00:00",
       "ids": [
         "2612.24611"
       ],
@@ -2029,19 +2037,26 @@
       "priority": "A",
       "prompt_version": "abstract-ja-7",
       "quality_may_differ": true,
+      "reason": null,
       "reserved_input": 9440,
       "retry_allowed": true,
       "retry_of": null,
       "scope": "abstract",
       "selection_id": "f716adde2b2dec173bbf836f88b4da2668ecb86f460788bc5fe2680ce61a85f5",
       "selection_reason": "確認済み無料モデル・優先順・利用枠を照合",
-      "status": "reserved",
+      "status": "success",
       "summary_schema_version": 2,
       "switch_reasons": [
         "gemini-3.8-flash: 無料利用未確認",
         "gemini-3.6-flash: 無料利用未確認"
       ],
-      "timestamp": 1797649462.837751
+      "timestamp": 1797649462.837751,
+      "tokens": {
+        "candidates_token_count": 1006,
+        "prompt_token_count": 716,
+        "thoughts_token_count": null,
+        "total_token_count": 1722
+      }
     },
     "d96a518668bd4c9b924ae3ac08e082bd": {
       "day": "2026-12-18",

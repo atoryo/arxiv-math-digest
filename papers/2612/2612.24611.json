@@ -45,8 +45,89 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "d1280d28298c4d9991f766560169d878",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.24611",
+          "assumptions": "基礎体が有限標数の体であること（一部の結果では特定の単純正規交差対数曲面であること）、または基礎体が複素数体であること。",
+          "background": "著者による1998年から2001年頃に書かれ2001年以前に現在の形の執筆が完了したプレプリントであり、対数 de Rham-Witt 複体の理論における不完全な点の多さから出版を断念されていたが、非常に重要な定理の存在に気づいたため arXiv にアップロードされたもの。",
+          "concepts": [
+            "p進対数コホモロジー",
+            "l進対数コホモロジー",
+            "p進モノドロミー",
+            "l進モノドロミー",
+            "重みフィルトレーション",
+            "単純正規交差対数多様体",
+            "単純正規交差対数曲面",
+            "捩れ標準層"
+          ],
+          "conclusions": "p 進および l 進対数コホモロジーにおける p 進および l 進モノドロミーと重みフィルトレーションのいくつかの基本性質が示された。",
+          "japanese_title": "モノドロミーと重みフィルトレーション、および捩れ標準層を持つ単純正規交差対数曲面",
+          "main_results": "有限標数の体上の単純正規交差対数多様体および特定の単純正規交差対数曲面の p 進および l 進対数コホモロジーにおける p 進・l 進モノドロミーと重みフィルトレーションのいくつかの基本性質を示し、基礎体が複素数体である場合についても論じた。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "methods": 1,
+                "prior_work": 2
+              },
+              "model_count": 1
+            },
+            "unused_in_summary": []
+          },
+          "question": "有限標数の体上の単純正規交差対数多様体および特定の単純正規交差対数曲面の p 進および l 進対数コホモロジーにおける p 進・l 進モノドロミーと重みフィルトレーションの基本性質を示すこと、および基礎体が複素数体である場合について議論すること。",
+          "results": [
+            {
+              "assumptions": [
+                "有限標数の体上の単純正規交差対数多様体であること",
+                "特定の単純正規交差対数曲面であること"
+              ],
+              "conclusion": "p 進および l 進モノドロミーと重みフィルトレーションのいくつかの基本性質が示されること、および基礎体が複素数体である場合についても議論されること。",
+              "evidence": "We show some fundamental properties of p-adic and l-adic monodromies and weight filtrations on p-adic and l-adic log cohomologies of a simple normal crossing log variety over a field of finite characteristic and for certain simple normal crossing log surfaces over it. We also discuss the case where the base field is the complex number field.",
+              "evidence_span": [
+                534,
+                877
+              ],
+              "methods": [],
+              "name": "対数コホモロジーのモノドロミーと重みフィルトレーションの基本性質",
+              "object": "有限標数の体上の単純正規交差対数多様体および特定の新奇な単純正規交差対数曲面の p 進および l 進対数コホモロジー",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "対数 de Rham-Witt 複体の理論に不完全な点はあるものの、非常に重要な定理が含まれている。",
+          "subject": "有限標数の体上の単純正規交差対数多様体および特定の新奇な単純正規交差対数曲面の p 進および l 進対数コホモロジーにおける p 進・l 進モノドロミーと重みフィルトレーション、ならびに基礎体が複素数体である場合",
+          "summary": "本論文では、有限標数の体上の単純正規交差対数多様体および特定の単純正規交差対数曲面における p 進および l 進対数コホモロジー上の p 進・l 進モノドロミーと重みフィルトレーションの基本性質を示し、さらに基礎体が複素数体である場合についても議論している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "対数 de Rham-Witt 複体の理論における不完全な点がどのように扱われているか、あるいは定理の厳密なステートメント",
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "a87e27891b24ca85fb3f79ad09fa9b338f3cbf85ae650141ad8f997b44a522f9",
+        "generated_at": "2026-12-19T03:04:30.313846+00:00",
+        "input_contract_hash": "bda5cf13e4fd1bca72c8caecf0db3a51a055f6a9df8dc6edc896087ea8e7ac45",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "d1280d28298c4d9991f766560169d878",
+        "request_tokens": {
+          "candidates_token_count": 1006,
+          "prompt_token_count": 716,
+          "thoughts_token_count": null,
+          "total_token_count": 1722
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
