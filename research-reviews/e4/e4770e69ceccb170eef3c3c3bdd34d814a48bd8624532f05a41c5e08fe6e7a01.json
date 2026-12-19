@@ -1,7 +1,188 @@
 {
+  "arxiv_id": "2612.23426",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e4770e69ceccb170eef3c3c3bdd34d814a48bd8624532f05a41c5e08fe6e7a01",
+  "comparison_key": "e5bbb4cd21cbcbd6cfbfab464b370c2b46409a92f3d16baa1d0132cf364a828a",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:01:38.916286+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "94385922084f1aedb7e353759f28b6900a521a0e9e0d5d44e501c6577dbdad11",
+  "issues": [],
+  "key": "2612.23426v1",
+  "legacy_input_hash": "adbe57e6cb263d17ab382145068e23e2d41160c5082f619bd364fdc4687bbe7b",
+  "legacy_key": "838e723d19d4d999191cdf81dc2e5bcec9cd530135356eed1732d71a9d96fb3e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23426",
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "math.AG",
+      "math.MP"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Picard-Fuchs Ideals from Mirror Symmetry: An Algorithm for Multiparameter Calabi-Yau Threefolds",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b4cb025a1fbd4647b188db7b40440526",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        10
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        6,
+        7,
+        10
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        4,
+        6,
+        9
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.23426",
+    "evidence_spans": [
+      {
+        "end": 171,
+        "id": 1,
+        "start": 0,
+        "text": "The Picard-Fuchs ideal is central to the study of Calabi-Yau manifolds, as its solutions are the periods, which govern the geometry of the complex structure moduli space. "
+      },
+      {
+        "end": 453,
+        "id": 3,
+        "start": 365,
+        "text": "We study this ideal for families with any number $h^{2,1}$ of complex structure moduli. "
+      },
+      {
+        "end": 576,
+        "id": 4,
+        "start": 453,
+        "text": "Assuming mirror symmetry, we prove that it is the annihilator of any nonzero period and has holonomic rank $2(h^{2,1}+1)$. "
+      },
+      {
+        "end": 750,
+        "id": 5,
+        "start": 576,
+        "text": "For $h^{2,1} \\geq 2$, we further prove that it has a filtered generating set of $N_2$ operators of order two and a family-dependent number $N_3$ of operators of order three. "
+      },
+      {
+        "end": 953,
+        "id": 6,
+        "start": 750,
+        "text": "Our main result is an algorithm, implemented in the Python package toricpf, that computes such sets for $\\mathcal{A}$-hypergeometric Calabi-Yau families and certifies that they are correct and complete. "
+      },
+      {
+        "end": 1073,
+        "id": 7,
+        "start": 953,
+        "text": "Its input is the fundamental period at large complex structure, given in closed form by the GLSM charges of the mirror. "
+      },
+      {
+        "end": 1496,
+        "id": 9,
+        "start": 1377,
+        "text": "From these, more than 22000 certified ideals, we conjecture that $N_3$ is always $0$ or $h^{2,1}-1$ for such families. "
+      },
+      {
+        "end": 1691,
+        "id": 10,
+        "start": 1496,
+        "text": "We also apply the algorithm to a complete intersection, the five-parameter family of Hulek-Verrill threefolds, whose periods are the maximal cuts of four-loop banana integrals in two dimensions. "
+      }
+    ],
+    "inference": "ピカール・フックス加群のホロノミック階数や周期積分は、代数多様体のコホモロジー理論やミラー対称性を介して数論的代数幾何学と強く接続する。",
+    "rationale": "カラビ・ヤウ多様体のミラー対称性とピカール・フックスイデアルに関するアルゴリズムおよび証明を扱い、代数幾何学・モジュライ空間・鏡像対称性の文脈に深く寄与している。ただし算術幾何学的ないしp進・動機的コホモロジーの直接の主要対象ではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

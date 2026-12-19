@@ -1,0 +1,157 @@
+{
+  "arxiv_id": "2612.25022",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "309eb280bc1fced9e85b7bcae887a222ed4ad717d4bb9ff0e7df82c8389ca282",
+  "comparison_key": "aa9f2c9645793cb115afa4a425c16583a12db3b0cfa8af9888a2c65fc2f4f3de",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:01:38.916286+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "e9807d6f071fb7147d59bbcbce09b7e81b8c4a6c0c9a90df233fa8adda573d26",
+  "issues": [],
+  "key": "2612.25022v1",
+  "legacy_input_hash": "8c83f31acc1a1d48532d9a05933df883bef80963a3c47b45d3c399269b70e074",
+  "legacy_key": "b12662189c59509c1cbb3d911e87c22e09d6d593f4446fb83be3cb3979b6efd3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25022",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "On an eleventh order Mock Theta Conjecture of Garvan",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "b4cb025a1fbd4647b188db7b40440526",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.25022",
+    "evidence_spans": [
+      {
+        "end": 145,
+        "id": 1,
+        "start": 0,
+        "text": "We prove five identities related to higher order mock theta functions, Dyson ranks modulo 11, and coefficients of certain hypergeometric series. "
+      },
+      {
+        "end": 221,
+        "id": 2,
+        "start": 145,
+        "text": "These identities include an eleventh order mock theta conjecture of Garvan. "
+      },
+      {
+        "end": 364,
+        "id": 3,
+        "start": 221,
+        "text": "We use the theory of R\\\"ohrig and Zwegers to complete the underlying polynomial-weighted indefinite theta series that occur in the identities. "
+      },
+      {
+        "end": 529,
+        "id": 5,
+        "start": 464,
+        "text": "This leaves identities between weakly holomorphic modular forms. "
+      },
+      {
+        "end": 574,
+        "id": 6,
+        "start": 529,
+        "text": "We complete the proof by the valence formula."
+      }
+    ],
+    "inference": "テータ級数の完備化やモジュラー形式の価数公式を用いる古典的な解析的数論・モジュラー形式の手法に属する。",
+    "rationale": "モックテータ関数に関するガルヴァンの予想を解決する恒等式を証明しているが、アーベル幾何学や数論の主要関心とは直接交わらない。モジュラー形式やテータ級数、価数公式の手法を用いている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
