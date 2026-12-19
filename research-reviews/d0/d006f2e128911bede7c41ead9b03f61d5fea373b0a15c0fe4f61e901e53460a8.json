@@ -1,7 +1,169 @@
 {
+  "arxiv_id": "2612.24613",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "d006f2e128911bede7c41ead9b03f61d5fea373b0a15c0fe4f61e901e53460a8",
+  "comparison_key": "c511bbb068759bea457acc980ea2b4290a9c3009fe489f3668c99e0ca5523432",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:01:28.021317+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "0358bd6c7f7cba1440bd22955320c2f72a5ff7099cf923cb18e22378d7e5e919",
+  "issues": [],
+  "key": "2612.24613v1",
+  "legacy_input_hash": "8f9e53740bb6161650d3bfcfbe82d95912b754b26e9e6a796907597c0dd581b7",
+  "legacy_key": "07fb62107ca28e140eb47f15421a01a08de60efc195d6977a929c9ccd0102675",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24613",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "toric varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "A wide class of new examples where the monodromy-weight conjecture holds",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "55569296ade8420fbcd855a1d11424b6",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.24613",
+    "evidence_spans": [
+      {
+        "end": 355,
+        "id": 1,
+        "start": 0,
+        "text": "We prove both the $\\ell$-adic ($\\ell \\neq p$) and $p$-adic (Hyodo--Kato) monodromy-weight conjectures in mixed characteristic for a wide class of proper smooth projective varieties that admit a strictly semistable degeneration whose special fiber lifts to characteristic zero while preserving its irreducible components and normal-crossing log structure. "
+      },
+      {
+        "end": 683,
+        "id": 2,
+        "start": 355,
+        "text": "When the strata of the special fiber have good reduction, both the $\\ell$-adic weight spectral sequence and Mokrane--Nakkajima's $p$-adic logarithmic weight spectral sequence degenerate at the $E_2$-page and compare compatibly with the weight spectral sequence of a characteristic-zero log smooth degeneration over a log point. "
+      },
+      {
+        "end": 981,
+        "id": 3,
+        "start": 683,
+        "text": "This identifies both the $\\ell$-adic arithmetic monodromy operator and the $p$-adic Hyodo--Kato monodromy operator with the geometric monodromy operator of a characteristic-zero degeneration, reducing the conjectures directly to classical mixed Hodge theory and Betti cohomology over $\\mathbb{C}$. "
+      },
+      {
+        "end": 1291,
+        "id": 4,
+        "start": 981,
+        "text": "Our method avoids heavy machinery such as perfectoid spaces and applies across all dimensions, yielding infinitely many new examples beyond complete intersections in toric varieties---including iterated blow-ups, degenerations inside non-toric projective bundles, and branched covers of general-type varieties."
+      }
+    ],
+    "inference": "混合標数におけるp進モノドロミー・ウエイト予想の証明により、p進Hodge理論やp進コホモロジー、結晶コホモロジーに対する強力な具体例と手法の基盤を提供する。",
+    "rationale": "p進コホモロジーやヒョウド・カトー（Hyodo-Kato）コホモロジー、モノドロミー・ウエイト予想の解決を主要な内容としており、算術幾何学およびp進コホモロジーの関心に直接かつ深く結びついている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "p-adic cohomology",
+        "role": "main"
+      },
+      {
+        "interest": "crystalline cohomology",
+        "role": "main"
+      },
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "supporting"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

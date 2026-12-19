@@ -1,7 +1,142 @@
 {
+  "arxiv_id": "2612.24910",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "58ca4e24438e61a0f0c9b726dcceef8cad9c551178068f98f96bae228410309f",
+  "comparison_key": "267d71b3499ed2e22ed3a702ccfaad2f97ecee7ff51e270a2298e50c34de8ab3",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:01:28.021317+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "a3ae30c671ff4fbdaf4d75056941d56fb5dddb55099d32a20375bb4f6036f552",
+  "issues": [],
+  "key": "2612.24910v1",
+  "legacy_input_hash": "cacfcb80b7834a566722f272ae5e9fb19a50374d2e64a7e4e39c649c025861a9",
+  "legacy_key": "d6d82002e42602066e02124d52dbcf88dbc086940fb60943c448ae899bec6d81",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24910",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "deligne mumford stack"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Virasoro constraints in orbifold Gromov--Witten theory",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "55569296ade8420fbcd855a1d11424b6",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.24910",
+    "evidence_spans": [
+      {
+        "end": 127,
+        "id": 1,
+        "start": 0,
+        "text": "We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. "
+      },
+      {
+        "end": 475,
+        "id": 4,
+        "start": 335,
+        "text": "We explain how the Hodge grading and the age enter the formula and compute the genus one constant independently by Riemann--Roch on inertia."
+      }
+    ],
+    "inference": null,
+    "rationale": "オービトールGromov-Witten理論におけるVirasoro拘束条件を扱っており、算術幾何学やp進コホモロジー等の関心領域とは明確な接点がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
