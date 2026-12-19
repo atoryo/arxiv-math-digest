@@ -1,0 +1,124 @@
+{
+  "arxiv_id": "2612.23536",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "6df8eac17c52cb570c6e1ecbf226b90546316f7ba7116a3f16f488518eef847e",
+  "comparison_key": "e313cfe7d42c493e94eb82ddf7628dae692d7737328f40f6c8cd66a6ae0f9f99",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:03:30.914276+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "f00726d5c8b758d3858e59ce8a19e86b1c01a2605fa04345a977d3ff48e23e4d",
+  "issues": [],
+  "key": "2612.23536v1",
+  "legacy_input_hash": "002b961cb1d181ef2a3fc20cf5418e9613127f2c9216a15d059f565cbeaa4d8d",
+  "legacy_key": "42df26fadeae7dcbebc99e67152cf6ff5a99c512bdd9a9993e03bee701697736",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23536",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Topology of mixed Littlewood type problems",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "cb1e285ea3774c9da81baad3476dffa8",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.23536",
+    "evidence_spans": [
+      {
+        "end": 169,
+        "id": 1,
+        "start": 0,
+        "text": "We study uniform variants of two mixed Littlewood type problems introduced by Einsiedler, Kleinbock and Badziahin, Bugeaud, involving both a real and a $p$-adic number. "
+      },
+      {
+        "end": 275,
+        "id": 2,
+        "start": 169,
+        "text": "We show that for some problems the exceptions form a residual set, while for other problems it is meager. "
+      }
+    ],
+    "inference": null,
+    "rationale": "p進数を含むリトルウッド型問題の均一変種やS進数設定における位相的性質を扱っており、数論的背景はあるが、主要な関心であるコホモロジーやモティーフ理論とは直接的な結びつきがないため。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

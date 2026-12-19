@@ -1,0 +1,124 @@
+{
+  "arxiv_id": "2612.23506",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "d141baa4c819c27f668a556d0995d972c7ab47890c33bc379c9d88611a2591b6",
+  "comparison_key": "e393d1d41c178bbbba4ce6035d167e8ee4675c05bc26b65ca279549f04e39493",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:03:30.914276+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "b848852e42ae6a7042bad6c318b8bd0571fd64bfb7c62163c848525b5b744fb6",
+  "issues": [],
+  "key": "2612.23506v1",
+  "legacy_input_hash": "0f0277781c4b12f72b14e715554fd7dbae02eb822bac51f3877c789cfa0f0112",
+  "legacy_key": "647238d5e7d6f70bf113659d95f9b92e798fb2a5aea77312b0df4c98ee99d9b2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23506",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Prescribing the parity of partition numbers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "cb1e285ea3774c9da81baad3476dffa8",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        10
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        10
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        10
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        5,
+        10
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        10
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.23506",
+    "evidence_spans": [
+      {
+        "end": 527,
+        "id": 5,
+        "start": 355,
+        "text": "Without computing any partition numbers, we construct two strictly increasing sequences $\\{a_i\\}$ and $\\{b_i\\}$ such that every $p(a_i)$ is odd and every $p(b_i)$ is even. "
+      },
+      {
+        "end": 1225,
+        "id": 10,
+        "start": 995,
+        "text": "Using cyclic $3$-isogenies between elliptic curves with complex multiplication, we recover the reduction modulo $2$ of the level-six class polynomial in the Lee--Zamorzaev trace formula from the classical Hilbert class polynomial."
+      }
+    ],
+    "inference": null,
+    "rationale": "分割数パリティの構成に関する論文であり、楕円曲線のCMやヒルベルト類多項式に少し触れているものの、代数幾何学や数論の中心的なトピックとは接点が薄いため。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
