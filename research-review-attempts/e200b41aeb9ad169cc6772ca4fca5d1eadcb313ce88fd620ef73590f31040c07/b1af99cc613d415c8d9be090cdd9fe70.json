@@ -1,0 +1,157 @@
+{
+  "arxiv_id": "2612.24393",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "e200b41aeb9ad169cc6772ca4fca5d1eadcb313ce88fd620ef73590f31040c07",
+  "comparison_key": "b7a17c54139637aabb7adf195b2d048476e4c438df0ea70081166aad46cd0adc",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:23.614818+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "cf722226ad185a213786f68b7c3ebd1f18fad922ec2499a180404cf69d9da8c0",
+  "issues": [],
+  "key": "2612.24393v1",
+  "legacy_input_hash": "cdaf31ec29beeeebcaaf386a4f1c89afd033399b1e1284182ec2d97555103c00",
+  "legacy_key": "d4a4c5413db17e30087cb1511303b3342b11fe4a703cba07f1bcbf9a65be38e2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24393",
+    "categories": [
+      "math.AG",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "The elliptic Hall algebra and quarter turns on compactified Jacobians",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "b1af99cc613d415c8d9be090cdd9fe70",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        6
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        4,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.24393",
+    "evidence_spans": [
+      {
+        "end": 245,
+        "id": 2,
+        "start": 73,
+        "text": "On the one hand we have a Fourier--Mukai autoequivalence of the derived category of relative compactified Jacobians whose kernel object is Arinkin's sheaf arXiv:1001.3868. "
+      },
+      {
+        "end": 542,
+        "id": 4,
+        "start": 398,
+        "text": "We define operators on the derived category of relative compactified Jacobians which conjecturally induce a categorical action of $\\mathbb{E}$. "
+      },
+      {
+        "end": 758,
+        "id": 6,
+        "start": 659,
+        "text": "We give precise formulations of these statements and we prove them over the locus of smooth curves."
+      }
+    ],
+    "inference": "コンパクト化されたヤコビ多様体上の圏論的対称性や代数構造の解明は、将来的には代数的サイクルやモティーフ的視点への応用を持つ可能性がある。",
+    "rationale": "コンパクト化されたヤコビ多様体の導来圏上のフーリエ・向井自己同値と楕円ホール代数の対称性の関係を扱い、代数幾何学や導来代数幾何学に関連するが、p進コホモロジーやモティーフそのものを主たる対象としては扱っていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "derived algebraic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "滑らかな曲線の外側への拡張の具体的方法"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

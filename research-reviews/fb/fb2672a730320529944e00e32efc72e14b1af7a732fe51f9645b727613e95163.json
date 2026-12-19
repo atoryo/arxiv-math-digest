@@ -1,7 +1,118 @@
 {
+  "arxiv_id": "2612.24303",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "fb2672a730320529944e00e32efc72e14b1af7a732fe51f9645b727613e95163",
+  "comparison_key": "44de1c4031948e30d79647a229e1ae10863bc15e41cd05e66d5b6e69b5bd1a55",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:23.614818+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "a06f2ebd8db416779326f220fa6c480313ef28a8292521a1cc67fd32c2c59b0b",
+  "issues": [],
+  "key": "2612.24303v1",
+  "legacy_input_hash": "3b1596d84cb3a02704d304acf11804957d40d41ea860fce2e99149b57895ad9a",
+  "legacy_key": "c7fcafd5bc34309a5f8da3569b5f30a14028e5dc13a7870aea25ea4c910eb3ab",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24303",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Truncated orbital integrals bound the character for tempered representations of $\\mathbf G(\\mathbb F_{\\ell}((t)))$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b1af99cc613d415c8d9be090cdd9fe70",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.24303",
+    "evidence_spans": [
+      {
+        "end": 306,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that if the truncated orbital integral of a matrix coefficient of a tempered irreducible representation $\\pi$ of a reductive group $G$ with simply connected derived group over a non-Archimedean local field $F$ is in $L^t_{loc}(G)$ then the character of $\\pi$ is in $L^s_{loc}(G)$ for all $s<t$.\n  "
+      }
+    ],
+    "inference": null,
+    "rationale": "非アルキメデス的局所体上の簡約代数群の表現論および軌道積分に関する結果であり、代数幾何学や数論の主要な関心とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
