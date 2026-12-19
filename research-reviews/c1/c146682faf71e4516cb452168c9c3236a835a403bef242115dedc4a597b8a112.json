@@ -1,7 +1,118 @@
 {
+  "arxiv_id": "2612.23174",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "c146682faf71e4516cb452168c9c3236a835a403bef242115dedc4a597b8a112",
+  "comparison_key": "c774bc60887d55553d3e274e2f9ce8a73b7a3ddf89733e495b1d4e55ad4e478a",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:45.624183+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "2f4a5c38cb6693f19892c8bac335b6056ef1ddc3529e8f679012bc692ad5f0df",
+  "issues": [],
+  "key": "2612.23174v1",
+  "legacy_input_hash": "7b9455089a324b9ea958593920f0d193adfba04789a8e18fce3099006671a4ee",
+  "legacy_key": "9018c95334a232afea5f618a4eec2ebbe208ec645f2cafd5770666d0f1076fec",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23174",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "The tale of a universal mock theta function of Gordon and McIntosh and a generating function arising from certain two-color partitions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "805047d153b84977aadeac9689792277",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.23174",
+    "evidence_spans": [
+      {
+        "end": 195,
+        "id": 1,
+        "start": 0,
+        "text": "Zudilin's approach to Ramanujan's claims for radial limits of mock theta functions was to extend the mock theta function to a bilateral series, whose (mock) modular behaviour could be evaluated. "
+      },
+      {
+        "end": 940,
+        "id": 6,
+        "start": 810,
+        "text": "Here we discuss how their speculations compare to what was already in the literature, and we give a new proof of their conjecture."
+      }
+    ],
+    "inference": null,
+    "rationale": "モックテータ関数、二色分割の母関数、およびそのモックモジュラー的振る舞いに関する予想の証明を扱っており、登録関心領域との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

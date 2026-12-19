@@ -1,7 +1,119 @@
 {
+  "arxiv_id": "2612.23071",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "b1fe9fd11f98811747f8ef807ca37af3caf749f3c35a035d3b7148bcd4f68e11",
+  "comparison_key": "c56e05fe6adab92082b96d43742ecfb4fe436d82ef8f295bd02ca574d7693e79",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:45.624183+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "a22d97292e0c4ec8d17886f193fa3367403ccdc2f47960bf8508474c5e9c8a96",
+  "issues": [],
+  "key": "2612.23071v1",
+  "legacy_input_hash": "cbce4a599a962274c5cc57a61665943e5b16f41e171ec8a788f51ce8b75a8904",
+  "legacy_key": "0cc2d927e1d05630d84a3a9aaf8a740671d08713a130124478c35475573269ad",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23071",
+    "categories": [
+      "math.FA",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Asymptotic behavior of the Eta-function",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "805047d153b84977aadeac9689792277",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.23071",
+    "evidence_spans": [
+      {
+        "end": 159,
+        "id": 1,
+        "start": 0,
+        "text": "We consider the Eta-function $\\eta\\left( s\\right) =\\left( 1-2^{1-s}\\right) \\zeta\\left( s\\right) $, where $\\zeta\\left( s\\right) $ is the Riemann Zeta-function. "
+      },
+      {
+        "end": 393,
+        "id": 3,
+        "start": 231,
+        "text": "We compute the order of the Eta-function $\\eta\\left( \\sigma+iT\\right) $ for large $T>0$ in the critical strip $0<\\sigma<1$ and verify the Lindel\\\"{o}f hypothesis."
+      }
+    ],
+    "inference": null,
+    "rationale": "リーマン・ゼータ関数に関連するディリクレのイータ関数の臨界帯における増大度評価およびリンデレーフ予想の検証を扱っており、登録関心領域とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
