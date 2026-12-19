@@ -1,7 +1,159 @@
 {
+  "arxiv_id": "2612.23912",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "059855c9bbc6996d600d00022810fd07c1cce0fd548cf533d921b3815375aedd",
+  "comparison_key": "bbd0a73eff9575373a8468e05a94f3d88c1fa3272fc327c8bb4c4571266d2f1f",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:00:55.761413+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "32231a876aecca9f810a0599e3cb48f5f29e6b1b589fbb665d7d20c7d3747567",
+  "issues": [],
+  "key": "2612.23912v1",
+  "legacy_input_hash": "bf916322ba1fc98a97b46edf743da75accb57c73deab91e3bb7e0fbd6a952a61",
+  "legacy_key": "cba839d6f7e0e884afa5e23018450e1fa4b326af01f3eacd57c63dd8a5fee234",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23912",
+    "categories": [
+      "math.DS",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Integral points on the orbits for endomorphisms of projective spaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "38ccddd09dd440e792daff6460abbdc8",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.23912",
+    "evidence_spans": [
+      {
+        "end": 104,
+        "id": 1,
+        "start": 0,
+        "text": "Let $k$ be a number field and let $S$ be a finite set of places that contains all the archimedean ones. "
+      },
+      {
+        "end": 234,
+        "id": 2,
+        "start": 104,
+        "text": "Suppose $f$ is an endomorphism of $\\mathbb{P}^2$ of degree at least $2$ and $H$ is an irreducible divisor, both defined over $k$. "
+      },
+      {
+        "end": 528,
+        "id": 3,
+        "start": 234,
+        "text": "For any initial point $P \\in \\mathbb{P}^2(k)$ with Zariski dense orbit, we show that there is an integer $r$ such that if the set $$ \\{ m \\in \\mathbb{N}~|~f^{m}(P), f^{m + 1}(P)\\dots, f^{m + r}(P)~\\in R \\}$$ is infinite, then either $H$ is exceptional or $H$ goes through an exceptional point. "
+      },
+      {
+        "end": 689,
+        "id": 5,
+        "start": 601,
+        "text": "These provide generalizations of a weak version of Silverman's result in $\\mathbb{P}^1$."
+      }
+    ],
+    "inference": "ダイナミクスと算術幾何学の交点に位置し、数論的力学系における有理点・整数点問題の一般的な手法を提供する。",
+    "rationale": "代数体上の射影空間の自己準同型における軌道の整数点に関する結果であり、算術幾何学の範囲に含まれる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,0 +1,148 @@
+{
+  "arxiv_id": "2612.24017",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "a7918b7ed3870106ab9e6e6293acf09979adabf36b9567286499b1c0ed80982b",
+  "comparison_key": "a6bea6201c0834492bb57baa9067350b572f6d8b212dec78a6e4e4e77e606910",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:00:55.761413+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "928f140f32ddcbb6b119dd2af3ad404e81491051a4840deab9304f02da1d4794",
+  "issues": [],
+  "key": "2612.24017v1",
+  "legacy_input_hash": "c91fd182552e62773a2deed59a5d3d3abf91df9a0322d15f13cf976c69c7c277",
+  "legacy_key": "f775edc6fbb129d30197a112bd7f7b226fc8d5cf479b525e1bac16b242841697",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24017",
+    "categories": [
+      "math.CT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "title",
+        "points": 65,
+        "terms": [
+          "homological algebra"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "homological algebra"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 65
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 73,
+    "title": "Realization criteria in higher homological algebra",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "38ccddd09dd440e792daff6460abbdc8",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.24017",
+    "evidence_spans": [
+      {
+        "end": 127,
+        "id": 1,
+        "start": 0,
+        "text": "We establish a descent criterion for realizing a $d$-exact category as a $d$-cluster tilting subcategory of an exact category. "
+      },
+      {
+        "end": 391,
+        "id": 2,
+        "start": 127,
+        "text": "For a weakly idempotent complete $(d+2)$-angulated category, we develop a reconstruction method that yields a necessary and sufficient condition for triangulated realizability and a classification of the ambient triangulated categories up to triangle equivalence. "
+      },
+      {
+        "end": 542,
+        "id": 3,
+        "start": 391,
+        "text": "As an application, we give negative answers to three questions of Kvamme on the existence and uniqueness of realizations in higher homological algebra."
+      }
+    ],
+    "inference": null,
+    "rationale": "higher homological algebraにおける圏の実現可能性と再構成法について論じており、算術幾何学やコホモロジー理論との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
