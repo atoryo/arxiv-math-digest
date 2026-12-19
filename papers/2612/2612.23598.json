@@ -46,8 +46,130 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "b5b9a88dc2b34802b31300eede9a9819",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.23598",
+          "assumptions": "$N\\ge3$ は奇数であり、$(m,N)=1$ である。",
+          "background": null,
+          "concepts": [
+            "ヒルベルト保型性 (Hilbert modularity)",
+            "超幾何モティーフ (hypergeometric motive)",
+            "オイラー和合同式 (Euler-sum congruence)",
+            "保型性持ち上げ (modularity lifting)",
+            "二次降下 (quadratic descent)",
+            "Hecke 固有値 (Hecke eigenvalues)"
+          ],
+          "conclusions": "特定のパラメータ条件下でヒルベルト保型性が成立し、自動的に保型的な特殊化に対して正確な有限体超幾何恒等式が得られる。",
+          "japanese_title": "奇数分母を持つ有限体超幾何関数のヒルベルト保型性",
+          "main_results": "ブロック引き下げ基準による保型性の確立、終端レベルへのパスの失敗集合の共通部分である薄い集合を除いた有理パラメータにおけるヒルベルト保型性の証明、明確に決定された3つのCMパラメータを除く非特異なすべての有理パラメータでの保型性の証明、以及びヒルベルト Hecke 固有値の観点からの正確な有限体超幾何恒等式の導出。",
+          "methods": "積分オイラー和合同式、剰余モノドロミー、二次降下 (quadratic descent)、保型性持ち上げ (modularity lifting)",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$N\\ge3$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$(m,N)=1$",
+                "offset": 23
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$HD_{N,m}=(\\{m/N,1-m/N\\};\\{1,1\\})$",
+                "offset": 112
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\Q(\\zeta_N)^+$",
+                "offset": 152
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$3\\parallel N$",
+                "offset": 571
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$5\\parallel N$",
+                "offset": 589
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$N=3\\ell^a$",
+                "offset": 778
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$\\ell>37$",
+                "offset": 795
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "$\\Q(\\zeta_N)^+$ 上の $HD_{N,m}=(\\{m/N,1-m/N\\};\\{1,1\\})$ に付随するランク2超幾何モティーフのヒルベルト modularity (保型性) の研究",
+          "results": [
+            {
+              "assumptions": [
+                "$N\\ge3$ は奇数",
+                "$(m,N)=1$"
+              ],
+              "conclusion": "積分オイラー和合同式、剰余モノドロミー、二次降下 (quadratic descent)、保型性持ち上げ (modularity lifting) を組み合わせることで、自動性に対するブロック引き下げ基準が確立され、下げられたファミリーの有限不変直線被覆によって正確なエッジワイズ剰余失敗局所が記述される。特に $3\\parallel N$ または $5\\parallel N$ の場合、これら終端レベルへのすべてのパスの失敗集合の交わりのように取ることができる有理パラメータの薄い集合の外側でヒルベルト保型性が成り立つ。$N=3\\ell^a$ で $\\ell>37$ が素数の場合、明示的に決定された3つのCMパラメータを除くすべての非特異有理パラメータにおいて保型性が証明される。",
+              "evidence": "An integral Euler-sum congruence compares residual representations whose denominators differ by a complete prime-power factor. Combining this congruence with residual monodromy, quadratic descent and modularity lifting, we establish a block-lowering criterion for automorphy. We describe the exact edgewise residual failure loci by finite invariant-line covers of the lowered family. In particular, if $3\\parallel N$ or $5\\parallel N$, Hilbert modularity holds outside a thin set of rational parameters, which may be taken to be the intersection of the failure sets of all paths to these terminal levels. For $N=3\\ell^a$ with $\\ell>37$ prime, we prove modularity at every nonsingular rational parameter except three explicitly determined CM parameters.",
+              "evidence_span": [
+                169,
+                921
+              ],
+              "methods": [
+                "積分オイラー和合同式",
+                "剰余モノドロミー",
+                "二次降下 (quadratic descent)",
+                "保型性持ち上げ (modularity lifting)"
+              ],
+              "name": "ブロック引き下げ基準とエッジワイズ剰余失敗局所化",
+              "object": "ランク2超幾何モティーフと付随する剰余表現",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "$\\Q(\\zeta_N)^+$ 上の $HD_{N,m}=(\\{m/N,1-m/N\\};\\{1,1\\})$ に付随するランク2超幾何モティーフのヒルベルト保型性",
+          "summary": "本論文では、奇数である $N\\ge3$ および $(m,N)=1$ のもとで、$\\Q(\\zeta_N)^+$ 上の $HD_{N,m}=(\\{m/N,1-m/N\\};\\{1,1\\})$ に付随するランク2超幾何モティーフのヒルベルト保型性を研究している。積分オイラー和合同式、剰余モノドロミー、二次降下 (quadratic descent)、および保型性持ち上げを組み合わせて保型性に対するブロック引き下げ基準を確立し、薄い集合や特定のCMパラメータを除く有理パラメータにおいてヒルベルト保型性を証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "5b6e5b990b8844f188c846f154269b65cba6598c31adacc22f7cbd6a8a0ea206",
+        "generated_at": "2026-12-19T03:03:55.729891+00:00",
+        "input_contract_hash": "9c6965425a7bafc3148489bb6eb6540aad23e9b67b4e5f0587ef6b83fad6838a",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "b5b9a88dc2b34802b31300eede9a9819",
+        "request_tokens": {
+          "candidates_token_count": 1194,
+          "prompt_token_count": 986,
+          "thoughts_token_count": null,
+          "total_token_count": 2180
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
