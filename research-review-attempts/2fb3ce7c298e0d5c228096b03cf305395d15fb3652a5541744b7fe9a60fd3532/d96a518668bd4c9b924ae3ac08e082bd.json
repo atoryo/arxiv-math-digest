@@ -1,0 +1,167 @@
+{
+  "arxiv_id": "2612.23598",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "2fb3ce7c298e0d5c228096b03cf305395d15fb3652a5541744b7fe9a60fd3532",
+  "comparison_key": "1a1cb69bdf899b8e2362f274182c22b46a0135c117a1f2767566ec7c7d693677",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:00:10.062040+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "5842e19c92f4b1a9bfad9784c4771ac11a60dd8cecc0275b0e850d4ca4838996",
+  "issues": [],
+  "key": "2612.23598v1",
+  "legacy_input_hash": "8c93d0afb971d00a10e959886353756add44884f2a103cf314d7a4959d2bbbe4",
+  "legacy_key": "9f572cfb35e9b1140955b7686c9d167487cf97d924d5e8bde26045e6d5a383da",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23598",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motive"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 93,
+    "title": "Hilbert Modularity of Finite-Field Hypergeometric Functions with Odd Denominators",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d96a518668bd4c9b924ae3ac08e082bd",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.23598",
+    "evidence_spans": [
+      {
+        "end": 169,
+        "id": 2,
+        "start": 34,
+        "text": "We study Hilbert modularity of the rank-two hypergeometric motive attached to $HD_{N,m}=(\\{m/N,1-m/N\\};\\{1,1\\})$ over $\\Q(\\zeta_N)^+$. "
+      },
+      {
+        "end": 296,
+        "id": 3,
+        "start": 169,
+        "text": "An integral Euler-sum congruence compares residual representations whose denominators differ by a complete prime-power factor. "
+      },
+      {
+        "end": 445,
+        "id": 4,
+        "start": 296,
+        "text": "Combining this congruence with residual monodromy, quadratic descent and modularity lifting, we establish a block-lowering criterion for automorphy. "
+      },
+      {
+        "end": 922,
+        "id": 7,
+        "start": 774,
+        "text": "For $N=3\\ell^a$ with $\\ell>37$ prime, we prove modularity at every nonsingular rational parameter except three explicitly determined CM parameters. "
+      }
+    ],
+    "inference": "モティーフからガロワ表現を経由してヒルベルト保型形式に至る標準的な数論的枠組みに基づいている。",
+    "rationale": "超幾何モティーフのヒルベルト保型性を扱い、ガロワ表現、保型性リフティング、特殊値などの数論的テーマに深く関わる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "motives",
+        "role": "main"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
