@@ -1,7 +1,162 @@
 {
+  "arxiv_id": "2612.23435",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "f2d6b45f0d0798e734f601deb330844ee106bb0f7f287147326f86319207999a",
+  "comparison_key": "0d41a8a5ca2a326f04248934d3646eb7fea503efa23373a0a1c87babe5734bc7",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:00:21.464793+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "4134b3e4d3bab34bc44a9b1543d78ecebd0fd78f75600e89b4dbb22bcfffbb2f",
+  "issues": [],
+  "key": "2612.23435v1",
+  "legacy_input_hash": "150fc241750279983f5eda1e6304e7a58f32d18ff7cb6d581693cc3c0841a7df",
+  "legacy_key": "b7b8287569369f0a59f4ac677798c45801dddcc2db572493eb3501834b6c1d3a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23435",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Density of Minimal Integral Mahler Measures in Even Degree Number Fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "2f323c0efcf84227aaf69671c6492703",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.23435",
+    "evidence_spans": [
+      {
+        "end": 109,
+        "id": 1,
+        "start": 0,
+        "text": "Let $M(\\mathcal{O}_K)$ be the minimal integral Mahler measure of the number field $K$ of discriminant $D_K$. "
+      },
+      {
+        "end": 333,
+        "id": 2,
+        "start": 109,
+        "text": "For every even $d>2$ we show that assuming the ABC conjecture, there are infinitely many number fields $K$ of degree $d$ such that $\\log M(\\mathcal{O}_K)/\\log|D_K|$ realizes a dense subset of the interval $[2/(3d-2), 1/d]$. "
+      },
+      {
+        "end": 435,
+        "id": 3,
+        "start": 333,
+        "text": "This density result is the first of its kind, except for a result about quartic fields by the authors."
+      }
+    ],
+    "inference": "代数的数論における数体の分布や Mahler 測度を扱っており、数論的幾何学や代数的数論の範囲に属します。",
+    "rationale": "数体の最小整数 Mahler 測度に関する ABC 予想の下での密度結果を証明しています。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "ABC予想の仮定を除いた無条件の結果への拡張可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

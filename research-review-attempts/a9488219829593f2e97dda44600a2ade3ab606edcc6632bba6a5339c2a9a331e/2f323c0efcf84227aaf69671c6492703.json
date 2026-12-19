@@ -1,0 +1,145 @@
+{
+  "arxiv_id": "2612.23399",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "a9488219829593f2e97dda44600a2ade3ab606edcc6632bba6a5339c2a9a331e",
+  "comparison_key": "b462a1337a45dd326b1345e2a8053cf71b10df5102eef687d9b74e1b8608e434",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:00:21.464793+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "f701642d79bf6fa527303b257c899228e3c1f406eb5aec612779cee50173576b",
+  "issues": [],
+  "key": "2612.23399v1",
+  "legacy_input_hash": "c43e2dc4f41df206eff2251c2002cde00f85dcb77c5fd3c9b7ba1e970c4c7548",
+  "legacy_key": "fbf72bb76526494a96c19c02fc7d5d2faed8c78d1a92af5d1f3c813b793f446f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23399",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Boundedness of $\\varepsilon$-klt del Pezzo surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2f323c0efcf84227aaf69671c6492703",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.23399",
+    "evidence_spans": [
+      {
+        "end": 87,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that $\\epsilon$-lc weak del Pezzo surfaces over an F-finite field are bounded."
+      }
+    ],
+    "inference": "代数幾何学の一般論や双有理幾何学の手法に寄与する可能性がありますが、p進コホモロジーやモティーフなどの主要関心との直接の接続は示されていません。",
+    "rationale": "F-有限体上のΕ-lc weak del Pezzo 曲面の有界性を証明しており、代数幾何学の特定対象に関する主要結果を含みます。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "F-有限体上の有界性証明が正標数のp進コホモロジーや変形理論に応用できるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
