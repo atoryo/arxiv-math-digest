@@ -1,7 +1,125 @@
 {
+  "arxiv_id": "2612.24147",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2ae7ac7d23adbd5372dfac4d1459284a40d9f52dc62683df0f1ec5a305e5b142",
+  "comparison_key": "d8369c9408960fb677ff5b43c97944789d4baea951fe31cafde08210747830c4",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:12.224417+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "79129cfc534846d443bd3aea5bcc1a258b45c004036e49e23b8dfd4de68cdc75",
+  "issues": [],
+  "key": "2612.24147v1",
+  "legacy_input_hash": "392d711f2e11287f46b715d686dcee8b5615b9d7dfd129a462523a20555fef91",
+  "legacy_key": "7559a993b66f41ad35cfde9590422d7b00ce07ebe3516688a40415d9b8a07505",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24147",
+    "categories": [
+      "math.DS"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Rauzy induction on multi-intervals and pseudo-Anosov maps",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "72a1153450e2425484184fe0aeabcec2",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.24147",
+    "evidence_spans": [
+      {
+        "end": 243,
+        "id": 1,
+        "start": 0,
+        "text": "We develop a theory of Rauzy induction on a union of intervals and we show that it can be used to produce all affine pseudo-Anosov maps on translation surfaces in any connected component of strata of the moduli space of Abelian differentials. "
+      },
+      {
+        "end": 363,
+        "id": 2,
+        "start": 243,
+        "text": "We also show that pseudo-Anosov maps having a small normalized stretch factors play a special role in this construction."
+      }
+    ],
+    "inference": null,
+    "rationale": "モジュライ空間やアーベル微分のストラタに言及はあるが、代数幾何や数論的コホモロジーとは無関係な力学系・翻訳面上の擬Anosov写像に関する結果である。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

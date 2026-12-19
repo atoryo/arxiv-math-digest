@@ -1,0 +1,132 @@
+{
+  "arxiv_id": "2612.23677",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "9152b60ab012165b63bb6cecb6827ba74c01cbfe0dd61fef8275e6e63125d229",
+  "comparison_key": "ecb4a1713b19e788abfdec88489084a005e8ff7b49294942061625b77b1e3680",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:12.224417+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "cca027b525982fb60a0918350b01ee182c5b303d795e3e04151dcf0b3c5562f9",
+  "issues": [],
+  "key": "2612.23677v1",
+  "legacy_input_hash": "b5bc5c15b2341537fd449703a157072ea84d605dadbdf9748cacadfdde2787c4",
+  "legacy_key": "d14aea2add4dd5cb617bc29f7db501794a7f70e508c1cb665daaa448edd72e59",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23677",
+    "categories": [
+      "math.DS"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Unbounded Section Indices and Stabilizer Abelianizations in Iterated Monodromy",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "72a1153450e2425484184fe0aeabcec2",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.23677",
+    "evidence_spans": [
+      {
+        "end": 301,
+        "id": 2,
+        "start": 67,
+        "text": "We prove that if the first-level section indices of its geometric iterated monodromy group are unbounded, then at some fixed level the abelianization orders of the pointwise stabilizers tend to infinity in the finite-level quotients. "
+      },
+      {
+        "end": 451,
+        "id": 3,
+        "start": 301,
+        "text": "Equivalently, if every open subgroup of the closed geometric iterated monodromy group has finite continuous abelianization, then the group is branch. "
+      },
+      {
+        "end": 594,
+        "id": 4,
+        "start": 451,
+        "text": "Over a number field, the result gives the converse to Fari\\~na-Asategui's finiteness theorem for the constants in the iterated splitting tower."
+      }
+    ],
+    "inference": null,
+    "rationale": "力学系・反復モノドロミー群の性質を扱っており、数論やコホモロジー理論との接点は示されていない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
