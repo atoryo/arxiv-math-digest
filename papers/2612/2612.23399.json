@@ -47,8 +47,93 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "8368339578214befb9a4b0f2877cb836",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.23399",
+          "assumptions": "F-有限体上であること ($\\epsilon$-lc weak del Pezzo surfaces over an F-finite field)",
+          "background": null,
+          "concepts": [
+            "デル・ペッツォ曲面 (del Pezzo surfaces)",
+            "有界性 (boundedness)",
+            "F-有限体 (F-finite field)"
+          ],
+          "conclusions": "有界であること (are bounded)",
+          "japanese_title": "$\\varepsilon$-klt デル・ペッツォ曲面の有界性",
+          "main_results": "F-有限体上の $\\epsilon$-lc 弱デル・ペッツォ曲面が有界であることを証明した。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "title",
+                "latex": "$\\varepsilon$",
+                "offset": 15
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$\\epsilon$",
+                "offset": 14
+              }
+            },
+            "unknowns": {
+              "added": {
+                "methods": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "F-有限体上であること (over an F-finite field)"
+              ],
+              "conclusion": "有界であること (are bounded)",
+              "evidence": "We prove that $\\epsilon$-lc weak del Pezzo surfaces over an F-finite field are bounded.",
+              "evidence_span": [
+                0,
+                87
+              ],
+              "methods": [],
+              "name": "有界性定理",
+              "object": "$\\epsilon$-lc 弱デル・ペッツォ曲面 ($\\epsilon$-lc weak del Pezzo surfaces)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "$\\epsilon$-lc 弱デル・ペッツォ曲面 ($\\epsilon$-lc weak del Pezzo surfaces)",
+          "summary": "本論文では、F-有限体上の $\\epsilon$-lc 弱デル・ペッツォ曲面が有界であることを証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "296a72830824387f0b20839466f7ffaa356659018bb7500deb7d846906ac1f58",
+        "generated_at": "2026-12-19T03:04:06.563460+00:00",
+        "input_contract_hash": "9a70cfdaad94538f4e23dc9399e47e8d41b85cd8aec4d7bc4acbffb7f7fe8f59",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "8368339578214befb9a4b0f2877cb836",
+        "request_tokens": {
+          "candidates_token_count": 533,
+          "prompt_token_count": 583,
+          "thoughts_token_count": null,
+          "total_token_count": 1116
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
