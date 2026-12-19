@@ -1,0 +1,170 @@
+{
+  "arxiv_id": "2612.23333",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "88bbcaabed5dc5cb4a859d962d0ce661b90ed98277084b78ab0fc7e9716efa64",
+  "comparison_key": "d3bc4a6f3221bebe52c2de03669006f9bbc571dd33e97b011f227ad42e40afd9",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:03:08.720562+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "27512c566d18c62612adcc2709a4cff3b512dc78c50404ee1b2f8ec24fd1fdd2",
+  "issues": [],
+  "key": "2612.23333v1",
+  "legacy_input_hash": "f3124351ddb81e2820a156d12ff23f6d4bf47a266bd41fa50429405d64fa99e5",
+  "legacy_key": "17791b1fa364ee2f19dde37ceac2560fe0a8ddd16b07e1111e1917af0a0c8fd1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23333",
+    "categories": [
+      "math.AG",
+      "math.DS",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Invariant subvarieties, reflection groups, and non-abelian Hodge theory",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "265cd0e4a4264d619992788142460761",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        7
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        7,
+        8,
+        11
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        6,
+        7,
+        8
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        6,
+        7,
+        8
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.23333",
+    "evidence_spans": [
+      {
+        "end": 204,
+        "id": 1,
+        "start": 0,
+        "text": "We construct two new invariant subvarieties for the $\\mathrm{GL}_2^+(\\mathbb{R})$-action on strata of abelian differentials, which are related to the reflection groups $W(F_4)$ and $W(H_3)$ respectively. "
+      },
+      {
+        "end": 653,
+        "id": 2,
+        "start": 204,
+        "text": "As a result, we obtain an algebraic surface, which we call the \\emph{Desboves locus}, inside $\\mathscr M_{3, 4}$ which is totally geodesic for the Teichm\\\"uller metric, contains a dense set of new primitive Teichm\\\"uller curves, and whose universal cover is not isomorphic to any Teichm\\\"uller space; it is analogous to the flex locus in $\\mathscr M_{1,3}$ discovered by McMullen--Mukamel--Wright, which is related to the reflection group $W(G_2)$. "
+      },
+      {
+        "end": 1083,
+        "id": 6,
+        "start": 1031,
+        "text": "Our motivations come from non-abelian Hodge theory. "
+      },
+      {
+        "end": 1278,
+        "id": 7,
+        "start": 1083,
+        "text": "Indeed, we conjecture that the flex and Desboves loci are loci where the character variety contains extra \\emph{motivic subvarieties}, or, more concretely, extra \\emph{non-abelian Hodge cycles}. "
+      },
+      {
+        "end": 1549,
+        "id": 8,
+        "start": 1278,
+        "text": "This has consequences on the bi-algebraicity and the Weil--Petersson geometry of the flex and Desboves loci: for example, the flex and Desboves loci are conjecturally the first Weil--Petersson totally geodesic subvarieties which do not come from a covering construction. "
+      },
+      {
+        "end": 1819,
+        "id": 11,
+        "start": 1745,
+        "text": "Finally, we state several conjectures on general non-abelian Hodge cycles."
+      }
+    ],
+    "inference": "非可換ホッジ理論を通じてキャラクター多様体上のモチーフ的副多様体や非可換Hodgeサイクルを考察しており、モティーフや算術的幾何学の視点と接続する。",
+    "rationale": "アベリア微分のモジュライ上の不変部分多様体とタイヒミュラー曲線の構成を主結果としつつ、非可換ホッジ理論やモチーフ的副多様体、非可換ホッジ・サイクルに関する予想を動機づけおよび中心的考察対象に据えているため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "motives",
+        "role": "supporting"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "非可換Hodgeサイクルやモチーフ的副多様体の存在予想が証明された場合、モチーフ理論や算術的幾何学への寄与度が大きく高まる。",
+    "unknowns": [
+      "非可換Hodgeサイクルの正確な定義とモチーフとの結びつき",
+      "Desboves locus等における数値的証拠の理論的証明の範囲"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
