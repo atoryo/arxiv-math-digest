@@ -1,7 +1,155 @@
 {
+  "arxiv_id": "2612.24252",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "4a12cb0eb5c072b4572b287440e8666efc449692886c2b898b0ce54265ac9ca0",
+  "comparison_key": "32fa386b019a646f03e4161ef4405199bd60e42e47449053fbd910485002a39e",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:01:50.169740+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "41cb6ab7451d0860e037aee6b0d57899c4f2d919d87d02a24d0e33dac54a8e55",
+  "issues": [],
+  "key": "2612.24252v1",
+  "legacy_input_hash": "7c1f2901651ad470fc037db3db16d6ae277ad804f197e4626b3a0829228f8aaa",
+  "legacy_key": "b726b6e74f25eb54d7aa4638627866fe7caa03e1f9cfa15faa7f5f612a4d5f88",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24252",
+    "categories": [
+      "math.KT",
+      "math.OA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.KT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Decay rate and the Baum-Connes conjecture for high rank cocompact lattices",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "42a5698b48584e8993ab7bd0ae0b63fe",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        9
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.24252",
+    "evidence_spans": [
+      {
+        "end": 153,
+        "id": 1,
+        "start": 0,
+        "text": "We prove the Baum--Connes conjecture for cocompact lattices in Lie groups with finitely many connected components whose identity component is reductive. "
+      },
+      {
+        "end": 371,
+        "id": 2,
+        "start": 153,
+        "text": "More generally, we prove the conjecture for cocompact lattices in finite products whose factors are such Lie groups or algebraic groups over nonarchimedean local fields whose algebraic identity component is reductive. "
+      },
+      {
+        "end": 675,
+        "id": 4,
+        "start": 486,
+        "text": "In particular, these products may include factors $\\mathrm{SL}_n(\\mathbb R)$, $\\mathrm{GL}_n(\\mathbb R)$, $\\mathrm{SL}_n(\\mathbb Q_p)$ and $\\mathrm{GL}_n(\\mathbb Q_p)$ for every prime $p$. "
+      },
+      {
+        "end": 1552,
+        "id": 9,
+        "start": 1231,
+        "text": "We then prove that, for any finitely generated group $\\Gamma$ whose decay rate vanishes along a sequence of radii that go to infinity, the inclusion of the maximal unconditional completion of the group algebra $\\mathbb C[\\Gamma]$ into the reduced group $C^*$-algebra $C_r^*(\\Gamma)$ induces an isomorphism on $K$-theory. "
+      }
+    ],
+    "inference": null,
+    "rationale": "非アルキメデス的局所体の代数群における格子に対するBaum-Connes予想の証明を扱っており、代数的数論や局所体の文脈がわずかに含まれるが、主結果は作用素代数とK理論の分野である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

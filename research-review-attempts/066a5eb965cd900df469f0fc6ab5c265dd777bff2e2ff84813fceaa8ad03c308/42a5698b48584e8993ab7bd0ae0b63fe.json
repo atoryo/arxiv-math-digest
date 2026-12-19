@@ -1,0 +1,147 @@
+{
+  "arxiv_id": "2612.23562",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "066a5eb965cd900df469f0fc6ab5c265dd777bff2e2ff84813fceaa8ad03c308",
+  "comparison_key": "238d54338f966a0f9c6e1faffec34af637b1d08947014eb6b798eaebbb823463",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:01:50.169740+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "06093d6e514b2aa95e029d586c59362847744f769c142bc4f3d9309557d28100",
+  "issues": [],
+  "key": "2612.23562v1",
+  "legacy_input_hash": "6b09b372f52998355d3e674f0db27f50d10a7d5de3f3a3e26295d3a086cd9a6a",
+  "legacy_key": "e79250a118df52efc53503b2ec6215f6d845b91306ad50f3de9ba167a485c980",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23562",
+    "categories": [
+      "math.AG",
+      "math.CO",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Unicuspidal curves and cluster exchange graphs",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "42a5698b48584e8993ab7bd0ae0b63fe",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.23562",
+    "evidence_spans": [
+      {
+        "end": 314,
+        "id": 2,
+        "start": 174,
+        "text": "In this paper we consider the important special subclass of unicurves, and we show that they are naturally classified via cluster algebras. "
+      },
+      {
+        "end": 543,
+        "id": 3,
+        "start": 314,
+        "text": "For a broad class of rational surfaces, including most del Pezzo surfaces, we first show that the possible combinatorial types of unicurves (i.e. cusp type and homology class) coincide in the symplectic and algebraic categories. "
+      },
+      {
+        "end": 753,
+        "id": 4,
+        "start": 543,
+        "text": "We then associate a quiver to each such surface, and we show that these types correspond bijectively to its cluster variables, in such a way that the cluster exchange graph encodes their intersection patterns. "
+      }
+    ],
+    "inference": null,
+    "rationale": "代数幾何学の一部であるdel Pezzo曲面におけるユニカーブとクラスター代数の関係を扱っており、代数幾何学とわずかな接点はあるものの、p進コホモロジーやモティーフなどの主要関心とは直接的なつながりがない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
