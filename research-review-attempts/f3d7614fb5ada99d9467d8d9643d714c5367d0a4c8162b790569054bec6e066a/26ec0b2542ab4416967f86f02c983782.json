@@ -1,0 +1,126 @@
+{
+  "arxiv_id": "2612.24828",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "f3d7614fb5ada99d9467d8d9643d714c5367d0a4c8162b790569054bec6e066a",
+  "comparison_key": "ba472dede5d91646211efea014484f560e96edf0cec62e0d9fa0bcb9f126c021",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:34.794776+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "a7b5aa961e255e7755bb1ba72fde4f61772d388710b7d83e196bd65c0669c1f3",
+  "issues": [],
+  "key": "2612.24828v1",
+  "legacy_input_hash": "abe112a1ff5a8cb258112c35839cbe288aca13d25bcfad7d080670642eefb6b2",
+  "legacy_key": "d2e353610cc8beeceafc296008d63f10d1b08903a20e3ffd30ac83fd0cfd990d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24828",
+    "categories": [
+      "cs.PL",
+      "math.LO"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "category theory"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 51,
+    "title": "Expanding Universes \\`a la Tarski",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "26ec0b2542ab4416967f86f02c983782",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.24828",
+    "evidence_spans": [
+      {
+        "end": 195,
+        "id": 1,
+        "start": 0,
+        "text": "This work examines the problem of modelling type theory in type theory, in a way that is extensible, and how one can go about proving that a universe of types has certain algebraic structures.\n  "
+      },
+      {
+        "end": 613,
+        "id": 2,
+        "start": 195,
+        "text": "In doing so, we break the problem into three the following parts:\n  (1) Using category theory to express generic sufficient criteria for when well-founded induction can be used to show an object has some algebraic structure\n  (2) Using descriptions of inductive recursive datatypes to make a sized notion of Universe \\`a la Tarski Tarski, and showing that this makes it a candidate for the generic construction in (1)."
+      }
+    ],
+    "inference": null,
+    "rationale": "型理論における型の宇宙（universe）のモデリングと代数的構造に関する研究であり、算術幾何学や代数幾何学の対象とは直接関係しない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

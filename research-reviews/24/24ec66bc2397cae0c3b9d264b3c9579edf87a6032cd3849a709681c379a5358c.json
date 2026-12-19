@@ -1,7 +1,128 @@
 {
+  "arxiv_id": "2612.24995",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "24ec66bc2397cae0c3b9d264b3c9579edf87a6032cd3849a709681c379a5358c",
+  "comparison_key": "6bca453c0c040ecafa76cab1e1cb74649ce809d48dd2aa24d9d3e6e6a5528015",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
   "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:34.794776+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "e738a9f42f0db3fdea9b108b7448ffab1418fc654a8af87f9a0b073eefb1eb8c",
+  "issues": [],
+  "key": "2612.24995v1",
+  "legacy_input_hash": "ead85eae3ab1f3ded2a4a6911984352e41c4b73e777d9479e18f504b7caa44ef",
+  "legacy_key": "acaac0c481ea15c674c26e6fb05d06e06dbee4e22a1c2e325f8decd54025cfca",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24995",
+    "categories": [
+      "math.QA",
+      "math.RA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "monoidal category"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.RA"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 59,
+    "title": "An absolute construction of $\\mathbb{N}$-graded algebras",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "26ec0b2542ab4416967f86f02c983782",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.24995",
+    "evidence_spans": [
+      {
+        "end": 366,
+        "id": 1,
+        "start": 0,
+        "text": "In terms of holomorphic polynomials, Banica and Bichon's operation $X\\mapsto X^{\\{w\\}}$ has a broad generalization if applied to $\\mathbb{T}$-invariant closed nc subspaces $X\\subseteq S^{n-1}_{\\mathbb{C},+}$: In absolutely any symmetric monoidal category $\\mathbf{V}$ there is a family of analogous \"liberation functors\" indexed by $w\\in\\mathbb{N}\\backslash \\{0\\}$. "
+      },
+      {
+        "end": 569,
+        "id": 2,
+        "start": 366,
+        "text": "At the heart of the construction is an endofunctor $\\mathfrak{L}_{w,\\mathbf{V}}$ of the category of $\\mathbb{N}$-graded monoid objects in $\\mathbf{V}$ or, geometrically, of nc affine $\\mathbf{V}$-cones. "
+      }
+    ],
+    "inference": null,
+    "rationale": "非可換代数や対称モノダル圏における自由構成・加群複体の構成が扱われており、算術幾何学やコホモロジー理論との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
