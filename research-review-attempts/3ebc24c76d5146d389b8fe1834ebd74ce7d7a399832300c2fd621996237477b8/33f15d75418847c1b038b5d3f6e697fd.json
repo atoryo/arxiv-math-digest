@@ -1,0 +1,150 @@
+{
+  "arxiv_id": "2612.23500",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "3ebc24c76d5146d389b8fe1834ebd74ce7d7a399832300c2fd621996237477b8",
+  "comparison_key": "442a7468fa9dbdd384c7c8fdb65a0e35fa71ac9cf6209ea524198342f1d927eb",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:01.623962+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "f3fcd9abee64c33eb16fc0573d3956333701ac4048f51d26a2875037caedd149",
+  "issues": [],
+  "key": "2612.23500v1",
+  "legacy_input_hash": "67f6771c3c66a76ce7e6ce3f42551a85adbc642d555c88b4432d1b71153f12b0",
+  "legacy_key": "7d7a65c375638093ea3d3f403788cdd7a74f452e9c7d0a3f86729d7743d61028",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23500",
+    "categories": [
+      "math.AT",
+      "math.CT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "The grouplike part of a stable oriented category",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "33f15d75418847c1b038b5d3f6e697fd",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5,
+        11
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        11
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        11
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.23500",
+    "evidence_spans": [
+      {
+        "end": 213,
+        "id": 1,
+        "start": 0,
+        "text": "Stable oriented categories are Gray-enriched analogues of stable $(\\infty,1)$-categories: their morphism objects are $(\\infty,\\infty)$-categories, and their morphisms can be added but, in general, not subtracted. "
+      },
+      {
+        "end": 525,
+        "id": 3,
+        "start": 257,
+        "text": "We land back in ordinary stable homotopy theory: the grouplike objects, those whose identity morphisms have additive inverses, form the largest full oriented subcategory arising from a stable $(\\infty,1)$-category, and morphism objects into or out of them are spaces. "
+      },
+      {
+        "end": 701,
+        "id": 5,
+        "start": 591,
+        "text": "When the grouplike inclusion has both oriented adjoints, as in the presentable case, we obtain a recollement. "
+      },
+      {
+        "end": 1444,
+        "id": 11,
+        "start": 1287,
+        "text": "For a rig $R$, the grouplike part of its derived oriented category is the unbounded derived category of the additive group-completion ring $R^{\\mathrm{gp}}$."
+      }
+    ],
+    "inference": "高次圏論およびホモトピー論の手法として、将来的に安定ホモトピー的枠組みやK理論・非可換幾何への応用が推測される。",
+    "rationale": "安定向き付け圏の群的部分について、安定ホモトピー論やリグ上の導来向き付け圏における性質を論じており、算術幾何やコホモロジー理論との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "リグの導来圏や向き付け圏の構造が、モティーフや代数的K理論の枠組みにどのように接続されるかの明示があれば評価が上がる。",
+    "unknowns": [
+      "安定向き付け圏と通常の安定infty-圏との詳細な対応関係"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

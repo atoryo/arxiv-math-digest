@@ -1,0 +1,149 @@
+{
+  "arxiv_id": "2612.23965",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "d0b59c56016fc5c88e59de43ec220d1d8cff4bad439dbe007a2892c0bad81e0b",
+  "comparison_key": "93b4e54a06c7cb7bb25bc124edffe9ff5f7062f3acc54393594808b1ba120b58",
+  "data_commit": "158f1e0041f17a7949a40a3a3f3edb0f8e7db34b",
+  "day": "2026-12-18",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-19T03:02:01.623962+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "c0f39ba899c7196fc61b8dd38d1ee480c9f6fc15948d1234284d243c08cb9dfd",
+  "issues": [],
+  "key": "2612.23965v1",
+  "legacy_input_hash": "64af97f4c6d955725617ef67214e8e93d49abbdb9e1abd13b4515d115487a91e",
+  "legacy_key": "140d0dd75c1c9d093e3e7a8391d310b3fa3c75c88cf7f6dd9edfbfbf8338e026",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23965",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-19T02:59:51.208436+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "title",
+        "points": 65,
+        "terms": [
+          "derived categories"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 65
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 65,
+    "title": "Bounded $n$-derived categories of $n$-abelian categories",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "33f15d75418847c1b038b5d3f6e697fd",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.23965",
+    "evidence_spans": [
+      {
+        "end": 96,
+        "id": 1,
+        "start": 0,
+        "text": "We introduce an intrinsic notion of a bounded $n$-derived category for an $n$-abelian category. "
+      },
+      {
+        "end": 290,
+        "id": 3,
+        "start": 154,
+        "text": "For $n\\geq2$, we prove that such a category exists precisely when the canonical abelian envelope has homological dimension at most $n$. "
+      },
+      {
+        "end": 393,
+        "id": 4,
+        "start": 290,
+        "text": "When it exists, it is unique up to $(n+2)$-angulated equivalence compatible with the stalk embeddings. "
+      }
+    ],
+    "inference": "ホモ代数的な枠組みの一般化であり、将来的に高次ホモロジー代数や派生代数幾何への応用が期待される可能性はあるが、Abstractから直接の接続は読み取れない。",
+    "rationale": "n-アーベル圏に対する有界n-派生圏の概念とその存在条件・一意性を論じており、代数幾何学や数論の主要対象との直接的接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "n-アーベル圏の理論が代数幾何やスキーム上の導来圏の文脈にどう結びつくかの記述があれば評価が変わる。",
+    "unknowns": [
+      "n-アーベル圏の具体例と既存の代数幾何的圏との関係"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
