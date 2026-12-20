@@ -749,6 +749,54 @@
     },
     "b587fe75fbf54ba285e8be4a85899e54": {
       "day": "2026-12-19",
+      "diagnostic": {
+        "finish_reason": "STOP",
+        "issues": [],
+        "outcomes": {
+          "2612.19268v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "characters": 181,
+                "code": "non_japanese_summary",
+                "japanese_characters": 0,
+                "path": [
+                  "papers",
+                  1,
+                  "rationale"
+                ],
+                "whitespace_only": false
+              }
+            ],
+            "reason": "non_japanese_summary",
+            "regenerated": false,
+            "status": "failed"
+          },
+          "2612.21845v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "characters": 170,
+                "code": "non_japanese_summary",
+                "japanese_characters": 0,
+                "path": [
+                  "papers",
+                  0,
+                  "rationale"
+                ],
+                "whitespace_only": false
+              }
+            ],
+            "reason": "non_japanese_summary",
+            "regenerated": false,
+            "status": "failed"
+          }
+        },
+        "reason": "non_japanese_summary",
+        "request_id": "b587fe75fbf54ba285e8be4a85899e54",
+        "retry_of": null
+      },
+      "finished_at": "2026-12-20T03:02:15.934372+00:00",
       "ids": [
         "2612.21845v1",
         "2612.19268v1"
@@ -756,10 +804,17 @@
       "manual_from": {},
       "mode": "research_review",
       "model": "gemini-3.5-flash-lite",
+      "reason": "non_japanese_summary",
       "reserved_input": 13636,
       "retry_of": null,
-      "status": "reserved",
-      "timestamp": 1797735732.691728
+      "status": "failed",
+      "timestamp": 1797735732.691728,
+      "tokens": {
+        "candidates_token_count": 545,
+        "prompt_token_count": 2942,
+        "thoughts_token_count": null,
+        "total_token_count": 3487
+      }
     },
     "d505f92b2ffa4eb1a5da298e08d26bec": {
       "day": "2026-12-19",
