@@ -45,8 +45,155 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "5545197abd634fd089662ebbdd5ee8f9",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.21650",
+          "assumptions": "$K$ は完全剰余体を伴う混合標数 $(0,p)$ の完備離散付値体である。",
+          "background": null,
+          "concepts": [
+            "$p$ 進ホッジ理論 (p-adic Hodge theory)",
+            "滑らかな固有カテゴリ (smooth proper categories)",
+            "位相的巡回ホモロジー (topological cyclic homology)",
+            "de Rham 表現 (de Rham representations)",
+            "非可換ホッジ・テイト分解 (noncommutative Hodge-Tate decomposition)"
+          ],
+          "conclusions": null,
+          "japanese_title": "カテゴリの p 進周期",
+          "main_results": "滑らかな固有 K 線形カテゴリに対し、特定のホモロジー群が de Rham 表現であることを証明し、非可換ホッジ・テイト分解を得た。また、先行研究の結晶的表現が一般ファイバーのみに依存することの別証明を与えた。",
+          "methods": "Scholze の洗練された位相的巡回ホモロジー (refined topological cyclic homology) および Efimov の局所化モチーフの剛性 (rigidity of localizing motives) を用いる。",
+          "prior_work": "以前の研究で、位相的負巡回ホモロジー上の Breuil-Kisin 加群構造を用いて、滑らかな固有 $\\mathcal{O}_K$ 線形カテゴリに $G_K$ の結晶的表現を対応づけた。",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 24
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 80
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$(0,p)$",
+                "offset": 146
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$G_K$",
+                "offset": 241
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal{O}_K$",
+                "offset": 264
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 438
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 578
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal{T}$",
+                "offset": 598
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$\\pi_i L_{K(1)}\\mathrm{TC}^{\\mathrm{ref}}(\\mathcal{T}_C;\\mathbf{Z}_p)[1/p]$",
+                "offset": 638
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$G_K$",
+                "offset": 745
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{HP}_i(\\mathcal{T}/K)$",
+                "offset": 813
+              }
+            },
+            "unknowns": {
+              "added": {},
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_006]]"
+            ]
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "$K$ は完全剰余体を伴う混合標数 $(0,p)$ の完備離散付値体である",
+                "$\\mathcal{T}$ は滑らかな固有 $K$ 線形カテゴリである"
+              ],
+              "conclusion": "群 $\\pi_i L_{K(1)}\\mathrm{TC}^{\\mathrm{ref}}(\\mathcal{T}_C;\\mathbf{Z}_p)[1/p]$ は $G_K$ の de Rham 表現であり、その de Rham モジュールは負巡回ホモロジーから得られるホッジフィルトレーションを備えた周期巡回ホモロジー群 $\\mathrm{HP}_i(\\mathcal{T}/K)$ である。",
+              "evidence": "For a smooth proper $K$-linear category $\\mathcal{T}$, we prove that the groups $\\pi_i L_{K(1)}\\mathrm{TC}^{\\mathrm{ref}}(\\mathcal{T}_C;\\mathbf{Z}_p)[1/p]$ are de Rham representations of $G_K$ whose de Rham modules are the periodic cyclic homology groups $\\mathrm{HP}_i(\\mathcal{T}/K)$ with the Hodge filtration coming from negative cyclic homology.",
+              "evidence_span": [
+                558,
+                907
+              ],
+              "methods": [
+                "Scholze の洗練された位相的巡回ホモロジーを用いる",
+                "Efimov の局所化モチーフの剛性を用いる"
+              ],
+              "name": "de Rham 表現としての証明",
+              "object": "滑らかな固有 $K$ 線形カテゴリ $\\mathcal{T}$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "以前の研究の結晶的表現は一般ファイバーのみに依存する。",
+              "evidence": "We also give an independent proof of a result mentioned by Scholze in his talk in Bonn in September 2024: the crystalline representations of our earlier work depend only on the generic fibre.",
+              "evidence_span": [
+                1010,
+                1201
+              ],
+              "methods": [],
+              "name": "結晶的表現の一般ファイバー依存性に関する別証明",
+              "object": "以前の研究における結晶的表現",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "滑らかな固有カテゴリに対する p 進ホッジ理論",
+          "summary": "本論文では、混合標数の完備離散付値体上において、Scholze の洗練された位相的巡回ホモロジーと Efimov の局所化モチーフの剛性を用いて、滑らかな固有 K 線形カテゴリに対する p 進ホッジ理論を展開している。滑らかな固有 K 線形カテゴリに対し、対応する群が de Rham 表現であり、その de Rham モジュールが負巡回ホモロジーからのホッジフィルトレーションを持つ周期巡回ホモロジー群であることを証明し、その結果として Hochschild ホモロジーの言葉で非可換ホッジ・テイト分解を得ている。さらに、以前の研究で得られた結晶的表現が一般ファイバーのみに依存するという結果の独立な証明を与えている。",
+          "summary_schema_version": 2,
+          "unknowns": [],
+          "version": 1
+        },
+        "content_hash": "3b256b80cd96ba175ade2b0b85c6993cc69c08c3f53ce2070684035181cde8c3",
+        "generated_at": "2026-12-20T03:03:03.341111+00:00",
+        "input_contract_hash": "db74e7a6b410d258c077af4f34d73b4f48eb2980dc839897b3f2c334396a1422",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "5545197abd634fd089662ebbdd5ee8f9",
+        "request_tokens": {
+          "candidates_token_count": 1138,
+          "prompt_token_count": 1060,
+          "thoughts_token_count": null,
+          "total_token_count": 2198
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
