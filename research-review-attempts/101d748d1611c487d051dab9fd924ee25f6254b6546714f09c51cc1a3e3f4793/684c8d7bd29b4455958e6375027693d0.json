@@ -1,0 +1,134 @@
+{
+  "arxiv_id": "2612.22357",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "101d748d1611c487d051dab9fd924ee25f6254b6546714f09c51cc1a3e3f4793",
+  "comparison_key": "f0b1f0631c7d8fc7f51f33e92310ac844a5922e950cf5c4e92b1838b1be0eca5",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
+  "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:00:04.917566+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "8ae3ede85bb28fced9ab9cb493877dcff3de11dc6a32b050ac5046a2da271da9",
+  "issues": [],
+  "key": "2612.22357v1",
+  "legacy_input_hash": "920df740662ceec957504fa2ec2191743e2d426128b1041c56435b53728c25b5",
+  "legacy_key": "cd946daa7c85747f127a9f4344a4c37f63cc2993ba93d3b784a1284fda96a4f6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.22357",
+    "categories": [
+      "math.GT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Locally finite and Lipschitz simplicial volumes of moduli spaces of curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "684c8d7bd29b4455958e6375027693d0",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.22357",
+    "evidence_spans": [
+      {
+        "end": 93,
+        "id": 1,
+        "start": 0,
+        "text": "We study the locally finite and Lipschitz simplicial volumes of the moduli spaces of curves. "
+      },
+      {
+        "end": 211,
+        "id": 2,
+        "start": 93,
+        "text": "We obtain \\mbox{\\(12\\le\\|\\M_{0,5}\\|_{\\lfv}<\\infty\\)}, settling the two cases \\((0,5)\\) and \\((1,2)\\) left open by Ji. "
+      }
+    ],
+    "inference": null,
+    "rationale": "曲線のモジュライ空間の単体体積やLipschitz単体体積に関する位相幾何学的・幾何学的群論的研究であり、算術幾何学やコホモロジー理論との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
