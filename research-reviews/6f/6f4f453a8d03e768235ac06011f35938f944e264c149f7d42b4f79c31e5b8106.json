@@ -1,7 +1,135 @@
 {
+  "arxiv_id": "2612.21050",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "6f4f453a8d03e768235ac06011f35938f944e264c149f7d42b4f79c31e5b8106",
+  "comparison_key": "03bdf309bd7675952a3ee8283fbc5f903002fed410f5fead1e59353c0ac171e4",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
   "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:01:00.361732+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "f85a9987b8861f0f984744e7faef5b82dd627892d6952b712b24be0abd13815f",
+  "issues": [],
+  "key": "2612.21050v1",
+  "legacy_input_hash": "e7f55b7782ebaf319da079a1e489c12e0f18d724544d1a26dc34f6406fc3b1e2",
+  "legacy_key": "8e4688eca6a233460f8071ecf8e7a3441fdaae9b612ae9f96ae59b753715c885",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.21050",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Twisted Jacquet modules of Speh representations of GL(2,D): the cubic case",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "88459c7c07bf4b15a69d843a60ca048b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.21050",
+    "evidence_spans": [
+      {
+        "end": 263,
+        "id": 2,
+        "start": 113,
+        "text": "We completely determine the twisted Jacquet modules of infinite-dimensional Speh representations of $\\mathrm{GL}_2(D)$ as $D^\\times$-representations. "
+      },
+      {
+        "end": 680,
+        "id": 4,
+        "start": 322,
+        "text": "Our methods involve computations of twisted Jacquet modules for the split $\\mathrm{GL}_6/F$, the use of the standard intertwining operator, character comparison between split and non-split groups via the Jacquet--Langlands correspondence when $\\mathrm{char}(F)=0$, and the Tate cohomology techniques of Treumann--Venkatesh for $F$ of positive characteristic."
+      }
+    ],
+    "inference": "Tateコホモロジー技術やJacquet-Langlands対応が用いられている点に局所体上のコホモロジー的技法との共通基盤がある。",
+    "rationale": "非アルキメデス的局所体上の次数3の可除代数に関するSpeh表現のねじれJacquet加群の完全な決定を行っており、表現論・局所体上の保型形式に関連する手法を用いるが、算術幾何や代数的サイクルの中心的な関心とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
