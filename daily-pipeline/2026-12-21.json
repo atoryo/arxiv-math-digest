@@ -60,12 +60,57 @@
       ]
     },
     {
+      "counts": {
+        "already_sent": 0,
+        "failed": 0,
+        "selected": 0,
+        "summary_complete": 0,
+        "summary_failed": 0
+      },
+      "data_commit": "dae31bbc51592afc7673feee99e3f8b07575255f",
       "day": "2026-12-21",
+      "delivery": {},
+      "delivery_pending": 0,
+      "evaluation_requests": 0,
+      "failures": 0,
+      "observation": {
+        "closed": false,
+        "metadata": {
+          "attempted": 0,
+          "failure_count": 0,
+          "succeeded": 0
+        },
+        "successful_observations": 26,
+        "warnings": [
+          "observation_gap"
+        ]
+      },
+      "observed": 0,
+      "outcome": "partial",
+      "outstanding": [],
       "phase": "prepare",
+      "planned_evaluation_requests": 0,
+      "primary_passed": 0,
+      "retryable": false,
+      "review_outstanding": {},
+      "review_status": {},
+      "review_stop": "completed",
+      "route_carryover": [],
       "run_id": "760f9dbac3074442bb5372cf44e6ee11",
-      "signals": [],
+      "screened": 0,
+      "selections": [],
+      "shared_budget": {
+        "available_for_review": 380,
+        "pacific_day": "2026-12-20",
+        "remaining": 400,
+        "reservations": 0,
+        "summary_headroom": 20
+      },
+      "signals": [
+        "observation_gap"
+      ],
       "started": "2026-12-20T23:58:43.360985+00:00",
-      "status": "started",
+      "status": "finished",
       "summary_requests": 0,
       "summary_stops": [],
       "window": [
