@@ -45,8 +45,88 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "37370b518e3c429b8633e2dc2e3c6cad",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.22165",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "motivic cohomology",
+            "Elmanto--Morrow motivic cohomology spectrum",
+            "pullbacks"
+          ],
+          "conclusions": "The Elmanto--Morrow motivic cohomology spectrum in $\\mathrm{MS}$ is compatible with pullbacks.",
+          "japanese_title": "Elmanto--Morrow モチーフ的コホモロジー スペクトルの引き戻し",
+          "main_results": "Elmanto--Morrow motivic cohomology spectrum in $\\mathrm{MS}$ is compatible with pullbacks.",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{MS}$",
+                "offset": 65
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "The Elmanto--Morrow motivic cohomology spectrum in $\\mathrm{MS}$ is compatible with pullbacks.",
+              "evidence": "We prove that the Elmanto--Morrow motivic cohomology spectrum in $\\mathrm{MS}$ is compatible with pullbacks.",
+              "evidence_span": [
+                0,
+                108
+              ],
+              "methods": [],
+              "name": "引き戻しとの互換性",
+              "object": "Elmanto--Morrow motivic cohomology spectrum in $\\mathrm{MS}$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "Elmanto--Morrow motivic cohomology spectrum in $\\mathrm{MS}$",
+          "summary": "本論文では、$\\mathrm{MS}$ における Elmanto--Morrow モチーフ的コホモロジー スペクトルが引き戻しと互換的であることを証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "5e03c9f34c7f74e8050f3e7d94269846360ad81fdbbb393dd6559a4f98c5f1e9",
+        "generated_at": "2026-12-20T03:02:51.165591+00:00",
+        "input_contract_hash": "79148a0ec637b889d11dfcd67dc329bb6727b7d1168d3e267e1bbe7270352b68",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "37370b518e3c429b8633e2dc2e3c6cad",
+        "request_tokens": {
+          "candidates_token_count": 465,
+          "prompt_token_count": 572,
+          "thoughts_token_count": null,
+          "total_token_count": 1037
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
