@@ -1,0 +1,158 @@
+{
+  "arxiv_id": "2612.19849",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ea392d5e77e92f8ec4c3e44b2f0ab3c6c5564ad2473172235f3811211f4c38e8",
+  "comparison_key": "bdbe388b7e58378eb49ee0e835b4e4c7f73908eda2d8120111e27233422776b2",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
+  "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T02:59:43.382086+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "10a223f89540c272075aab144ea23685f2e8eab213d7c6995f7aef85bb8d3cd2",
+  "issues": [],
+  "key": "2612.19849v1",
+  "legacy_input_hash": "275d389a7baac6c2e75f493106c01cdaf4fbba3868147b9f07f9bf9193bf7975",
+  "legacy_key": "240b258345c8391643ded41704aa046775a7ccbd99a7575d3b84b24ffc3986bc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.19849",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representation"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 68
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 76,
+    "title": "A partial adjunction for $(\\varphi, \\Gamma)$-modules",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "06e27fa3cf774ef88e5a3de26d9bfb2f",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.19849",
+    "evidence_spans": [
+      {
+        "end": 200,
+        "id": 1,
+        "start": 0,
+        "text": "We show some new cases of representability results for images of functors which send locally analytic representations to presheaves on generalized $(\\varphi, \\Gamma)$-modules defined by Breuil--Ding. "
+      },
+      {
+        "end": 464,
+        "id": 2,
+        "start": 200,
+        "text": "We also show that obtained generalized $(\\varphi, \\Gamma)$-modules over the integral Robba ring from a very strongly admissible locally analytic representation $\\pi$ functorially recover the datum of locally analytic extension classes between components in $\\pi$. "
+      },
+      {
+        "end": 877,
+        "id": 3,
+        "start": 464,
+        "text": "The datum is related to information of an irreducible regular crystalline $\\varphi$-generic noncritical representation $\\rho$ of the absolute Galois group $\\mathrm{Gal}_{\\mathbb{Q}_p}$ of the $p$-adic field $\\mathbb{Q}_p$ when $\\pi = \\Pi(\\rho)^{\\mathrm{la}}$, which is a globally constructed object and considered to be a corresponding locally analytic representation to the $p$-adic Galois representation $\\rho$."
+      }
+    ],
+    "inference": "局所解析的表現と一般化された(\\varphi, \\Gamma)-加群の接続は、p進ガロア表現のhodge理論的側面やp進コホモロジー周辺の構成に資する。",
+    "rationale": "Breuil--Dingの一般化された(\\varphi, \\Gamma)-加群と局所解析的表現の間の表現可能性および函手的な構成について新しい結果を示しており、p進Hodge理論およびGalois表現の研究に深く関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "supporting"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "具体的なp進コホモロジーとの直接的な関わりが証明のなかでどの程度本質的かによる。",
+    "unknowns": [
+      "一般化された(varphi, Gamma)-加群の定義の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
