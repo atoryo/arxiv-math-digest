@@ -1,0 +1,170 @@
+{
+  "arxiv_id": "2612.20957",
+  "attempts": 2,
+  "attributed": false,
+  "cache_key": "8fd49848ea6d349ef0c5e52f2e0d203d6ed7a66a6a1114329eefbe1a36ffe579",
+  "comparison_key": "f65ebace83a127ed7c30e2ba5538678072db889e9d7bccb02e2dcb3dcee9625e",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
+  "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T02:59:09.725738+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "9b393b92bf7ceb09308cf4d7d9a782bb65abbb0a9d83c5a7c4aee5d6a0f920b9",
+  "issues": [],
+  "key": "2612.20957v1",
+  "legacy_input_hash": "f279c4cf7ebcb32772779f2724c3830f6d961313fa0e978f917308d2925588e0",
+  "legacy_key": "6ee98bc14137e8edab3c648e365d1979be241c634c65afa824a52b9320096f8a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.20957",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Mono-Reconstruction of Number Fields via $L$-series",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "16714ad9b08742fbb67f9ca9f1d979fe",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.20957",
+    "evidence_spans": [
+      {
+        "end": 599,
+        "id": 2,
+        "start": 224,
+        "text": "From a single abstract abelian $L$-pair $(G_{\\mathbb{K}, S_{\\mathbb{K}}}^{\\mathrm{ab}}, \\mathcal{L}_S)$ or $(G_{\\mathbb{K}, S_{\\mathbb{K}}}^{\\mathrm{ab}}, \\mathcal{L})$, we establish a canonical, Kummer-free mono-anabelian reconstruction of the triple $(\\mathbb{K}, S_{\\mathbb{K}}, \\mathcal{O}_{\\mathbb{K}, S_{\\mathbb{K}}})$ together with its canonical reciprocity envelope. "
+      },
+      {
+        "end": 806,
+        "id": 3,
+        "start": 599,
+        "text": "The construction extracts the $S$-idele reciprocity package and totally positive $S$-units via Euler measures and Kummer-Chebotarev-Sah descent, and recovers the field inside a reduced product residue ring. "
+      },
+      {
+        "end": 1152,
+        "id": 4,
+        "start": 806,
+        "text": "By functoriality, this yields a canonical bijection between field isomorphisms $(\\mathbb{K}, S_{\\mathbb{K}}) \\to (\\mathbb{L}, S_{\\mathbb{L}})$ and $L$-isomorphisms $G_{\\mathbb{K}, S_{\\mathbb{K}}}^{\\mathrm{ab}} \\to G_{\\mathbb{L}, S_{\\mathbb{L}}}^{\\mathrm{ab}}$, an $L$-series-free reciprocity rigidity theorem, and a four-way equivalence theorem. "
+      },
+      {
+        "end": 1491,
+        "id": 5,
+        "start": 1152,
+        "text": "Finally, lifting the construction across the abelian layers of the metabelian quotient $G_{\\mathbb{K}, S_{\\mathbb{K}}}^{\\mathrm{metab}}$ via a compatible envelope tower, we reconstruct $\\mathbb{K}_{S_{\\mathbb{K}}}^{\\mathrm{ab}}$ together with its continuous Galois action and prove strict uniqueness under layerwise envelope compatibility."
+      }
+    ],
+    "inference": "ガロワ表現や数論的アナベリアン幾何の枠組みでL関数とガロワ群の関係を再構成する手法を提供する。",
+    "rationale": "数体のモノ・アナベリアン復元、L-seriesに関する相互律包の構築および同型定理を証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
