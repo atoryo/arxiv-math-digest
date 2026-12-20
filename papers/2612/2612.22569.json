@@ -47,8 +47,193 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "9cc6a7df8d69417aaf4151b9ca83f669",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.22569",
+          "assumptions": "重み付き射影空間内の対角フェルマー超曲面 $X$ に関連するゲプナーモデルと、$\\mathbb{Q}$ 上の $X$ のモデルが与えられていること。",
+          "background": "重み付き射影空間内の対角フェルマー超曲面 $X$ に関連するゲプナーモデルから、$\\mathbb{Q}$ 上の $X$ のモデルを考える。",
+          "concepts": [
+            "ゲプナーモデル (Gepner model)",
+            "エタールコホモロジー (\\'{e}tale cohomology)",
+            "クリスタリンコホモロジー (crystalline cohomology)",
+            "D-brane電荷 (D-brane charges)",
+            "モジュラー S 行列 (modular S-matrix)",
+            "Hecke 指標 (Hecke characters)",
+            "$p$ 進ガンマ関数 ($p$-adic Gamma function)",
+            "CM 新型形式 (CM newforms)",
+            "Langlands reciprocity",
+            "Mumford-Tate 群 (Mumford--Tate groups)",
+            "Sato-Tate 群 (Sato--Tate groups)"
+          ],
+          "conclusions": "ラモン基底状態のラベルからオイラー因子が読み取れ、CM 新型形式をゲプナーデータから特定可能であり、ランダムネス表現のCMケースが共形場理論で構成可能となる。",
+          "japanese_title": "動機、L関数、および有理共形場理論 - I : ゲプナーモデルのエタールおよびクリスタリン実現",
+          "main_results": "モジュラー $S$ 行列のガロア対称性を積分作用素として表現し、Hecke 指標でねじることで $\\mathrm{Gal}(\\bar{\\mathbb{Q}}/\\mathbb{Q})$ の表現が $X$ のプリミティブ $\\ell$ 進コホモロジーと同型になることを証明した。また、良い還元を持つ素数 $p\\neq 2$ において $p$ 進ガンマ関数でねじることで対応するクリスタリンコホモロジーと同型な濾過付き $\\varphi$ 加群が得られることを示した。",
+          "methods": "D-brane電荷が張る格子上の積分作用素、Hecke 指標によるねじり、$p$ 進ガンマ関数によるねじり、および共形場理論的手法。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$X$",
+                "offset": 67
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$X$",
+                "offset": 126
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{Q}$",
+                "offset": 135
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 189
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$X$",
+                "offset": 268
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$S$",
+                "offset": 391
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$H^d(X)$",
+                "offset": 577
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{Gal}(\\bar{\\mathbb{Q}}/\\mathbb{Q})$",
+                "offset": 672
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 744
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$X$",
+                "offset": 770
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$p\\neq 2$",
+                "offset": 888
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 967
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 992
+              },
+              "[[MATH_TOKEN_1_014]]": {
+                "field": "abstract",
+                "latex": "$\\varphi$",
+                "offset": 1042
+              },
+              "[[MATH_TOKEN_1_015]]": {
+                "field": "abstract",
+                "latex": "$U(1)$",
+                "offset": 1476
+              },
+              "[[MATH_TOKEN_1_016]]": {
+                "field": "abstract",
+                "latex": "$L$",
+                "offset": 1802
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_007]]",
+              "[[MATH_TOKEN_1_016]]"
+            ]
+          },
+          "question": "D-brane電荷が張る格子を出発点として、$X$ のプリミティブ中間コホモロジーの $\\ell$ 進およびクリスタリン実現をいかに明示的に構成・計算するか。",
+          "results": [
+            {
+              "assumptions": [
+                "モジュラー $S$ 行列のガロア対称性がD-brane電荷の張る格子上で積分作用素として表現されること"
+              ],
+              "conclusion": "これらの作用素を Hecke 指標でねじると、$\\mathrm{Gal}(\\bar{\\mathbb{Q}}/\\mathbb{Q})$ の表現が得られ、それが $X$ のプリミティブ $\\ell$ 進コホモロジーと同型になる。また、オイラー因子はラモン基底状態のラベルから読み取ることができる。",
+              "evidence": "We prove that twisting these operators by Hecke characters gives a representation of $\\mathrm{Gal}(\\bar{\\mathbb{Q}}/\\mathbb{Q})$ isomorphic to the primitive $\\ell$-adic cohomology of $X$, and that Euler factors can be read off from Ramond ground state labels.",
+              "evidence_span": [
+                587,
+                846
+              ],
+              "methods": [
+                "Hecke 指標によるねじり"
+              ],
+              "name": "エタールコホモロジー表現の構成",
+              "object": "プリミティブ $\\ell$ 進コホモロジー $X$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "「良い還元」の素数 $p\\neq 2$ であること"
+              ],
+              "conclusion": "同じ作用素を $p$ 進ガンマ関数の値（ブレーン周期の $p$ 進値）でねじると、対応するクリスタリンコホモロジーと同型な濾過付き $\\varphi$ 加群が得られる。",
+              "evidence": "Depending on the Gepner model, at primes $p\\neq 2$ of ``good reduction'', the same operators twisted with values of the $p$-adic Gamma function ($p$-adic values of brane periods) give a filtered $\\varphi$-module isomorphic to the corresponding crystalline cohomology.",
+              "evidence_span": [
+                847,
+                1114
+              ],
+              "methods": [
+                "$p$ 進ガンマ関数によるねじり"
+              ],
+              "name": "クリスタリンコホモロジーの構成",
+              "object": "クリスタリンコホモロジー",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "多様体のエタールおよびクリスタリンコホモロジーを共形場理論の観点から実現し、ラングランズ対応のCMケースを共形場理論において構成可能にした。",
+          "subject": "ゲプナーモデル($X$)のプリミティブ中間コホモロジーのエタールおよびクリスタリン実現",
+          "summary": "本論文では、対角フェルマー超曲面に関連するゲプナーモデルから出発し、D-brane電荷が張る格子上の積分作用素を用いてプリミティブ中間コホモロジーのエタールおよびクリスタリン実現を明示的に構成および計算する。主要な成果として、Hecke 指標によるねじりによりガロア群の表現がプリミティブエタールコホモロジーと同型になることの証明や、良い還元を持つ素数における $p$ 進ガンマ関数を用いた濾過付き $\\varphi$ 加群としてのクリスタリンコホモロジーの実現が挙げられる。さらに、ゲプナーデータから CM 新型形式を特定し、Mumford-Tate 群や Sato-Tate 群を $U(1)$ 電荷を通じて表現する方法を示し、K3表面およびカラビ・ヤウ3次元多様体の多くの対角フェルマー型ゲプナーモデルに対して具体的な表やデータをタブレートしている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "faa820484cdfa6b3c70e636a0b7adf8db7032d543689738438277926a8fb7d62",
+        "generated_at": "2026-12-20T03:02:41.084011+00:00",
+        "input_contract_hash": "9e3d0b4143f1e93ecea0db2d0b15d3f24abc5985cea735c441fb513a338ad670",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "9cc6a7df8d69417aaf4151b9ca83f669",
+        "request_tokens": {
+          "candidates_token_count": 1719,
+          "prompt_token_count": 1362,
+          "thoughts_token_count": null,
+          "total_token_count": 3081
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
