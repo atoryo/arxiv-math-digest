@@ -1,7 +1,151 @@
 {
+  "arxiv_id": "2612.20679",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "d104ca9c9a4b16db9c39cbffb333c86a41fb5d076703e2db4f365bba75af9a61",
+  "comparison_key": "c3f6d80028ad1bc792e62595a781902e79db1b644413b6479d8267f44946d215",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
   "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:00:26.612672+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "5af9ab1afb9fe84a02907be44178e4fc9936f6d127db04ba3945c27ca58ecb1c",
+  "issues": [],
+  "key": "2612.20679v1",
+  "legacy_input_hash": "9aec335f0dbd242db775db09da68659cfb7967612d673ee7be80e6070fb66657",
+  "legacy_key": "e175b036088707c7ed46555f49b66bf489cc3e620bfc15ea1bd65d75efbe54c8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.20679",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "On the Cox ring of the Horikawa surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "d66253b26eb34227a28553005ea4d8a1",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.20679",
+    "evidence_spans": [
+      {
+        "end": 72,
+        "id": 1,
+        "start": 0,
+        "text": "We study the Cox ring of the canonical models of the Horikawa surfaces. "
+      },
+      {
+        "end": 339,
+        "id": 3,
+        "start": 206,
+        "text": "For most of these strata we compute the Cox ring of the very general surface in each of them, proving that it is a Mori dream space. "
+      },
+      {
+        "end": 464,
+        "id": 4,
+        "start": 339,
+        "text": "In contrast, we find infinitely many strata such that the general Horikawa surface in each of them is not a Mori dream space."
+      }
+    ],
+    "inference": "曲面のCox環やMori dream spaceの性質は代数多様体の双有理幾何学における典型的なテーマである。",
+    "rationale": "堀川曲面のモジュライ空間の層別とCox環の計算、Mori dream spaceに関する結果が示されているが、代数幾何学の範囲にとどまり算術幾何やコホモロジー理論への言及はない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "モジュライ空間や特異点解消に関連してp進的あるいはコホモロジー的な手法が用いられているかは不明。",
+    "unknowns": [
+      "堀川曲面の持つ他の幾何学的・数論的特性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
