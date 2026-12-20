@@ -1,0 +1,150 @@
+{
+  "arxiv_id": "2612.19883",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "4c5ff7d3de247493f813edc4d0325afc74ccf4f17a76ceb1fb357b0581e85fa1",
+  "comparison_key": "e58f97be51acce466cc917c3787e84631969dcefa15ce195f26004a215d307a0",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
+  "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:00:15.609157+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "8fbf3fb4813697d6bad9153709c4b02e66cfe5d10b9bda4274f0fe39875722fb",
+  "issues": [],
+  "key": "2612.19883v1",
+  "legacy_input_hash": "7cfb7dcc2bd278ba9bb691bbf333d444f6bea32b65e3b5a124743d96b25bbe33",
+  "legacy_key": "a7277ded7f4dc1488a0f0b428f2f3ed14a1f0138d3c65170fc076ca830e967e0",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.19883",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry",
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Arithmetic Purity of Strong Approximation for Certain del Pezzo Varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "4e4f1ec1ac6540e4bcffec4a348ec57d",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.19883",
+    "evidence_spans": [
+      {
+        "end": 258,
+        "id": 1,
+        "start": 0,
+        "text": "Over a number field $k$, we prove that weak approximation with Brauer--Manin obstruction implies arithmetic purity of strong approximation with Brauer--Manin obstruction for del Pezzo surfaces of degrees $2$, $3$, and $4$ and for smooth cubic hypersurfaces. "
+      },
+      {
+        "end": 432,
+        "id": 2,
+        "start": 258,
+        "text": "The proof uses two basic tools, the anchoring lemma and the escaping lemma, which we introduce to establish arithmetic purity for varieties with abundant $k$-rational curves."
+      }
+    ],
+    "inference": null,
+    "rationale": "数論的体上のdel Pezzo曲面および三次超曲面における強近似の算術的純化をBrauer-Manin障害に関して証明している。算術幾何学や代数数論に関連するが、p進コホモロジーやモチーフそのものを扱うものではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
