@@ -1,7 +1,142 @@
 {
+  "arxiv_id": "2612.22687",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "1dccbe2708f7070180c69712323477466e3420a09ccb367746491ee359802565",
+  "comparison_key": "0be1fa69beb162c7ac50d275845ef4bfe20c8c835d2a5c163670709e87f99b0d",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
   "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:01:54.436635+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "0946ffa950bdf0c3407561d1b332948554d75c3f222b3437c085c0383f59f00f",
+  "issues": [],
+  "key": "2612.22687v1",
+  "legacy_input_hash": "6b6f794f0bd51e688b40606e8aef23eab1fc07cd0721f118d8dd245c5c782302",
+  "legacy_key": "62bff9dfc32e40c8b41743c6253f4a1505fcb96463879679c6ced754ddf1654f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.22687",
+    "categories": [
+      "math.AG",
+      "math.AT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic variety"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Hirzebruch classes and $L$-classes of mixed Hodge modules",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "09e7423fed334ceb83c6a3ad4f7ad7ba",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.22687",
+    "evidence_spans": [
+      {
+        "end": 339,
+        "id": 2,
+        "start": 47,
+        "text": "We prove the identity $\\operatorname{MHT}_{1,*}=L_*\\circ\\operatorname{Pol}$ on the Grothendieck group of mixed Hodge modules on $X$, where $\\operatorname{MHT}_{1,*}$ denotes the normalized Hirzebruch transformation at $y=1$ and $\\operatorname{Pol}$ the signed real polarization homomorphism. "
+      },
+      {
+        "end": 667,
+        "id": 4,
+        "start": 459,
+        "text": "By induction on the dimension of the support, we reduce the proof to intermediate extensions of polarized variations of Hodge structure across a simple normal crossing divisor on a smooth projective variety. "
+      }
+    ],
+    "inference": "Hodge理論の枠組みにおける結果であり、モチーフやコホモロジーの比較定理に関連する背景的・補完的手法を提供する可能性がある。",
+    "rationale": "混合Hodge加群に対するHirzebruch特性やL-クラスの等式を証明しているが、p進コホモロジーやモチーフとの直接的な研究対象の接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
