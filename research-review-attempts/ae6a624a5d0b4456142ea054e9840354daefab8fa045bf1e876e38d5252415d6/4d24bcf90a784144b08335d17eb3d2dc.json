@@ -1,0 +1,161 @@
+{
+  "arxiv_id": "2612.21938",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ae6a624a5d0b4456142ea054e9840354daefab8fa045bf1e876e38d5252415d6",
+  "comparison_key": "127c3a3a36917f6280048c87d058bbdcb1fbb0f31c253c457965d487f81bee35",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
+  "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:01:32.605259+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "7b4865e51f77d303c591014822fdabeee47c0056d8bc1cc5f13da27177922460",
+  "issues": [],
+  "key": "2612.21938v1",
+  "legacy_input_hash": "81e86ec47a52194f9c5201a6fc278fd5b23f4a7a81864d4912924d8755096e44",
+  "legacy_key": "25fa3b41e62542022a9d8609c76df6cd30135df31978f0ac7bf2bb37914498f0",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.21938",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "The Chow Ring of $\\mathcal R_6$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "4d24bcf90a784144b08335d17eb3d2dc",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.21938",
+    "evidence_spans": [
+      {
+        "end": 139,
+        "id": 1,
+        "start": 0,
+        "text": "In recent years the moduli space $\\mathcal R_g$ parametrising smooth Prym curves of genus $g$ has been an object of significant attention. "
+      },
+      {
+        "end": 372,
+        "id": 2,
+        "start": 139,
+        "text": "The range $g\\leq 6$, and particularly the case of $\\mathcal R_6$, has been especially useful due to the fact that the Prym map $\\mathcal P:\\mathcal R_g\\rightarrow\\mathcal A_{g-1}$ is dominant, in fact, for $g=6$, generically finite. "
+      },
+      {
+        "end": 463,
+        "id": 3,
+        "start": 372,
+        "text": "In this paper, we establish that the Chow ring of $\\mathcal R_6$ is entirely tautological. "
+      },
+      {
+        "end": 687,
+        "id": 5,
+        "start": 583,
+        "text": "Finally, we show how our results can be exploited to give generators of the Chow ring of $\\mathcal A_5$."
+      }
+    ],
+    "inference": "アーベル多様体のモジュライ空間に関連するため算術幾何学的な背景を持つ可能性があるが、動機や手法は純粋に代数幾何学・チョウ環の構造研究である。",
+    "rationale": "プリム曲線のモジュライ空間のチョウ環に関する論文であり、アーベル多様体のモジュライ空間との関連が言及されているが、中核となる手法は代数幾何学的なサイクル理論に属する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      },
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "モトピックな視点やサイクル写像を通じたコホモロジー的帰結"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
