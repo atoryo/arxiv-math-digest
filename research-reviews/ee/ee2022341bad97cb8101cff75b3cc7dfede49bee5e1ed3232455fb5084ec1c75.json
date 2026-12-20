@@ -1,7 +1,153 @@
 {
+  "arxiv_id": "2612.20717",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "ee2022341bad97cb8101cff75b3cc7dfede49bee5e1ed3232455fb5084ec1c75",
+  "comparison_key": "1385a79bd3eb1498e802b06c2b48c43b11e4994691898e7b92f6683a34d4a5d5",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
   "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:00:38.085428+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "7aa4ed1f64f0806ae0fd183029c10d1635c0aa3f0379b8f096de7ca57243ac26",
+  "issues": [],
+  "key": "2612.20717v1",
+  "legacy_input_hash": "dda5c4f611714f58ca449c73d2afcb9d6394548ba08ea8ea6ae7492812196b54",
+  "legacy_key": "ad46d094807588d655382ebf7537455b565026d76f93c16b701c451521ca71d3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.20717",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry",
+          "algebraic varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Hurwitz moduli varieties parameterizing covers of an algebraic curve with a fixed monodromy group",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "ee63fb35592a4cab8c778fe1ffa1c05c",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.20717",
+    "evidence_spans": [
+      {
+        "end": 293,
+        "id": 1,
+        "start": 0,
+        "text": "Given a smooth, projective curve $Y$, an integer $n \\in \\mathbb{N}$ and a transitive subgroup of the symmetric group $G\\subset S_d$, we study smooth, proper families, parameterized by algebraic varieties, of $d$-sheeted covers of $Y$, branched in $n$ points, whose monodromy group equals $G$. "
+      },
+      {
+        "end": 503,
+        "id": 2,
+        "start": 293,
+        "text": "If the centralizer of $G$ in $S_d$ is trivial we prove that the Hurwitz space, parameterizing equivalence classes of covers of this type, is a fine moduli variety and construct explicitly the universal family. "
+      },
+      {
+        "end": 597,
+        "id": 3,
+        "start": 503,
+        "text": "If the centralizer is not trivial we prove that the Hurwitz space is a coarse moduli variety. "
+      }
+    ],
+    "inference": "フルヴィッツ空間の構成とファインモジュライ性の証明は、代数多様体のモジュライ理論の基礎をなす。",
+    "rationale": "代数曲線の被覆とフルヴィッツ空間のモジュライ構造を扱い、代数幾何学の一般的な範囲に位置するが、算術幾何学の主要な話題（数論的スキームやエタール・コホモロジー等）との直接的接続は薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "数論的曲線や代数的数体の上のフルヴィッツ多様体としての応用が明示されれば数論的側面が強まる。",
+    "unknowns": [
+      "数論的ガロア表現やアレモルフィック幾何学への応用",
+      "標数pの代数曲線への拡張"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
