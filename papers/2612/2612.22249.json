@@ -46,8 +46,225 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "dc637e6597a64ab29953ba9ac53f0c4b",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.22249",
+          "assumptions": "有限素数で良い還元を持つ Drinfeld $\\mathbb F_q[T]$-加群、$\\mathbb F_q(T)$ 上の Drinfeld 加群。",
+          "background": "有理数体上の楕円曲線とは異なり、至いたるところに良い還元を持つ Drinfeld 加群はあらゆる階数で存在し、有界でない高さを持つ無限の族を形成するため、それらに対して Serre の一様性問題が意味を持つ。",
+          "concepts": [
+            "Drinfeld modules",
+            "residual Galois representations",
+            "good reduction",
+            "Serre's uniformity problem",
+            "complex multiplication",
+            "Cartan subgroup",
+            "Aschbacher's class"
+          ],
+          "conclusions": "階数2で $q$ が奇数の場合、CMを持たない Drinfeld 加群の剰余表現は次数 3 以上のすべての素数で全射である。任意の階数 $r$ が $\\mathbb F_q$ の標数と互いに素な場合、剰余像が非分解 Cartan 部分群を正規化するのは、Drinfeld 加群が $\\mathbb F_{q^r}[T]$ による虚数乗法を持ち、$\\mathfrak l$ の次数が $r$ と互いに素であるときに限る。奇素数階数 $r$ が $\\mathbb F_q$ の標数より小さい場合、非CM Drinfeld 加群の均一全射性は $\\mathcal S$ に還元され、階数3の場合はこのクラスを排除して次数 13 以上のすべての素数で剰余表現が全射となる。",
+          "japanese_title": "至いたるところに良い還元を持つ Drinfeld 加群に対する一様性問題",
+          "main_results": "階数2の場合の非CM Drinfeld 加群における剰余表現の全射性、任意の階数における剰余像が非分解 Cartan 部分群を正規化する条件の決定、奇素数階数における非CM Drinfeld 加群の均一全射性の Aschbacher クラスへの還元、および階数3の場合のその除外と全射性の証明。",
+          "methods": "ガロア表現の剰余表現の解析、Cartan 部分群の正規化条件の判定、Aschbacher クラスの適用と除外。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb F_q[T]$",
+                "offset": 57
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb F_q(T)$",
+                "offset": 87
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb Q$",
+                "offset": 175
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$q$",
+                "offset": 354
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$3$",
+                "offset": 505
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$r$",
+                "offset": 529
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb F_q$",
+                "offset": 566
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$\\mathfrak l$",
+                "offset": 676
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$r+1$",
+                "offset": 724
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb F_{q^r}[T]$",
+                "offset": 827
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$\\mathfrak l$",
+                "offset": 866
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "$r$",
+                "offset": 892
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$r$",
+                "offset": 916
+              },
+              "[[MATH_TOKEN_1_014]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb F_q$",
+                "offset": 955
+              },
+              "[[MATH_TOKEN_1_015]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal S$",
+                "offset": 1051
+              },
+              "[[MATH_TOKEN_1_016]]": {
+                "field": "abstract",
+                "latex": "$r$",
+                "offset": 1133
+              },
+              "[[MATH_TOKEN_1_017]]": {
+                "field": "abstract",
+                "latex": "$13$",
+                "offset": 1264
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_003]]"
+            ]
+          },
+          "question": "至いたるところに良い還元を持つ Drinfeld 加群の剰余ガロア表現の全射性および像の性質を決定すること。",
+          "results": [
+            {
+              "assumptions": [
+                "complex multiplicationを持たない"
+              ],
+              "conclusion": "そのようなすべての加群の剰余表現は、次数が $3$ 以上のすべての素数で全射である。",
+              "evidence": "In rank-two case with $q$ odd, we prove that the residual representation of every such module without complex multiplication is surjective at every prime of degree at least $3$.",
+              "evidence_span": [
+                332,
+                509
+              ],
+              "methods": [],
+              "name": "階数2の非CM加群の全射性",
+              "object": "階数2で $q$ が奇数の Drinfeld 加群",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "階数 $r$ が $\\mathbb F_q$ の標数と互いに素",
+                "剰余野が $r+1$ 個より多い要素を持つ素数 $\\mathfrak l$"
+              ],
+              "conclusion": "剰余像が非分解 Cartan 部分群を正規化するのは、Drinfeld 加群が $\\mathbb F_{q^r}[T]$ による complex multiplication を持ち、かつ $\\mathfrak l$ の次数が $r$ と互いに素である場合、かつその場合に限る。",
+              "evidence": "For arbitrary rank $r$ coprime to the characteristic of $\\mathbb F_q$, we determine exactly when the residual image normalizes a non-split Cartan subgroup at a prime $\\mathfrak l$ whose residue field has more than $r+1$ elements. This situation occurs if and only if the Drinfeld module has complex multiplication by $\\mathbb F_{q^r}[T]$ and the degree of $\\mathfrak l$ is prime to $r$.",
+              "evidence_span": [
+                510,
+                896
+              ],
+              "methods": [],
+              "name": "非分解 Cartan 部分群の正規化条件",
+              "object": "任意の階数 $r$ の Drinfeld 加群",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "奇素数階数 $r$ が $\\mathbb F_q$ の標数より小さい",
+                "$r$ のみ依存する明示的な境界より大きい次数の素数"
+              ],
+              "conclusion": "非CM Drinfeld 加群の均一全射性が Aschbacher のクラス $\\mathcal S$ に還元される。",
+              "evidence": "For odd prime rank $r$ smaller than the characteristic of $\\mathbb F_q$, we reduce uniform surjectivity for non-CM Drinfeld modules to Aschbacher's class $\\mathcal S$, at primes of degree larger than an explicit bound depending only on $r$.",
+              "evidence_span": [
+                897,
+                1137
+              ],
+              "methods": [],
+              "name": "奇素数階数における Aschbacher クラスへの還元",
+              "object": "非CM Drinfeld 加群",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "次数が $13$ 以上のすべての素数"
+              ],
+              "conclusion": "Aschbacher クラスを除外でき、剰余表現は次数が $13$ 以上のすべての素数で全射である。",
+              "evidence": "In rank-three case we can exclude this class, and the residual representation is surjective at every prime of degree at least $13$",
+              "evidence_span": [
+                1138,
+                1268
+              ],
+              "methods": [],
+              "name": "階数3の場合の全射性",
+              "object": "階数3の Drinfeld 加群",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "Drinfeld 加群に対する Serre の一様性問題の進展を与える。",
+          "subject": "至いたるところに良い還元を持つ Drinfeld $\\mathbb F_q[T]$-加群の剰余ガロア表現",
+          "summary": "本論文では、至いたるところに良い還元を持つ Drinfeld $\\mathbb F_q[T]$-加群の剰余ガロア表現を研究している。著者らは、$q$ が奇数である階数2の場合に、complex multiplication を持たないそのような加群の剰余表現が次数 3 以上のすべての素数で全射であることを証明している。また、$\\mathbb F_q$ の標数と互いに素な任意の階数 $r$ に対して、剰余像が非分解 Cartan 部分群を正規化する条件を正確に決定し、それが Drinfeld 加群が $\\mathbb F_{q^r}[T]$ による complex multiplication を持ち、かつ $\\mathfrak l$ の次数が $r$ と互いに素であることと同値であることを示している。さらに、$\\mathbb F_q$ の標数より小さい奇素数階数 $r$ に対して非CM Drinfeld 加群の均一全射性を Aschbacher のクラス $\\mathcal S$ に還元し、階数3の場合にはこのクラスを排除することで次数 $13$ 以上のすべての素数で剰余表現が全射になることを証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "864940dc998771f4e23a5c97405ccfa7d85ba5f15fe014175bdbddefe0c6feeb",
+        "generated_at": "2026-12-20T03:04:01.143825+00:00",
+        "input_contract_hash": "d547562009d949ab06e943a7c4940611a5f7a9ae9c1fedc2a23ed3b95cf1818f",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "dc637e6597a64ab29953ba9ac53f0c4b",
+        "request_tokens": {
+          "candidates_token_count": 2059,
+          "prompt_token_count": 1217,
+          "thoughts_token_count": null,
+          "total_token_count": 3276
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
