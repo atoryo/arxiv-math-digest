@@ -1,0 +1,160 @@
+{
+  "arxiv_id": "2612.21128",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "acef6c5c08ba4cbd36484b3bc639bbad70a6651d757ec307f2c945c0791b7713",
+  "comparison_key": "5c8bd19595ede310eb9005951b6b31dad1be8a72dd3e433b4e50e24cf873ecec",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
+  "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:02:05.344489+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "040a29539c65580a5accf59fe69ae4d5202317f3a1e9d6b2ce90c81f3b5ef870",
+  "issues": [],
+  "key": "2612.21128v1",
+  "legacy_input_hash": "6ae427b11fc94f2295ec9127984cf049f22ab1c9d8e5e84ad1be1557081f4c1d",
+  "legacy_key": "d83ef466958fb9eb5dc1511426ae16d8c01bc16b70c83514621d4fa5d7f315e5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.21128",
+    "categories": [
+      "math.CT",
+      "math.RA",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "title",
+        "points": 65,
+        "terms": [
+          "derived categories"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT",
+      "math.RA"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 65
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 69,
+    "title": "Unbounded derived categories of small and big modules: the natural functor is not always faithful",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d505f92b2ffa4eb1a5da298e08d26bec",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.21128",
+    "evidence_spans": [
+      {
+        "end": 171,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that for a finite-dimensional algebra \\(R\\) of finite representation type the natural functor from the ``small'' derived category to the ``big'' one is faithful. "
+      },
+      {
+        "end": 361,
+        "id": 2,
+        "start": 171,
+        "text": "We also construct an explicit nonzero morphism in the ``small'' derived category of the algebra \\(k[x, y]/(x^2, y^2)\\) over an infinite field, which vanishes in the ``big'' derived category."
+      }
+    ],
+    "inference": null,
+    "rationale": "有限次元代数上の導来圏と加群の忠実性に関する結果を扱っており、ホモ代数や圏論的な枠組みに属するが、算術幾何学やP進コホモロジー等の主要関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "homological algebra",
+        "role": "mention"
+      },
+      {
+        "interest": "category theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
