@@ -46,8 +46,243 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "f1d00ce899994559acdb6f7e70188c4b",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.22835",
+          "assumptions": "$A$ は平滑射影複素曲線の関数体 $K=\\mathbb{C}(B)$ 上のアーベル多様体であり、$\\Omega_{\\mathrm{ab}}$ は $K$ の最大アーベル拡大で $A$ の悪い還元の所外で不分岐である。",
+          "background": "平滑射影複素曲線の関数体上のアーベル多様体およびその不分岐アーベル拡大における算術的性質の研究。",
+          "concepts": [
+            "アーベル多様体",
+            "関数体",
+            "不分岐アーベル拡大",
+            "ラング・ネロンの定理",
+            "モデル・ヴェイユ群",
+            "トレース",
+            "モーデル予想",
+            "非定数型曲線"
+          ],
+          "conclusions": "モデル・ヴェイユ群のトレース剰余群の同型 $$ A(\\Omega_{\\mathrm{ab}})/T(\\mathbb{C})\\simeq \\mathbb{Q}^r\\oplus G_0,\\qquad r=\\mathrm{rk}\\,\\mathrm{Hom}_{\\mathbb{C}}(\\mathrm{Pic}^0(B),T), $$ ($G_0$ は有限生成) が成り立ち、階数は常に有限である。また $\\Omega_{\\mathrm{ab}}$ 上で非定数型曲線の有理点が有限個であること等が示される。",
+          "japanese_title": "複素関数体の不分岐アーベル拡大上のモデル・ヴェイユ群",
+          "main_results": "モデル・ヴェイユ群のトレース割った群の構造決定、群が有限階数であることの証明、$\\Omega_{\\mathrm{ab}}$ 上でのモーデル予想の証明、および非定数型楕円曲線に対する具体例の提示。",
+          "methods": "アーベル対数のモノドロミーと対数チャーン類上のフロベニウスの組み合わせ、および不変微分形式の被覆曲線への引き戻しの研究。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$A$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$K=\\mathbb{C}(B)$",
+                "offset": 54
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\Omega_{\\mathrm{ab}}$",
+                "offset": 114
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 173
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$A$",
+                "offset": 257
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\Omega_{\\mathrm{ab}}/\\mathbb{C}$",
+                "offset": 365
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$T$",
+                "offset": 405
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$$ A(\\Omega_{\\mathrm{ab}})/T(\\mathbb{C})\\simeq \\mathbb{Q}^r\\oplus G_0,\\qquad r=\\mathrm{rk}\\,\\mathrm{Hom}_{\\mathbb{C}}(\\mathrm{Pic}^0(B),T), $$",
+                "offset": 424
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$G_0$",
+                "offset": 573
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$A(\\Omega_{\\mathrm{ab}})$",
+                "offset": 702
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$r=0$",
+                "offset": 782
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "$A(\\Omega_{\\mathrm{ab}})$",
+                "offset": 793
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$T=0$",
+                "offset": 856
+              },
+              "[[MATH_TOKEN_1_014]]": {
+                "field": "abstract",
+                "latex": "$\\Omega_{\\mathrm{ab}}$",
+                "offset": 1093
+              },
+              "[[MATH_TOKEN_1_015]]": {
+                "field": "abstract",
+                "latex": "$X/K$",
+                "offset": 1148
+              },
+              "[[MATH_TOKEN_1_016]]": {
+                "field": "abstract",
+                "latex": "$X(\\Omega_{\\mathrm{ab}})$",
+                "offset": 1177
+              },
+              "[[MATH_TOKEN_1_017]]": {
+                "field": "abstract",
+                "latex": "$E/\\mathbb{C}(t)$",
+                "offset": 1265
+              },
+              "[[MATH_TOKEN_1_018]]": {
+                "field": "abstract",
+                "latex": "$$ \\mathrm{rk}\\,E(\\Omega_{\\mathrm{ab}})<\\infty,\\qquad \\mathrm{rk}\\,E(\\Omega)=\\infty, $$",
+                "offset": 1334
+              },
+              "[[MATH_TOKEN_1_019]]": {
+                "field": "abstract",
+                "latex": "$\\Omega$",
+                "offset": 1428
+              },
+              "[[MATH_TOKEN_1_020]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{C}(t)$",
+                "offset": 1465
+              },
+              "[[MATH_TOKEN_1_021]]": {
+                "field": "abstract",
+                "latex": "$E$",
+                "offset": 1533
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "不分岐アーベル拡大におけるアーベル多様体のモデル・ヴェイユ群の構造およびモーデル予想の成立の判定。",
+          "results": [
+            {
+              "assumptions": [
+                "$A$ は平滑射影複素曲線の関数体 $K=\\mathbb{C}(B)$ 上のアーベル多様体である"
+              ],
+              "conclusion": "$$ A(\\Omega_{\\mathrm{ab}})/T(\\mathbb{C})\\simeq \\mathbb{Q}^r\\oplus G_0,\\qquad r=\\mathrm{rk}\\,\\mathrm{Hom}_{\\mathbb{C}}(\\mathrm{Pic}^0(B),T), $$ で $G_0$ が有限生成である。特にモデル・ヴェイユ群はトレースを割ると常に有限階数を持つ。",
+              "evidence": "We extend the Lang--N\\'eron theorem by determining the structure of the Mordell--Weil group modulo the $\\Omega_{\\mathrm{ab}}/\\mathbb{C}$-trace $T$. We prove that $$ A(\\Omega_{\\mathrm{ab}})/T(\\mathbb{C})\\simeq \\mathbb{Q}^r\\oplus G_0,\\qquad r=\\mathrm{rk}\\,\\mathrm{Hom}_{\\mathbb{C}}(\\mathrm{Pic}^0(B),T), $$ where $G_0$ is finitely generated. In particular, the Mordell--Weil group modulo trace always has finite rank.",
+              "evidence_span": [
+                262,
+                677
+              ],
+              "methods": [
+                "アーベル対数のモノドロミーと対数チャーン類上のフロベニウスの組み合わせ",
+                "定数部分に対する不変微分形式の被覆曲線への引き戻しの研究"
+              ],
+              "name": "ラング・ネロンの定理の拡張",
+              "object": "モデル・ヴェイユ群 $A(\\Omega_{\\mathrm{ab}})$ と $\\Omega_{\\mathrm{ab}}/\\mathbb{C}$-トレース $T$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "$A(\\Omega_{\\mathrm{ab}})$ のすべての点が単一の有限レベルで定義されるのは $r=0$ のときであり、$A(\\Omega_{\\mathrm{ab}})$ が有限生成であるのは $T=0$ のときである。",
+              "evidence": "Moreover, all points of $A(\\Omega_{\\mathrm{ab}})$ are defined over a single finite level precisely when $r=0$, and $A(\\Omega_{\\mathrm{ab}})$ is finitely generated precisely when $T=0$.",
+              "evidence_span": [
+                678,
+                862
+              ],
+              "methods": [],
+              "name": "有限レベルおよび有限生成性の条件",
+              "object": "$A(\\Omega_{\\mathrm{ab}})$ の点と有限生成性",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$X/K$ は種数2以上の非定数型曲線である"
+              ],
+              "conclusion": "$X(\\Omega_{\\mathrm{ab}})$ は有限集合である。",
+              "evidence": "We also prove Mordell's conjecture over $\\Omega_{\\mathrm{ab}}$. For every non-isotrivial curve $X/K$ of genus at least two, $X(\\Omega_{\\mathrm{ab}})$ is finite.",
+              "evidence_span": [
+                1053,
+                1213
+              ],
+              "methods": [],
+              "name": "$\\Omega_{\\mathrm{ab}}$ 上のモーデルの予想",
+              "object": "非定数型曲線 $X/K$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$E/\\mathbb{C}(t)$ は正確に6つの悪い還元の所を持つ非定数型楕円曲線である"
+              ],
+              "conclusion": "$$ \\mathrm{rk}\\,E(\\Omega_{\\mathrm{ab}})<\\infty,\\qquad \\mathrm{rk}\\,E(\\Omega)=\\infty, $$ が成り立つ（$\\Omega$ は $\\mathbb{C}(t)$ の $E$ の良還元の完全軌道上で不分岐な最大拡大）。",
+              "evidence": "We finally exhibit a non-isotrivial elliptic curve $E/\\mathbb{C}(t)$ with exactly six places of bad reduction for which $$ \\mathrm{rk}\\,E(\\Omega_{\\mathrm{ab}})<\\infty,\\qquad \\mathrm{rk}\\,E(\\Omega)=\\infty, $$ where $\\Omega$ is the maximal extension of $\\mathbb{C}(t)$ unramified over the full locus of good reduction of $E$.",
+              "evidence_span": [
+                1214,
+                1537
+              ],
+              "methods": [],
+              "name": "非定数型楕円曲線の階数の例",
+              "object": "非定数型楕円曲線 $E/\\mathbb{C}(t)$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "ラング・ネロンの定理を拡張し、複素関数体の不分岐アーベル拡大におけるモーデル・ヴェイユ群の構造とモーデル予想の解決を与える。",
+          "subject": "複素関数体上のアーベル多様体のモデル・ヴェイユ群と不分岐アーベル拡大",
+          "summary": "本論文では平滑射影複素曲線の関数体上のアーベル多様体に対し、特定の不分岐アーベル拡大におけるモデル・ヴェイユ群の構造をトレースで割った形で決定し、ラング・ネロンの定理を拡張している。また、この群の階数が常に有限であることを示し、$\\Omega_{\\mathrm{ab}}$ 上でのモーデル予想を証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "e4533bead4bf0a9b602196a80b5acacb246f2735fa1cd55090967530b130b62e",
+        "generated_at": "2026-12-20T03:03:28.845279+00:00",
+        "input_contract_hash": "c758eba22303649a7890fb04bf4142c613cfca9d6b05027333f0fbf0b3be11e3",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "f1d00ce899994559acdb6f7e70188c4b",
+        "request_tokens": {
+          "candidates_token_count": 1754,
+          "prompt_token_count": 1457,
+          "thoughts_token_count": null,
+          "total_token_count": 3211
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
