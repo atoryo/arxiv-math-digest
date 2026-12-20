@@ -1,0 +1,180 @@
+{
+  "arxiv_id": "2612.21184",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8e4bbefa8066b0f7cbfb0506feef5174c9096a5793cea4723302c631f7cc2f08",
+  "comparison_key": "74d8702cee7b33c7d0d0fa649d26532befc198dc8098c6b0aaa74f46a8139222",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
+  "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T02:59:21.012560+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "fc8116ea61a7d46072b8d22775994cde1ec81d61bde2da20c6bbfc8bf490ede0",
+  "issues": [],
+  "key": "2612.21184v1",
+  "legacy_input_hash": "faf28885412abb027bb7703b80745c6c9608bbeed6fb70aa1b6bec38761e5bea",
+  "legacy_key": "8bd72df5c0023222ac2a05adfcdbf0b6e45fe38d96b2822f5ef30d17086b88b3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.21184",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Fuchsian groups and modular forms of degree $n$ the zigzag flag domain of $\\SL_n(\\R)$ and its arithmetic",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "19afa15740d14e48b902e1de214d7382",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        6,
+        7,
+        8
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        5,
+        6,
+        8
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        6,
+        8
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        5,
+        6,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        6,
+        7,
+        8
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.21184",
+    "evidence_spans": [
+      {
+        "end": 880,
+        "id": 5,
+        "start": 665,
+        "text": "\\emph{Modular forms} of weight $A\\in\\Z^{n-1}$ are Dolbeault classes of degree $s_n$ on the quotients, equivalently minimal $K$-type vectors of cuspidal representations with fundamental-series archimedean component. "
+      },
+      {
+        "end": 1176,
+        "id": 6,
+        "start": 880,
+        "text": "We prove a selection rule, determine the parameters, prove completeness and concentration, construct a holomorphic model for $n=3$, and develop Fourier--Whittaker expansions, Hecke operators, Eisenstein series, $L$-functions, Kloosterman sums, Jacobi forms, and dimension formulas for $n=3,4$.\n  "
+      },
+      {
+        "end": 1307,
+        "id": 7,
+        "start": 1176,
+        "text": "\\emph{Arithmetic.} Ribet congruences of order $n-1$, Artin and CM forms, an Eichler--Shimura passage, CM values and toric periods. "
+      },
+      {
+        "end": 1654,
+        "id": 8,
+        "start": 1307,
+        "text": "At symmetric lattices the value of a form is arithmetic: at $\\Z^3$ a level-two newform whose quadratic twists give central $L$-values (Waldspurger); at the Hurwitz lattice $D_4$ a pair of level-two newforms with equal Atkin--Lehner signs (Eichler, Yoshida); at $E_8$ a level-one form of $\\SO_8$, and every form of canonical weight vanishes there. "
+      }
+    ],
+    "inference": "モジュラー形式やL関数、CM値、Eichler-Shimura対応の一般化を含んでおり、算術幾何学およびL関数の特殊値周辺の理論と深く接続する。",
+    "rationale": "一般次数nのジグザグ旗多様体におけるFuchsian群とモジュラー形式の一般論、L関数、L値、シャムラ曲線との関連を構築している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "motivic L-functions",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "高次モジュラー形式のL値と保型L関数の具体的な特殊値予想への応用"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
