@@ -1,7 +1,91 @@
 {
+  "arxiv_id": "2612.21176",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "fd028c2984f2d678c1fd091ac6683ccf93b2e4594419a007e714fa4bca83d619",
+  "comparison_key": "110fd1ec1d57bf5599a27431ee6a9e142ed0041aff4a534164ff004b1d3872f9",
+  "data_commit": "4af54ec945a8a25e40702f3b24ad90d5573734a1",
   "day": "2026-12-19",
+  "digest_date": "2026-12-16",
+  "evaluated_at": "2026-12-20T03:01:10.809855+00:00",
+  "first_candidate_date": "2026-12-16",
+  "input_hash": "a5d4a7fb88af174708dd023205cb64ed08da192d4b8981d0d595263fd1ebfe39",
+  "issues": [
+    {
+      "characters": 235,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.21176v1",
+  "legacy_input_hash": "e90cf77a2f96870352fffdf72d0637f010dce142ef766a09f5638ae25e98785c",
+  "legacy_key": "1b882575f15d0634ee87e08b0222f3765c507ed84ddd56a2f273052fed677d6c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.21176",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-20T02:58:39.510754+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "quadratic fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Gauss reduction in degree $n$: the action of $\\GL_n(\\Z)$ on the points of ideals and class numbers of fields of degree $3$, $4$ and $5$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "1d672fca2fbd4b2c85e7549902b03a5c",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
