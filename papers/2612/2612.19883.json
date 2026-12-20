@@ -45,8 +45,113 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "0abbc1d7d22b432aa6b9874c4aab52df",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.19883",
+          "assumptions": "数体 $k$ 上で定義されていること、対象が次数 $2$、$3$、$4$ のデル・ペッツォ曲面および滑らかな三次超曲面であること。",
+          "background": null,
+          "concepts": [
+            "弱近似",
+            "強近似",
+            "ブラウアー・マニン障害",
+            "算術的純粋性",
+            "デル・ペッツォ曲面",
+            "三次超曲面",
+            "有理曲線"
+          ],
+          "conclusions": "ブラウアー・マニン障害付きの弱近似が、ブラウアー・マニン障害付きの強近似の算術的純粋性を伴うこと。",
+          "japanese_title": "特定の一階デル・ペッツォ多様体に対する強近似の算術的純粋性",
+          "main_results": "数体上において、ブラウアー・マニン障害付きの弱近似が、次数 $2$、$3$、$4$ のデル・ペッツォ曲面および滑らかな三次超曲面に対するブラウアー・マニン障害付きの強近似の算術的純粋性を伴うことを証明した。",
+          "methods": "$k$ 有理曲線が豊富に存在する多様体に対して算術的純粋性を確立するために導入された、アンカリング補題とエスケープ補題という2つの基本ツールを用いる手法。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$k$",
+                "offset": 20
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$2$",
+                "offset": 204
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$3$",
+                "offset": 209
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$4$",
+                "offset": 218
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$k$",
+                "offset": 412
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "数体 $k$ 上であること"
+              ],
+              "conclusion": "ブラウアー・マニン障害付きの弱近似は、ブラウアー・マニン障害付きの強近似の算術的純粋性を伴う。",
+              "evidence": "Over a number field $k$, we prove that weak approximation with Brauer--Manin obstruction implies arithmetic purity of strong approximation with Brauer--Manin obstruction for del Pezzo surfaces of degrees $2$, $3$, and $4$ and for smooth cubic hypersurfaces.",
+              "evidence_span": [
+                0,
+                257
+              ],
+              "methods": [
+                "アンカリング補題",
+                "エスケープ補題"
+              ],
+              "name": "強近似の算術的純粋性",
+              "object": "次数 $2$、$3$、$4$ のデル・ペッツォ曲面および滑らかな三次超曲面",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "数体上のデル・ペッツォ多様体および滑らかな三次超曲面",
+          "summary": "本論文では、数体上において、ブラウアー・マニン障害付きの弱近似が、次数 2、3、4 のデル・ペッツォ曲面および滑らかな三次超曲面に対するブラウアー・マニン障害付きの強近似の算術的純粋性を導くことを証明している。証明には、有理曲線が豊富に存在する多様体に対する算術的純粋性を確立するために新たに導入された「アンカリング補題」と「エスケープ補題」という2つの基本的なツールが用いられている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "d0836391407337e2c5ac0506649b605c1267a8a5b2886507ac871ae06efdb927",
+        "generated_at": "2026-12-20T03:04:24.846669+00:00",
+        "input_contract_hash": "daa3f392c11489298c31d42eb45ca6000d65e547c968e60c9dec0c88e9a1a744",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "0abbc1d7d22b432aa6b9874c4aab52df",
+        "request_tokens": {
+          "candidates_token_count": 906,
+          "prompt_token_count": 729,
+          "thoughts_token_count": null,
+          "total_token_count": 1635
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
