@@ -1,7 +1,165 @@
 {
+  "arxiv_id": "2612.26560",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "fc839feb56e5c15d1519f724a97abc672f532340d6ab23cbd1064933d5a5085c",
+  "comparison_key": "2e113ee47d5c3a447bf5b5c225c49132e6dd5c4b82fcd0ce562cb01c56ac0606",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:12:43.283686+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "e84de028584a573a89c1295b5f5f3656421f507ecbd30c0b732f3d55c2a481f2",
+  "issues": [],
+  "key": "2612.26560v1",
+  "legacy_input_hash": "a787fea6e0dcfb1b9361c1443b53042b572e6c40f1c639ef2f27110992f9fa77",
+  "legacy_key": "bf0673582aeafc78aa753b8d2c5c3fe651333511229795164a4447a4d2c891b9",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26560",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Kuznetsov's conjecture on jumping lines for $V_5$: sharp threshold and counterexamples",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "35758d5f5fcc40c7940f69bc332a7937",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        7
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.26560",
+    "evidence_spans": [
+      {
+        "end": 160,
+        "id": 1,
+        "start": 0,
+        "text": "Kuznetsov conjectured that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. "
+      },
+      {
+        "end": 263,
+        "id": 2,
+        "start": 160,
+        "text": "We determine the exact validity threshold of this conjecture on the quintic del Pezzo threefold $V_5$. "
+      },
+      {
+        "end": 691,
+        "id": 3,
+        "start": 263,
+        "text": "Using Kuznetsov's correspondence between charge-$n$ instanton bundles on $V_5$ and congruence classes of symmetric nets of quadrics $\\gamma \\in A \\otimes S^2 H^*$ satisfying fiberwise injectivity and $\\operatorname{rk}(\\widehat{\\gamma}) = 4n+2$, we first prove that every singular symmetric net satisfies $\\operatorname{rk}(\\widehat{\\gamma}) \\neq 22$ when $n = 5$ and $\\operatorname{rk}(\\widehat{\\gamma}) \\neq 26$ when $n = 6$. "
+      },
+      {
+        "end": 1324,
+        "id": 5,
+        "start": 838,
+        "text": "We then disprove the conjecture at charge $n = 7$ by constructing an explicit $4$-dimensional family of pairwise non-isomorphic charge-$7$ instanton bundles $E_Z$, parameterized by reduced $4$-point divisors $Z$ on the $\\operatorname{SL}_2(\\mathbf{C})$-invariant conic $C \\subset \\mathbf{P}^2$, such that $E_Z|_L \\cong \\mathcal{O}_L(1) \\oplus \\mathcal{O}_L(-1)$ for every line $L \\in \\mathbf{P}^2 \\setminus Z$ and $E_Z|_L \\cong \\mathcal{O}_L(2) \\oplus \\mathcal{O}_L(-2)$ for $L \\in Z$. "
+      },
+      {
+        "end": 1573,
+        "id": 7,
+        "start": 1514,
+        "text": "Thus $n = 7$ is the minimal counterexample charge on $V_5$."
+      }
+    ],
+    "inference": "代数幾何学のモジュライ空間やベクトル束の挙動を扱っているが、算術幾何学やコホモロジーの深部理論との直接的接続は記述されていない。",
+    "rationale": "代数幾何学におけるFano多様体のKuznetsov予想について、具体的なチャージにおける閾値の決定と反例の構築が行われている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "Fano 3-fold 上のベクトル束の制限問題と他の代数的サイクル理論との関連"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
