@@ -2,6 +2,54 @@
   "requests": {
     "55541e1bdf464c99b0f3c62e99c5eb16": {
       "day": "2026-12-21",
+      "diagnostic": {
+        "finish_reason": "STOP",
+        "issues": [],
+        "outcomes": {
+          "2612.30264v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "characters": 132,
+                "code": "non_japanese_summary",
+                "japanese_characters": 0,
+                "path": [
+                  "papers",
+                  1,
+                  "rationale"
+                ],
+                "whitespace_only": false
+              }
+            ],
+            "reason": "non_japanese_summary",
+            "regenerated": false,
+            "status": "failed"
+          },
+          "2612.31271v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "characters": 156,
+                "code": "non_japanese_summary",
+                "japanese_characters": 0,
+                "path": [
+                  "papers",
+                  0,
+                  "rationale"
+                ],
+                "whitespace_only": false
+              }
+            ],
+            "reason": "non_japanese_summary",
+            "regenerated": false,
+            "status": "failed"
+          }
+        },
+        "reason": "non_japanese_summary",
+        "request_id": "55541e1bdf464c99b0f3c62e99c5eb16",
+        "retry_of": null
+      },
+      "finished_at": "2026-12-21T22:58:17.891219+00:00",
       "ids": [
         "2612.31271v1",
         "2612.30264v1"
@@ -9,10 +57,17 @@
       "manual_from": {},
       "mode": "research_review",
       "model": "gemini-3.5-flash-lite",
+      "reason": "non_japanese_summary",
       "reserved_input": 12707,
       "retry_of": null,
-      "status": "reserved",
-      "timestamp": 1797893892.730266
+      "status": "failed",
+      "timestamp": 1797893892.730266,
+      "tokens": {
+        "candidates_token_count": 620,
+        "prompt_token_count": 2678,
+        "thoughts_token_count": null,
+        "total_token_count": 3298
+      }
     }
   },
   "schema_version": 1
