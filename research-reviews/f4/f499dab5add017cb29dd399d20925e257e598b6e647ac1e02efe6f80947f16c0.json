@@ -1,7 +1,121 @@
 {
+  "arxiv_id": "2612.27159",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "f499dab5add017cb29dd399d20925e257e598b6e647ac1e02efe6f80947f16c0",
+  "comparison_key": "65ed7a731b46cb226c9ca993e28381bc6437dd780151b40a5c6ab8f7fdefcb5f",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:12:55.281457+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "c955e2e82d27e694e980a8192f842823852784b145133906faa6689365539543",
+  "issues": [],
+  "key": "2612.27159v1",
+  "legacy_input_hash": "3699b479d05c9e7c28ee6ec84f4e67b4fca6a1c14e8e6abbf3c3b2eb8097011f",
+  "legacy_key": "a769a232c3889cbb10a596fc9b4e06e3cfa14ed5585c5660ab8f42dcd9ad744b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27159",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "abelian surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Minimal dynamical degrees on projective hyper-K\\\"ahler manifolds",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b0d5ca7bc08647009b2df04a01ef3e3f",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.27159",
+    "evidence_spans": [
+      {
+        "end": 166,
+        "id": 1,
+        "start": 0,
+        "text": "We determine the minimal first dynamical degrees $>1$ of birational automorphisms of complex projective hyper-K\\\"ahler manifolds in all four known deformation types. "
+      }
+    ],
+    "inference": null,
+    "rationale": "Hyper-Kähler manifoldsや正標数の動的次数に関する研究であり、登録関心であるp進コホモロジーやモティーフ等との直接的な接点は示されていない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

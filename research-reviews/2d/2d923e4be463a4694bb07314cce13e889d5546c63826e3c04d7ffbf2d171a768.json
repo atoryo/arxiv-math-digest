@@ -1,7 +1,128 @@
 {
+  "arxiv_id": "2612.26758",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2d923e4be463a4694bb07314cce13e889d5546c63826e3c04d7ffbf2d171a768",
+  "comparison_key": "f39c343fadd7a21a410b54b6cfd0cad6ca9440db877fd8e149b7b96a5b56984e",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:12:55.281457+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "237a972d9672dbba228b5f45977315025e1aa9becf5c154884ca0e2353682992",
+  "issues": [],
+  "key": "2612.26758v1",
+  "legacy_input_hash": "55c5dc6e564bfd771c3cfee2fde52c3304a26ea107120cdaea6981f92de5bdcd",
+  "legacy_key": "cd91d241f95986d61c26619ffb10d86a79c550cd0ad9f7c1f3b4502c398966c5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26758",
+    "categories": [
+      "math.CT",
+      "math.LO"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "title",
+        "points": 60,
+        "terms": [
+          "category theory"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 60
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 68,
+    "title": "Connecting independence in model theory and dagger category theory",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b0d5ca7bc08647009b2df04a01ef3e3f",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26758",
+    "evidence_spans": [
+      {
+        "end": 364,
+        "id": 2,
+        "start": 289,
+        "text": "We establish a correspondence between the two in terms of a 2-equivalence. "
+      },
+      {
+        "end": 508,
+        "id": 3,
+        "start": 364,
+        "text": "Given a category with a weakly stable independence relation, we construct a dagger category of co-relations, which are encoded by Galois types. "
+      }
+    ],
+    "inference": null,
+    "rationale": "モデル理論における独立性とダガー圏論の間の2-同値性を確立する論文であり、Galois型などの用語はあるが、算術幾何学やp進コホモロジー等の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
