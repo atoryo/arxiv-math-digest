@@ -48,8 +48,182 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "fa15114f35f24b9bbd1d3ece30e2917a",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.26097",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "Koszul 類",
+            "sextic Landau--Ginzburg model",
+            "Fan--Jarvis--Ruan--Witten (FJRW) unit pairing",
+            "Gamma-integral flat section",
+            "exponential period",
+            "primitive form",
+            "Fermat fiber",
+            "rapid-decay cycle",
+            "integral compact class",
+            "marginal flat coordinate",
+            "cylinder correspondence",
+            "Fermat cubic",
+            "middle motive",
+            "saturated lattices",
+            "Betti planes",
+            "rapid-decay homology",
+            "compact homology"
+          ],
+          "conclusions": "Gamma 積分平坦節の FJRW 単位対と指数周期の一致、Fermat ファイバーにおける正規化された周期の値、周縁平坦座標に関する微分と L 関数の値の関係、および高速減衰・コンパクトホモロジー間の写像の余核が明示的に得られた。",
+          "japanese_title": "ガンマ積分 FJRW 周期と臨界 $L$ 値",
+          "main_results": "次数の異なる Koszul 類の差に対して、Gamma 積分平坦節の FJRW 単位対は $-648/(2\\pi i)^4$ と原始形式の指数周期の積に等しい。Fermat ファイバーでは、高速減衰サイクルは正規化された周期 $L(f_{\\mathsf{108.4.a.c}},3)$ を持つ整数コンパクト類に写像される。同じ Koszul 類の和に対して、単位対は Fermat 点で消滅し、周縁平坦座標に関する一階微分に $4\\pi^2i/(9\\sqrt3)$ を掛けたものは $L(f_{\\mathsf{27.2.a.a}},1)$ となる。Fermat 三次曲面 $F_3$ とのシリンダー対応により、中央モティーフから $h^1(F_3)(-1)$ が切り離される。両方の Betti 平面における飽和格子が決定され、高速減衰からコンパクトホモロジーへの写像の余核 $(\\mathbb Z/3\\mathbb Z)^2$ が計算される。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "title",
+                "latex": "$L$",
+                "offset": 41
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$-648/(2\\pi i)^4$",
+                "offset": 172
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$L(f_{\\mathsf{108.4.a.c}},3)$",
+                "offset": 341
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$4\\pi^2i/(9\\sqrt3)$",
+                "offset": 530
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$L(f_{\\mathsf{27.2.a.a}},1)$",
+                "offset": 557
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$F_3$",
+                "offset": 635
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$h^1(F_3)(-1)$",
+                "offset": 652
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$(\\mathbb Z/3\\mathbb Z)^2$",
+                "offset": 773
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "六次 Landau--Ginzburg モデルにおける次数付き Koszul 類の差と和に対する、FJRW 単位対と指数周期の関係、Fermat ファイバーでの周期の値、および高速減衰・コンパクトホモロジー間の写像の余核を決定すること。",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "Gamma-integral 平坦節の Fan--Jarvis--Ruan--Witten (FJRW) 単位対は、$-648/(2\\pi i)^4$ と原始形式の指数周期の積に等しい。",
+              "evidence": "For a difference of graded Koszul classes in the sextic Landau--Ginzburg model, the Fan--Jarvis--Ruan--Witten (FJRW) unit pairing of the Gamma-integral flat section equals $-648/(2\\pi i)^4$ times the exponential period of the primitive form.",
+              "evidence_span": [
+                0,
+                241
+              ],
+              "methods": [],
+              "name": "差に対する FJRW 単位対の公式",
+              "object": "六次 Landau--Ginzburg モデルにおける次数付き Koszul 類の差",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "高速減衰サイクルは、正規化された周期 $L(f_{\\mathsf{108.4.a.c}},3)$ を持つ整数コンパクト類に写像される。",
+              "evidence": "At the Fermat fiber the rapid-decay cycle maps to an integral compact class with normalized period $L(f_{\\mathsf{108.4.a.c}},3)$.",
+              "evidence_span": [
+                242,
+                371
+              ],
+              "methods": [],
+              "name": "Fermat ファイバーにおける正規化周期",
+              "object": "Fermat ファイバー",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "単位対は Fermat 点で消滅し、周縁平坦座標に関するその一階微分に $4\\pi^2i/(9\\sqrt3)$ を掛けたものは $L(f_{\\mathsf{27.2.a.a}},1)$ となる。",
+              "evidence": "For the sum of the same Koszul classes, the unit pairing vanishes at the Fermat point and its first derivative in the marginal flat coordinate, multiplied by $4\\pi^2i/(9\\sqrt3)$, gives $L(f_{\\mathsf{27.2.a.a}},1)$.",
+              "evidence_span": [
+                372,
+                586
+              ],
+              "methods": [],
+              "name": "和に対する FJRW 単位対の微分公式",
+              "object": "六次 Landau--Ginzburg モデルにおける次数付き Koszul 類の和",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "Fermat 三次曲面 $F_3$ とのシリンダー対応により中央モティーフから $h^1(F_3)(-1)$ が切り離され、両方の Betti 平面における飽和格子が決定され、高速減衰からコンパクトホモロジーへの写像の余核 $(\\mathbb Z/3\\mathbb Z)^2$ が計算される。",
+              "evidence": "A cylinder correspondence with the Fermat cubic $F_3$ splits off $h^1(F_3)(-1)$ from the middle motive. We determine the saturated lattices in both Betti planes and compute the cokernel $(\\mathbb Z/3\\mathbb Z)^2$ of the map from rapid-decay to compact homology.",
+              "evidence_span": [
+                587,
+                848
+              ],
+              "methods": [],
+              "name": "シリンダー対応とホモロジーの余核",
+              "object": "Fermat 三次曲面 $F_3$ と Betti 平面",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "六次 Landau--Ginzburg モデルにおける次数付き Koszul 類差、原始形式の指数周期、FJRW 単位対、および高速減衰・コンパクトホモロジー",
+          "summary": "本論文では、六次 Landau--Ginzburg モデルにおける次数付き Koszul 類の差と和を対象として研究を行っている。主要な結果として、差の場合には Gamma 積分平坦節の FJRW 単位対が $-648/(2\\pi i)^4$ と原始形式の指数周期の積に等しいこと、Fermat ファイバーで高速減衰サイクルが正規化周期 $L(f_{\\mathsf{108.4.a.c}},3)$ を持つ整数コンパクト類に写像されることを示している。また、和の場合には単位対が Fermat 点で消滅し、周縁平坦座標に関する一階微小変化と $4\\pi^2i/(9\\sqrt3)$ の積が $L(f_{\\mathsf{27.2.a.a}},1)$ となることを明らかにしている。さらに、Fermat 三次曲面とのシリンダー対応によるモティーフの分解、Betti 平面における飽和格子の決定、および高速減衰ホモロジーからコンパクトホモロジーへの写像の余核 $(\\mathbb Z/3\\mathbb Z)^2$ の計算を行っている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "8c6d718a9125d6d20d4d5edfab17a73db361478d82b003bf872e6e953cfaf7c3",
+        "generated_at": "2026-12-21T03:15:53.897411+00:00",
+        "input_contract_hash": "cd1f30b5e4ab35e353420b24712885f34f50876132366f7b8bc59046d206962a",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "fa15114f35f24b9bbd1d3ece30e2917a",
+        "request_tokens": {
+          "candidates_token_count": 1720,
+          "prompt_token_count": 952,
+          "thoughts_token_count": null,
+          "total_token_count": 2672
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
