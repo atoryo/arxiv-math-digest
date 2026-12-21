@@ -1,7 +1,136 @@
 {
+  "arxiv_id": "2612.25392",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "f11b70866ec2ad7b2bdef69157a5524cd77b074424beaf06eccbc29342ded4ba",
+  "comparison_key": "17ac14df1ebcba3587474771e6d4a8ea531c406ac9ef1a0102020dba86cf81eb",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:12:04.372524+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "cf87c7aab06af9a6ba6a06493ff2f87a51ebe474346bfe6750c4306e88117cd2",
+  "issues": [],
+  "key": "2612.25392v1",
+  "legacy_input_hash": "a7248a52a49f1ae6079913312a2ba8cf5056d21b4f30f92aef763e30400a821e",
+  "legacy_key": "7881c2e15ea633de4fb1e2188a46a063af3f3e7ae21dbc3c2dd05bf6bab3e5fc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25392",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "On the binary additive divisor problem and divergent geodesics",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "f535deba0b3d46ab8d224878d3bf035a",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.25392",
+    "evidence_spans": [
+      {
+        "end": 232,
+        "id": 1,
+        "start": 0,
+        "text": "Using an asymptotic counting result of common perpendiculars between divergent geodesics in real hyperbolic orbifolds, we confirm a conjecture of Motohashi on the binary additive divisor problem in imaginary quadratic number fields."
+      }
+    ],
+    "inference": "双曲オービフォルドの測地線に関する結果が数論的保型形式やL関数の視点へ接続する可能性はあるが、Abstractからは判別できない。",
+    "rationale": "虚二次体の数論における二項加法的 divisor 問題に関する業績であり、代数的数論との接点があるが、p進コホモロジーやモチーフ等の主題とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "L関数の特殊値や保型形式との具体的な結びつきが論文本文で示されている場合、関連性が高まる。",
+    "unknowns": [
+      "用いた手法の数論的詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

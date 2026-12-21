@@ -1,0 +1,136 @@
+{
+  "arxiv_id": "2612.26222",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ee251c52993e5e1a36e1669c084308a83000127def7020674fc4195c2a890006",
+  "comparison_key": "5a1ce5ae4051c3f2739df2beeeb6897dc1e6bacf65340af9c7c118a556b2b100",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
+  "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:12:04.372524+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "ef1189a5d1446aef577bb581e4cb101e4de16ce3432445851b633fac1a35869e",
+  "issues": [],
+  "key": "2612.26222v1",
+  "legacy_input_hash": "7a535d67d8902cb2c21a0d3b0227edf4069e0580b4df0c08535363b3c110ec0b",
+  "legacy_key": "5e2792f691f613ab18eb7768be583ce9e4366dca2baee5c170c7ffa2a30c1e18",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26222",
+    "categories": [
+      "math-ph",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "A Moment Map for the Twisted Wild Moduli Spaces $\\mathcal{M}_{K,N}$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f535deba0b3d46ab8d224878d3bf035a",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26222",
+    "evidence_spans": [
+      {
+        "end": 200,
+        "id": 1,
+        "start": 0,
+        "text": "We compute a moment map for the $U(1)$-action on the smooth locus of Fredrickson--Neitzke's twisted wild moduli spaces $\\mathcal{M}_{K,N}$, for relatively prime positive integers $K,N$ with $K\\geq2$. "
+      },
+      {
+        "end": 951,
+        "id": 5,
+        "start": 569,
+        "text": "We prove that the regularized Higgs-field norm\n  $$\\mu_{\\textit{FN}}(\\mathcal{E},\\varphi,h)=\\lim_{R\\to\\infty}\\frac{\\mathrm{i}}{\\pi}\n  \\int_{|z|<R} \\mathrm{Tr} \\left(\\varphi \\wedge \\varphi^{*_h}\n  -\\mathrm{Id} |z|^{2N/K} d z\\wedge d\\bar z\\right) $$ is a moment map for the $U(1)$-action with respect to the real symplectic form $\\omega_I$ on the smooth locus of $\\mathcal{M}_{K,N}$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "フレドリックソン・ネイツケの歪んだワイルドモジュライ空間上のモーメント写像に関する数理物理・微分幾何学的研究であり、算術幾何学やコホモロジー理論との接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
