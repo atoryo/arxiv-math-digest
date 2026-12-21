@@ -1,7 +1,110 @@
 {
+  "arxiv_id": "2612.25932",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e7cad239ba3783592e97c0151778179c919a31422ebf7b0013841bb2995108ed",
+  "comparison_key": "3741d761d7f2a2312a2b555f5d7dbf548d79b2411e50451e5369c5970b4eab23",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:14:49.028705+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "25066b5b0446d33656a95e17113c4d9ff45f640fccefa8fa369258989a8aa326",
+  "issues": [],
+  "key": "2612.25932v1",
+  "legacy_input_hash": "6925320f591b4ed7097db226b9c44985eea8bb4dd6bffc5ee14d219e8a0fa154",
+  "legacy_key": "ac4a4f3460519bbe6384cd23cc50837fd3504628deb29f99527af57465698df3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25932",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "The Second Moment of Quadratic Dirichlet $L$-Functions of Prime Conductor",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "8462008ba1fa45f487dc6f74cdf692e0",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.25932",
+    "evidence_spans": [
+      {
+        "end": 169,
+        "id": 1,
+        "start": 0,
+        "text": "We prove an unconditional asymptotic formula for the second moment of quadratic Dirichlet $L$-functions of prime conductor, with a relative error of order $1/\\log_4 X$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "quadratic Dirichlet L-functionsの2次モーメントに関する漸近公式の証明であり、p進コホモロジー、モチーフ、その他の主要な関心事項との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
