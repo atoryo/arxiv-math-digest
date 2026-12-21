@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.30440",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Parallel composition is a basic principle of classical differential privacy: mechanisms acting on disjoint parts of a dataset admit a joint guarantee that is exactly as strong as the weakest component. For quantum channels, independently acting components may receive entangled inputs, and their outputs may be read by collective measurements, so whether the classical maximum rule survives is not clear. We study this question under Aaronson and Rothblum's local-operation notion of neighboring states, a natural quantum extension of classical single-record adjacency, and use the full privacy profile, which captures pure and approximate quantum differential privacy at once. When the changed input register is a qubit, we characterize the profile exactly through semidefinite programs on two-dimensional subspaces of the unchanged registers, with dual certificates that verify privacy without searching over inputs. We prove that the entire profile obeys the maximum rule against product, LOCC, separable, and PPT measurements for arbitrary entangled inputs and with no privacy assumption. In particular, the composite is exactly as pure-private as its least private component. Against unrestricted global measurements, the rule fails even for two copies of the depolarizing channel with parameter $1/5$. We bound the loss by an explicit factor determined by the pure-privacy factors of the unchanged channels, and recover the maximum rule whenever these factors are at most $2$, which for depolarizing channels is exactly the entanglement-breaking regime $p\\geq2/3$. At $\\varepsilon=0$, the privacy profile is the dual of a quantum transport norm on states. We compute this dual via four-dimensional semidefinite programs, and the norm contracts under every tensor product of qubit channels by a coefficient we determine exactly, which sharpens a recent condition for noisy circuits to forget their input.",
+        "abstract_url": "https://arxiv.org/abs/2612.30440v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.30440",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.CR",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30440v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Ji Guan, Yecheng Qin",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Parallel Composition of Quantum Differential Privacy: The Role of Measurement Restrictions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

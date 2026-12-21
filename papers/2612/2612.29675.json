@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.29675",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper proposes a distributed bilevel optimization framework to control the macroscopic behavior of multi-agent systems by adjusting their microscopic states. We consider macroscopic behaviors described by probability density functions suitably parameterized by a set of basis functions. The parameters combining the basis functions are then considered as macroscopic variables and must be learned simultaneously. The interconnection between the arising learning and optimization tasks is formalized as a bilevel optimization problem. In this setting, the lower-level problem formalizes the learning task, while the upper-level problem encodes the desired target macroscopic behavior as a function of the agents' microscopic states. We propose a distributed strategy to solve the bilevel problem combining a distributed learning mechanism, with a hypergradient-based update of the microscopic states. % aimed at improving the collective macroscopic behavior. To mitigate the communication burden of distributed hypergradients, we also propose a communication-efficient variant of our method. We prove convergence to stationary points of the bilevel problem for both approaches by relying on timescale separation arguments which allow us to conveniently decompose the analysis of the two levels into the study of the convergence of the lower-level problem and the study of the upper-level problem. Finally, we validate the proposed methods through numerical simulations.",
+        "abstract_url": "https://arxiv.org/abs/2612.29675v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.29675",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.MA",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29675v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Riccardo Brumali, Guido Carnevale, Sonia Mart\\'inez, Giuseppe Notarstefano",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Macroscopic Optimization of Multi-Agent Systems via Bilevel Strategies",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

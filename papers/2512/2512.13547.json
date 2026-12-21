@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2512.13547",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a novel accelerated fixed-point-based framework equipped with stale and asynchronous oracles to approximate a fixed point of a nonexpansive operator (or equivalently, a root of a co-coercive operator), a central problem in scientific computing. Our approach leverages both Nesterov's acceleration technique and the Krasnosel'ski\\v{i}-Mann (KM) fixed-point iteration, while accounting for a wide class of stale and asynchronous oracles. Key to our approach is the introduction of a generic class of stale-memory oracles, which covers various asynchronous computational mechanisms. Under appropriate parameter update rules, we establish both $\\mathcal{O}(1/k^2)$ non-asymptotic and $o(1/k^2)$ asymptotic convergence rates in expectation for the squared norm of the residual. Our rate significantly improves the $\\mathcal{O}(1/k)$ rates in classical fixed-point-type methods, including their state-of-the-art asynchronous variants. We also establish $o(1/k^2)$ almost sure convergence rates and the almost sure convergence of iterates to a solution of the problem. Within our framework, we instantiate three classes of oracles: (i) delayed operator evaluations; (ii) cached block-coordinate updates with consistent or inconsistent reads; and (iii) a loopless SVRG estimator with delayed components for finite-sum settings. For each case, we instantiate our framework to obtain a concrete algorithmic variant that retains our convergence guarantees, with iteration complexity depending linearly on the maximum delay under consistent reads and polynomially under inconsistent reads. Finally, we illustrate our algorithms and theoretical results through two numerical examples: a group distributionally robust optimization problem and a well-known bilinear matrix game.",
+        "abstract_url": "https://arxiv.org/abs/2512.13547v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2512.13547",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2512.13547v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Nghia Nguyen-Trung, Quoc Tran-Dinh",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Accelerated Fixed-Point-Based Framework with Stale-Memory Oracles for Asynchronous Algorithms",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

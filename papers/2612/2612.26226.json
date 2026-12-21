@@ -2,7 +2,7 @@
   "arxiv_id": "2612.26226",
   "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-18T04:27:54.433222+00:00",
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The Dani--Mainkar construction associates to each finite simple graph $G=(V,E)$ a $2$-step nilpotent Lie algebra $\\mathfrak{n}_G=V_k\\oplus E_k$ over any field $k$. Starting from a characteristic-free recovery of $\\mathrm{Der}(\\mathfrak{n}_G)$ via the vicinal preorder $w\\preceq_G u$ ($N_G(w)\\subseteq N_G[u]$), we develop a combinatorial--algebraic dictionary for higher-order and generalized operators on $\\mathfrak{n}_G$. Over any field, we classify $\\mathrm{Bider}(\\mathfrak{n}_G)$ and $\\mathrm{QDer}(\\mathfrak{n}_G)$ and prove that $\\mathrm{Der}_0(\\mathfrak{n}_G)$ is parabolic in $\\mathfrak{gl}(V_k)$ if and only if $G$ is a threshold graph. When $\\mathrm{char}(k)\\neq 2$, skew-symmetric biderivations map into $[\\mathfrak{n}_G,\\mathfrak{n}_G]$ if and only if $(V,\\preceq_G)$ is an antichain, $\\mathrm{GDer}(\\mathfrak{n}_G)=\\mathrm{QDer}(\\mathfrak{n}_G)$, $\\mathrm{QCent}(\\mathfrak{n}_G)=\\mathrm{Comm}(\\mathfrak{n}_G)$, and for graphs with $|V|\\ge 2$ and no isolated vertices, connectivity is equivalent to small centroid and standard commuting maps. The underlying operator characterizations, block decompositions, Leger--Luks collapses, and graph-theoretic equivalences are machine-checked in zero-dependency Lean 4 (35 audited declarations), with dimension formulas and small-graph checks verified computationally.",
+        "abstract_url": "https://arxiv.org/abs/2612.26226v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.26226",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "math.RA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26226v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Julien Menet",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Vicinal Preorder Dictionary for Dani--Mainkar Graph Lie Algebras: Derivations, Biderivations, and the Leger--Luks Tower",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.10624",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "An instance of real-period pinwheel scheduling consists of $n$ tasks with periods $1 \\leq a_1 \\leq \\cdots \\leq a_n$. We seek an infinite schedule assigning one task per day. For every task $i$ and every positive integer $\\ell$, each block of $\\lceil \\ell a_i \\rceil$ consecutive days must contain at least $\\ell$ occurrences of task $i$. The instance has dimension $n$, density $\\sum_{i=1}^n 1/a_i$, and potential $\\sum_{i=1}^{n-1} 1/a_i$.\n  We prove that every real-valued instance of dimension $n$ and density at most $5/6$ admits a periodic schedule of period length less than $2^{n+1}$. For integer periods, the $5/6$ density bound was a long-standing conjecture settled by Kawamura using a computer-assisted proof [STOC 2024, PNAS 2026]. Our result confirms the real-period conjecture of Fujiwara, Miyagi, and Ouchi [DMTCS 2026].\n  Our computer-assisted proof builds on Kawamura's ideas while using fewer explicit schedules. For the $5/6$-bound, we combine dimension reduction by folding with eight satisfiability modulo theories (SMT) checks over linear real arithmetic. A set of 5393 explicit periodic schedules contains a schedule for every instance of dimension at most $7$ and density at most $5/6$, and for every instance of dimension $8$ and potential at most $5/6$. Folding is used to reduce every instance of larger dimension and potential at most $5/6$ to an instance of dimension $8$ satisfying the same potential bound.\n  For instances with minimum period at least $4$ and $5$, respectively, we establish the stronger density bounds $17/20$ and $13/15$, with the same bound on the period length. Their proofs require nine and eleven SMT checks, respectively. All three density bounds are tight.",
+        "abstract_url": "https://arxiv.org/abs/2611.10624v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.10624",
+        "authors": null,
+        "categories": [
+          "cs.DM",
+          "cs.DS",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.10624v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Hiroshi Fujiwara, Grzegorz Gutowski, Katsuhisa Ouchi, Alexander Wolff",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Simple Computer-Assisted Proof of Sharp Density Bounds for Real-Period Pinwheel Scheduling",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

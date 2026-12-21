@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.30121",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Since the 1960s, velocity-pressure decoupled methods have been extensively studied for the incompressible Navier-Stokes equations. However, it is still unclear whether a second-order, linear, decoupled scheme using standard $C^0$ finite elements can be unconditionally stable while admitting optimal fully discrete error estimates for both velocity and pressure. We give an affirmative answer by proposing a BDF2 artificial compressibility (AC) scheme with inf-sup stable finite elements. We first show via a formal two-scale asymptotic analysis how an initial pressure-derivative mismatch can trigger a fast acoustic layer and cause pressure order reduction in AC methods. By prescribing prepared initial data for the continuous AC system with parameter $\\varepsilon>0$, we eliminate this mismatch and prove that its solution approximates the Navier-Stokes solution to $O(\\varepsilon)$ uniformly in time for both velocity and pressure, improving the classical $O(\\sqrt{\\varepsilon})$ pressure estimate. Guided by this insight, we develop a new initialization procedure to construct discrete prepared initial data. The resulting scheme is unconditionally energy stable and, after startup, requires only one linear velocity solve and one pressure update per time step. We further prove that the fully discrete scheme achieves optimal convergence rates in time and space for both velocity and pressure, uniformly over all time levels without any CFL-type restriction. A key ingredient in the proof is a special comparison velocity that suppresses the continuity residual and absorbs the BDF2 truncation error in the velocity derivative. This allows us to bound the discrete time derivative of the velocity error to second order and recover the optimal pressure estimate via the discrete inf-sup condition. Numerical experiments confirm these optimal rates and demonstrate the effectiveness and stability of the method.",
+        "abstract_url": "https://arxiv.org/abs/2612.30121v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.30121",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30121v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Shipeng Mao, Ruijie Xi, Mingyang Zhang",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A second-order decoupled finite element method for Navier-Stokes with optimal fully discrete error estimates for both velocity and pressure",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

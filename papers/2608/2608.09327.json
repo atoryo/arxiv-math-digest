@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2608.09327",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A discrete entropy inequality is the main nonlinear stability estimate for systems of conservation laws, and evaluating it requires a physically admissible state. However, these two properties have typically been enforced separately. Most entropy-stable schemes are semi-discrete, target a single entropy pair, and assume positive density and pressure so that the entropy is well defined, whereas bound-preserving limiters maintain admissibility without providing an entropy estimate. For the special relativistic Euler equations, admissibility and entropy stability are tightly coupled, since the conservative-to-primitive recovery is implicit and well posed only on the admissible set. In this paper, we construct high-order discontinuous Galerkin and finite volume schemes that preserve physical admissibility and satisfy fully discrete entropy inequalities for an arbitrary prescribed finite family of convex entropy pairs, which we refer to as multi-entropy stability. To our knowledge, these are the first fully discrete multi-entropy-stable schemes for the relativistic Euler equations. Both properties are achieved by a single cellwise projection that preserves conservation and the design order of accuracy. Since relativistic causality bounds all characteristic speeds by the speed of light, the Lax--Friedrichs viscosity can be fixed uniformly for all admissible states and all causal equations of state. Using dual entropy potentials and Lorentz transformations of the entropy variables, we directly prove a two-point Lax--Friedrichs entropy inequality for the entire Harten-type entropy family without invoking the exact Riemann solutions.",
+        "abstract_url": "https://arxiv.org/abs/2608.09327v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.09327",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "astro-ph.IM",
+          "cs.NA",
+          "physics.comp-ph",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.09327v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Linfeng Xu, Kailiang Wu",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fully discrete multi-entropy-stable bound-preserving high-order schemes for relativistic Euler equations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

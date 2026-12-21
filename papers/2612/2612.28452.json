@@ -2,7 +2,7 @@
   "arxiv_id": "2612.28452",
   "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-19T04:20:49.051757+00:00",
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We construct the infinite-width activation fields of neural networks trained under the maximal-update parametrization ($\\mu P$) on the entire input domain, and prove a finite-width coupling that is uniform on compact input sets. The considered networks have Gaussian initialization and a fixed finite directed acyclic architecture. The joint law of the limiting activations across all inputs and training steps factors over the hidden vertices. The limiting forward fields admit a version with $C^1$ paths in the input. The backward fields admit a version that is continuous in the input and linear in the backward signal.\n  The construction assigns an independent isonormal Gaussian map to each orientation of a hidden edge. In each direction, the initial transport operator is the sum of its Gaussian map and the scaled adjoint of the reverse-direction map. The adjoint accounts for the dependence caused by reusing the same weight matrix in the backward propagation.\n  Under regularity and width-ratio assumptions, we couple the finite network with mutually independent copies of these limiting activations, one per hidden neuron. Of the constructed couplings we control the errors of the foward and backward activations over an arbitrary compact input set. Finally the finite-network outputs are uniformly close on the compact set to a deterministic $C^1$ function. For each fixed training horizon and error tolerance, the error tolerance is exceeded only with a stretched-exponentially small probability in the hidden width.",
+        "abstract_url": "https://arxiv.org/abs/2612.28452v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.28452",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.PR",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28452v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Frederick Altrock, Steffen Dereich",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Maximal-update limits of neural networks: Operator representations, sample path regularity and uniform coupling bounds",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

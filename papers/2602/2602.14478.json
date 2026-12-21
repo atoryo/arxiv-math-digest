@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2602.14478",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study constrained and composite log-concave sampling via epigraph lifting. The latter encodes the potentials in the geometry of a lifted convex set so that the lifted distribution is uniform on this lifted set up to a one-dimensional exponential tilt. For constrained sampling from $e^{-f}$ on a convex set $K\\subseteq\\mathbb R^d$, this is achieved by a single lifting to $\\mathbb R^{d+1}$. For composite sampling from $e^{-f-h}$, a double lifting achieves the same structure in $\\mathbb R^{d+2}$. In both cases, the original target is recovered as an exact marginal of the lifted distribution. We apply the proximal sampler to the lifted distributions and develop exact implementations of restricted Gaussian oracles via the cutting-plane method and rejection sampling. Our implementation uses separation and subgradient oracles for constrained sampling and accommodates different combinations. For both problems, we establish bounds on the mixing time in R\\'enyi and $\\chi^2$ divergences and on the number of separation oracle calls. We derive step sizes that ensure a constant expected number of rejection proposals per iteration and show that these step sizes are sharp up to constant factors in the worst case. Finally, we provide a variational convergence analysis of the proximal sampler. Using the dynamic formulation of entropy-regularized optimal transport, we recast its two half-steps as optimal control problems and derive the governing PDEs directly from the variational structure.",
+        "abstract_url": "https://arxiv.org/abs/2602.14478v3",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2602.14478",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.DS",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2602.14478v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Thanh Dang, Jiaming Liang",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Constrained and Composite Sampling via Proximal Sampler",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

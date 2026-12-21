@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2602.02500",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Matrix orthogonalization is fundamental to numerical linear algebra and large-scale optimization. However, under a fixed matrix-product budget, the accuracy of Newton--Schulz-type orthogonalization is limited by both polynomial approximation and rounding errors. We analyze these limitations and propose a unified framework for polynomial construction and error-guided structure design. First, we introduce Unified Gram-Polynomial Orthogonalization (UGPO), which preserves orthogonal fixed points in exact arithmetic, enables exponential degree growth, and expands the polynomial design space through Gram-node difference reuse. Second, we develop Accuracy- and Stability-Guided Structure Design (ASGSD), combining polynomial approximation bounds with structure-dependent rounding-error propagation analysis. Third, guided by ASGSD, we construct one-, two-, and three-stage algorithms (UGPO-1, UGPO-2, and UGPO-3) via joint minimax coefficient optimization. Among the compared methods using 21 matrix products, UGPO-1 has the lowest multiplication cost for wide matrices, UGPO-2 balances cost and accuracy, and UGPO-3 achieves the lowest mean maximum singular-value error of $5.80 \\times 10^{-6}$ in FP32.",
+        "abstract_url": "https://arxiv.org/abs/2602.02500v4",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2602.02500",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2602.02500v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Chen Hu, Qianxi Zhao, Ruibin Ma, Xiaochen Yuan, Hong Zhang, Ding Yuan, Xiying Li",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Gram-Polynomial Orthogonalization under a Fixed Matrix Product Budget",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

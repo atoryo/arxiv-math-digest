@@ -2,7 +2,7 @@
   "arxiv_id": "2612.21060",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Spatial regression discontinuity designs (SRDDs) are widely used in persistence studies and spatial policy evaluation. Under independence, robust bias correction (RBC) supports pointwise, aggregated and uniform inference in multivariate RDDs. With unknown spatial dependence and regional or global shocks, even pointwise inference remains challenging. This paper makes three contributions. First, I show that confidence intervals depending on the Gaussian limit and the local-residual-based studentizer cannot guarantee validity over the class of regional shocks. Second, I propose a validity recovery procedure for classical intervals, including RBC intervals constructed under independence and no shocks. Under a mild variance condition that requires no distance metric, the procedure restores asymptotic validity without modeling spatial dependence or regional shocks. It thus provides \\textit{insurance} against misspecification of the dependence structure. Modeling dependence can further improve coverage even when the resulting standard error is inconsistent. Third, I derive an optimal choice of the key tuning parameters, show how to compute them and establish the corresponding coverage guarantees. In simulations, validity recovery brings the coverage of RBC intervals much closer to the nominal level with both independence-based and dependence-aware standard errors. With a spatial HAC standard error, the recovered interval is also close in length to the oracle interval based on the exact distribution.",
+        "abstract_url": "https://arxiv.org/abs/2612.21060v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.21060",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21060v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Zihao Yuan",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Valid Spatial Regression Discontinuity Inference without Modeling Spatial Dependence and Regional Shock",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -2,7 +2,7 @@
   "arxiv_id": "2612.22339",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,45 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "An Orbital data center (ODC) has attracted increasing interest as an alternative to terrestrial computing infrastructure. A dawn-dusk sun-synchronous orbit favors solar power generation, but placing all computing satellites in a single orbital plane limits direct access from geographically dispersed ground sites. We address this limitation by jointly designing a Walker-Delta relay constellation and a single-plane computing constellation for large language model (LLM) inference. A multiobjective mixed-integer linear program formulation that couples the orbital geometry and size of both constellations with time-dependent routing and workload allocation is developed. The model assigns inference requests to available onboard processors and routes the responses back to the originating ground sites. For each candidate constellation, spacecraft mass and launch requirements have been assessed considering the impact of radiation exposure. A piecewise linear upper bound on the load-dependent delay term allows us to include processor queuing in the same formulation. The deployment cost index is minimized subject to site-specific service requirements and mean end-to-end latency constraints for various demand levels. A relaxation of the joint design problem provides a lower bound for assessing solution quality. In a one-year case study, the two-layer design served the full modeled demand while meeting the mean latency requirement. Under the baseline weights, the deployment cost index of the proposed dual-layer architecture was 37.65 percent lower than that of a Walker-Delta constellation, at the cost of a 0.154 s increase in mean end-to-end latency.",
+        "abstract_url": "https://arxiv.org/abs/2612.22339v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.22339",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22339v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Hui-Cheol Yu, Minchan Song, Byeong-Un Jo, Jaemyung Ahn",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Joint Constellation Design for a Dual-Layer Orbital Data Center Providing LLM Inference Services",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

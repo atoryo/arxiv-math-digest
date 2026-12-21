@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.29627",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We give explicit codes of length $n$ over any fixed alphabet of size $q$ that correct any combination of at most $t$ insertions, deletions and substitutions, where $t \\ge 2$ is fixed. Their redundancy is $(2t-1)\\log_q n + O_{t,q}(\\log_q\\log_q n)$, and code construction, encoding and decoding are deterministic and take polynomial time in $n$. The same holds, up to the hidden constants, for $t$ bounded substring edits, where both the removed and inserted strings have bounded length. Codes with leading redundancy coefficient $2t-1$ were recently shown to exist, improving the coefficient $2t$ of Levenshtein's 1965 bound, but that proof gives no efficient construction, encoder or decoder. Earlier explicit codes for $t \\ge 2$ edits have coefficient at least $2t$, attained for general $t$ in three recent preprints. As in the existence proof, words are labelled by a linear hash of their substring counts together with a colour separating confusable words that share a hash value. Here we choose the hash deterministically and give a polynomial-time test that rejects words whose equal-hash conflicts have too many overlapping edits, and computes the colour of every word that passes it. The encoder reversibly shortens any word that fails the test, in the main case by using the overlapping edits that cause the failure, and repeats until a word passes. The main theorem, including the polynomial-time bounds, has been formally verified in Lean 4.",
+        "abstract_url": "https://arxiv.org/abs/2612.29627v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.29627",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.DM",
+          "cs.DS",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29627v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Eyal En Gad",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Explicit codes correcting $t$ edits with redundancy coefficient $2t-1$",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

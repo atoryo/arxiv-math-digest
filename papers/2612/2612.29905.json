@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.29905",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose a trust-region interior-point stochastic sequential quadratic programming (TR-IP-SSQP) method for solving stochastic nonlinear optimization problems with both equality and inequality expectation constraints, where the objective and constraint functions and their derivatives are not available exactly and can be accessed only through noisy stochastic samples. The trust-region framework enables the direct (unregularized) use of Hessian information, while inequality constraints are handled via an interior-point strategy based on a logarithmic barrier function with a prescribed decaying barrier parameter sequence. Our algorithm allows heavy-tailed noise in the stochastic estimates, requiring only bounded $p$-th moments for some $p\\in (1,2]$. To address this challenging noise regime, we combine momentum-based stochastic estimates with a normalization technique tailored to the trust-region SSQP setting. Under standard assumptions, we establish both asymptotic and non-asymptotic convergence guarantees. In particular, we prove a liminf-type almost-sure convergence result when the trust-region radius, momentum parameter, and barrier parameter follow suitable polynomial decay schedules. We further establish non-asymptotic convergence rates over a finite horizon of $T$ iterations. With a suitably chosen barrier parameter, the proposed method achieves a rate of $\\mathcal{O}(T^{-\\frac{p-1}{6p-4}})$ for the expected KKT residual when the trust-region radius and momentum parameters are constants chosen with knowledge of $p$, and a rate of $\\mathcal{O}(T^{-\\frac{p-1}{4p}})$ when they are chosen independently of $p$. Numerical experiments on a subset of CUTEst problems demonstrate the practical effectiveness of the proposed approach.",
+        "abstract_url": "https://arxiv.org/abs/2612.29905v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.29905",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "cs.NA",
+          "math.NA",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29905v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Yuchen Fang, Sen Na, James Demmel, Javad Lavaei",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Trust-Region Interior-Point Stochastic Sequential Quadratic Programming for Expectation Constrained Optimization with Heavy-Tailed Noise",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.30609",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The anelastic properties of the Earth cause strong attenuation and dispersion of seismic waves, thereby reducing the resolution and accuracy of seismic imaging. Time-fractional wave equations based on Kjartansson's constant-Q theory are widely recognized in geophysics as a reliable model for frequency-independent Q. However, fractional derivatives are nonlocal in time, so direct discretization must store the entire wavefield history: memory grows linearly and the computational cost grows quadratically with the number of time steps. We propose a fast fractional wavefield modeling method (WBT-SOE) for heterogeneous viscoacoustic media. The method approximates the fractional-derivative kernel with a finite sum of exponentials, converting the convolution over the entire wavefield history into recursive updates of a finite number of auxiliary memory variables. Specifically, square-root weighted balanced truncation is first used to compress the initial exponential expansion, and damped Gauss-Newton optimization combined with greedy node deletion is further applied to reduce the number of exponential terms as much as possible. Meanwhile, to accommodate spatial variations in attenuation within heterogeneous media, the computational domain is divided into several subdomains, and an independent SOE approximation is constructed in each subdomain. Numerical results show that, while maintaining the accuracy of both kernel approximation and wavefield modeling, the proposed method substantially reduces the number of auxiliary memory variables compared with existing numerical algorithms, significantly decreasing the storage requirements for wavefield history data and the computational cost, and thus improving the simulation efficiency of seismic wave propagation in complex heterogeneous viscoacoustic media.",
+        "abstract_url": "https://arxiv.org/abs/2612.30609v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.30609",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30609v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Xu Guo, Yuhan Liao, Feng Wang, Yan Zhu",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Improved Sum-of-Exponentials Method Based on Weighted Balanced Truncation for Fractional Viscoacoustic Wave Equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

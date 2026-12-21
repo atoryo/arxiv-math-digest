@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2605.07795",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In centralized, distributed, and federated learning with stochastic gradients and $n$ workers, it was recently shown that it is infeasible to find an $\\varepsilon$-stationary point faster than $\\tilde{\\Omega}\\left(\\min\\left\\{\\frac{d \\kappa L \\Delta}{\\varepsilon} + \\frac{h L \\Delta}{\\varepsilon} + \\frac{h \\sigma^2 L \\Delta}{n \\varepsilon^2},\\; \\frac{h \\sigma^2 L \\Delta}{\\varepsilon^2} + \\frac{h L \\Delta}{\\varepsilon}\\right\\}\\right)$ seconds in both homogeneous and heterogeneous settings under standard assumptions: $L$-smoothness, $\\sigma^2$-bounded unbiased stochastic gradients, and lower boundedness of the function, i.e., $f(x) \\geq f^*$ for all $x \\in \\mathbb{R}^d$, where $\\Delta = f(x^0) - f^*$, $h$ is the computation time, $\\kappa$ is the communication speed between the workers and the server, and $d$ is the dimension of the iterates and gradients. This result is pessimistic since it does not allow a complexity in which both $\\frac{d \\kappa L \\Delta}{\\varepsilon}$ and $\\frac{h \\sigma^2 L \\Delta}{\\varepsilon^2}$ improve with $n$, even when using random sparsification techniques; moreover, this lower bound can be matched by either non-distributed SGD or vanilla Synchronous SGD, which reduces the impact of recent progress in the design of compression-based methods. In this work, we challenge this limitation and propose new compressed methods, Inkheart SGD and M4, and show that under an additional structural assumption, which is necessary due to the lower bound and which does not restrict the class of considered problems, we achieve new state-of-the-art time complexities that break this pessimistic barrier and allow scaling with the number of workers $n$.",
+        "abstract_url": "https://arxiv.org/abs/2605.07795v3",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2605.07795",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.07795v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Grigory Begunov, Alexander Tyurin",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Scalable Distributed Stochastic Optimization via Bidirectional Compression: Beyond Pessimistic Limits",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

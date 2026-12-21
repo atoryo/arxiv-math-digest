@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.30613",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study how to learn offline a small subset of transmit--receive beam pairs that can be shared across users. Our approach is motivated by the observation that, even when the optimal beam pair varies across users, the same pair can be near-optimal for many of them. Our goal is to minimize the subset size while ensuring that, for a new user, the subset contains a beam pair whose gain is within $\\epsilon$ dB of the full codebook optimum with probability at least $1-\\delta$. We rank beam pairs offline using historical channel data and use conformal calibration to determine the subset size. We establish finite-sample coverage guarantees and derive bounds on the learned subset size. Once deployed, the same subset is probed for every user, requiring neither user-specific side information nor online model inference.\n  In a 28-GHz DeepMIMO study, probing a shared subset of 58 beam pairs with noiseless pilots identified a 1 dB-near-optimal beam pair for 95% of test users, using 98.6% fewer pilots per user than exhaustive search. With noisy pilots at a reference signal-to-noise ratio (SNR) of 10 dB, the same subset yielded such a pair in 63.0% of trials, compared with 53.5% for exhaustive search.",
+        "abstract_url": "https://arxiv.org/abs/2612.30613v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.30613",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30613v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Allahkaram Shafiei, Quan Zhou, Ming Zeng",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning a Shared Beam-Pair Subset with Beamforming Gain Guarantees",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

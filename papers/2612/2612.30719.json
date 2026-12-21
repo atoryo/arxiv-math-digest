@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.30719",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Cutting and Packing Problems are fundamental in manufacturing and logistics. The Cutting Stock Problem (CSP) seeks to optimize material cutting, while the Bin Packing Problem (BPP) aims to pack items into a minimum number of bins. Although the strongest exact algorithms for the BPP in the 1990s were combinatorial branch-and-bound (CB&B) methods, recent state-of-the-art algorithms for both problems have relied primarily on branch-and-price (B&P) and other LP-based approaches that depend on general-purpose linear or mixed-integer programming solvers. This paper revisits the CB&B paradigm through an open-source, standalone, and numerically safe algorithm based on a satisfiability arc-flow formulation for the BPP and CSP. The proposed algorithm solves a sequence of feasibility problems for a fixed number of bins and combines dual feasible functions, preprocessing, primal heuristics derived from Lagrangian solutions and the Consistent Neighborhood Search metaheuristic, circulation-based infeasibility tests, and a Lagrangian relaxation solved by a specialized network simplex algorithm with row generation. It also incorporates combinatorial and reduced-cost arc-fixing techniques. Computational experiments show that the proposed solver substantially outperforms previous CB&B algorithms and achieves competitive performance with recent B&P methods on several benchmark classes. However, the challenging SSTriplets instances remain largely unsolved.",
+        "abstract_url": "https://arxiv.org/abs/2612.30719v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.30719",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30719v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Renan F. F. da Silva, Vinicius L. de Lima, Rafael C. S. Schouery, Jean-Fran\\c{c}ois C\\^{o}t\\'{e}, Manuel Iori",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Combinatorial Branch-and-bound Algorithm for the Bin Packing and Cutting Stock Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

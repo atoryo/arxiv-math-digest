@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.31181",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Powering computing platforms with renewable energy only is a way to reduce their carbon footprint. However, renewable energy is intermittent by nature: solar panels, for instance, produce energy only during the day, when machines can run. This paper addresses the non-preemptive scheduling of independent tasks on identical machines supplied only by solar panels and by a battery, with the objective of minimizing the number of day/night phases needed to complete all the tasks. Without battery, a task has to be completed before the end of the day, and the problem is Bin Packing. Since the tasks cannot be interrupted, part of the energy produced at the end of each day is usually wasted; a battery stores this energy and thus relaxes the problem. The battery is viewed as a resource augmentation: the algorithms may use it, but they are compared to the optimum without battery. A mixed integer linear program is given for a general battery, and a complexity map is drawn according to the capacity of the battery, its efficiency and the number of machines. With a lossy battery, the battery does not help in the worst case, whatever its capacity: no polynomial algorithm has an absolute approximation ratio below 3/2 on one machine, or below 2 on a fixed number of at least two machines, unless P=NP, and these bounds are reached by an algorithm that ignores the battery. With a lossless battery, we propose an optimal greedy algorithm using a \\emph{large} battery capacity, and, for any capacity that is a constant fraction of the day, polynomial algorithms whose ratio against the optimum without battery is arbitrarily close to 1.",
+        "abstract_url": "https://arxiv.org/abs/2612.31181v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.31181",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.31181v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Vincent Fagnon, Imed Kacem, Giorgio Lucarelli, Jean-Marc Nicod, Veronika Rehn-Sonigo",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Scheduling Independent Tasks on a Platform only Supplied by Solar Panels and a Battery",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.30612",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Accurate prediction of chaotic mechanical systems is central to scientific simulation, yet remains difficult because small state errors amplify rapidly, interactions are structured and state-dependent, and generic neural predictors often violate energy consistency. We propose \\emph{Edge-Aware Constrained Graph Hamiltonian Networks (ECGHN)}, a Hamiltonian graph-learning framework that represents physical components as nodes and models pairwise couplings through directed, edge-aware message passing. ECGHN encodes relative displacements for the gravitational three-body problem and angular differences for a real experimental double pendulum, aggregates interactions with sender and receiver incidence matrices, and adds an explicit energy-loss term to regularize the learned dynamics. We evaluate ECGHN on Runge-Kutta (RK4) generated three-body trajectories and real double-pendulum measurements against Hamiltonian Neural Networks (HNN), Hamiltonian Graph Networks (HGN), and HNN-Transformer baselines using different evaluation metrics. The results show that ECGHN improves position prediction and substantially reduces energy error on both chaotic tasks. Ablations further analyze the effect of conservation regularization strength and activation choice. These findings indicate that edge-aware Hamiltonian message passing can improve chaotic dynamics prediction and motivate future work on stronger conservation guarantees and structure-preserving extensions.",
+        "abstract_url": "https://arxiv.org/abs/2612.30612v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.30612",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30612v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Ruibiao Zhu, Claire Yang, Sai Ma, Sichao Li",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

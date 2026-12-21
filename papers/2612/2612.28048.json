@@ -2,7 +2,7 @@
   "arxiv_id": "2612.28048",
   "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-19T04:20:49.051757+00:00",
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -49,6 +49,48 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The Lov\\'asz Local Lemma gives sufficient conditions for avoiding bad events, while Shearer's theorem characterizes exactly which event probabilities a dependency graph can support. For an infinite graph, the uniform Shearer threshold is the supremum of the common probabilities for which avoidance is guaranteed on every finite induced subgraph. We establish a hierarchy of sufficient conditions that converges to this threshold.\n  Our hierarchy arises from unfolding the deletion recursion for the independence polynomial into walks that remember previously deleted vertices. At level $q$, only deletions made during the last $q$ steps are retained. Forgetting allows additional continuations, yielding certificate inequalities that remain sufficient for Shearer's condition. Level zero recovers the asymmetric Local Lemma. We prove that, for every locally finite graph and every fixed choice of neighbor orders, the uniform thresholds certified by this hierarchy increase to the exact Shearer threshold.\n  When the memory systems have effectively generated finite presentations, the convergence yields a terminating algorithm that encloses the threshold in a rational interval of any prescribed width, with an exactly checkable certificate for the lower endpoint. This applies, in particular, to every periodic lattice specified by a finite translation cell and finite neighbor lists. Explicit computations illustrate the strength of the certificates at moderate memory.\n  The argument extends to polynomial families with positive local deletion identities, including matchings, hypergraph matchings, and clique packings. The certificates also establish complex zero-free polydiscs, providing certified regions for interpolation algorithms.",
+        "abstract_url": "https://arxiv.org/abs/2612.28048v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.28048",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "cs.DM",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28048v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Dimitris Achlioptas, Konstantinos Kritharidis, Kostas Zampetakis",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Complete Hierarchy of Local Lemmas",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

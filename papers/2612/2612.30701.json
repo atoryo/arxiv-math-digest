@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.30701",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data. We study these differences through a bias-variance analysis of estimated velocity fields. For variance-preserving denoising score matching (VP-DSM) and independent straight-line flow matching (FM) estimators, we measure squared error relative to a common probability-flow reference after aligning each field by its own marginal path arc length, which removes discrepancies caused solely by differences in time parameterization.\n  To isolate the effect of finite training data, we analyze idealized empirical estimators and derive a risk expansion separating structural bias, estimation variance, and the interaction between population discrepancy and mean estimation error. We give sufficient conditions under which FM has lower risk at smaller sample sizes, while VP-DSM has lower risk at sufficiently large sample sizes.\n  To clarify the role of path choice, we establish that DSM and FM on the same VP path yield identical velocity fields. Posterior-covariance identities connect training noise to flow geometry and, under compact support and positive-time truncation, yield uniform well-posedness of the population and empirical flows. We also show that conditional label variance alone does not generally determine first-order estimation error.\n  A controlled experiment illustrates this tradeoff: FM has lower error for smaller training sets, whereas VP-DSM has lower error for larger ones. Gaussian mixture diagnostics and regression experiments distinguish learning each method's population field from approximating the common reference. We also report neural-network comparisons on MNIST and CIFAR-10.",
+        "abstract_url": "https://arxiv.org/abs/2612.30701v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.30701",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30701v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Riya Danait, Renyuan Xu, Rama Cont",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Bias-Variance Perspective on Diffusion Models and Flow Matching",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

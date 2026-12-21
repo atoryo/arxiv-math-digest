@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.29484",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider the simultaneous optimization of the positions and viscosities of dampers in a vibrational system, minimizing the trace of the solution of an associated Lyapunov equation. The problem combines a combinatorial choice of positions with a continuous optimization of viscosities and is too expensive to solve exhaustively.\n  We develop a two-phase algorithm. The first phase builds a shortlist of candidate positions by ranking each position through a closed-form formula for the marginal reduction of the Lyapunov trace under a rank-one damping update, enriched by a cheap amplitude criterion and compactified using the positions' coordinates. The second phase selects dampers from the shortlist by a greedy procedure based on the same formula, together with a trace-free coherence heuristic for strings.\n  We verify the near-submodularity of the optimized reduction numerically, which supports the classical $1-1/e$ approximation guarantee of the greedy. Experiments on vibrating strings, a mass--spring truss, and a planar frame with Rayleigh damping show that the pipeline attains essentially the same reductions as a direct exhaustive optimization --- the loss is at most $3$ percentage points on the small systems where exhaustive search is feasible --- and comes within $1.5$ percentage points of the Tamba\\v{c}a--Truhar algorithm on strings, at a small fraction of the cost and without ever solving a full Lyapunov equation.",
+        "abstract_url": "https://arxiv.org/abs/2612.29484v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.29484",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29484v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Ivica Naki\\'c, Ninoslav Truhar",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A shortlist-and-greedy algorithm for damper placement in vibrational systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

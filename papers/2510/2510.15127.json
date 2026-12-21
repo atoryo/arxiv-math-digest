@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2510.15127",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Identifying the effects of mechanical ventilation (MV) policies and protocols in critical care requires analyzing data from heterogeneous patient-ventilator systems within the clinical decision-making environment. Coupled, multi-scale interactions among system components generate a high-dimensional state space that remains sparsely sampled despite extensive clinical data collection. Analysis of existing data is nevertheless essential for understanding current respiratory management practices and generating testable hypotheses toward MV improvement and personalization. The scale and complexity of available data motivate the use of reinforcement learning (RL) to explore data-consistent counterfactual trajectories. However, formulating RL in practical applications requires a spatiotemporally dependent reward process that defines state-to-consequence relationships, their context dependence, and the delays over which consequences emerge. These poorly understood elements must be hypothesized and inferred from data. To that end, a game-based inverse framework identifies payoff matrices that characterize the relative consequences of observed state distributions, generalizing consistent pairwise cost models to admit cyclic components for downstream applications such as RL. The inverted-game inference is analytically validated on synthetic data to reveal potential caveats before proceeding to real-world ICU data applications that expose complexities of the data-generating process. Clinical applications revealed substantial context- and time-dependent heterogeneity in breath-type consequences and their relative ordering, in addition to cyclic components not identifiable in consistent-cost attribution. The discussion includes potential developments toward a state transition model for simulating the effects of MV management actions using empirical data and game-inferred comparisons.",
+        "abstract_url": "https://arxiv.org/abs/2510.15127v5",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2510.15127",
+        "authors": null,
+        "categories": [
+          "q-bio.QM",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2510.15127v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "J. N. Stroh, Jana de Wiljes, Bradford J. Smith, Peter D. Sottile, Tell D. Bennett, George Hripcsak, David J. Albers",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inferring Relative Consequences of Mechanical Ventilation from Observational Data Using Game-Based Comparisons",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

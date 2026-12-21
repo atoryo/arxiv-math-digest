@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.30878",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Physics-Informed Neural Networks (PINNs) offer a mesh-free framework for solving partial differential equations but often face significant training difficulties when applied to high-frequency time-harmonic wave problems such as the Helmholtz equation. Domain-decomposition approaches, including Finite Basis PINNs (FBPINNs) and their multilevel extension (ML-FBPINNs), have recently been proposed to improve scalability by combining local neural approximations across overlapping subdomains. In this work, we introduce a new training strategy for ML-FBPINNs, referred to as RC-FBPINNs, in which the levels of the multilevel architecture are trained sequentially rather than simultaneously. Each level is interpreted as a residual correction that approximates the remaining PDE residual left by the previous levels. This formulation leads to a sequence of better-scaled optimization problems and improves training stability for oscillatory solutions.\n  The approach is applied to the Helmholtz equation with perfectly matched layers (PMLs) to model wave propagation in unbounded domains. Combined with feature-enriched neural representations and natural gradient optimization, the proposed method enables accurate neural approximations of high-frequency wavefields. Numerical experiments on five Helmholtz test cases, including parametric problems with one and two moving sources and a heterogeneous medium, demonstrate improved convergence and robustness compared with standard ML-FBPINN training. In the parametric cases, the trained network also becomes cheaper than a finite difference solver of matched accuracy after a certain number of parametric simulations.",
+        "abstract_url": "https://arxiv.org/abs/2612.30878v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.30878",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30878v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Victorita Dolean, Daria Hrebenshchykova, St\\'ephane Lanteri, Victor Michel-Dansac",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

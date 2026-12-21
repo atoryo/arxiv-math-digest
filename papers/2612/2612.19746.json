@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.19746",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Mines, offshore energy platforms, pipelines and other remote industrial sites depend on satellite connectivity. In 6G, their monitoring, control and analytics functions can run as virtual network functions in a network slice that spans low, medium and geostationary Earth orbits (LEO, MEO, GEO). Split into one sub-slice per orbit, such a slice can survive the unavailability of a ground data centre or a satellite by re-hosting the affected functions in their own sub-slice or, at the price of latency, in another orbit. We formulate this recovery as a lexicographic mixed-integer second-order cone program that maximises a Satisfaction Index (SI), which scores every service against its own pre-failure service time and charges any harm to services that are still running. We prove that a slower orbit costs more CPU the more quality is demanded, that the formulation is the tightest per option and that the problem is strongly NP-hard, and we bound the price of recovering at home first. Our polynomial-time slack-aware tiered recovery (SATR) comes within 0.001 SI of the exact optimum on average after one site failure and provably within about 0.01 after two or three. In a geometry-based simulator with six real teleport sites, its home-first variant gains 0.07-0.24 SI over same-sub-slice recovery and 0.26-0.89 SI over adapted prior methods, and a 6 dB carrier-to-noise floor on recovery options halves the bit error rate of moved services relative to before the failure for 0.003 SI.",
+        "abstract_url": "https://arxiv.org/abs/2612.19746v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.19746",
+        "authors": null,
+        "categories": [
+          "cs.NI",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19746v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Deborsi Basu, Sumit Mukherjee, Pushpita Chatterjee, Uttam Ghosh, Raja Datta",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "SATR-NTN: Satisfaction-Preserving Cross-Orbital Recovery of Industrial IoT Services in Multi-Orbit 6G Non-Terrestrial Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

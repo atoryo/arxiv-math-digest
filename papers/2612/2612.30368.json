@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.30368",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Generalized linear bandits (GLB) involve sequential decision-making with nonlinear reward responses. We study this problem under heavy-tailed reward noise, assuming only a bounded $(1+\\varepsilon)$-th moment for some $\\varepsilon\\in(0,1]$. A common assumption in existing GLB analysis is that the link derivative has a known lower bound $\\kappa>0$, which rules out responses that seem locally flat. Building on the extended Huber method, we propose a derivative-relaxed variant DR-EHM that calibrates its adaptive scaling through finite-difference increments rather than point-wise derivative bounds. We also eliminate the link's differentiability and present another definition of $\\kappa$. When $\\kappa$ exists, DR-EHM attains a near-optimal regret bound of order $\\widetilde{\\mathcal{O}}(d^{3/2}T^{1/(1+\\varepsilon)})$; even when the derivative vanishes, it retains sublinear regret of order $\\widetilde{\\mathcal{O}}(d^{3/2}T^{1-\\varepsilon/[C(1+\\varepsilon)]})$ for some exponent $C>1$. Here $d$ is the feature dimension and $T$ is the time horizon. The algorithm preserves one-pass updates, and its total time complexity is $\\mathcal{O}(d)$ per round, independent of $T$. Numerical results are consistent with our theoretical analyses.",
+        "abstract_url": "https://arxiv.org/abs/2612.30368v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.30368",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30368v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Tianshuo Zheng, Ting Wu, Zhi-Hua Zhou, Keqin Liu",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Derivative-relaxed Generalized Linear Bandits",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

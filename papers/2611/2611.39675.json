@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2611.39675",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In neural approximations of hyperbolic conservation laws, resolving a thin transition layer does not necessarily locate the discontinuity accurately. Gradient downweighting facilitates the formation of sharp fronts, but a downweighted strong-form residual alone can leave their positions inaccurate. We develop a gradient-weighted physics-informed neural network (gwPINN) based on an integral potential and extend it to learning solution operators for parameterized initial-value problems. The conserved state is recovered by spatial differentiation of the potential. Training combines a potential residual, which constrains transport through interval conservation, with its spatial derivative, the strong-form residual. The two residuals are downweighted separately. We test the method on the one-dimensional Burgers equation, Euler Riemann problems, and the two-dimensional Burgers equation. In two paired moving-shock ablations, omitting the potential residual increases the terminal position error by factors of about 83 and 14; in the first pair, the layer width changes by less than 1%. For operator learning, a shared network conditioned on initial data is trained with both residuals and a small set of terminal profiles. With 25 labeled initial conditions, the method gives lower terminal errors than our RiemannONet implementation on all 100 low-pressure-ratio Euler test inputs for each of three seeds, and on 99, 100, and 100 pressure-function inputs, respectively. For the latter family, the same architecture trained without PDE residuals fits the terminal profiles but gives larger errors at unsupervised intermediate times. The results demonstrate the value of combining the two residuals for front localization and time-dependent prediction in these experiments. Local negative pressures at higher pressure ratios remain unresolved.",
+        "abstract_url": "https://arxiv.org/abs/2611.39675v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.39675",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "math-ph",
+          "math.MP",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.39675v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Fansheng Xiong, Jiawei Liu",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Solving hyperbolic conservation laws and learning solution operators using integral-potential dual residuals and gradient downweighting",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

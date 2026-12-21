@@ -2,7 +2,7 @@
   "arxiv_id": "2612.29309",
   "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-19T04:20:49.051757+00:00",
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Two players count overlapping occurrences of their respective words in the same random string. The words have equal length and the letters are independent and uniform on a finite alphabet. We prove that the word with smaller autocorrelation is strictly more likely to win at every string length from an explicit $n_0$ onwards, and that the two are equally likely to win before it. At length $n_0$ the winning counts differ by exactly one string. For unequal autocorrelations each player's chance of a strict win stays below one half. This proves Conjecture 2 of Basdevant, Henard, Maurel-Segala and Singh for fair coins and extends it to every finite uniform alphabet. The proof factors the generating functions of the lead and of the distance from one half, and shows that no factor has a negative coefficient. It treats all alphabets and word lengths at once, and its main tool writes the common denominator as a product over necklaces that contain neither word. For independent letters with an arbitrary positive law on a finite alphabet, and distinct words of the same length $\\ell\\ge2$ and equal probability, we prove that both win probabilities stay below one half at every string length; this proof is partly computer-assisted. In the same setting the lead can change hands several times, but at most $(100\\ell)^{150}+\\ell-1$ times for words of length $\\ell$. As long as the lead has not changed hands, the player who wins less often wins by more, in the sense of the convex order. If the weighted self-overlaps differ, we determine the behavior for long strings for every such law. The main theorem has been formalized in Lean.",
+        "abstract_url": "https://arxiv.org/abs/2612.29309v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.29309",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29309v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Vaios Laschos",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Finite-horizon win probabilities in Litt's game",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

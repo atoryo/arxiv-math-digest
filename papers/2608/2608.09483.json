@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2608.09483",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Recently, tensor-based physics-informed neural networks (PINNs) have received increasing attention. However, existing tensor-based PINNs still face a fundamental challenge: they mainly rely on pre-specified tensor decompositions with manually tuned ranks, which limits their ability to capture the underlying structures of multivariate solution functions and hinders their practical deployment. To address this challenge, we propose a hierarchical rank-revealing (abbreviated as HRR) representation for multivariate functions, in which the ranks are not preset but revealed during optimization. Concretely, in the hierarchical design of HRR representation, the target multivariate function is decomposed as a small-scale inner tensor with a set of univariate functions along each mode, where a customized tensor network decomposition can be readily deployed to capture the underlying structure of the small-scale inner tensor. Each factor of the representation is equipped with a learnable rank-revealing vector initialized at a loose upper bound. The sparsity and scale-fixing regularization drives redundant components toward zero, and structural pruning removes them, so that the suitable ranks and the compact underlying structures are revealed automatically rather than preset manually. Besides, we build the HRR-PINNs correspondingly. Extensive numerical experiments, including high-dimensional static problems (Helmholtz equation and Poisson equation), nonlinear time-dependent problems (Klein-Gordon equation), and complex fluid-dynamics problems (flow mixing equation and Navier-Stokes equation), show that HRR-PINNs reach lower errors than tensor-based PINN baselines within comparable computational budgets.",
+        "abstract_url": "https://arxiv.org/abs/2608.09483v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2608.09483",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.09483v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Ruoyang Su, Xi-Le Zhao, Kun Li, Liang Li",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Hierarchical rank-revealing representation for physics-informed neural networks",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

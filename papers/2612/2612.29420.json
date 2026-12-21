@@ -2,7 +2,7 @@
   "arxiv_id": "2612.29420",
   "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-19T04:20:49.051757+00:00",
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For identical Kuramoto oscillators with uniform attractive coupling on a finite simple graph, we determine the minimum degree fraction that guarantees synchronization for every wiring. The threshold for excluding nonsynchronous local energy minima equals the threshold for convergence to synchrony from Lebesgue-almost every initial state. Both conclusions hold when $(\\delta(G)+1)/n\\ge\\mu_0=0.69290770636958636\\ldots$, where $\\delta(G)$ is the minimum degree and $n\\ge2$ is the number of vertices. O'Keeffe's seven-cluster construction gives counterexamples with $\\delta(G)/(n-1)$ arbitrarily close to $\\mu_0$ from below. For the upper bound, Fourier moments and sector populations force every nonsynchronous equilibrium with positive semidefinite Hessian onto a square. On any connected graph, all nonsynchronous square equilibria together attract a set of measure zero. We prove this by comparing trajectories along each possible direction of approach, allowing disconnected groups at the same corner to move independently. We formalize both results in Lean 4. The dynamical theorem takes the Lojasiewicz gradient inequality and the limiting-secant theorem of Kurdyka, Mostowski and Parusinski as explicit hypotheses.",
+        "abstract_url": "https://arxiv.org/abs/2612.29420v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.29420",
+        "authors": null,
+        "categories": [
+          "math.DS",
+          "nlin.CD",
+          "physics.soc-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29420v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Ting-Chun Huang",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A formally verified proof of the critical connectivity of Kuramoto networks",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

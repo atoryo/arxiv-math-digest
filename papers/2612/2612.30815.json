@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.30815",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The fair max-min diversity problem asks for k elements of a set such that the smallest distance between two chosen elements is as large as possible, while the number of elements taken from each group of a given partition stays within prescribed bounds. The best metaheuristics published so far store three nxn matrices, which limits them to about 10000 elements on ordinary hardware. We propose a general variable neighborhood search (GVNS) whose memory grows linearly with n. Its local search explores two swap neighborhoods, one within a group and one between groups, removes only the elements that determine the objective value, and evaluates moves incrementally with early rejection. Solutions are compared by the sorted vector of nearest-neighbor distances, which lets the search move across the plateaus of the max-min objective, and a stalled run restarts from a perturbed copy of its best solution. On 80 synthetic benchmark instances GVNS finds better best values than the probabilistic tabu search PTS1 on 24 instances and a worse one on a single instance. Compared with the results that the authors of the state-of-the-art Advanced-PTS published in their repository, GVNS finds a better best value on 19 of the 95 benchmark instances and a worse one on nine, a statistically significant difference. The advantage of GVNS grows with the size of the instances: Advanced-PTS is more stable from run to run on instances with up to 1000 elements, the two methods are statistically indistinguishable with 10,000 elements, and on the real-world Adult instances with 48,842 elements GVNS is significantly better in best, average and worst values, reaches its best solutions faster, and improves the best known values of ten of the 15 instances. With n=10,000 GVNS needs 5MB of memory instead of 1.5GB.",
+        "abstract_url": "https://arxiv.org/abs/2612.30815v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.30815",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30815v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Luka Maslenjak, Dragan Uro\\v{s}evi\\'{c}",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A memory-efficient general variable neighborhood search for the fair max--min diversity problem",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

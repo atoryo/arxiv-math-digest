@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2601.10920",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Many models in physics and engineering contain constitutive laws that depend on the state: a conductivity or a viscosity that varies with temperature, a diffusivity that varies with concentration. This paper surveys computational methods for identifying such a law, as a function of the state, from measurements and through the governing partial differential equations. The methods are organized by the representation of the unknown function (free-form, by a few parameters, or by a neural network) and by the use of the equations (output error with a forward solve, all-at-once, or equation error), which, with the role given to regularization, gives five classes; Bayesian formulations are treated separately. The variational framework with adjoint gradients in function space and Sobolev smoothing is presented in detail, with the level-set structure of its gradients and six case studies from heat conduction, fluid flow, turbulence closures, and battery models. The other classes (regularization theory, low-dimensional parameterizations, learning-based representations, and direct and linearizing reformulations) are reviewed on the same terms, each with its limitations, with a table of the available uniqueness, stability, and convergence results. Three findings are common to all classes: the data constrain the law only on the range of state values attained in the experiment, every class relies on some form of regularization, and an identified law is a closure of its model. The paper closes with open problems, among them the design of experiments, the choice of regularization, the separation of model error from the law, and the lack of benchmarks.",
+        "abstract_url": "https://arxiv.org/abs/2601.10920v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2601.10920",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2601.10920v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Vladislav Bukshtynov",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "State-Dependent Inverse Problems in PDE-Constrained Optimization: A Survey of Computational Methods and Applications",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2611.41072",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Central discontinuous Galerkin (CDG) methods evolve solutions on overlapping meshes without requiring complex Riemann solvers or interface numerical fluxes. This design, however, prevents the direct use of standard summation-by-parts (SBP) flux differencing, making high-order entropy stability analysis an open problem for CDG methods. Moreover, even in standard DG frameworks with SBP operators, existing entropy-stable formulations are mostly semidiscrete, restricted to a single entropy pair, and reliant on positivity- or bound-preserving (BP) assumptions without proof.\n  We present a unified high-order CDG framework (termed EPO-CDG) that simultaneously achieves fully discrete multi-entropy stability, positivity or the BP property, and oscillation elimination (OE) near shocks. Our analysis reveals that the updated cell averages of standard, arbitrarily high-order CDG schemes with forward Euler time stepping satisfy weak entropy stability for a general family of convex entropy pairs and the weak BP property under a unified Courant-Friedrichs-Lewy (CFL) condition. Thanks to this finding, our task reduces to turning intrinsic weak entropy stability into strong entropy stability. We construct a unified local convex scaling, termed the weak-to-strong EPO lifting, that enforces multiple discrete entropy inequalities and pointwise admissible bounds while incorporating a compact OE technique. Coupling this lifting with variable-step-size strong-stability-preserving multistep time discretization yields high-order fully discrete schemes with provable multi-entropy stability, without SBP techniques, entropy-conservative fluxes, or Riemann solvers. Numerical tests, ranging from nonconvex scalar conservation laws where single-entropy stability can be insufficient to capture the correct entropy solution to compressible flows with strong shocks, demonstrate the effectiveness of the EPO-CDG framework.",
+        "abstract_url": "https://arxiv.org/abs/2611.41072v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.41072",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.41072v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Manting Peng, Kailiang Wu, Jie Xu",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Unified High-Order Central Discontinuous Galerkin Framework with Fully Discrete Multi-Entropy Stability, Bound Preservation, and Oscillation Elimination",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

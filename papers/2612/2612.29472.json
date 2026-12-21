@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.29472",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Optimal control of passive tracers in steady vortical flow poses a challenging nonconvex optimization problem, making repeated numerical solutions very costly. We develop an action-informed operator-learning method to solve this optimal control problem for varying initial and terminal positions at a prescribed travel time T. We first construct a forward operator using attention and random Fourier features, and train it to predict trajectories by minimizing the control action. For more challenging long-time optimal control problems, we develop a hybrid solver that stitches and refines predictions from sequentially trained forward and reverse operators. Numerical experiments in a two-dimensional Stuart flow over T$\\in$[0.01,64] show that the forward operator predicts trajectories in only a few milliseconds. The hybrid solver refines these predictions in a few seconds, yet reduces mean online runtime by a factor of 8.2-11.4 compared with a multistart numerical baseline with candidate screening. A short-time expansion predicts the initial quadratic increase in path length between neighboring vortex centers, in agreement with the numerical results. Unexpectedly, the fraction of total control cost spent along streamlines varies nonmonotonically with T, suggesting a changing balance between crossing streamlines and adjusting speed to meet the prescribed arrival time.",
+        "abstract_url": "https://arxiv.org/abs/2612.29472v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.29472",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.29472v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Qian Serena Hou, Zecheng Gan",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Action-Informed Operator Learning for Optimal Control of Tracers in Steady Vortical Flow",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

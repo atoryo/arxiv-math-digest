@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.30057",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For multiple-precision complex LU decomposition beyond binary64, we run all large matrix products, including those in the panel factorization and the triangular solves, on Ozaki scheme II with the 2M method, which needs two real modular products per modulus instead of three. With pivots predicted in binary64 under a threshold test, the LU of order 2048 in our library mpoz2 becomes 1.9-2.9 times faster than the Schur-update-only version on an H100 and 2.1-2.4 times on a GB10 GPU, with the accuracy and backward error of plain MPC on both GPUs. At 12544 bits, slicing with modular Toom-Cook cuts the time on a GB10 from 811 s to 305 s.",
+        "abstract_url": "https://arxiv.org/abs/2612.30057v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.30057",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.DC",
+          "cs.MS",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30057v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Tomonori Kouya",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Accelerating multiple-precision complex LU decomposition with the 2M method on Ozaki scheme II",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

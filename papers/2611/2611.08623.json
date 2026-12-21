@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.08623",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The transition function of the Wright-Fisher diffusion with selection is a fundamental object for non-neutral evolutionary modelling and likelihood-based inference, but, unlike in the neutral case, existing representations are impractical or inefficient. Spectral approaches rely on truncation levels that grow with selection strength and the number of alleles, thus leading to rapidly increasing computational costs, while existing duality-based expansions involve exponentially tilted Dirichlet components and multi-type dual processes whose transition rates involve intractable normalising constants.\n  In this paper we obtain a new transition-function representation for the multi-allelic Wright-Fisher diffusion with parent-independent mutation and genic selection that makes transition-law evaluation and simulation practically feasible in regimes where existing methods are costly or unavailable. The key tool is a new gamma duality, obtained by augmenting classical polynomial duality by an exponential tilting, which yields a multivariate birth-death dual with fully explicit infinitesimal rates and an entrance-boundary construction. We use this duality to express the Wright-Fisher transition law as an explicit mixture of standard Dirichlet components, with mixing weights obtained from the dual started from its entrance boundary. We characterise the dual stationary distribution and its small-time behaviour, and develop practical and efficient sampling procedures for both transition and stationary laws, including a fast approximate stationary sampler with explicit error control. Numerical experiments illustrate substantial runtime gains over specialised methods in regimes where they apply, while our approach remains applicable irrespective of the number of alleles or the strength of selection.",
+        "abstract_url": "https://arxiv.org/abs/2611.08623v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.08623",
+        "authors": null,
+        "categories": [
+          "math.PR",
+          "q-bio.PE",
+          "stat.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.08623v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Jaromir Sant, Paul A. Jenkins, Matteo Ruggiero",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A tractable transition function for the Wright-Fisher diffusion with selection via gamma duality",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

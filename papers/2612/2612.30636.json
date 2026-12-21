@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.30636",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop well-balanced (WB) low-dissipation (LD) path-conservative central-upwind (PCCU) schemes for the one-dimensional Saint-Venant system over possibly discontinuous bottom topography. Our new schemes are based on the flux globalization based WB PCCU schemes introduced in [Y. Cao, A. Kurganov, Y. Liu, and R. Xin, J. Sci. Comput., 92 (2022), Paper No. 69]. We first discover several drawbacks of the WB PCCU schemes and then use the approach introduced in [A. Kurganov and R. Xin, J. Sci. Comput., 96 (2023), Paper No. 56] to introduce the WB LD PCCU schemes, which overcome the discussed drawbacks. Unlike the WB PCCU schemes, the proposed WB LD PCCU ones can properly handle transcritical flows over both continuous and discontinuous bottom topographies. We also improve the quadrature of the geometric source terms to guarantee that it vanishes over the ffat parts of the bottom topography. We prove that the first-order WB LD PCCU scheme is WB, preserves positive water depths under a proper CFL condition, and reduces to the original central-upwind scheme over a flat bottom. We then construct a second-order finite-volume and a fifth-order finite-difference alternative weighted essentially non-oscillatory (A-WENO) extensions of the proposed first-order WB LD PCCU scheme. In both extensions, a new limiting procedure guarantees that the Bernoulli equation used to recover the water depth from the reconstructed equilibrium variables admits a positive solution. We test the proposed second and fifth-order schemes on a series of numerical examples to demonstrate their advantages over the corresponding second- and fifth-order WB PCCU schemes.",
+        "abstract_url": "https://arxiv.org/abs/2612.30636v1",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "new",
+        "arxiv_id": "2612.30636",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30636v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Qingcheng Fu, Alexander Kurganov, Ruixiao Xin",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Well-Balanced Low-Dissipation Path-Conservative Central-Upwind Schemes for the Saint-Venant System of Shallow Water Equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

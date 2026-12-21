@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2610.20323",
+  "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-21T05:43:37.657954+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-21T00:00:00-05:00",
+          "item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study a distributed computation problem in which $N$ sources hold independent files over a finite field. Each source has an additional cache of size $M$, which it fills before an external receiver requests a linear combination of the files. Upon receiving the request, each source then sends to the receiver a message computed from its own file, its cache contents, and the coefficients of the requested linear combination. The receiver must recover every requested combination with zero error from these messages. We establish a general lower bound on the worst-case communication rate by analyzing multiple requests under the same cache placement. We construct subset-placement codes and prove that they achieve a worst-case rate within a factor of 4 of the optimum for every finite field, every $N\\geq2$, and every $M\\geq0$. For uncoded cache placement, we determine the exact optimal rate. For binary files and $N\\geq2$, we construct parity-aided placement codes and determine their optimal placement proportions and worst-case rate in closed form. For $N\\geq3$, the optimized parity-aided placement rate is strictly smaller than the optimal uncoded-placement rate throughout the range $0<M<(N-1)/N$. It meets the general lower bound in two regimes, establishing the optimal rate for $0\\leq M\\leq1/(2N-1)$ and $M\\geq(N-1)/N$.",
+        "abstract_url": "https://arxiv.org/abs/2610.20323v2",
+        "announcement_date": "2026-12-21",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.20323",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-21T05:43:37.657954+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.20323v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-21T05:43:37.720419+00:00",
+        "rss_creator": "Xiaohong Cai, Laigang Guo, Raymond W. Yeung, Ruze Zhang",
+        "rss_item_pub_date": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Cache-Aided Linear Computation for Distributed Sources",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
