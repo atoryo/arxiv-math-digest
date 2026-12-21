@@ -1,7 +1,155 @@
 {
+  "arxiv_id": "2612.26124",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e681d140d30f645cd3dafbe8aadeaf6fcd4851bdf7082da85de6d35f301c1d7d",
+  "comparison_key": "fe1e917a0b0ccc2456490e7ad615361bf1a723902883e5abd6d435b6cd02f42a",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:11:21.871391+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "7a4d83a91b75a27d53a6ba11463667bd5a0fd0e2cdc264a993ab06c2595e4a18",
+  "issues": [],
+  "key": "2612.26124v1",
+  "legacy_input_hash": "d8d1d797bea4a09f7c82359f830b1970a7932ccea588ea1e68e4525d896ae6e0",
+  "legacy_key": "790e1235f3767fc335f578aa3aa3bc8a16043c30f7341002da0e0e271ec49a2d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26124",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "quadratic fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Some results on the exponents of class groups of imaginary quadratic fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "9f23bab2e5844deda2fd5be707cd4d62",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.26124",
+    "evidence_spans": [
+      {
+        "end": 292,
+        "id": 3,
+        "start": 168,
+        "text": "We prove that the class group of $\\mathbb{Q}(\\sqrt{\\ell^{2m}-4k^n})$ has a subgroup isomorphic to $\\mathbb{Z}/n\\mathbb{Z}$. "
+      },
+      {
+        "end": 772,
+        "id": 5,
+        "start": 328,
+        "text": "We then use this result to construct the following infinite family of certain tuples of imaginary quadratic fields, $$\\left(\\mathbb{Q}(\\sqrt{D}), \\mathbb{Q}(\\sqrt{D+1}), \\mathbb{Q}(\\sqrt{D+2^{2m}}), \\mathbb{Q}(\\sqrt{D+3^{2m}}), \\mathbb{Q}(\\sqrt{D+5^{2m}}), \\ldots, \\mathbb{Q}(\\sqrt{D+\\ell^{2m}})\\right)$$ with $3\\leq \\ell< |D|^{1/2m}$, whose class groups have a subgroup isomorphic to $\\mathbb{Z}/n\\mathbb{Z}$ for a given odd integer $n\\geq 3$."
+      }
+    ],
+    "inference": "類群の構造に関する結果は、虚二次体におけるイデアル類群の振る舞いを理解するための基礎的な手段を提供する。",
+    "rationale": "虚二次体のイデアル類群の指数に関する具体的な構成と定理を証明しており、代数的整数論に直接関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "なし",
+    "unknowns": [
+      "証明で用いられる具体的な代数的数論の手法"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
