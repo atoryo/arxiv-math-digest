@@ -1,0 +1,122 @@
+{
+  "arxiv_id": "2612.25629",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "732a1a35daa4ab02ba046e8658e2695a76c92ba50b9dd5d6a3bd43cf426db280",
+  "comparison_key": "348b5437c7ea7f3d917a7c55c2f8b373b3f2f4d4238e0769c87b8ab0c24a6eba",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
+  "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:14:11.860731+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "1afefdbe59ea0cead61790e500e901c9f0c1ff812b8719e812a243450839b95c",
+  "issues": [],
+  "key": "2612.25629v1",
+  "legacy_input_hash": "851fe9bad7b968bde3994049cdd3fd4f3c12aedcaf002199e1c413c3ed44b03a",
+  "legacy_key": "5aae67e47c18ff5efbbe5fe7f37e7cde3f839464d8f4dd4cd4a6795b4da07b31",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25629",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "The classification of exceptional scattered polynomials",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2a7c71d8f85e48cbb832dff2f3975088",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.25629",
+    "evidence_spans": [
+      {
+        "end": 115,
+        "id": 1,
+        "start": 0,
+        "text": "We classify exceptional scattered $q$-linearized polynomials $f(x)$ of prescribed index $\\ell$ over finite fields. "
+      },
+      {
+        "end": 342,
+        "id": 2,
+        "start": 115,
+        "text": "The approach is based on the monodromy groups of the rational function $f(X)/X^{q^\\ell}$, the associated fibre product curve encoding the scatteredness condition, and Hering's classification of transitive finite linear groups. "
+      },
+      {
+        "end": 1028,
+        "id": 5,
+        "start": 941,
+        "text": "Such monomials and binomials turn out to be the only exceptional scattered polynomials."
+      }
+    ],
+    "inference": null,
+    "rationale": "有限体上の散乱多項式（scattered polynomials）の分類を扱っており、数論や代数幾何学周辺の話題であるが登録関心とは直接交わらない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
