@@ -1,7 +1,132 @@
 {
+  "arxiv_id": "2612.31057",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e0b596ff394745c2985dc6c18b9bc4717e00c55378aa548cfa7fdf6df7e52317",
+  "comparison_key": "4bbb4dee2ba01db0272384676369255ac27e4d50ad29327b499fab48cd43a3be",
+  "data_commit": "ea4afbd9f88ade5d40108ec722810d050ec92f03",
   "day": "2026-12-21",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-21T23:55:16.345261+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "155c56d751e117a41e584f2b7dde5ea5a8ab68dfbe41ee39199c2b0884de2d51",
+  "issues": [],
+  "key": "2612.31057v1",
+  "legacy_input_hash": "8f5ed0b4044198dd5e6ce4716266d8fbed792caf867a0d2c74f553dcdfcd76c9",
+  "legacy_key": "be294fbfaf44b6212df4573253e69da0f9abf027cb34653346a03c0c466dc53c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31057",
+    "categories": [
+      "math.DS"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T23:54:39.835524+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Surveying three-body brake orbits",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "045ef41911b5417b90492be3a54c7613",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.31057",
+    "evidence_spans": [
+      {
+        "end": 126,
+        "id": 1,
+        "start": 0,
+        "text": "A brake orbit is a solution to the three-body problem for which all bodies simultaneously have zero velocity at some instant. "
+      },
+      {
+        "end": 665,
+        "id": 5,
+        "start": 474,
+        "text": "Here we rerun a number of archetypal numerical experiments on brake orbits yielding representations for $k$-cylinder sets, escape (or Julia) sets, and periodic orbit location and statistics. "
+      },
+      {
+        "end": 1023,
+        "id": 7,
+        "start": 827,
+        "text": "We present new results concerning 100s of stable collinear and nearly collinear periodic brake orbits and a new question regarding continuity and differentiabilty of the $k$th brake-to-syzygy map."
+      }
+    ],
+    "inference": null,
+    "rationale": "力学系の3体問題に関する数値実験および軌道の分類を扱っており、代数幾何や数論等の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
