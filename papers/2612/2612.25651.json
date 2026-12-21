@@ -46,8 +46,137 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "48f686be68594ceb8c12cf1929365fa9",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.25651",
+          "assumptions": "$k$ は $2$ と異なる標数の大域体であること、基本軌跡は滑らかであること",
+          "background": null,
+          "concepts": [
+            "大域体",
+            "二次曲面のペンシル",
+            "ブラウアー・マニン集合",
+            "ブラウアー・マニン障害"
+          ],
+          "conclusions": "少なくとも2つの特異な部材が $k$ 上で定義されているならば $\\mathcal{G}$ のブラウアー・マニン集合は空ではないこと、およびその限界が鋭いこと",
+          "japanese_title": "有理特異元を持つ二次曲面のペンシルにおける直線",
+          "main_results": "$k$ 上で定義された少なくとも2つの特異な部材を持つ二次曲面のペンシルの場合、$\\mathcal{G}$ のブラウアー・マニン集合が空ではないことの証明、およびちょうど1つの有理特異元を持つペンシルの構成",
+          "methods": "パラメータ直線の対合を用いてブラウアー類の局所評価を比較すること",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$k$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$2$",
+                "offset": 59
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal{G}$",
+                "offset": 72
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{P}^4_k$",
+                "offset": 146
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$k$",
+                "offset": 265
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal{G}$",
+                "offset": 299
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{Q}$",
+                "offset": 373
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "$k$ 上で定義された二次曲面のペンシル上の直線に関するブラウアー・マニン集合の非空性について",
+          "results": [
+            {
+              "assumptions": [
+                "$k$ は $2$ と異なる標数の大域体である",
+                "少なくとも2つの特異な部材が $k$ 上で定義されている"
+              ],
+              "conclusion": "$\\mathcal{G}$ のブラウアー・マニン集合は空ではない",
+              "evidence": "We prove that if at least two singular members of the pencil are defined over $k$, then the Brauer-Manin set of $\\mathcal{G}$ is nonempty.",
+              "evidence_span": [
+                187,
+                325
+              ],
+              "methods": [
+                "パラメータ直線の対合を用いてブラウアー類の局所評価を比較する"
+              ],
+              "name": "ブラウアー・マニン集合の非空性",
+              "object": "$\\mathcal{G}$ のブラウアー・マニン集合",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "exactly one rational singular member"
+              ],
+              "conclusion": "有理直線の存在に対するブラウアー・マニン障害が存在する",
+              "evidence": "we construct a pencil over $\\mathbb{Q}$ with exactly one rational singular member and a Brauer-Manin obstruction to the existence of a rational line.",
+              "evidence_span": [
+                346,
+                495
+              ],
+              "methods": [],
+              "name": "有理な特異元がちょうど1つである場合の反例構成",
+              "object": "$\\mathbb{Q}$ 上のペンシル",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "$\\mathbb{P}^4_k$ 内の滑らかな基本軌跡を持つ二次曲面のペンシルの部材上の直線",
+          "summary": "本論文では、標数が $2$ と異なる大域体 $k$ 上で、$\\mathbb{P}^4_k$ 内の滑らかな基本軌跡を持つ二次曲面のペンシルの部材上の直線跡をパラメータ化する $\\mathcal{G}$ を考察している。少なくとも2つの特異な部材が $k$ 上で定義されているという仮定の下で、$\\mathcal{G}$ のブラウアー・マニン集合が空でないことを証明している。また、この限界が鋭いことを示すために、$\\mathbb{Q}$ 上でちょうど1つの有理特異元を持ち、有理直線の存在に対してブラウアー・マニン障害を持つペンシルを構成している。証明の手法としては、パラメータ直線の対合を用いてブラウアー類の局所評価を比較することが用いられている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "8d3e84fef95d468321887904f765dd23243f3d4c769a915473afb1477ee8bbe1",
+        "generated_at": "2026-12-21T03:16:07.155668+00:00",
+        "input_contract_hash": "10f04e0c7db6f331b17968f6b5eb89d60cf2f9ecef62d370c8aecbe6d2327f64",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "48f686be68594ceb8c12cf1929365fa9",
+        "request_tokens": {
+          "candidates_token_count": 1085,
+          "prompt_token_count": 828,
+          "thoughts_token_count": null,
+          "total_token_count": 1913
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
