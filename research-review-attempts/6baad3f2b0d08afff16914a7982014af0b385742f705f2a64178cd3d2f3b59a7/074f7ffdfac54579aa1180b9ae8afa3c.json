@@ -1,0 +1,161 @@
+{
+  "arxiv_id": "2612.30931",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "6baad3f2b0d08afff16914a7982014af0b385742f705f2a64178cd3d2f3b59a7",
+  "comparison_key": "8d886597b97c34b3d1bf4fa351ac3c1d0b3b24ed2fdb010c7e154269af8f6a92",
+  "data_commit": "ea4afbd9f88ade5d40108ec722810d050ec92f03",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-21T23:54:49.636694+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "82ba34c3a43c189783e2a22a0e38228097726f397096940a71619c3ab04a2d51",
+  "issues": [],
+  "key": "2612.30931v1",
+  "legacy_input_hash": "209c64cb8caaa8bb5d24f6a93ebd2cd28194f3ab47267ba48ee82bae49198ce3",
+  "legacy_key": "983bb744e8458d79a682b73ed4d9b11bf0da98724049ddbcaacaf9558199c09e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30931",
+    "categories": [
+      "math.CT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T23:54:39.835524+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "title",
+        "points": 60,
+        "terms": [
+          "category theory"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "monoidal category"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 60
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 68,
+    "title": "Category theory meets linear algebra: a generalization of enrichment",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "074f7ffdfac54579aa1180b9ae8afa3c",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        10
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.30931",
+    "evidence_spans": [
+      {
+        "end": 140,
+        "id": 1,
+        "start": 0,
+        "text": "A category enriched in a monoidal category V with compatible coproducts can be described as a monad in the bicategory of V-valued matrices. "
+      },
+      {
+        "end": 359,
+        "id": 2,
+        "start": 140,
+        "text": "In this work we replace the coproduct by the additive structure of a rig category R (a.k.a. bimonoidal category), obtaining a notion of enrichment where the \"sum over intermediate objects\" need not be a disjoint union. "
+      },
+      {
+        "end": 740,
+        "id": 4,
+        "start": 437,
+        "text": "The resulting notion of an R-category composes through all intermediate objects at once, in a way reminiscent of path integrals, and is more general than an enriched category: every R-category has an underlying enriched category of single-path composites, but forming it, in general, loses information. "
+      },
+      {
+        "end": 807,
+        "id": 5,
+        "start": 740,
+        "text": "Crucially, as we prove, R-categories still satisfy a Yoneda lemma. "
+      },
+      {
+        "end": 1397,
+        "id": 10,
+        "start": 1248,
+        "text": "We define R-presheaves as modules (which, unlike in a traditional enrichment, are not always functors), and state and prove a Yoneda lemma for them. "
+      }
+    ],
+    "inference": null,
+    "rationale": "圏論的なエンリッチメントの一般化に関する基礎論であり、代数幾何学や算術的関心との直接の接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "他分野への具体的な応用例が示されれば評価が変わる可能性がある。",
+    "unknowns": [
+      "この一般化された圏論的枠組みの代数的構造論への応用"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

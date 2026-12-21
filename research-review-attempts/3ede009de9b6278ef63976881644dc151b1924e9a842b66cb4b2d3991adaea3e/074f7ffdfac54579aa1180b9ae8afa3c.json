@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.31252",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "3ede009de9b6278ef63976881644dc151b1924e9a842b66cb4b2d3991adaea3e",
+  "comparison_key": "c4300ad8f3b04f16ac2b8a4c854315711aaa4ddc7d020e16db2622b0875d9dae",
+  "data_commit": "ea4afbd9f88ade5d40108ec722810d050ec92f03",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-21T23:54:49.636694+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "5edab9d653987c00b01bdd779e6c931a1e39a6813f86a08c70170625e8257e43",
+  "issues": [],
+  "key": "2612.31252v1",
+  "legacy_input_hash": "6d48143aa83759be00d8f22c7c7aee21ae8949bd5d0a65adefa23f607c565821",
+  "legacy_key": "5ccb1ebe8436fa389fc2ae4e5295c5e59fe0b602f4482d62e104a78e860d75a3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31252",
+    "categories": [
+      "math-ph",
+      "math.AG",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T23:54:39.835524+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Finiteness of logarithmic Hitchin systems of fixed dimension",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "074f7ffdfac54579aa1180b9ae8afa3c",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.31252",
+    "evidence_spans": [
+      {
+        "end": 454,
+        "id": 3,
+        "start": 265,
+        "text": "We prove that on a fixed pointed curve there are finitely many such varieties, except for $SL(n)$ in genus $g \\ge 1$, where each leaf is an abelian cover of one of finitely many varieties. "
+      }
+    ],
+    "inference": null,
+    "rationale": "対数ヒッチン系の有限性に関する代数幾何学の論文であるが、登録関心との直接的な接点が見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "p進コホモロジーやモティーフとの具体的な接続が示されれば関連性が生じる可能性がある。",
+    "unknowns": [
+      "ヒッチン系と算術幾何学的コホモロジー理論との関連"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
