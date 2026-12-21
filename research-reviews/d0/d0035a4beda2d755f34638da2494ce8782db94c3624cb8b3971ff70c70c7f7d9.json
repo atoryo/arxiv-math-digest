@@ -1,7 +1,167 @@
 {
+  "arxiv_id": "2612.29720",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "d0035a4beda2d755f34638da2494ce8782db94c3624cb8b3971ff70c70c7f7d9",
+  "comparison_key": "cc234a7df0c50e0740db9526ff354ebaaa6ad5fe3e9b06d47baf6e158617a1fe",
+  "data_commit": "3040bc99661b91e009c5005138bae344cb06172a",
   "day": "2026-12-21",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-21T22:58:45.696407+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "0f7cb062c147a3a392431b824807b7daeeb772f18d0bba6020f28ccd579d19bc",
+  "issues": [],
+  "key": "2612.29720v1",
+  "legacy_input_hash": "916c5bd042859505d246effdede0f0ad04a33125b399565b07a13856b6acfa30",
+  "legacy_key": "b061e487de278ed072adb6c86519bdbef048f00640685e836f955d0d92f2b965",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29720",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T22:58:08.457745+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Cubic exponential sums over number fields: first moment and sign changes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "ea8bda6f6c604ba1be54c29213524e6b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4,
+        8
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        8
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.29720",
+    "evidence_spans": [
+      {
+        "end": 149,
+        "id": 1,
+        "start": 0,
+        "text": "We study the complete exponential sums with phase $x^3-3x$ whose modulus is a nonzero integer $a$ of a number field $F$, normalized by $\\sqrt{N a}$. "
+      },
+      {
+        "end": 507,
+        "id": 4,
+        "start": 342,
+        "text": "The key new idea is a theta construction on the linear group $SL_2$: the first moment is a Whittaker coefficient of a theta function attached to the symmetric cube. "
+      },
+      {
+        "end": 938,
+        "id": 7,
+        "start": 768,
+        "text": "For balanced boxes we obtain an asymptotic formula with main term $\\rho_F X^{5/6}$ and a power-saving error term, where $\\rho_F$ is an explicit product of local factors. "
+      },
+      {
+        "end": 1116,
+        "id": 8,
+        "start": 938,
+        "text": "Over $Q$ we evaluate $\\rho_Q$, continue the Dirichlet series of the sums to $\\Re w>1$ with a simple pole at $w=4/3$, and find agreement with a constant conjectured by Patterson. "
+      }
+    ],
+    "inference": "対称キューブに関連する保型L関数の解析接続や定数の評価が行われており、保型形式の視点から数論的L関数と関連する可能性がある。",
+    "rationale": "数論の指数和のモーメントに関する論文であり、対称キューブの保型形式やテータ構成を扱っているが、主要な関心であるコホモロジー理論やモチーフ等との直接の接点は薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "対称キューブL関数の背後にあるガロワ表現やモチーフ的解釈が詳細に論じられれば、関連性が高まる可能性がある。",
+    "unknowns": [
+      "結果のL関数に対応するガロワ表現の明示的な記述の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
