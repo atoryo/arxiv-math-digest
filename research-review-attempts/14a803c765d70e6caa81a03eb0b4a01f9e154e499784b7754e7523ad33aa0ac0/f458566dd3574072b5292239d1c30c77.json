@@ -1,0 +1,147 @@
+{
+  "arxiv_id": "2612.25651",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "14a803c765d70e6caa81a03eb0b4a01f9e154e499784b7754e7523ad33aa0ac0",
+  "comparison_key": "3a9cbbb371ff6ef69b30955d7cc833ade7b201f5dca5002206d37898e8929049",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
+  "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:14:23.945924+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "3cfca4c3824b0ce6252b858ea78bfb040a10c9ff03d3949aad02d202dcf3a7f5",
+  "issues": [],
+  "key": "2612.25651v1",
+  "legacy_input_hash": "b82951bfed86eb43021e6f47afea1939b3b3df29e73bddd53df8d1267645c86e",
+  "legacy_key": "2f6f16c40e2529441db2fdb7758f46e3d83e9d409a4ebc9c34eb40cc1ad6f359",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25651",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Lines in Pencils of Quadrics with Rational Singular Memebers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f458566dd3574072b5292239d1c30c77",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.25651",
+    "evidence_spans": [
+      {
+        "end": 187,
+        "id": 1,
+        "start": 0,
+        "text": "Let $k$ be a global field of characteristic different from $2$, and let $\\mathcal{G}$ parametrize lines on the members of a pencil of quadrics in $\\mathbb{P}^4_k$ with smooth base locus. "
+      },
+      {
+        "end": 326,
+        "id": 2,
+        "start": 187,
+        "text": "We prove that if at least two singular members of the pencil are defined over $k$, then the Brauer-Manin set of $\\mathcal{G}$ is nonempty. "
+      },
+      {
+        "end": 496,
+        "id": 3,
+        "start": 326,
+        "text": "The bound is sharp: we construct a pencil over $\\mathbb{Q}$ with exactly one rational singular member and a Brauer-Manin obstruction to the existence of a rational line. "
+      },
+      {
+        "end": 594,
+        "id": 4,
+        "start": 496,
+        "text": "The proof uses an involution of the parameter line to compare local evaluations of Brauer classes."
+      }
+    ],
+    "inference": "Brauer-Manin障害やガロアコホモロジーの局所大域原理の文脈が背後にある。",
+    "rationale": "大域体上の2次曲面のペンシル上の直線とBrauer-Manin集合を扱っており、算術幾何学および代数体・ディオファントス幾何に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

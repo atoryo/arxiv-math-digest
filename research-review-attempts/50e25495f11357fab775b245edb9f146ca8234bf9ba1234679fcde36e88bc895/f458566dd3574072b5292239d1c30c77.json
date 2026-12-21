@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.25640",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "50e25495f11357fab775b245edb9f146ca8234bf9ba1234679fcde36e88bc895",
+  "comparison_key": "79a2f8049f704b39adca58e054cc0f745fd2e0157bd1f856b50a566fcee70c65",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
+  "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:14:23.945924+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "d650ad915ed84347fbfebe7be203d802ce1bafd442e8dd3073437021aeb03a4b",
+  "issues": [],
+  "key": "2612.25640v1",
+  "legacy_input_hash": "a6ce294ba064b5ad3fb2b160dfaf3165fc2a432966b2ceb311786943f305688c",
+  "legacy_key": "ad5eeaa4a778b1b4be48c1399d3d151d89ebe050eaf0ce2e232aa5f0fff032dc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25640",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On the Proof of the Twin Prime Conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f458566dd3574072b5292239d1c30c77",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.25640",
+    "evidence_spans": [
+      {
+        "end": 276,
+        "id": 1,
+        "start": 0,
+        "text": "We establish a unified sieve-theoretic, spectral, and cohomological framework for the Twin Prime Conjecture discharging the equidistribution barrier unconditionally at fixed shift $2h=2$ and resolving both barriers across almost all shifts in one Chen--M\\\"obius architecture. "
+      },
+      {
+        "end": 691,
+        "id": 2,
+        "start": 276,
+        "text": "Pairing Chen's double sieve at $(z,y)=(x^{1/9},x^{37/100})$ with $\\frac{1}{2}(1-\\mu(p+2))$ and coupling Bombieri--Friedlander--Iwaniec ($\\theta=\\frac{4}{7}$) with Bombieri--Vinogradov ($\\theta=\\frac{1}{2}$) across $Q_*=x^{2/7-4\\eta}$ yields $\\pi_2(x)\\ge\\frac{1}{2}(M_{\\mathrm{Chen}}(x)-T_{\\mathrm{rem}}^{\\mathrm{Pareto}}(x))-O_A(x(\\log x)^{-A})$ with $M_{\\mathrm{Chen}}(x)\\ge 0.1538\\,\\mathfrak S_2 x(\\log x)^{-2}$. "
+      },
+      {
+        "end": 1850,
+        "id": 6,
+        "start": 1528,
+        "text": "Finally, proving self-containedly all inputs from our five-paper Kloosterman--monodromy series, we establish a composite $\\mathrm{SL}_4$ fourth moment, four-region semi-smooth Type~$\\mathrm{I}_3$/III equidistribution ($\\theta_{\\min}=\\frac{14}{27}$), Dickman collapse, $\\mathcal D_{\\mathrm{hyb}}$, and Type~II obstructions."
+      }
+    ],
+    "inference": null,
+    "rationale": "双子素数予想に関する解析的数論・篩法の論文であり、登録された代数幾何・数論の主要トピックとは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
