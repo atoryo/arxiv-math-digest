@@ -1,0 +1,145 @@
+{
+  "arxiv_id": "2612.30262",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "a9668b23d2b11364e13677aa028d219a5428425ec8f0b962b3a8533f6aac0b4f",
+  "comparison_key": "0d4a57583b33469299cf1b7a47635934d4115ab30c7efce6f62ffed5295d88d8",
+  "data_commit": "ea4afbd9f88ade5d40108ec722810d050ec92f03",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-21T23:55:04.687324+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "9fa17a3a75e3f66f60dc4ec578c57cb78ef77f15953b53a02e68774103f37fcd",
+  "issues": [],
+  "key": "2612.30262v1",
+  "legacy_input_hash": "606fddae61405f4f9e9c290c6d1153fe3308f69c60a2b90734c90bdec4c1b734",
+  "legacy_key": "1c9ca69307e1a8d63ff2501be161c7800019cfd7c5d29156fbe02af3d1cd0fce",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30262",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T23:54:39.835524+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Vector-Valued Gelfand-Kazhdan Criterion and Its Applications",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "9da9357e750643a1af823b6bf73ff387",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.30262",
+    "evidence_spans": [
+      {
+        "end": 189,
+        "id": 1,
+        "start": 0,
+        "text": "We establish a vector-valued Gelfand-Kazhdan criterion for multiplicity one that allows infinite-dimensional coefficient representations, extending the classical Gelfand-Kazhdan criterion. "
+      },
+      {
+        "end": 439,
+        "id": 2,
+        "start": 189,
+        "text": "As applications, we prove multiplicity one for local Asai Rankin-Selberg periods and for three families of periods for general linear groups with Schwartz function coefficients and arbitrary character twists over local fields of characteristic zero. "
+      },
+      {
+        "end": 742,
+        "id": 4,
+        "start": 510,
+        "text": "The proofs combine generalized Harish-Chandra descent, local theta correspondence, and Fourier analysis of equivariant distributions, together with the geometry of matrix pencils arising from representations of the Kronecker quiver."
+      }
+    ],
+    "inference": null,
+    "rationale": "局所体上の表現論に関するGelfand-Kazhdan基準の拡張であり、代数数論や保型形式の背景との間接的な接点は持つが、主要な関心対象であるコホモロジーやモティーフの直接の考察対象ではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
