@@ -1,0 +1,139 @@
+{
+  "arxiv_id": "2612.25550",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "1b6b714bd09c65054ac61ba4174153756327196a7e24a9a8976ed849cd2fd213",
+  "comparison_key": "103910bc9e151a20ad33c1097581d6fcbe7ebe48b82b17a315e12503d7ae123d",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
+  "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:13:59.784633+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "800ad5beefbbeb851075b2de3f4148c944211e5f76c438f9023fbc2afa01c96b",
+  "issues": [],
+  "key": "2612.25550v1",
+  "legacy_input_hash": "5808e6e758e0f24556bee779a3480f8f5c79b381a2187b4233f8a8ff8d0c222e",
+  "legacy_key": "06e2bde572ab22736b95ca9dd8972af3d3466215b2db8b3fcc8adbfb6fd94e20",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25550",
+    "categories": [
+      "math.NT",
+      "math.PR"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Field Convergence and Multilinear Statistics of the Zeros of the Riemann Zeta-Function",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "9f3e761df6de4c3f9d75d5274e657c89",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.25550",
+    "evidence_spans": [
+      {
+        "end": 236,
+        "id": 1,
+        "start": 0,
+        "text": "We study the asymptotic behavior of the random field \\[h\\longmapsto\n  \\Im\\log\\zeta\\left(\\tfrac12+it+i\\Delta_T h\\right),\n  \\qquad t\\sim\\mathrm{Unif}[T,2T], \\] as \\(T\\to\\infty\\), where \\(0<\\Delta_T\\leq1\\) and \\(\\Delta_T\\log T\\to\\infty\\). "
+      },
+      {
+        "end": 1119,
+        "id": 5,
+        "start": 753,
+        "text": "In particular, for a broad class of sufficiently regular test functions \\(F\\), we prove a Szeg\\H{o}-type limit theorem for the multilinear statistics \\[\n  \\sum_{\\gamma_1,\\ldots,\\gamma_k}\n  F\\left(L(\\gamma_1-t),\\ldots,L(\\gamma_k-t)\\right), \\qquad L:=\\Delta_T^{-1}, \\] where $\\gamma_k$ ranges over the \\textcolor{black}{ordinates} of the non-trivial zeros of $\\zeta$. "
+      },
+      {
+        "end": 1300,
+        "id": 6,
+        "start": 1119,
+        "text": "The leading fluctuations are Gaussian and agree with those of the corresponding multilinear statistics of the eigenvalues of the circular unitary ensemble of size \\(N\\asymp\\log T\\)."
+      }
+    ],
+    "inference": "ゼータ関数の零点分布は保型形式やL関数の値分布論と関連する。",
+    "rationale": "リーマンゼータ関数の零点の確率論的挙動や多重線形統計量を扱い、数論的対象の解析的側面が主であるが、L関数そのものの特殊値や代数的性質とは距離がある。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "明示的なL関数の特殊値やモティーフ的L関数への一般化が議論に含まれれば評価が変わる。",
+    "unknowns": [
+      "円ユニタリー群との類似が他のL関数へどのように拡張されるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
