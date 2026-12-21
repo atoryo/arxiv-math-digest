@@ -1,7 +1,147 @@
 {
+  "arxiv_id": "2612.26207",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a50e9e53952ca54c0219a510be32de1977725b5e787832d7167e5e325e3f4bb2",
+  "comparison_key": "fab11c439ee3b478f49405496731a9348e0b44d38358ed310a76635d803d7973",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:15:27.690752+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "1dee77167ea720c56dcc16b124302d8b274ef806c8f72063cdc9737fc164ca95",
+  "issues": [],
+  "key": "2612.26207v1",
+  "legacy_input_hash": "ab4db302a07fae26f1ca1fd75f03a1ef131cf7cbc629a4d8022769ba560ab230",
+  "legacy_key": "7dda333a5f2d651d3b5e0fc40f59fdf768cdd3df16cf4dba010bbfcbb939db4e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26207",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "The Strong Oort Conjecture in Odd Characteristic",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "34bd02f4846943f6a1e3187231562464",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        5,
+        7
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.26207",
+    "evidence_spans": [
+      {
+        "end": 120,
+        "id": 1,
+        "start": 0,
+        "text": "We give a proof of the Strong Oort Conjecture in odd characteristic and a complete classification of local Oort groups. "
+      },
+      {
+        "end": 186,
+        "id": 2,
+        "start": 120,
+        "text": "Let $k$ be an algebraically closed field of characteristic $p>2$. "
+      },
+      {
+        "end": 583,
+        "id": 5,
+        "start": 473,
+        "text": "The key step is to establish the dihedral local lifting conjecture for every odd prime $p$ and every $n\\ge1$. "
+      },
+      {
+        "end": 780,
+        "id": 7,
+        "start": 668,
+        "text": "Using polynomial representatives of Kummer characters, we express the depth in terms of coefficient valuations. "
+      }
+    ],
+    "inference": "標数pの代数曲線やリフトの問題は、p進的・結晶的な係数を持つコホモロジーやp進Hodge理論の文脈と間接的に関連する可能性がある。",
+    "rationale": "オルト予想の奇標数における証明と局所オルト群の分類を行っており、代数幾何学的な対象を扱うがp進コホモロジーやモチーフとの直接の記述はない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "p進コホモロジーや局所系の変形理論への応用が明示されれば、関連性が高まる。",
+    "unknowns": [
+      "局所リフト予想の証明で用いられる手法のp進コホモロジーへの応用性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

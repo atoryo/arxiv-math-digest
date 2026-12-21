@@ -1,0 +1,115 @@
+{
+  "arxiv_id": "2612.26206",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "1867f5edb7c7d3b2510dc5ebd1443338b1a72f19b922b61e46bc0bcdedb1b84e",
+  "comparison_key": "2c05aecc153d59f3147488df29b53b762f1b80c2c0d4371972126431b8ea9afe",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
+  "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:15:27.690752+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "9d91edb0a96c6c96e524611f2739c8b1dccc3aefba7f030ba3038c063fc7ac0d",
+  "issues": [],
+  "key": "2612.26206v1",
+  "legacy_input_hash": "bc3887db87f372259bfa747b5e9f96ba3c0778d3882541ebc3e202b4fef992ed",
+  "legacy_key": "262cdd810bd71fbe026aa203648805d6667085c08ad037f803625c64e3a8b38c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26206",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "A conjecture of Erd\\H{o}s on products of terms in arithmetic progression",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "34bd02f4846943f6a1e3187231562464",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26206",
+    "evidence_spans": [
+      {
+        "end": 176,
+        "id": 1,
+        "start": 0,
+        "text": "We prove a conjecture of Erd\\H{o}s that the product of sufficiently many consecutive terms of a primitive arithmetic progression of positive integers is never a perfect power. "
+      },
+      {
+        "end": 626,
+        "id": 5,
+        "start": 560,
+        "text": "The proof combines level lowering with an inverse sieve for lines."
+      }
+    ],
+    "inference": null,
+    "rationale": "エルデシュの予想の解決に関する整数論の論文であり、代数幾何学やコホモロジー理論等の登録関心とは直接的な接点を持たない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "特になし",
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
