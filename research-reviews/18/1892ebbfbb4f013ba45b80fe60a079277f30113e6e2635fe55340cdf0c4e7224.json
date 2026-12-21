@@ -1,7 +1,144 @@
 {
+  "arxiv_id": "2612.26020",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "1892ebbfbb4f013ba45b80fe60a079277f30113e6e2635fe55340cdf0c4e7224",
+  "comparison_key": "204f7d4e182f1aca1af5c1a44bbef305d6539176d7c82a65195a241a6a6a846b",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:15:02.146295+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "d18a074dfd0472d28bfaa28df039d8c2311c5129967a3fd70f54fde20be59e0f",
+  "issues": [],
+  "key": "2612.26020v1",
+  "legacy_input_hash": "63b3d772cc55172428e8c0ea412e21cb0e0ebe8b5519e714becd8b8b6fb22167",
+  "legacy_key": "b72afb22b5017a97176707ea7e4451ad81e2ce97d60256c4736c73f946ace54d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26020",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Explicit Formulas for Fourier Coefficients of Weight-Two Cusp Forms of Nonsquare Level",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "aa079e7e87d14b8e843f4eb382248a41",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.26020",
+    "evidence_spans": [
+      {
+        "end": 99,
+        "id": 1,
+        "start": 0,
+        "text": "Let $f$ be a normalized weight-two newform of nonsquare primitive level $N$ and trivial character. "
+      },
+      {
+        "end": 255,
+        "id": 2,
+        "start": 99,
+        "text": "We express $a_n(f)$ as a finite linear combination of modified Hurwitz class numbers and divisor sums for every $n\\geq1$, including indices with $(n,N)>1$. "
+      },
+      {
+        "end": 673,
+        "id": 5,
+        "start": 537,
+        "text": "We prove this identity using the Brandt trace, local fixed vectors and an identity for moving even prime powers between the parameters. "
+      },
+      {
+        "end": 770,
+        "id": 6,
+        "start": 673,
+        "text": "A polynomial in Hecke operators away from $N$ then recovers $f$ from any one of these cusp forms."
+      }
+    ],
+    "inference": "モジュラー形式の解析的・代数的性質は数論の基盤であるが、p進コホモロジーやモチーフとの直接の接続は限定的である。",
+    "rationale": "モジュラー形式のフーリエ係数に関する明示公式と Brandt トレース等を用いた証明を扱っており、代数的整数論における数論的保型形式の範囲に位置する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

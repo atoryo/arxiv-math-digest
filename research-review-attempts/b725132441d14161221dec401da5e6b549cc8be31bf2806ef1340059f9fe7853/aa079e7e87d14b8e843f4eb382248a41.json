@@ -1,0 +1,142 @@
+{
+  "arxiv_id": "2612.26046",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "b725132441d14161221dec401da5e6b549cc8be31bf2806ef1340059f9fe7853",
+  "comparison_key": "4a671244148ec6f9ab0c792fbdd1e280bedb49cd45d1d9cac103afbb07de7022",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
+  "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:15:02.146295+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "63191a87da220915fa3f989f9df6a161a2060bf8d1ffb287105b7166aaca3286",
+  "issues": [],
+  "key": "2612.26046v1",
+  "legacy_input_hash": "4e071e20013a01f4aa1b93dc2387879cf98b3aac2a6f79c9f3e54d4318463670",
+  "legacy_key": "0e245b122b0d6f07e8f57c0751026cd61936c6709a24657200be94c40bafeff6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26046",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On Lipman's vanishing conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "aa079e7e87d14b8e843f4eb382248a41",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.26046",
+    "evidence_spans": [
+      {
+        "end": 290,
+        "id": 1,
+        "start": 0,
+        "text": "We study Lipman's vanishing conjecture that $R^if_*(\\omega_Y \\otimes I\\mathcal{O}_Y)=0$ for $i>0$, where $f:Y\\to \\mathrm{Spec} R$ is a composition of blow-ups along regular centers over a regular local ring $R$ and $I\\subseteq R$ is an ideal whose extension $I\\mathcal{O}_Y$ is invertible. "
+      },
+      {
+        "end": 390,
+        "id": 2,
+        "start": 290,
+        "text": "We prove this vanishing for successive closed-point blow-ups, in a stronger Kawamata--Viehweg form. "
+      },
+      {
+        "end": 695,
+        "id": 4,
+        "start": 508,
+        "text": "Using logarithmic Hodge--Tate splitting, we also establish logarithmic Akizuki--Nakano vanishing for successive closed-point blow-ups of $F$-split $F$-finite regular projective varieties."
+      }
+    ],
+    "inference": "対数的 Hodge-Tate 分割や正標数における手法は p進 Hodge 理論や p進コホモロジー周辺の技法と親和性がある。",
+    "rationale": "Lipman の消滅予想の解決および反例の構成、対数的 Hodge-Tate 分割を用いた消失定理の証明が述べられている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
