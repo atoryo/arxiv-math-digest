@@ -1,0 +1,152 @@
+{
+  "arxiv_id": "2612.30474",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "e4d6f843959b0f3bc115ec8687918c2128be4e3cf0027bf6698b5f9ba61f230a",
+  "comparison_key": "de537b6a6e9b2665810ae0758e5de85035e61fc877fb88c80e55f7360f22355a",
+  "data_commit": "3040bc99661b91e009c5005138bae344cb06172a",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-21T22:58:31.737874+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "718dfb5ee2a65dc1b3fa1f1da1bf01fb77ecb2dd556d56efdf52d748bc755108",
+  "issues": [],
+  "key": "2612.30474v1",
+  "legacy_input_hash": "935207e43256835c471e5445faa123d0b1eeb426235b8f9ae5320d943a0c2014",
+  "legacy_key": "f5ac54b7054787224950309448ea5f76db586bc43763e4c614241ed47a106cb2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30474",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T22:58:08.457745+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "title",
+        "points": 80,
+        "terms": [
+          "galois representations"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Galois representations of superelliptic curves II",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "32efa0f236df434ab8c75d77d588411d",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.30474",
+    "evidence_spans": [
+      {
+        "end": 601,
+        "id": 3,
+        "start": 362,
+        "text": "In the present article we give an explicit description for the action of the inertia group of $K$ on the $\\ell$-adic Tate module $\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$ in terms of the cluster picture of the roots of $f$. "
+      },
+      {
+        "end": 638,
+        "id": 4,
+        "start": 601,
+        "text": "This gives a nice conductor formula. "
+      }
+    ],
+    "inference": "ガロア表現やエタールコホモロジーは数論的幾何学やガロア表現の関心事と直接接続する。",
+    "rationale": "スーパ楕円曲線のガロア表現と慣性群の作用、および導手公式をクラスタ図を用いて明示的に記述しており、数論的幾何学における重要な結果を含む。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "p進ホッジ理論やp進コホモロジーとの直接的な関連の記述がないため、そちらの軸への影響は限定的.",
+    "unknowns": [
+      "l進表現からp進コホモロジー理論への拡張可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
