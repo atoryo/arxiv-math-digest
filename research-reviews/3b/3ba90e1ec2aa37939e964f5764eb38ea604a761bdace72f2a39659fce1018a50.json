@@ -1,7 +1,116 @@
 {
+  "arxiv_id": "2612.25456",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3ba90e1ec2aa37939e964f5764eb38ea604a761bdace72f2a39659fce1018a50",
+  "comparison_key": "c43eaadafe80e8822611321dced2a73b83c561e9ddaeed609822817b8d824321",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:13:47.216986+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "c8a42a3731479d82cf0b44d8797fea16ea348fd633268da0090ad14af36a59df",
+  "issues": [],
+  "key": "2612.25456v1",
+  "legacy_input_hash": "7da8b1b53e9dfc275225eb6a9ab5f9b156a862fc92b208a18d56490a4644e5a8",
+  "legacy_key": "6d90280f507e3d8a34036a0c81d6599e065c8a5fdd102ad8c2a07d2b230ff9c6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25456",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Partitions with parts outside a finite set",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "aea41ddbf3f945cd922089f960f53b10",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.25456",
+    "evidence_spans": [
+      {
+        "end": 251,
+        "id": 2,
+        "start": 69,
+        "text": "In this paper, we investigate the asymptotic behavior of the partition function $p_{\\bar{A}}(n)$ that counts those partitions of $n$ whose parts belong to $\\mathbb{N}_+\\setminus A$. "
+      },
+      {
+        "end": 516,
+        "id": 3,
+        "start": 251,
+        "text": "We show that $$p_{\\bar{A}}(n)\\sim\\frac{\\pi^k\\prod_{i=1}^ka_i}{4\\sqrt{3}\\cdot6^{\\frac{k}{2}}}\\, n^{-\\frac{k}{2}-1}\\exp\\left(\\pi\\sqrt{\\frac{2n}{3}}\\right),\\qquad\\text{as }n\\to\\infty.$$ Furthermore, we deduce that the function $p_{\\bar{A}}(n)$ abides by Benford's Law."
+      }
+    ],
+    "inference": null,
+    "rationale": "整数論の話題であるが、数え上げ分画の漸近挙動とベンフォードの法則に関する結果であり、代数幾何学やコホモロジー理論との接点は示されていない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

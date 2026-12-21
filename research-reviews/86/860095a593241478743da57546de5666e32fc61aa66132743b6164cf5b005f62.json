@@ -1,7 +1,131 @@
 {
+  "arxiv_id": "2612.25457",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "860095a593241478743da57546de5666e32fc61aa66132743b6164cf5b005f62",
+  "comparison_key": "37b272b7982d25b82901b9d6e6d6179e5dc1e1e2a296f457ce96246fac4ef6e3",
+  "data_commit": "59dfbfdf1965be978f7d31a1e40fef9bbeb2e0bf",
   "day": "2026-12-20",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-21T03:13:47.216986+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "b6de9f006be271f0bc0c532ce9f9fa7ddbda73bb368632cb310d831e981daed3",
+  "issues": [],
+  "key": "2612.25457v1",
+  "legacy_input_hash": "9e4530eb2eec835254f785b885d9f6ee92433e3ca5a1e144511ffc024d5287e1",
+  "legacy_key": "e01e4b47a15925ecf3c1ab1443c69f63ffd17dbc16757dd735e6ed1512093f68",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25457",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-21T03:11:10.159681+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Almost-prime points on projective varieties, and other works",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "aea41ddbf3f945cd922089f960f53b10",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.25457",
+    "evidence_spans": [
+      {
+        "end": 302,
+        "id": 1,
+        "start": 0,
+        "text": "We show that any system of $t$ homogeneous cubic equations with integral coefficients in more than $400\\,000t^4$ variables has infinitely many solutions in integers with a bounded number of prime factors, provided that we either allow some variables to vanish or apply a generic linear transformation. "
+      },
+      {
+        "end": 418,
+        "id": 3,
+        "start": 367,
+        "text": "We prove related results for some other varieties. "
+      }
+    ],
+    "inference": "多様体上の有理点に関する研究手法は算術幾何学の文脈と共通する部分があるが、本論文では数論的組合せ論や篩法が中心である。",
+    "rationale": "射影多様体上の同次三次方程式系における有理点・整点および円メソッドに関する結果であり、算術幾何学に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "具体的な多様体のクラスの一般化可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
