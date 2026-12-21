@@ -362,6 +362,30 @@
     },
     "b2d7652772724d22981c518cbeaf0c30": {
       "day": "2026-12-20",
+      "diagnostic": {
+        "finish_reason": "STOP",
+        "issues": [],
+        "outcomes": {
+          "2612.25338v1": {
+            "attributed": false,
+            "issues": [],
+            "reason": null,
+            "regenerated": false,
+            "status": "evaluated"
+          },
+          "2612.26421v1": {
+            "attributed": false,
+            "issues": [],
+            "reason": null,
+            "regenerated": false,
+            "status": "evaluated"
+          }
+        },
+        "reason": null,
+        "request_id": "b2d7652772724d22981c518cbeaf0c30",
+        "retry_of": null
+      },
+      "finished_at": "2026-12-21T03:13:20.102247+00:00",
       "ids": [
         "2612.26421v1",
         "2612.25338v1"
@@ -369,10 +393,17 @@
       "manual_from": {},
       "mode": "research_review",
       "model": "gemini-3.5-flash-lite",
+      "reason": null,
       "reserved_input": 12101,
       "retry_of": null,
-      "status": "reserved",
-      "timestamp": 1797822797.182618
+      "status": "success",
+      "timestamp": 1797822797.182618,
+      "tokens": {
+        "candidates_token_count": 495,
+        "prompt_token_count": 2498,
+        "thoughts_token_count": null,
+        "total_token_count": 2993
+      }
     },
     "f535deba0b3d46ab8d224878d3bf035a": {
       "day": "2026-12-20",
