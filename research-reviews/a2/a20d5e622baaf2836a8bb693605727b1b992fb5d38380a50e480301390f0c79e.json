@@ -1,7 +1,169 @@
 {
+  "arxiv_id": "2612.34903",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a20d5e622baaf2836a8bb693605727b1b992fb5d38380a50e480301390f0c79e",
+  "comparison_key": "d2d4429474ab0b4d6fcf2a65f4af5f2d57d911897725c32d5cc4aeab5ab3dd13",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:57:09.571431+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "a8c627d8227215c71432f0f9f6c5ed630dc4552c2cd5e577b290b7dc3e95350e",
+  "issues": [],
+  "key": "2612.34903v1",
+  "legacy_input_hash": "6aa12ac6068a9d9f1fcafb277cbb6b58e6f552120df502a19a739f3ada9c4387",
+  "legacy_key": "4a1c510fe9c6afc7ab139c1c4f17a100bf4423d6ee8bdefa949b6a7d8b3386de",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.34903",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "quadratic fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Quadratic fields and new points on curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "ebfa36c403a14a8ea2b36d7aceed2d54",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4,
+        6
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.34903",
+    "evidence_spans": [
+      {
+        "end": 107,
+        "id": 1,
+        "start": 0,
+        "text": "Let $C$ be a smooth projective geometrically integral curve of genus at least two over a number field $K$. "
+      },
+      {
+        "end": 226,
+        "id": 2,
+        "start": 107,
+        "text": "We prove that $C(L)=C(K)$ for $100\\%$ of quadratic extensions $L/K$, ordered by the norm of the relative discriminant. "
+      },
+      {
+        "end": 407,
+        "id": 4,
+        "start": 318,
+        "text": "This proves the quadratic case of Khawaja and Siksek's conjecture for projective curves. "
+      },
+      {
+        "end": 721,
+        "id": 6,
+        "start": 546,
+        "text": "We combine quadratic residue conditions at ramified primes with the geometry of the symmetric square, using sixteen translates of a theta divisor on the Jacobian in genus two."
+      }
+    ],
+    "inference": "ヤコビ多様体のシータ因子や対称乗積の幾何学を用いているため、アラケロフ幾何やアーベル多様体のモライ理論周辺の間接的な背景共有がある。",
+    "rationale": "代数曲線の有理点と二次拡大に関するKhawaja-Siksek予想の解決を扱い、数論・算術幾何学における高次元多様体や有理点の研究に関連するが、p進コホモロジーやモティーフそのものを主たる道具としては用いていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "シータ因子の平行移動を用いた具体的な有理点制御の手法が、他の数論的予想の証明に応用できるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
