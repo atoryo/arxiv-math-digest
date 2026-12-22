@@ -1,0 +1,168 @@
+{
+  "arxiv_id": "2612.35369",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "e4b0845fb95a43f23581e271c730fcd7a7abc5459bda73e319d13425e4109ea7",
+  "comparison_key": "d020ec73f3518ecb3a9e493a09e99cb7326f61aa8a26e535b1df6ee0f0f0ba10",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:57:24.985378+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "824c3ac979edb3c525b3d80bffd89e6f902bc160c96da6bacd18ad6c69dbb0c0",
+  "issues": [],
+  "key": "2612.35369v1",
+  "legacy_input_hash": "a08e772ec9cf2a7bbc39c50b38a6218c2bc4a13a637b4fe91bfa8b407aee2d7f",
+  "legacy_key": "bfe43150a63794ce127f405d1a90070a54d1911accb3c85fa0287aa8f90085f9",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35369",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry",
+      "homological algebra"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Projectivity of Bridgeland Moduli Spaces on Twisted Varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "760c946c6dec441ab6ee463b10bea98a",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.35369",
+    "evidence_spans": [
+      {
+        "end": 195,
+        "id": 1,
+        "start": 0,
+        "text": "Let $X$ be a smooth projective complex variety, $\\alpha$ a Brauer class on $X$ and $\\sigma$ a Bridgeland stability condition on the bounded derived category of $\\alpha$-twisted coherent sheaves. "
+      },
+      {
+        "end": 329,
+        "id": 2,
+        "start": 195,
+        "text": "We give a criterion for the projectivity of the good moduli spaces of $\\sigma$-semistable objects of fixed numerical class and phase. "
+      },
+      {
+        "end": 691,
+        "id": 4,
+        "start": 590,
+        "text": "We prove that the Bayer--Macr\\`i class on each nonempty such moduli space of nonzero class is ample. "
+      }
+    ],
+    "inference": "導来圏や連接層のモジュライは派生的な代数幾何学の文脈で現れるが、本論文の主結果は射影性や安定性に特化している。",
+    "rationale": "ブリッジランド安定性条件とツイストされた多様体上の連接層のモジュライ空間の射影性を扱っており、代数幾何学の範囲であるが、指定された関心領域との直接的な結びつきは弱い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

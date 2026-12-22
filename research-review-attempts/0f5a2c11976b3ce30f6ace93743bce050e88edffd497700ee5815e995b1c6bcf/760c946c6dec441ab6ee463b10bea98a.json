@@ -1,0 +1,153 @@
+{
+  "arxiv_id": "2612.35208",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0f5a2c11976b3ce30f6ace93743bce050e88edffd497700ee5815e995b1c6bcf",
+  "comparison_key": "89dccfe4e817e025947e2a144051ab39d6fcf041473ada0aa9157c27eda06efc",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:57:24.985378+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "a23d962f69aef82eae1db653b9fdc5d1d7553d4754e46325117aab20ddec2a17",
+  "issues": [],
+  "key": "2612.35208v1",
+  "legacy_input_hash": "b5a1bfd786f3aa49fd2d69d5cb2181fee553f5f1acb52a7db332d0b56bdbdd9f",
+  "legacy_key": "fe82441a2969cc51f202a1978118de7e1193088591461fb14ca41cee14541018",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35208",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representations"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 68
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 72,
+    "title": "On algebraic monodromy groups of odd spin and half-spin representations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "760c946c6dec441ab6ee463b10bea98a",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.35208",
+    "evidence_spans": [
+      {
+        "end": 189,
+        "id": 1,
+        "start": 0,
+        "text": "We study the $\\lambda$-independence of algebraic monodromy groups $\\mathbf G_\\lambda$ of a connected regular semisimple strictly compatible system of Galois representations of $\\mathbb Q$. "
+      },
+      {
+        "end": 496,
+        "id": 2,
+        "start": 189,
+        "text": "We prove that, for all but finitely many primes $\\lambda$, the conjugacy class of $\\mathbf G_\\lambda$ is independent of $\\lambda$ when the derived monodromy group at one place acts through the $8$-dimensional spin representation of type $B_3$ or the $16$-dimensional half-spin representation of type $D_5$. "
+      },
+      {
+        "end": 667,
+        "id": 3,
+        "start": 496,
+        "text": "For the spin representation of type $B_n$ with $n\\geq 2$, we obtain $\\lambda$-independence for all $\\lambda$ lying above a set of rational primes of Dirichlet density one."
+      }
+    ],
+    "inference": "ガロア表現と数論的対象のモノドロミー群の解析を通じて、算術的スキームや代数的数論の深い性質に寄与する。",
+    "rationale": "有理数体のガロア表現の互換系における代数的モノドロミー群の独立性を証明しており、数論的幾何学やガロア表現の分野に直接関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
