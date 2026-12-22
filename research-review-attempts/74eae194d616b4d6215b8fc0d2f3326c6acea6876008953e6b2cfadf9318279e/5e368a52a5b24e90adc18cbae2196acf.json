@@ -1,0 +1,163 @@
+{
+  "arxiv_id": "2612.28902",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "74eae194d616b4d6215b8fc0d2f3326c6acea6876008953e6b2cfadf9318279e",
+  "comparison_key": "2caf24b3456c3414b092286ffc66f76d7895eedf43c5fd7909a6ddd499e44496",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:11:06.443314+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "08cbabd4fc68065101d72b7229408f395f9f6b6204470ced1dd50e827c6f8814",
+  "issues": [],
+  "key": "2612.28902v1",
+  "legacy_input_hash": "10a8df3c915c977f17755c8692048651aee2808b391271e2607da593b59dd61b",
+  "legacy_key": "fc740cfe52bd8be797680d2965e6756669d7b0ea1399cb164f1803994548411e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28902",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry",
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "The rational cohomology of A_4 and A_5",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "5e368a52a5b24e90adc18cbae2196acf",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.28902",
+    "evidence_spans": [
+      {
+        "end": 180,
+        "id": 1,
+        "start": 0,
+        "text": "We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. "
+      },
+      {
+        "end": 366,
+        "id": 2,
+        "start": 180,
+        "text": "In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5). "
+      },
+      {
+        "end": 638,
+        "id": 3,
+        "start": 366,
+        "text": "We use a theorem of Franke relating the cohomology of A_g to automorphic forms, a classification theorem of Chenevier and Lannes for cuspidal algebraic automorphic representations of conductor 1 and low motivic weight, and a transfer theorem of Cai, Friedberg, and Kaplan."
+      }
+    ],
+    "inference": "保型形式やモティーフ的ウェイトに関する分類定理を用いているため、モティーフや算術多様体のコホモロジー理論と接続する。",
+    "rationale": "アーベル多様体のモジュライ空間の有理コホモロジーと混合Hodge構造の計算を行っており、算術幾何学やHodge理論に関連する具体的な結果が得られている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

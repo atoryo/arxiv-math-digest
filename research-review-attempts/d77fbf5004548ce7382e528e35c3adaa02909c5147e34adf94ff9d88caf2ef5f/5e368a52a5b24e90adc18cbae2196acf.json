@@ -1,0 +1,160 @@
+{
+  "arxiv_id": "2612.27652",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "d77fbf5004548ce7382e528e35c3adaa02909c5147e34adf94ff9d88caf2ef5f",
+  "comparison_key": "87084f519ced5f1ee3fde3837ca2119dfa85f10ec7c194d90812a1b6b3f0eef5",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:11:06.443314+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "37911f2f9148631f9c7dc4f64ce9f875ad59d030fd8763a3f9d94f28c6919a50",
+  "issues": [],
+  "key": "2612.27652v1",
+  "legacy_input_hash": "72f5bfd5497daad4a98d70b7773433ec81bdeaa2fdfa12ccc8f6aee071f36c12",
+  "legacy_key": "cca24f315454f87c582716ce654056bcc9dfd66f160bfc7f358324bc790213bc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27652",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "abelian surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "abelian surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "A Classical Proof of Vojta's Conjecture for Blowups of Abelian Surfaces and Silverman's GCD Conjecture for Elliptic Divisibility Sequences",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "5e368a52a5b24e90adc18cbae2196acf",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.27652",
+    "evidence_spans": [
+      {
+        "end": 128,
+        "id": 1,
+        "start": 0,
+        "text": "We prove Vojta's conjecture for rational points on smooth blowups of abelian surfaces along zero-dimensional closed subschemes. "
+      },
+      {
+        "end": 291,
+        "id": 3,
+        "start": 190,
+        "text": "As a consequence, we obtain Silverman's conjectural gcd bound for elliptic divisibility sequences.\n  "
+      },
+      {
+        "end": 476,
+        "id": 4,
+        "start": 291,
+        "text": "Our proof uses classical methods of Diophantine approximation, principally the Faltings--Vojta method, and is independent of the recently announced general proofs of Vojta's conjecture."
+      }
+    ],
+    "inference": "Faltings-Vojta法を用いたディオファントス近似の古典的手法に基づく。",
+    "rationale": "アーベル曲面のブローアップにおけるVojta予想の証明とSilvermanのgcd予想の解決が示されており、ディオファントス幾何学の主要な成果となっている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
