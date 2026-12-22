@@ -1,7 +1,153 @@
 {
+  "arxiv_id": "2612.33007",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "94ed85f76d5e21ef210681480bf42b28a3be7767da78d0e6e6cc3b64047b8b87",
+  "comparison_key": "dd6f66f0938ceb3dc35469ce2cf9da0fa30848fbe254fabf762b2e22d4583657",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:56:38.215339+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "9458e8b80a09ae86e6cc43cd93e89b6c9d20d4dbd1d03bf0ae4e614866ae2ec4",
+  "issues": [],
+  "key": "2612.33007v1",
+  "legacy_input_hash": "c054e7376b9ea48321fd7f8e37ee85f909432e3556eefd4d444e73301bb449c1",
+  "legacy_key": "2c3bd9d67391f39f9de11de4000461da0df28bca11ec495b3637542e61fb5272",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33007",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "A General Lambert-type series for number fields and it's Applications",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "8b621f4bc7774af195ce48ec8799ab34",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.33007",
+    "evidence_spans": [
+      {
+        "end": 211,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we define an analogue Lambert series for a general number field $\\k$, which encompasses several important applications, including the Ramanujan-type transformation formula for $\\zeta_\\k^2(2m+1)$. "
+      },
+      {
+        "end": 413,
+        "id": 2,
+        "start": 211,
+        "text": "Moreover, this study shows how these formulas lead us to closed-form results for several infinite series involving the non-trivial zeros of the Dedekind zeta function for a particular number field $\\k$."
+      }
+    ],
+    "inference": "デデキントゼータ関数の値や数論的性質を扱う点で代数的整数論と接続する可能性がある。",
+    "rationale": "数論におけるLambert型級数の一般化とデデキントゼータ関数の特殊値に関する結果が述べられているため、代数的整数論周辺の背景的言及にとどまる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "ゼータ関数の特殊値やL関数との深い関連が明示されれば数論的関心が高まる。",
+    "unknowns": [
+      "具体的な数論的応用やL関数との関連性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
