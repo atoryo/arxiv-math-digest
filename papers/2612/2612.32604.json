@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.32604",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study adversarial multi-armed bandits with an ex-post monotonicity constraint motivated by truthful mechanism design in online advertising. Each arm is associated with a fixed bid, and the learner seeks to maximize its cumulative bid-weighted reward subject to the constraint that increasing an arm's bid cannot decrease its expected cumulative raw reward for any fixed reward realization and other bids. We propose MonoFTRL, a Follow-the-Regularized-Leader-based algorithm that combines a novel randomized importance-weighted reward estimator with a modified Tsallis regularizer. The estimator allows us to characterize how changes in an arm's bid affect subsequent allocation decisions, while the modified regularizer controls the sensitivity of arm selection probabilities to changes in the estimated rewards. For any number of arms $k\\geq 2$ and time horizon $T\\geq 1$, MonoFTRL achieves a worst-case regret of $O(\\sqrt{kT\\log(2k)})$ while satisfying ex-post monotonicity over every prefix of the horizon. Our regret bound is optimal in $T$ and minimax optimal up to a factor of $\\sqrt{\\log(2k)}$, thereby resolving the open problem posed by Slivkins (2011) for adversarial rewards.",
+        "abstract_url": "https://arxiv.org/abs/2612.32604v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.32604",
+        "authors": null,
+        "categories": [
+          "cs.GT",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.32604v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Haichen Hu, David Simchi-Levi",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal Ex-Post Monotone Allocation in Adversarial Multi-Armed Bandits",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

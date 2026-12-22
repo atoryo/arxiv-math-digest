@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.34144",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present an enthalpy-conservative mixed finite element method for solving the Stefan problem on fitted moving meshes. We first derive a mixed formulation of the Stefan problem using the Onsager variational principle, treating the inverse absolute temperature and heat flux as independent variables. In the spatial discretization, we recover the interface fluxes from the discrete heat equations and use them in the Stefan condition. For the time discretization, we replace the midpoint mass matrix by the mean of the mass matrices at the two time levels. We prove that the proposed method preserves the enthalpy balance at both the semi-discrete and fully discrete levels in one and two dimensions. We further derive an identity that identifies two sources of enthalpy imbalance, arising from the interface flux approximation and the time discretization on moving meshes. The mixed formulation also allows us to establish a fully discrete entropy identity and conditional second-order estimates for the spatial and temporal entropy defects. Numerical examples show that the method achieves nearly second-order convergence in the temperature and heat flux $L^2$ errors and the interface position error under joint space-time refinement. The numerical results also show that variational flux recovery improves the accuracy of the interface flux and velocity, while the mass matrix correction eliminates the remaining enthalpy imbalance. Further experiments demonstrate the applicability of the method to open interfaces with moving contact points and non-circular closed interfaces.",
+        "abstract_url": "https://arxiv.org/abs/2612.34144v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.34144",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34144v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Zijie Chen, Si Xiao",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An enthalpy-conservative mixed finite element method for the Stefan problem on moving meshes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

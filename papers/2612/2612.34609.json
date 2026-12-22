@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.34609",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study pure differentially private (DP) estimation and optimization problems with low-rank or sparse structure. Information-theoretically, the privacy cost of these problems scales with the small intrinsic dimension of the underlying structure. Existing algorithms face a tension: higher-dimensional convex relaxations enable efficient computation but incur privacy costs scaling with the larger ambient dimension, whereas working directly in the intrinsic dimension loses convexity. We resolve this tension with polynomial-time algorithms whose privacy cost scales with the intrinsic dimension, obtaining the following results.\n  (1) For the two-community stochastic block model, we achieve $\\varepsilon$-edge-DP weak recovery for every fixed $\\varepsilon>0$ above the Kesten-Stigum threshold, and strong recovery when the signal-to-noise ratio diverges.\n  (2) For MaxCut on $m$-edge graphs of $\\tau$-threshold rank at most $r$, we achieve additive error $O(\\tau m)$ under $\\varepsilon$-edge-DP in time $n^{O(r/\\tau^2)}$ when the average degree $d$ satisfies $\\varepsilon d\\ge\\Omega(r/\\tau^3)$.\n  (3) For estimating a $k$-sparse Gaussian mean of norm at most $R$, we achieve error $\\alpha$ under $\\varepsilon$-DP with $\\widetilde{O}(k^2/\\alpha^2+k/(\\alpha\\varepsilon)+k\\log R/\\varepsilon)$ samples.\n  (4) For list-decodable mean estimation in $\\mathbb{R}^d$ with inlier fraction $\\alpha<1/2$ and mean norm at most $R$, we output $O(1/\\alpha)$ candidates under $\\varepsilon$-DP with optimal error using $\\widetilde{O}(d/\\alpha+d\\log R/(\\varepsilon\\alpha^5))$ samples for bounded covariance.\n  The key ingredient behind all our results is a sketch-and-decode framework that runs the exponential mechanism over low-dimensional linear sketches of a convex relaxation and applies a public decoder using restricted isometry. It also recovers optimal pure-DP guarantees for query release, including two-way marginals.",
+        "abstract_url": "https://arxiv.org/abs/2612.34609v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.34609",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.LG",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34609v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Hongjie Chen, Deepak Narayanan Sridharan, David Steurer",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Pure privacy for structured problems in polynomial time",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

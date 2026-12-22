@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.33044",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We investigate how the hidden-layer eigen-representations of a neural network evolve as prediction error decreases, focusing on the high-dimensional wide-layer asymptotic regime ($m_\\ell \\to \\infty$, fixed $n$). Using the sample-normalized Gram matrix $G^{(\\ell)} = n^{-1}(H^{(\\ell)})^\\top H^{(\\ell)}$ and its width-normalized counterpart $\\overline{G}^{(\\ell)} = m_\\ell^{-1}(H^{(\\ell)})^\\top H^{(\\ell)}$, we establish a unified spectral theory. First, for finite-width networks, we derive an exact residual-driven ODE for $\\dot{G}^{(\\ell)}$, closed-form error-to-eigenvalue sensitivities ($\\lambda_j^{(1)} = y_j - |e_j|$ for $L=2$ and $\\lambda_j^{(\\ell)} = s_j^{2\\ell/L}$ for balanced depth-$L$ linear networks), and distribution-free Weyl and Davis-Kahan bounds governed by $\\sqrt{\\mathcal{L}(t_1) - \\mathcal{L}(t_2)}$. Second, as $m_\\ell \\to \\infty$ ($n$ fixed), we prove: (i) a deterministic geometric limit $\\overline{G}^{(1)}(0) \\xrightarrow{p} K^{(1)}$ at rate $\\mathcal{O}_p(m^{-1/2})$; (ii) a phase transition where NTK scaling freezes the layer in the non-strongly spiked (NSSE) limit ($\\|\\overline{G}^{(1)}(T) - K^{(1)}\\|_2 = \\mathcal{O}_p(m^{-1/2})$), while $\\mu$P feature learning injects $\\Theta_p(1)$ task-aligned perturbations into $\\overline{G}^{(1)}$, inducing a strongly spiked eigenvalue model (SSEM) transition; and (iii) an imbalanced-class readout bias $\\kappa = \\bar{\\tau}_1/n_1 - \\bar{\\tau}_2/n_2$ causing strong inconsistency under frozen representations when $\\bar{\\Delta} < \\kappa$, eliminated by a bias-corrected intercept or $\\mu$P-driven within-class collapse (NC1). Third, in the terminal phase, neural collapse drives the participation ratio and effective rank to $C-1$ via an NSSEM-to-SSEM transition. Experiments on wide-layer networks, nonlinear MLPs, and three UCI benchmarks confirm the theory.",
+        "abstract_url": "https://arxiv.org/abs/2612.33044v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.33044",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.33044v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Yugo Nakayama",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "High-Dimensional Wide-Layer Asymptotics and Error-Driven Spectral Evolution of Hidden-Layer Eigen-Representations in Neural Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

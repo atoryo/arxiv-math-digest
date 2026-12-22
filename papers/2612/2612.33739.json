@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.33739",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Frequency-resolved optical gating (FROG) measures an ultrashort laser pulse through its trace, the spectrogram of the pulse gated by a delayed replica of itself. Recovering the pulse is a phase retrieval problem. Existing solvers are non-convex: they have no guarantee of reaching the pulse, and their outputs depend on the starting point. This paper places second-harmonic FROG retrieval in a convex framework with recovery guarantees. Lifting the pulse to the complex symmetric matrix $\\bx\\bx^\\Tg$ turns each trace sample into the magnitude of a linear functional. Restricted to the pulse band, recovery becomes a convex program. We prove that dual certificates guarantee exact recovery for this lift, which is not positive semidefinite. To our knowledge, these are the first conditions under which a convex program provably recovers a pulse from its FROG trace. We also show that a half-band modulation is a trivial ambiguity, and identify sign patterns that are ambiguities of decimated traces. We measure the error of an estimate by its distance to these ambiguities. The proposed algorithm, \\frogx{}, combines a relaxed-averaged-reflections initialization, a convex program and a local polish. Experiments show that \\frogx{} recovers most band-limited pulses from complete traces and from traces with most delays removed. Its accuracy degrades gracefully with noise, and it succeeds more often than principal-component generalized projections. The code is available at https://github.com/samuelpinilla/convexFROG.",
+        "abstract_url": "https://arxiv.org/abs/2612.33739v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.33739",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "math-ph",
+          "math.MP",
+          "physics.optics"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.33739v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Samuel Pinilla",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Convex Phase Retrieval for Frequency-Resolved Optical Gating",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

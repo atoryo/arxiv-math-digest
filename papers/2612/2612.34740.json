@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.34740",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Integer programming provides a natural optimization framework for score-based Bayesian network structure learning (BNSL), but classical formulations involve exponentially many parent-set variables, which limits their scalability. Column generation addresses this difficulty by generating variables on demand, with the pricing subproblem becoming the central computational challenge. We improve the efficiency of pricing by showing that, for both Gaussian and multinomial l0-penalized likelihood scores, the pricing objective admits an explicit difference-of-submodular (DS) representation. This common structure supports two complementary pricing approaches: a heuristic approach based on the Difference-of-Convex Algorithm (DCA) and an exact mixed-integer linear programming approach using cutting planes designed for submodular functions. Building on these approaches, we develop two heuristic BNSL algorithms, together with an exact branch-price-and-cut algorithm that exploits both heuristic and exact pricing. Computational experiments show that, compared with the state-of-the-art baseline, the DCA-based heuristics are particularly effective on Gaussian instances, but are less competitive on multinomial data. The exact framework typically finds high-quality solutions that improve the scores compared with heuristic methods, while optimality certification for large instances remains computationally challenging.",
+        "abstract_url": "https://arxiv.org/abs/2612.34740v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.34740",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34740v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Yiran Yang, Rui Chen",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Column Generation for Bayesian Network Structure Learning: Heuristic and Exact Approaches via Difference-of-Submodular Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

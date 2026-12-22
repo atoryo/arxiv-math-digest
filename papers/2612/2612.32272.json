@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.32272",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Surrogate-symbol transmission turns co-channel interference between single-antenna transmitter-receiver pairs into useful signal by choosing discrete transmit phases from the channel matrix. We show by exhaustive search that the objective of its MaPRIS algorithm, not its search, limits the error rate: its global optimum leaves receivers in error even without noise. Yet error-free configurations exist in every tested channel. We develop a detector-aware chain of three components. Effective-gain-aligned MaPRIS (EG-MaPRIS) aligns the complete detector gain with the per-sweep complexity of MaPRIS. A training-free spectral reference provides the start: a rounded eigenvector of a gain-normalized channel matrix, with the best common rotation provably among N candidates. A final sweep on the exact conditional error probability (BER-MaPRIS) enlarges the remaining margins. For eight pairs and eight phases, EG-MaPRIS lowers the symbol error rate of MaPRIS from 0.022 to 0.00036; one sweep from the spectral reference reaches 0.000025. The final BER-MaPRIS sweep yields zero observed symbol errors over 1.36 million symbol decisions at medium interference, although the phase selection never sees the data. With ideal receiver-phase signaling at 38.5 dB SNR, this matches the exact error probability (0.018 expected bit errors) but is no universal zero-error guarantee. The gains persist from 4 to 16 pairs and degrade gracefully with channel-estimation errors; under fast fading, decision time decides the best pipeline.",
+        "abstract_url": "https://arxiv.org/abs/2612.32272v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.32272",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.32272v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Zekeriya Uykan",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Detector-Aware Surrogate-Symbol Phase Selection: Effective-Gain Alignment, Spectral Initialization, and Error-Probability Refinement",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

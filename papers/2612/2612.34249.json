@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.34249",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider stochastic nonconvex-PL minimax optimization, where the objective function is nonconvex in the minimization variable and satisfies the Polyak-Lojasiewicz (PL) condition in the maximization variable. We propose a single-loop adaptive variance-reduced stochastic gradient descent-ascent algorithm (AdaVRSGDA) which combines recursive gradient estimation with coupled adaptive primal and dual stepsizes. The stepsizes exploit the accumulated squared norms of the gradient estimators together with the current iteration number, allowing the algorithm to operate without prior knowledge of the smoothness constant, the PL constant, the variance bound, or the total number of iterations. Under a uniform variance bound and the mean-square smoothness assumption on the stochastic gradient oracle, we establish an SFO complexity of $\\widetilde{O}(\\varepsilon^{-3})$ for finding approximate stationary points in terms of both the gradient of the objective envelope and the joint gradient of the minimax objective. These guarantees require neither globally bounded stochastic gradients nor an upper bound on the objective envelope, and are obtained without additional problem-dependent restrictions on the algorithmic parameters. Numerical experiments on synthetic nonconvex-PL minimax problems and machine learning applications demonstrate the competitive performance and robustness of AdaVRSGDA compared with existing adaptive and stochastic gradient methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.34249v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.34249",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34249v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Yinuo Li, Na Huang",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive Variance-Reduced Stochastic Gradient Descent Ascent Algorithm for nonconvex-PL Minimax Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

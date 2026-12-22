@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.33657",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We give faster algorithms based on interior-point methods (IPMs) for semidefinite programs (SDPs) with $m$ constraint matrices of size $n\\times n$. In the regime $m=\\Theta(n)$, standard IPMs take $\\widetilde O(\\sqrt n)$ iterations, so spending even linear time in the $\\Theta(n^3)$ input size per Newton update poses a natural $n^{3.5}$ barrier. This bound was achieved by Jiang, Kathuria, Lee, Padmanabhan, and Song (FOCS~2020) and Song and Zhang (2026). We break this long-standing barrier by designing a randomized algorithm that solves dense SDPs with $m=\\Theta(n)$ constraints to $\\epsilon$-accuracy in $n^{3.25+o(1)}$ time, up to polylogarithmic factors in $1/\\epsilon$ and the problem conditioning. We achieve this result by developing numerical data structures that reduce the amortized cost of an IPM iteration to $n^{2.75+o(1)}$, strictly below the $\\Theta(n^3)$ input size. More generally, our techniques improve the best-known running times for dense SDPs across nearly all regimes with $m>\\sqrt n$, as well as for SDPs with sparse constraint matrices.",
+        "abstract_url": "https://arxiv.org/abs/2612.33657v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.33657",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.33657v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Zhao Song, Ruizhe Zhang",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Semidefinite Programming Faster than $n^{3.5}$",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

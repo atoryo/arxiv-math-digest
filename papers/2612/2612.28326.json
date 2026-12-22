@@ -2,7 +2,7 @@
   "arxiv_id": "2612.28326",
   "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-19T04:20:49.051757+00:00",
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,48 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the minimax recovery of a $q$-fold antiderivative in the uniform norm from noisy observations of the first $N$ Chebyshev coefficients of the integrand. The coefficient errors are bounded in the Euclidean norm. Integration from a fixed endpoint introduces a polynomial with $q$ coefficients, which we call boundary moments. For $q\\ge 3$, uncertainty in the first $m=\\lfloor(q-1)/2\\rfloor$ of these moments limits the accuracy attainable from the coefficients alone. We allow additional measurements of linear combinations of these leading boundary moments, each with its own error tolerance. For fixed $q$ and sufficiently large $N$, we obtain two-sided bounds on the minimax error under worst-case noise in terms of linear programs in $m$ variables. We construct a linear recovery method that attains the optimal order. For exact data, we determine the optimal rate for each number of additional measurements from zero to $m$. Exactly $m$ additional measurements are needed to attain the order $N^{1/2-q}$. The lower bounds hold even for adaptively chosen continuous linear functionals. For $q=4$, replacing the last of the $N$ exact coefficients by an exact measurement of the first boundary moment reduces the minimax error from order $N^{-3/2}$ to order $N^{-7/2}$. We extend the bounds to measurements involving moments at both endpoints. For a cantilever beam, measuring the bending moment at the root, the tip deflection or the tip rotation improves the recovery rate if both the coefficient error bound and the measurement tolerance are $o(N^{-3/2})$. Even an exact measurement of the shear force at the root leaves the rate unchanged.",
+        "abstract_url": "https://arxiv.org/abs/2612.28326v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.28326",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.NA",
+          "math.NA",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28326v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Yevhenii Volynets",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Recovery of iterated antiderivatives from noisy Chebyshev coefficients and boundary moments",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.35132",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Standard autoregressive models like Transformers represent hidden states as unbounded Euclidean vectors without concentration semantics, estimating uncertainty via Softmax entropy or external probes. Building on the M\\\"obius group reduction of spherical Kuramoto oscillators, we introduce MobiusPDN, an end-to-end sequence model in a multi-sphere density space without Euclidean residuals or linear heads. Tokens initialize as hyperbolic Poisson kernel densities and evolve inside $(\\mathbb{B}^d)^M$, where $a_m\\in\\mathbb{B}^d$ encodes direction $a_m/\\|a_m\\|_2$ and concentration $r_m=\\|a_m\\|_2\\in(0,1)$. Each layer forms driving fields from analytic barycenters and concentrations, applies an open-ball-preserving M\\\"obius step with shared $W\\in\\mathfrak{so}(d)$, and scores prototypes via hyperbolic Poisson log-kernels. Under strict parameter matching ($N_{\\mathrm{MobiusPDN}}\\le N_{\\mathrm{TF}}$), RoPE Transformers stall at the prior plateau on two exact-Bayes tasks (KL 0.796, 1.827; norms 25-400), while multi-sphere MobiusPDN converges on all seeds (best KL 0.020, 0.026; $(S^{31})^4$: 0.026, 0.031). Fixed-radius ablations ($r\\equiv 0.50$) solve changepoint tracking ($V=32$) but fail on conflict recall ($V=145$), while contrasting exact M\\\"obius evolution with a faster pullback approximation. Probe-free native radius detects conflict (AUROC 0.857 for $(S^{31})^4$, above entropy 0.761; 0.968 for $(S^{127})^1$, vs. 0.472 for Transformer norms). A 7-point sweep ($S^{127}$ to $S^1$) shows near-100% utilization, fault tolerance under masking, and cross-domain scaling laws. Base models ($W=0$) beat baselines on MAD fuzzy recall (NLL 0.132 vs. 0.416) and TinyStories 0.9M (PPL 18.73 vs. 19.23), while on WikiText-103 (3.36M, 15M tokens) MobiusPDN trails RoPE Transformer (80.90-82.28 vs. 68.57 PPL).",
+        "abstract_url": "https://arxiv.org/abs/2612.35132v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.35132",
+        "authors": null,
+        "categories": [
+          "math.DS",
+          "cs.LG",
+          "nlin.AO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35132v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Huazhen Ding, Ben Niu",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Spherical M\\\"obius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

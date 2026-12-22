@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2611.39605",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When a Langevin trajectory is integrated with time step $h$, or sampled at a finite rate, an absorbing wall is noticed only after the walker has jumped past it, and mean first-passage times (MFPTs) are overestimated by an amount of order $\\sqrt h$. We show that, through order $h$, this error has a simple form for the one-dimensional Langevin equation $\\dot x=F(x)+\\xi(t)$ with any smooth force $F$ and noise intensity $D=\\sigma^2/2$. For a second-order integrator with Gaussian noise, such as stochastic Heun, the discrete walker behaves like a continuous particle in a box whose walls are pushed outward by $\\beta\\sigma\\sqrt h$, with $\\beta=-\\zeta(1/2)/\\sqrt{2\\pi}\\approx0.583$. Once this widening is accounted for, a universal delay of one quarter of a time step, $h/4$, remains, irrespective of the force, the noise intensity or the starting position. The wall shift is set by the mean overshoot, and the delay by its variance; the delay survives any force because, at each wall, the drift correction to the overshoot cancels exactly against the drift term of the backward equation. Even when the discrete MFPT exceeds the continuum value by $48\\%$, this description is accurate to $0.2\\%$. Moving the walls inward by $\\beta\\sigma\\sqrt h$ and subtracting $h/4$ removes both leading error terms at no extra cost. For any quantity accumulated until absorption, the offset is $h/4$ times its value at the exit wall; splitting probabilities carry none. For free diffusion the result reduces to Lotov's two-barrier expansion and explains why continuum estimates of the overshoot are $9\\%$ too small. The coefficients follow from a matched boundary-layer analysis, which predicts an $O(h^{3/2})$ remainder; exact quadrature and Monte Carlo simulations of six nonlinear models support both.",
+        "abstract_url": "https://arxiv.org/abs/2611.39605v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.39605",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cond-mat.stat-mech",
+          "cs.NA",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.39605v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Riccardo Mannella",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Universal Quarter-Step Delay in Discretely Sampled First Passage",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

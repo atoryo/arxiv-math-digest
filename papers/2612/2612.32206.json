@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.32206",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the worst-case oracle complexity of deterministic algorithms for finding an $\\varepsilon$-stationary point of nonconvex composite problems with objective $f + g$, including constrained problems as a special case. Here, $g$ is convex and accessed through a proximal oracle. Proximal gradient descent requires $\\mathcal{O}(\\varepsilon^{-2})$ calls to the objective and proximal oracles under appropriate assumptions, but whether first-order acceleration or higher-order derivatives can improve these bounds as in the unconstrained case remains unclear. In this paper, we prove that both bounds are optimal for deterministic first-order algorithms. We construct two hard instance families: one for $\\Omega(\\varepsilon^{-2})$ objective oracle calls and one for $\\Omega(\\varepsilon^{-2})$ proximal oracle calls, even with unrestricted access to the other oracle, even in the constrained case. In both constructions, $f$ is quadratic, so all its derivatives of order two or higher are constant. For $q$th-order algorithms, the optimal proximal complexity remains $\\Theta(\\varepsilon^{-2})$ despite Lipschitz continuity of $\\nabla f$ and $\\nabla^q f$, while the optimal objective complexity is $\\Theta(\\varepsilon^{-(q + 1)/q})$. We also construct an algorithm attaining both bounds simultaneously.",
+        "abstract_url": "https://arxiv.org/abs/2612.32206v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.32206",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.CC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.32206v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Hiroki Hamaguchi, Naoki Marumo, Akiko Takeda",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The $\\Omega(\\varepsilon^{-2})$ Complexity Barrier for Nonconvex Constrained Optimization despite Higher-Order Smoothness",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

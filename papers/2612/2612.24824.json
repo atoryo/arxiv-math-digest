@@ -2,7 +2,7 @@
   "arxiv_id": "2612.24824",
   "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-17T04:24:53.568418+00:00",
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In distributed aperture imaging, spatially separated sensors observe a shared scene \\(x\\in\\C^n\\) through linear measurements \\(y_i=P_iFG_ix+\\eta_i\\) combining spatial frequency sampling \\(P_i\\) and spatial sensitivity gains \\(G_i\\), and collaborate via neighbor-only consensus ADMM while keeping raw measurements local. Conventional implementations exchange all image coefficients over one shared spanning tree, forcing coefficients measured by sensors near omitted physical links to traverse multi-hop detours. Assigning a separate shortest-path tree to each coefficient eliminates these detours without increasing the per-iteration payload of \\(4n(N-1)\\) real scalars. When the reconstruction decouples across scalar coefficients and each coefficient is measured by a single sensor, we derive the exact node-wise error trajectory of over-relaxed ADMM on trees under a subtree-curvature penalty rule, proving that shortest-path trees with Peaceman--Rachford relaxation (\\(\\omega=2\\)) attain the exact minimum scalar communication budget over all supports, penalties, and relaxations. For overlapping and coupled sensing operators, we construct coefficient-specific trees in polynomial time from local sensing profiles while retaining exact operators in node updates. Across 300 simulated distributed-radar configurations, the proposed trees reduce scalar communication by approximately \\(50\\%\\) on average against tuned scalar-penalty common graphs and outperform common graphs with per-edge, per-coefficient optimized penalties in \\(85\\%\\) of comparisons.",
+        "abstract_url": "https://arxiv.org/abs/2612.24824v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.24824",
+        "authors": null,
+        "categories": [
+          "cs.CV",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24824v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Priyanka Sinha, Eric de Sturler",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Coefficient-Specific Communication Trees for Consensus ADMM in Decentralized Imaging",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

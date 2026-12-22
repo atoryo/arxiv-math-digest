@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.34703",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When DGMRES is applied to a high-dimensional singular linear system, storage for the Krylov basis grows rapidly with the dimension. The tensor-train (TT) format can compress the basis vectors, but repeated TT truncations during orthogonalization are costly. We propose a sketched TT-DGMRES method (TT-sDGMRES) for computing the Drazin-inverse solution. It uses incomplete orthogonalization to reduce the number of truncations and predicts the initial sample size for randomized rounding from previously observed TT ranks. We form the sketched least-squares problem directly by contracting the TT cores. We show that even for a nonorthogonal basis, the residual gap depends only on the truncation error incurred when reconstructing the iterate. We derive subspace embedding conditions for a block tensor-train sketch and use them to bound the true transformed residual in terms of both the sketched residual norm and the minimum transformed residual norm in the original space. Given only these two norms and the embedding distortion, the bound before reconstruction is sharp for general sketched least-squares problems. TT truncation can also introduce a component in the generalized nullspace that the transformed residual cannot detect. When all nonzero eigenvalues lie in the open right half-plane, we use a shifted matrix sign function to remove this component approximately and bound the error in the projected solution. In large-scale tests in which the basis vectors retain low TT ranks, TT-sDGMRES requires less storage and less solution time than full-vector DGMRES. At the same target accuracy in the solution, preconditioned TT-sDGMRES is also competitive with the alternating minimal energy method.",
+        "abstract_url": "https://arxiv.org/abs/2612.34703v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.34703",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34703v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Yaoyao Zhan, Jieyong Zhou",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sketched Tensor-Train DGMRES for Singular Linear Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

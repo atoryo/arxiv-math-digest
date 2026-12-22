@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.35408",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a new sampling framework for general spin systems in the non-reconstruction regime. As our main new applications, we obtain efficient sampling algorithms for the antiferromagnetic Ising and Potts models on random $d$-regular graphs throughout the non-reconstruction regime on the $d$-regular tree. For the recently studied cases of independent sets and proper colourings, we also recover the ranges attained by the best known search algorithms, up to lower-order terms. More generally, the algorithm applies to any spin model that exhibits non-reconstruction on the $d$-regular tree with some mild first-moment and support conditions.\n  Our algorithm is a surprisingly simple simulated annealing algorithm, achieving total variation error $n^{-\\omega(1)}$ in time $n^{2}(\\log n)^{O(1)}$. We interpolate between a product distribution and the target Gibbs distribution, performing a single local update of a randomly chosen vertex at each step; the local update consists of just resampling a small neighbourhood of the chosen vertex.\n  The key ingredient in the analysis is a variant of the weak Poincar\\'e inequality tailored to sampling via annealing. We bound the covariance of an arbitrary observable with the energy (Hamiltonian) of the model in terms of the aggregate variance of the ``local gradients'' of the observable induced by the update rule, summed over all vertices. Intuitively, bottlenecks in the dynamics can be harmless for annealing if the equilibrium masses on either side of the bottleneck change sufficiently slowly along the interpolation. This allows us to analyse the sampler without establishing rapid mixing.",
+        "abstract_url": "https://arxiv.org/abs/2612.35408v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.35408",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.DM",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35408v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Andreas Galanis, Daniel Stefankovic, Xusheng Zhang",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Simulated annealing and non-reconstruction for general spin systems on random regular graphs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

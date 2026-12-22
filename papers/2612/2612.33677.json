@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.33677",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study partial recovery in isotropic Gaussian mixture models with unknown, possibly unequal cluster sizes and a number of components $K$ that may grow with the sample size $n$. For a semidefinite programming (SDP) relaxation of $k$-means, we establish an instance-dependent exponential upper bound on the misclassification rate, whose exponent depends on the pairwise distances between cluster centers and the harmonic mean of the corresponding cluster sizes, accounting for uncertainty in estimating the centers. We derive minimax lower bounds with matching exponents over classes of such models with approximately specified, possibly unequal cluster sizes and a lower bound on the minimum distance between cluster centers. To our knowledge, these are the first sharp minimax partial recovery guarantees for high-dimensional Gaussian mixtures that allow $K$ to grow with $n$ and account for individual cluster sizes. Our analysis further yields an exact recovery guarantee that refines prior results and allows $K\\le c\\log n$ for a sufficiently small constant $c$, approaching the computational limit suggested by recent low-degree lower bounds in certain regimes. A main technical contribution is a primal-dual analysis for SDP-based estimators that extends the classical analysis for exact recovery to partial recovery. Specifically, by modifying the dual certificate for exact recovery, we express the primal-dual gap at the true clustering matrix in terms of individual classification margins, enabling us to establish sharp bounds on the misclassification error. Numerical experiments illustrate our theoretical results and show that the SDP estimator outperforms spectral clustering and two iterative refinements in the high-dimensional settings considered.",
+        "abstract_url": "https://arxiv.org/abs/2612.33677v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.33677",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.IT",
+          "math.IT",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.33677v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Junren Chen, Yun Yang",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sharp Partial Recovery Guarantees in High-Dimensional Gaussian Mixture Models with a Growing Number of Components",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

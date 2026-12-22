@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2607.11596",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quantum algorithms for partial differential equations access the discretized differential operator through a block encoding, and two of its properties, the subnormalization and the post-selection success probability, determine the cost of downstream solvers. Whether the natural encoding attains the best possible subnormalization, and how its success probability behaves as the grid is refined, have so far been settled only for individual operators. We develop a framework that certifies both properties for periodic finite-difference operators directly from the stencil coefficients, much as classical numerical analysis reads accuracy and stability from them. Whether the natural encoding attains the optimal subnormalization is read off the coefficients, and their moments govern the success probability. The moment order fixes how fast it decays as the grid is refined, a decay that no exact block encoding can avoid, and sets the success-probability guarantees for inputs known only through part of their spectrum. The framework recovers the optimal block encoding of the Laplacian and shows that raising the order of accuracy adds no normalization overhead for second derivatives but does for first derivatives. For advection-diffusion, the encoding is optimal exactly when the mesh P\\'eclet number is at most two, the same threshold below which classical central differencing is free of spurious oscillations.",
+        "abstract_url": "https://arxiv.org/abs/2607.11596v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2607.11596",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "math.AP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2607.11596v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Jishnu Mahmud, Rebekah Herrman",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Certifying Block-Encoding Optimality and Success Probability for Finite-Difference Stencils",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

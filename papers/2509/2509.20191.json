@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2509.20191",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "While physics-informed neural networks (PINNs) often underperform traditional methods in solving forward PDE problems, they have shown promise for inverse problems involving noisy or incomplete observations. The robustness of PINNs in recovering unknown physical parameters remains insufficiently understood. We investigate the performance of PINNs in viscosity identification for 1D Burgers' equation and the 2D/3D Taylor-Green Vortex, in all cases with additive Gaussian noise applied to training and validation data. We compare the performance of PINNs with a general-purpose, conventional approach combining the finite element method (FEM) with a numerical optimizer. The parameters estimated by PINNs are also evaluated using the same FEM solver to help distinguish the parameter identification error from the error arising from the approximation of the solution (PINN/FEM).\n  Although the computational requirements vary across the considered problems, we find that FEM-based optimization generally outperforms PINNs. For example, for 2D Taylor-Green vortex with a signal-to-noise ratio (SNR) of $-9.40$ dB, the FEM-based optimizer has a mean prediction RMSE of $0.0013$ compared to $0.0053$ for the best PINN-based approach (PINN/FEM). Furthermore, we observe that in the 1D and 2D experiments, PINNs may identify the unknown parameter accurately early in training, even with substantial noise added to the training data, before subsequently drifting away from the true viscosity of the problem. This deterioration can be accompanied by increasing physics loss. We also find that selecting the final model based on the validation set prediction loss does not consistently identify the best parameter estimates. Our findings highlight challenges in parameter recovery, physics enforcement and model selection that must be addressed for PINNs to become reliable tools for noisy inverse problems.",
+        "abstract_url": "https://arxiv.org/abs/2509.20191v3",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2509.20191",
+        "authors": null,
+        "categories": [
+          "physics.comp-ph",
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2509.20191v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Aleksandra Jekic, Afroditi Natsaridou, Signe Riemer-S{\\o}rensen, Helge Langseth, Odd Erik Gundersen",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Examining the robustness of Physics-Informed Neural Networks to noise for Inverse Problems",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

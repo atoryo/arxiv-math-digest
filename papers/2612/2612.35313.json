@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.35313",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The generalized minimal residual method (GMRES) introduced in 1986 by Saad and Schultz is arguably the most popular iterative solver for linear systems with non-singular but otherwise generic matrices. Most implementations and analyses of the method understand the minimization of the residual norm in terms of the norm induced by the standard $\\ell_2$-inner product. In addition, the distinction of left-, right- and split-preconditioning has led to an unfortunate and confusing variety of GMRES implementations. This requires the mindful user to delve deep into documentations and source code to understand precisely which variant and stopping criterion is being applied.\n  In this paper, we re-derive GMRES from first principles laid out by Saad and Schultz. We emphasize that the choice of preconditioner, and the choice of inner product-induced norm for residual minimization are two distinct ideas; a fact that is not reflected by the majority of available GMRES implementations. We refer to the method ensuing from these first principles as \"canonical\" GMRES. Our derivation provides a unified view and analysis of residual norm minimizing Krylov subspace methods and it untangles the variety of GMRES variants in the literature. It is guided by a separation of primal (solution-type) and dual (residual-type) vectors, a distinction necessary in infinite dimensions but undoubtedly helpful also for discretized, finite-dimensional linear systems. We provide a reference implementation of canonical GMRES in MATLAB/Octave and Python.",
+        "abstract_url": "https://arxiv.org/abs/2612.35313v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.35313",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.MS",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35313v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Roland Herzog, Kirk M. Soodhalter",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Unified View of Residual Norm Minimizing Krylov Subspace Methods",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

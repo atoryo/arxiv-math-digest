@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2608.09569",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider smooth convex minimization over the spectrahedron using Frank-Wolfe-type methods based only on extreme-eigenvector computations. Our recent work \\cite{garber2026randomized} obtained an ambient-dimension-independent linear convergence rate under quadratic growth using only a constant number of extreme-eigenvector computations per iteration. However, the method makes an additional strong strict complementarity assumption, it is randomized, its (expected) linear rate holds only after a burn-in phase, and it requires the objective smoothness constant. We show that all these limitations can be removed. Assuming quadratic growth, but without assuming strict complementarity, we give a deterministic and parameter-free Frank-Wolfe-type method with a global ambient-dimension-independent linear convergence rate. More precisely, when smoothness and quadratic growth are measured with respect to either the Frobenius or the nuclear norm, with parameters $\\beta$ and $\\alpha \\leq \\beta$, respectively, our method computes an $\\epsilon$-optimal solution within $O\\left({\\frac{r^*\\beta}{\\alpha} \\log\\frac{\\beta}{\\epsilon}}\\right)$ iterations, each applying an update of rank at most two, and overall $O\\left({\\frac{r^*\\beta}{\\alpha} \\log^2\\frac{\\beta}{\\epsilon}}\\right)$ individual extreme-eigenvector computations, where $r^*$ is the maximal rank of an optimal solution.",
+        "abstract_url": "https://arxiv.org/abs/2608.09569v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.09569",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.09569v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Dan Garber",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Linear Convergence of a Frank-Wolfe-type Method over the Spectrahedron without Strict Complementarity",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.35086",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study how accurately the mean and covariance of random quantile functions can be estimated from a fixed number of observations per individual. In our two-level sampling model for distributional data, $n$ individual distributions on a common compact real interval are sampled independently from the same population. We observe $m$ independent draws from each. The mean quantile function determines the quadratic Wasserstein barycenter. We derive finite-sample minimax rates for estimating the barycenter in expected $W_2$ distance and the full quantile covariance kernel in expected Hilbert-Schmidt norm. For all $n \\ge 2$ and $m \\ge 1$, the minimax risk for each target is of order $n^{-1/2} + m^{-1/2} + \\{m\\log(2n)\\}^{-1/4}$ over arbitrary distributions, including those with atoms. For distributions whose densities are uniformly bounded away from zero and uniformly bounded in $C^\\alpha$, with $\\alpha > 0$ fixed, the rate is $n^{-1/2} + m^{-(1+\\alpha)} + \\{m\\log(2n)\\}^{-(1+\\alpha)/2}$. These rates quantify the respective gains from recruiting more individuals and collecting more observations per individual. For fixed $m$, risk decreases with $n$ at the parametric rate in the dense regime but only logarithmically in the intermediate regime. In the sparse regime, nonidentifiability prevents recruiting more individuals from improving the rate, yet the choice of estimator still matters: the sample mean and covariance of empirical quantile functions are suboptimal on both classes. To attain the minimax rates, we use order statistics to estimate Legendre projections of quantile functions without bias. For covariance estimation, we use sample splitting to remove shared sampling noise. Moment matching yields the lower bounds in the sparse and intermediate regimes.",
+        "abstract_url": "https://arxiv.org/abs/2612.35086v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.35086",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35086v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Nassim Bourarach, Ga\\\"el Heck, Valentin Patilea",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimax Rates for Wasserstein Barycenters and Quantile Covariance Kernels: Three Sampling Regimes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

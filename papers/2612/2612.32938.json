@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.32938",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Classical linear precoders can degrade under imperfect channel state information (CSI) and high user loading. This letter proposes BeamTransformer, a channel-token Transformer precoder that represents each user's estimated channel as a token and applies multi-head self-attention to capture cross-user interference. A dedicated signal-to-noise ratio (SNR) token enables adaptation across downlink SNRs. BeamTransformer is first pretrained to imitate weighted minimum mean-square error (WMMSE), then fine-tuned to maximize sum-rate. For a geometry-based channel with $N_t=32$ antennas and $K=8$ users, it achieves $23.56$~bps/Hz at SNR $=20$~dB and pilot SNR $\\rho_p=0$~dB, improving on WMMSE by $37\\%$. BeamTransformer also exhibits greater robustness to channel-estimation errors, outperforming the considered baselines at low pilot SNRs. These results indicate the potential of attention-based precoding under imperfect CSI. Code will be publicly available at \\href{https://github.com/Aditto03/Self-Attentive-Channel-Token-Precoding-for-Multiuser-Massive-MIMO-Downlink}{https://github.com/Aditto03/BeamTransformer}.",
+        "abstract_url": "https://arxiv.org/abs/2612.32938v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.32938",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.32938v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Tarvir Anjum Aditto, Utsab Saha, Yue Rong, Md Rakibul Hasan",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Self-Attentive Channel-Token Precoding for Multiuser Massive MIMO Downlink",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.34853",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Public transport operators must coordinate vehicle and crew schedules across multiple depots, a task formalized as the integrated multiple-depot vehicle and crew scheduling problem (MDVCSP), which determines minimum-cost, mutually compatible schedules for a given set of timetabled trips. Existing approaches rely predominantly on heuristics, and exact methods rely on branch-and-price and remain limited to small instances. To overcome this limitation, we introduce the first flow-based integer programming formulation of the classical MDVCSP that represents all feasible duties implicitly and thus requires no column generation. Time-space networks represent vehicle scheduling, and state-expanded networks encode the duty rules, so that every source-sink path is a feasible driver duty. Exact reductions decrease the size of these networks without changing the set of duties. Building on the linear programming relaxation, path-reduced cost fixing restricts the formulation to cores that, together with a single branch on the number of duties, provably cover every solution up to a given cost, so that solving a small core can prove optimality. On established benchmarks with up to 800 trips and four depots, our method proves optimality for almost all instances and keeps the average gap of the remaining ones well below 1%. It improves upon the best-known solutions across all eight benchmark groups and outperforms a state-of-the-art branch-and-price algorithm on identical hardware by more than an order of magnitude in solution time. We further apply it to real-world instances from the Netherlands which we extend to multiple depots.",
+        "abstract_url": "https://arxiv.org/abs/2612.34853v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.34853",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34853v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Jonas Maximilian Brenker, Guido Schryen, Michael R\\\"omer",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Exact Arc-Flow Approach for Integrated Vehicle and Crew Scheduling",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "arxiv_id": "2310.18897",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Learned subgrid corrections can improve under-resolved simulations but may violate discrete conservation and destabilize long-time predictions. We extend NODE-DG, a differentiable framework combining neural ODEs with discontinuous Galerkin (DG) discretizations, to multidimensional compressible Navier-Stokes flow with a conservative flux-form correction and an entropy-constrained variant. The network predicts a corrective volume flux, differentiated with the operators of the base DG scheme. A single-valued interface flux makes interior contributions telescope, preserving conserved integrals on periodic domains for all network parameters and adding no mass flux through solid walls. The entropy-constrained flux is diffusive in the entropy variables, with a nodal diffusivity built from network-predicted Cholesky factors and hence positive semidefinite by construction. For a diagonal Legendre-Gauss-Lobatto mass matrix, the correction's element-volume contribution to the semi-discrete entropy balance is exactly the negative of a sum of squares. Its interface contribution is not sign-definite, and no entropy stability is claimed for the base or augmented scheme. In Kelvin-Helmholtz and double-shear-layer tests, the flux-form correction preserves all four conserved integrals to near round-off beyond training. In the latter, the entropy-constrained variant is less accurate. In the lid-driven cavity, the entropy-constrained correction runs to $t=20$ without a modal filter, with accuracy comparable to the tuned filtered baseline. In a three-dimensional Taylor-Green vortex at $\\mathrm{Re}=100$ and $1600$, the flux-form correction, trained on $t\\in[7,7.75]$ with regularization weight $\\alpha=0$ and $10^{-4}$, respectively, reduces the density, momentum, and total energy errors of the low-order solution from $t=7$ to $t=14$ and preserves the five conserved integrals to round-off.",
+        "abstract_url": "https://arxiv.org/abs/2310.18897v5",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2310.18897",
+        "authors": [
+          "Shinhoo Kang",
+          "Emil M. Constantinescu"
+        ],
+        "categories": [
+          "physics.flu-dyn",
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2310.18897v5",
+        "primary_category": "physics.flu-dyn",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Shinhoo Kang, Emil M. Constantinescu",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2023-10-29T04:26:23Z",
+        "title": "Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations",
+        "updated_at": "2026-12-21T05:53:19Z",
+        "version": 5
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

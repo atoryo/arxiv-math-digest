@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.33249",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When two weight updates act on a Transformer together, their predictive KL drift departs from adding separate logit changes by a signed interaction $N$. Shrinking the updates sharpens the local law governing $N$--its cubic coefficient is the Fisher inner product of the joint tangent and mixed response, which also selects which mixed-response errors reach the readout--yet drives $N$ deeper beneath total drift. How many bits does it take to measure an interaction? Identical drift curves can require different precision depending on representation and computation: our finite-perturbation precision law exhibits three splits of one quartic curve costing zero, half or one extra bit per halving under componentwise perturbations, with the half-bit barrier arising from second-order rounding coupling. Guided by this law, DeltaPass propagates $O(t)$ finite increments under one read-only base-weight copy, while Mixed DeltaPass forms and propagates the $O(t^2)$ mixed response inside each layer with a direct signed readout. Across 7B--72B Transformers, DeltaPass preserves small-step resolution where endpoint subtraction collapses. On 15 small-projection cases in Qwen and Llama at $t=1/64$, propagating the mixed response cuts median relative error from 13.87% to 0.44% at fixed FP32 arithmetic, and three-slice BF16 projections bring it to 0.12%. On a 24-point Qwen2.5-14B timing subset on A100, Mixed DeltaPass and streaming FP64 both resolve every interaction, with a 2.05x speedup for Mixed DeltaPass.",
+        "abstract_url": "https://arxiv.org/abs/2612.33249v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.33249",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.33249v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Zhongqi Zhao, Yonghu Cui, Lizheng Liu",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "DeltaPass: Measuring How Weight Updates Interact",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

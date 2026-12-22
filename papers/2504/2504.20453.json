@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2504.20453",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider the problem of optimizing the sum of a smooth convex function and a non-smooth convex function via the inexact accelerated proximal gradient (APG) method. A key limitation of several existing inexact APG methods is their reliance on \\textit{feasible} approximate solutions of the subproblems, i.e., approximate solutions in the domain of the nonsmooth term, which can be computationally expensive to obtain in practice. To overcome this limitation, we develop a shadow-point enhanced inexact APG method (SpinAPG), which relaxes the feasibility requirement by allowing the computed iterates to be potentially infeasible, while introducing an auxiliary feasible \\textit{shadow point} solely for error control. For a class of linearly constrained convex problems, we give sufficient conditions for the inexactness criterion in terms of computable residuals, without requiring the computation of the shadow point. Under suitable error conditions and the existence of an optimal solution, we show that SpinAPG preserves the $\\mathcal{O}(1/k^{2})$ convergence rate for the objective residual at the shadow points. With suitable extrapolation parameters, this rate improves to $o(1/k^{2})$ and the iterates converge to a solution. We also bound the objective residual when the errors decay polynomially. For linearly constrained convex problems, we further bound the feasibility and KKT residuals at the computed iterates. These results complement and extend existing convergence analyses of inexact APG methods by demonstrating that the accelerated convergence can be retained even in the presence of controlled infeasibility. Numerical experiments on linearly constrained logistic sparse group Lasso problems compare SpinAPG with representative inexact APG methods and MOSEK across different tolerance settings and problem sizes.",
+        "abstract_url": "https://arxiv.org/abs/2504.20453v3",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace",
+        "arxiv_id": "2504.20453",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2504.20453v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Lei Yang, Meixia Lin",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inexact Accelerated Proximal Gradient Method Revisited: A Shadow-Point-Enhanced Variant",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2610.09083",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present JAXIGA, an open-source library for differentiable and GPU-accelerated isogeometric analysis based on JAX. Isogeometric analysis can be seen as an extension of the standard finite element method with Lagrange basis functions, which allows an exact representation of the geometry and a basis of higher continuity. For smooth solutions, this can significantly reduce the number of degrees of freedom. Local refinement based on truncated hierarchical B-splines (THB-splines) is also implemented, which provides an efficient representation of solutions with singularities or sharp local features. Through the automatic differentiation of JAX, the gradient of a scalar objective of the computed solution with respect to material, boundary and geometry parameters is obtained by solving one adjoint problem. Through just-in-time (JIT) compilation and automatic vectorization (vmap), the assembly and solution procedures are compiled for the CPU and, when available, for the GPU. The library offers a choice of solvers, including direct and iterative solvers for the Galerkin method, an energy-minimization solver for problems which admit an energy functional, and collocation solvers for tensor-product discretizations. The implementation is verified against analytical solutions, finite differences and independent FEniCSx and JAX-FEM computations. For a plate benchmark, GPU assembly is twenty-five times faster than CPU assembly. With Jacobi-preconditioned conjugate gradients, the total time of assembly and solution is 11.4 s on the CPU and 1.49 s on the GPU. On the same bilinear discrete space, one evaluation of an objective and its gradient is up to eight times faster than with JAX-FEM. This factor is due to the implementation (one assembly, the reduced symmetric system and a single compiled program) and not to the spline basis, and a comparison on a common biquadratic space gives a factor of six.",
+        "abstract_url": "https://arxiv.org/abs/2610.09083v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.09083",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.MS",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.09083v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Cosmin Anitescu, Yongjie Jessica Zhang",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "JAXIGA - A software framework for GPU-enabled and differentiable isogeometric analysis",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

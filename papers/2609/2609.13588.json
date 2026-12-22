@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2609.13588",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Fully actuated multirotors with bidirectional propellers are expected to follow any smooth wrench command, and their allocation is commonly solved by the pseudoinverse in signed-thrust variables. This work shows that both expectations fail at propeller reversals, because the physical command is a rotor speed related to thrust by a signed-quadratic law whose inverse is not differentiable at zero. It asks when an exact allocation admits a continuously differentiable C1 rotor-speed realization through the reversal of one or several propellers and, when it does not, whether the failure is imposed by the platform or by the allocation law. The answer is a dichotomy determined by the allocation columns of the non-reversing propellers. If they do not span the wrench space, as in every nonredundant fully actuated platform, full actuation is lost at the reversal: some wrench rates cannot be realized exactly by any C1 actuator trajectory through that state, whatever the allocator. If they do, every wrench rate remains physically realizable, yet the pseudoinverse allocator requires an unbounded rotor-speed derivative at every transverse reversal; an explicit nullspace deformation removes this allocator-induced singularity, preserves the wrench exactly, and coincides with the pseudoinverse outside a tunable slab. The dichotomy is sharp: under rank loss no sign-preserving local repair exists, and under a rotor-rate bound every exact allocation deviates from the pseudoinverse by an amount that the deformation attains within a constant factor. On an omnidirectional octorotor, these results show that hover-type rotations reverse propellers in pairs, which are repairable, and that at twelve force directions four propellers stop together, where only a change of reversal pattern restores an exact regular allocation.",
+        "abstract_url": "https://arxiv.org/abs/2609.13588v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.13588",
+        "authors": null,
+        "categories": [
+          "cs.RO",
+          "cs.SY",
+          "eess.SY",
+          "math.DG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.13588v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Antonio Franchi, Mirko Mizzoni",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Differential Realizability of Multirotor Control Allocation at Propeller Reversals: Redundancy Is Necessary and the Pseudoinverse Fails",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

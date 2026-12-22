@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2606.07440",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose a fast solution of rigid alignment problems for compact surfaces in the three-dimensional Euclidean space. It is based on minimization of a weak distance in terms of the inhomogeneous Sobolev norm defined via the Fourier transform, which quantifies the discrepancy between two surfaces as the associated surface measures. After setting the barycenters of input data to the origin, the distance is rendered an objective function on the orthogonal group by applying an arbitrary rotation to one surface. Then, the suggested algorithm first performs an exhaustive search over the Lie group that exploits numerical quadratures with icosahedral symmetry. Noting that rotation of a surface results in equivalent rotation of its frequency counterpart, the Fourier transforms of two surface measures are evaluated at the symmetric nodes. When finding the minimum on a right coset of the icosahedral group, this procedure enables us to represent the surface rotated by an element of the finite group as permutations of the already available data, and reduces the number of nonuniform-to-nonuniform transforms by a factor of 120. As subsequent refinement, we apply the SR1 trust-region method to the square of the objective function, which acquires differentiability for appropriate exponents of the Sobolev norm. In numerical experiments, we implement the whole algorithm with acceleration by the nonuniform fast Fourier transforms and evaluate its performance in a few examples that involve surface models inspired by biophysics.",
+        "abstract_url": "https://arxiv.org/abs/2606.07440v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace",
+        "arxiv_id": "2606.07440",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.07440v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Kazuki Koga",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fast solution of rigid alignment for compact surfaces via symmetric sampling",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

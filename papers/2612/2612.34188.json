@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.34188",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Background: Conventional electrocardiogram (ECG) measurements describe individual waveform features but provide limited information about changes involving several waves. We develop MorphECG to represent the ECG mathematically and quantify morphological deviations in different regions relative to a sinus-rhythm reference.\n  Methods: MorphECG represents the P, Q, R, S, and T waves using 16 parameters. We compare global fitting (GF), local-global fitting (LGF), and iterative refinement (IR) to examine how local waveform information and fitting constraints affect individual wave estimates. Nine model-derived descriptors of timing, width, and relative amplitude are combined to calculate atrioventricular (AV), QRS, and T morphology scores. We analyze 507 ECG windows from LUDB, PTB, CPSC2018, MIT-BIH, and ECG-RDVQ and independently evaluate the method using 381 additional windows from LUDB and PTB-XL.\n  Results: Although IR has a higher reconstruction error than GF, it reduces the median discrepancies with independent LUDB annotations for the P peak from 4.0 to 2.0 ms and QRS span from 97.4 to 16.3 ms. AV scores are higher in first-degree AV block, while QRS and T scores increase in ventricular premature beats across all seven paired MIT-BIH recordings. The T score is more strongly associated with measured QT than the R-T peak gap alone (Spearman correlation: 0.841 versus 0.656). However, nominal T width differs from annotated duration, and higher QRS scores in PTB-XL recordings reported as normal indicate sensitivity to reference calibration.\n  Conclusions: MorphECG provides a component-based representation of ECG morphology and quantifies regional changes beyond individual ECG intervals. Further refinement and validation of component estimation and reference calibration are needed to establish its broader applicability.",
+        "abstract_url": "https://arxiv.org/abs/2612.34188v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.34188",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.NA",
+          "math.NA",
+          "q-bio.QM",
+          "q-bio.TO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34188v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Gopika Praveen, Ajay Kumar, David J. Albers, Deepak K. Agrawal",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "MorphECG: Mathematical modeling and regional quantification of ECG morphology",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

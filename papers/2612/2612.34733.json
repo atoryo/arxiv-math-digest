@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.34733",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Decision-focused learning trains prediction or decision rules on the cost of the decisions they induce. Such rules are retrained on data that their own decisions helped to generate: more bicycles at a station attract more riders. Retraining, when it converges, settles at an equilibrium that is not optimal, and a backtest cannot reveal the gap. For two-stage linear programs with recourse, the recourse duals tell how to compare methods once each has converged, how much ignoring the feedback costs, and how to remove the loss. They bracket the real cost difference between any two rules and certify optimality, also for integer decisions. They define a feedback price that governs the ranking of methods and the loss, which is quadratic in the feedback. They explain why backtests mislead: a bias that costs little on history can gain or lose much more at equilibrium. Adding the price to the first-stage costs turns retraining into a descent method on the real cost and, unlike substituting the feedback, leaves the constraints and their sparsity unchanged. In a semi-real San Francisco bike-share study with feedback calibrated from a published elasticity, decision-focused learning wins nearly every backtest, yet at equilibrium a method given the feedback always beats it, and from twice the calibrated strength so does a sample-average rule that ignores the feedback. Its loss grows at least quadratically with the feedback; the correction removes it. With spillovers between stations, substitution makes the program seven times larger, for the same equilibrium. From the data of decision-focused learning, the dual bracket identifies the better rule in all 250 comparisons when the feedback is known and in most when it is misspecified by 30%. At the calibrated strength, which likely overstates the response, the loss is 0.3% of the controllable cost; it is large only under stress.",
+        "abstract_url": "https://arxiv.org/abs/2612.34733v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.34733",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34733v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Andr\\'es H. Catal\\'an",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Pricing the Feedback: When Decision-Focused Learning Retrains on Its Own Decisions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

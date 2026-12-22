@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.35305",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Domain decomposition methods are widely used for the efficient solution of large-scale systems of partial differential equations with additive Schwarz methods being among the established approaches for constructing scalable preconditioners. In this work, neural surrogate models are investigated as replacements for local subdomain solvers in one- and two-level additive Schwarz preconditioners. Instead of explicitly applying the local inverse operators, their action on the local residual is approximated using neural networks. Three architectures are considered: U-Net, Fourier Neural Operator (FNO), and Deep Operator Network (DeepONet). A central focus is placed on the generalization capabilities of locally trained surrogate models. Training is restricted to a single, fixed subdomain size and a limited set of right-hand sides. Generalization is assessed across substantially different settings, including varying subdomain sizes, alternative METIS-based domain decompositions, and different finite element discretizations. The surrogate models are incorporated into flexible Krylov methods to account for the nonlinear and potentially variable nature of the resulting preconditioners. Consequently, the accuracy of the global solution continues to be controlled by the convergence of the outer iterative solver, independently of the local approximation errors. Numerical experiments demonstrate that all three architectures can successfully replace the local solvers, with only moderate increases in iteration counts, particularly for two-level methods. The best overall performance is obtained with U-Net. For all surrogates, an additional Jacobi-based correction is found to improve the approximation quality. Overall, the results demonstrate the potential of locally trained neural surrogates as transferable components of scalable domain decomposition preconditioners.",
+        "abstract_url": "https://arxiv.org/abs/2612.35305v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.35305",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35305v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Yujie Gong, Axel Klawonn, Martin Lanser, Janine Weber-Hamacher",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

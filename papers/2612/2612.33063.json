@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.33063",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A residual-based shock capturing model is applied to the high-order continuous spectral element (CGSEM) solution to the ideal magnetogasdynamics (MGD) equations embedded with Generalized Lagrange Multiplier (GLM) divergence cleaning. The dissipative intensity of the shock capturing depends on the equations' residual and is agnostic to the specificity of the numerical method, hence making it an option beyond the CGSEM approach described in this paper. A natural first extension is to DGSEM, as DGSEM is becoming more and more popular for MGD simulations. The model is tested against a suite of standard MGD benchmarks solved with elements of up to order 7 and is shown to be robust across problems of increasing difficulty, up to Mach 800. Despite the simplicity of its implementation, the proposed shock capturing model (DynSGS) is demonstrated to be robust across Mach regimes and spectral polynomial orders. The problems it is tested against are: 1) the smooth Alfven wave, 2) the Brio-Wu magnetic shock tube, 3) the Orszag-Tang vortex, 4) the rotor and 5) blast problems, 6) the density-cloud--magnetosonic-shock interaction, 7) the astrophysical jet at Mach 800, and 8) the two-dimensional magnetic flux emergence in the solar atmosphere. While it is a common misconception that high-order continuous spectral elements cannot solve problems with shocks and only discontinuous Galerkin can, the results shown in this paper demonstrate that CGSEM is up to the task as long as it is equipped with a proper shock-capturing scheme and, where necessary, a limiter for positivity preservation. The misconception does not do justice to the advantageous computational properties of continuous spectral elements.",
+        "abstract_url": "https://arxiv.org/abs/2612.33063v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.33063",
+        "authors": null,
+        "categories": [
+          "math-ph",
+          "astro-ph.SR",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.33063v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Simone Marras",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Shock Capturing for Magnetogasdynamics and High-Order Continuous Spectral Elements",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

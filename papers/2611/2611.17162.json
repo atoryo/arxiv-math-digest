@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.17162",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Order matters: the same elements in a different order mean something different, from words in a sentence to amino acids in a protein. Transformers, the architecture behind modern language models, need costly chain-of-thought to track order over long sequences. State-space models (SSMs) are a more efficient alternative that compresses input history into a fixed-size state, or memory. Whether this memory can track order, and hence whether SSMs can replace Transformers in practice, remains debated. Using representation theory, we establish that an SSM tracks order if and only if its memory represents the task's algebraic structure. That structure determines which number systems the memory needs (real, complex or quaternion) and its minimal size. Standard SSMs like Mamba use only real or complex numbers, whose multiplication is order-independent, so no single layer, however large, can distinguish the order of operations. We introduce an efficient SSM with a hybrid real-complex-quaternion memory that overcomes this limitation. Its smallest instances learn exact solutions: with five state variables, they track permutations of five objects at 25 times the training length, where models with 128 state variables struggle. Its weights recover gyroscope calibration, imperfect qubit-gate rotations and protein backbone geometry.",
+        "abstract_url": "https://arxiv.org/abs/2611.17162v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.17162",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NE",
+          "math.RT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.17162v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Anif N. Shikder, Ramit Dey, Jan Minac, Lyle E. Muller",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Symmetry in time: a representation theory of linear recurrent memory",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.32823",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Embedded pilots are widely adopted in affine frequency division multiplexing (AFDM) systems for efficient channel estimation. In doubly dispersive channels, high-power pilot energy spreads onto neighboring data symbols, leaving residual interference after practical estimation and equalization. This paper develops a low-complexity reliability-aware sub-block interleaving framework for 5G New Radio (NR) quasi-cyclic low-density parity-check (QC-LDPC)-coded multi-pilot AFDM systems. A symbol-level interference-to-noise ratio (INR) metric derived from an equivalent receiver model with component-wise variance normalization identifies data-symbol positions vulnerable to residual pilot interference, while a protograph extrinsic information transfer (P-EXIT)-based sensitivity analysis ranks the robustness of transmitted QC-LDPC sub-blocks. The framework combines this robustness ranking with INR-based or pilot-window-based position prioritization via an invertible permutation. The two realizations are a channel state information (CSI)-based metric scheme that adapts to the channel-dependent INR pattern and an instantaneous-CSI-free window scheme that avoids online INR evaluation and CSI feedback. Both preserve standard LDPC encoding and decoding without extra pilots or guard resources. Simulations show that the INR metric captures the main high-interference regions and confirm the validity of the P-EXIT-based sub-block robustness ranking. At a block error rate (BLER) of $10^{-3}$, the two schemes provide signal-to-noise ratio (SNR) gains of up to $0.9$ and $0.7$ dB over no interleaving, respectively. They outperform degree-based interleaving across normalized mean-square error (NMSE) levels and coded data-symbol lengths while avoiding the guard-interval (GI) penalty in normalized effective throughput.",
+        "abstract_url": "https://arxiv.org/abs/2612.32823v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.32823",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.32823v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Siyuan Huang, Yin Xu, Tianyao Ma, Qu Luo, Aimin Tang, Pei Xiao, Dazhi He, Wenjun Zhang",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sub-Block Interleaving for Residual Pilot Interference Mitigation in LDPC-Coded Multi-Pilot AFDM Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

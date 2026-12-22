@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.31900",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Let $q^*(n)$ denote the supremum of all inhibition ratios $q = \\delta(1-\\varepsilon)/\\varepsilon > 1$ for which a nondegenerate $n$-neuron non-clique combinatorial threshold-linear network (CTLN) admits a linearly stable full-support fixed point. Geneson (2026) showed $q^*(6) \\ge 29/25$ and $q^*(n) \\le n - 2$ ($n \\ge 3$), and our companion work (Liu, arXiv:2612.00072) proved $\\lim_{n\\to\\infty} q^*(n) = +\\infty$ via a geometric cascade tower structurally capped at $O(\\log n)$. Subsequently, He (Zenodo, Dec 2026) bounded that core's appended clique size to obtain $q^*(n) = \\Omega(\\log n)$, leaving faster growth rates open.\n  We break through the logarithmic barrier via a sub-exponential spectral construction and prove an explicit super-logarithmic lower bound: for every integer $n \\ge \\lceil e^{44\\sqrt{3}}\\rceil$, $q^*(n) \\ge \\lfloor (\\ln n / 44)^2 \\rfloor$ and $\\liminf_{n\\to\\infty} q^*(n)/(\\ln n)^2 \\ge 1/(25+\\pi^2/4)^2 > 1/755$, so $q^*(n) = \\Omega((\\log n)^2)$. Replacing geometric separation and $\\mathrm{lcm}(1,\\dots,k-1)$ by $u_j = L(k)^2 e^{4\\sqrt{j}}$ ($2 \\le j \\le k$) with $u_1$ chosen separately to pin $W_0 = 4$, the proof combines IVT tight root bracketing against the Wilkinson factor, a real-part spectral identity ($1/6$ vertical-line bound), a Voronoi product bound, exact Sherman--Morrison cancellation, and a split-ladder resolvent estimate. Second, we prove elementary trace ceilings for dense non-edge graphs ($\\varepsilon \\to 0^+$), functional non-edge digraphs (all finite legal parameters), and single-clone-block quotient matrices. Third, we give tighter exact-rational records ($q^*(14) \\ge 207/100$, $q^*(407) \\ge 4$, $q^*(5,886) \\ge 6$) and a companion Lean 4.33.1 formalization certifying all eight global nondegenerate witnesses $W_1$--$W_8$ and four general core lemmas.",
+        "abstract_url": "https://arxiv.org/abs/2612.31900v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.31900",
+        "authors": null,
+        "categories": [
+          "math.GM"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.31900v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Weida Liu",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Super-Logarithmic Parameter Thresholds for Non-Clique Stable Fixed Points in Combinatorial Threshold-Linear Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

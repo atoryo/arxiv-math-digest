@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.33067",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Organizations increasingly rely on predictive models to estimate uncertain rewards and resource requirements when allocating scarce resources. As resource availability and operational objectives change, the same predictive models often need to support different allocation decisions. We study what these models should predict to achieve strong allocation performance across a broad class of allocation problems with potentially nonlinear objectives. We establish that optimal allocations admit a common threshold structure determined by the relative composition of conditional expected outcomes. We use this structure to characterize the loss of allocation opportunities arising from information garbling and derive a family of supervised learning losses whose excess risk measures the resulting loss of predictive information. In particular, we develop Normalized Mean Squared Error (NormalizedMSE), whose excess risk bounds downstream allocation regret across this class of problems. The loss can be minimized using conventional supervised learning methods without specifying or solving the downstream allocation problem during training. When the allocation problem is known, we further develop a procedure to select the normalization and improve allocation performance without training additional predictive models. Across six synthetic allocation settings, NormalizedMSE reduces regret by up to 67% relative to conventional MSE and achieves the best overall performance among the methods considered, including specialized decision-focused learning methods. In a retrospective ICU allocation study using 94,444 ICU stays, a single predictive model trained using NormalizedMSE matches the best decision-focused model selected in hindsight and achieves lower average regret than decision-focused models trained for each of nine operating regimes, while selecting the normalization yields the lowest regret in all nine.",
+        "abstract_url": "https://arxiv.org/abs/2612.33067v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.33067",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.33067v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Anvit Garg, Michael Lingzhi Li",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning to Allocate: What Should We Predict?",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

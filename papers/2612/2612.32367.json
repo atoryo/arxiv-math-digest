@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.32367",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Inverse acoustic problems are important in aero- and hydro-acoustics, wave propagation, environmental acoustics, and non-intrusive material characterization, where unknown physical parameters must be inferred from limited field observations. In this work, a physics-informed inverse solver is developed to estimate the speed of sound in air from acoustic field data. The formulation is based on the one-dimensional linearized Euler equations, which govern the evolution of small-amplitude pressure and velocity perturbations in a compressible medium. A physics-informed neural network (PINN) is employed to simultaneously reconstruct the acoustic fields and identify the unknown speed of sound by minimizing a composite loss function that combines measurement consistency and governing-equation residuals. The framework uses pressure and velocity information together with boundary and initial constraints to regularize the inverse problem and improve physical consistency. The proposed methodology is assessed over a range of sound-speed cases, with particular attention to low-speed regimes where inverse estimation becomes more challenging due to reduced sensitivity and optimization difficulty. Results show that the approach can recover the unknown acoustic parameter with good accuracy in moderate and high sound-speed cases, while also highlighting the need for tailored initialization or pre-estimation strategies in low-speed regimes. The study demonstrates that physics-informed learning provides a promising route for robust inverse acoustic identification in air without requiring a full conventional numerical inversion pipeline.",
+        "abstract_url": "https://arxiv.org/abs/2612.32367v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.32367",
+        "authors": null,
+        "categories": [
+          "cs.SD",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.32367v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Avinash Potluri, Arturo Rodriguez, Venkata Sai Subbarao A. Chennapragada, Tejas B. G",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inverse Estimation of Speed of Sound using Physics-Informed Neural Networks and Linearized Euler Equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

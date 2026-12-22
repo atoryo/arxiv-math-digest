@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.34026",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Computing extremal eigenvectors of a real symmetric matrix $\\mathbf{A} \\in \\mathbb{R}^{d \\times d}$ is a fundamental problem in numerical computation, with applications across optimization, scientific computing, and data science. It amounts to minimizing or maximizing the quadratic form $\\boldsymbol{x}^\\top\\mathbf{A}\\boldsymbol{x}$ over the unit sphere, a problem that is not geodesically convex or concave outside small neighborhoods of its solutions. While its benign landscape is well documented, a convexity-based explanation of its tractability, and an understanding of gradient methods beyond the small-stepsize regime, have not been established. We propose a family of parameter-free Riemannian gradient descent (RGD) methods with adaptive stepsizes that require no knowledge of the spectrum and recover both extremal eigenvectors simultaneously. These stepsizes fall well outside the stable regime in which RGD has previously been analyzed: the iterates do not converge but settle into pendulum-like motion in the span of the extremal eigenvectors, from which both extremal eigenvectors can be recovered using consecutive iterates. We establish local convergence rates and provide evidence that global rates are unattainable for these updates. We then introduce a lifted, lazy variant that combines two orthogonal vectors on the sphere and recovers a unit vector in each extremal eigenspace to $\\ell_2$ error $\\varepsilon > 0$ with the same complexity as (two runs of) shifted power iteration, but without knowing the shifts. Our analysis rests on mapping RGD to natural gradient descent under the Fisher metric on an implicitly defined convex problem over the probability simplex, which provides a new explanation for why eigenvalue problems are tractable on the sphere and may be of broader interest.",
+        "abstract_url": "https://arxiv.org/abs/2612.34026v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.34026",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34026v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Qiushi Lu, Jelena Diakonikolas, Puqian Wang",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Parameter-Free Riemannian Gradient Methods for Computing Both Extremal Eigenvectors",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

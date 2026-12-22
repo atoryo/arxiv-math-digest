@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.35905",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Microwave linear analog computers (MiLACs) are reconfigurable multiport networks that perform linear operations in the analog domain, making them promising enablers of beamforming in large-scale multiple-input multiple-output (MIMO) systems. However, existing MiLAC designs assume that the tunable admittances realize their prescribed values exactly, whereas practical reactive components are subject to manufacturing tolerances. This paper develops a framework for analyzing and designing MiLAC-aided MIMO systems under intrinsic impedance mismatch, based on a uniform statistical model of the errors of the tunable components. Using perturbation analysis, we derive closed-form approximations of the expected sum rate and characterize its key properties. We show that, unlike in the error-free case, the expected rate saturates at high transmit power, and we derive the rate ceiling in closed form. We also show that, for a fixed ratio of streams to antennas, doubling the number of antennas is as detrimental as increasing the tolerance by a factor of $\\sqrt{2}$. We further show that errors in the receive MiLAC are generally more detrimental than errors in the transmit MiLAC. We then propose a robust design that jointly optimizes the two scattering matrices and the power allocation using a monotone accelerated projected gradient ascent method. Numerical results demonstrate that intrinsic impedance mismatch can cause substantial rate degradations. For example, with 32 antennas and a transmit power of 30 dBm, the capacity-achieving design suffers a rate degradation of approximately 51% under a normalized tolerance of 10\\%, whereas the proposed robust design recovers approximately 40% of this degradation.",
+        "abstract_url": "https://arxiv.org/abs/2611.35905v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.35905",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.35905v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Ahmed Magbool, Marco Di Renzo",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Intrinsic Impedance Mismatch in MiLAC-Aided Communications: Rate Analysis and Robust Design",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

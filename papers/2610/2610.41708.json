@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2610.41708",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Solving linear systems $Ax=b$ is central to computational science, yet the Harrow-Hassidim-Lloyd algorithm remains impractical on noisy quantum hardware. We extend sample-based quantum diagonalization (SQD) to linear systems, a method we call SQD-PLS (Pauli-encoded linear solver): the Hermitian matrix $A$ is decomposed in the Pauli basis, the Trotterized evolution of $|b\\rangle$ is sampled to select computational-basis configurations, and the system is solved classically by a Galerkin projection onto them. We prove that the solution is exact when the sampled configurations contain its support; that for symmetric positive-definite matrices the error is bounded from both sides by the weight of the solution outside the sampled set, so that noise-induced configurations cannot degrade it unless they displace the ideal ones; and that the samples are confined to a light cone set by the spectral width and the evolution time. For a localized problem of dimension $N=1024$, the method selects 33 configurations and reaches a relative error of $10^{-5}$, in agreement with the bounds. A comparison of matrix families shows that the cost is governed by the structure of $A$ in the Pauli basis rather than by its sparsity: Pauli symmetries are preserved exactly by Trotterized circuits, and on IBM Quantum hardware, aligned blocks of size four are sampled with one Trotter step and at most 265 two-qubit gates up to $N=64$, where truncation recovers the exact solution. The analysis also identifies the limits of the approach: the light cone that enables compression makes the dynamics classically simulable, classical selection finds the same subspace, and banded matrices require exponentially many Pauli terms. These results delineate the conditions under which quantum sampling can be advantageous.",
+        "abstract_url": "https://arxiv.org/abs/2610.41708v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.41708",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.41708v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Taha Selim",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Extending Sample-based Quantum Diagonalization to Systems of Linear Equations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

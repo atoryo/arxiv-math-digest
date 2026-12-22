@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.31978",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Fixing the integer carrier-phase ambiguities gives centimeter-level positions, but a wrong fix biases them without warning. Safety-critical users therefore need an acceptance test whose failure rate provably stays below a budget, typically $10^{-7}$ to $10^{-9}$. The failure rate of the difference test (DT) and ratio test (RT) cannot be proven to stay below the budget. Conversely, existing provable tests build on integer bootstrapping and lose part of the success rate. Moreover, these guarantees assume a correct covariance, and overbounding it is known to protect only the computed success rate. To address these problems, we propose a method to compute provable DT and RT thresholds, making these tests provable for the first time. Each failure rate is bounded by a sum of closed-form probabilities, one per nonzero lattice vector. However, only terms within a radius are summed exactly, and the infinite remainder is bounded by a product of one-dimensional theta functions. Inverting this bound gives the threshold of each epoch. We also prove that the DT threshold keeps its guarantee under covariance overbounding. In 108 simulated GPS, Galileo and BeiDou geometries, the DT bound was nearly tight down to $10^{-9}$ in three of four strong models. At $10^{-9}$, the provable DT exceeded the success rate of the best bootstrap-based test by 3-25 percentage points on average. On 69,110 epochs of four real baselines, including dual-frequency and dual-system models, the ranking was the same. Overall, if the noise model is overbounded, the DT can guarantee the budget with a high success rate.",
+        "abstract_url": "https://arxiv.org/abs/2612.31978v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.31978",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.31978v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Fei Yin, Liang Chen, Jingbin Liu, Xiaodong Gong, Ruizhi Chen",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

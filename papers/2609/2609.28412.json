@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2609.28412",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce a second-order, positivity-preserving continuous finite element method for the Vlasov equation based on convex limiting. A first-order scheme with graph viscosity, which satisfies a local discrete maximum principle, is blended with a residual-based viscosity scheme through a conservative convex limiting, so that the limited solution conserves mass and remains non-negative. To make the method practical in high-dimensional phase space, we (i) propose a residual that is computed from two mass-lumped projections on nested tensor-product meshes and requires neither a global projection nor the storage of previous time levels, (ii) reduce the dispersive error of mass lumping by one correction of the lumped inverse mass matrix, and (iii) evaluate all phase-space operators matrix-free from their lower-dimensional tensor factors on GPUs. Time integration uses a strong-stability-preserving Runge--Kutta method. For the Vlasov--Maxwell system, the electromagnetic fields are discretized with compatible finite elements, and an elliptic divergence-cleaning step restores the weak form of Gauss's law, which the artificial viscosity and limiter would otherwise violate. Numerical experiments in 1D1V, 1D2V and 2D2V demonstrate second-order accuracy, positivity of the distribution function, and good agreement with reference growth rates.",
+        "abstract_url": "https://arxiv.org/abs/2609.28412v2",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.28412",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.28412v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Katharina Kormann, Murtazo Nazarov, Junjie Wen",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A second-order structure- and positivity-preserving convex limiting method for the Vlasov equation",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

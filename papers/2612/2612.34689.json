@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.34689",
+  "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-22T10:55:27.381724+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-22T00:00:00-05:00",
+          "item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A scheduler chooses the sample type before each draw. An evaluator observes the outcome, updates several scores, and reports a public summary. Each metric locks permanently when its score first reaches or exceeds a target $\\ell$. Let $v\\ell$ be the linear programming benchmark based on mean gains. How many feedback bits are needed in the worst case before the first lock to keep expected sampling cost at most $v\\ell+K$ for fixed $K$?\n  Assume that potential observations are independent and each action has a known, finitely supported law with strictly positive mean gains in every metric. Suppose the optimal allocation is unique and a strictly positive optimal dual vector exists. Call the actions used by this allocation active. Bounded expected excess cost is attainable if and only if each active action's increment lies almost surely in the linear span of the active mean vectors. Otherwise, even full feedback leaves expected excess cost $\\Theta(\\sqrt{\\ell})$.\n  When the span condition holds, let $r$ be the dimension of the space of fluctuations hidden by public summaries. For every sufficiently large fixed $K$, the minimum worst-case feedback budget is $\\frac{r-\\chi}{2}\\log_2\\ell+O_K(1)$ bits. A support condition determines whether the first-lock time can absorb one hidden direction ($\\chi=1$) or none ($\\chi=0$).\n  In a two-score example with multiple optima and target $\\ell=n$, the minimum expected excess cost with $b$ bits is $\\Theta(1+n^{1/4}2^{-b})$, uniformly over all integers $n\\ge1$ and $b\\ge0$. The minimum feedback budget is $\\frac{1}{4}\\log_2 n+O_K(1)$ bits for every sufficiently large fixed $K$.\n  In an independent confirmation study of paired policy evaluation at $\\ell=2048$, the mean gap between the first and last locks fell from $33.43$ rounds under public prediction to $13.80$ under recursive correction. Mean sampling cost fell by only $0.0105\\%$.",
+        "abstract_url": "https://arxiv.org/abs/2612.34689v1",
+        "announcement_date": "2026-12-22",
+        "announcement_type": "new",
+        "arxiv_id": "2612.34689",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-22T10:55:27.381724+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.34689v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-22T10:55:27.468284+00:00",
+        "rss_creator": "Heshun Fan",
+        "rss_item_pub_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Feedback Bits and Sampling Cost in Multi-Metric Sequential Evaluation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
