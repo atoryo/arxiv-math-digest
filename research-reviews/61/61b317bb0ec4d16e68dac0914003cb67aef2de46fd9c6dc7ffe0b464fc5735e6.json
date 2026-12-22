@@ -1,7 +1,86 @@
 {
+  "arxiv_id": "2612.33663",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "61b317bb0ec4d16e68dac0914003cb67aef2de46fd9c6dc7ffe0b464fc5735e6",
+  "comparison_key": "cafd9a33bdd44423fa1a5d85f492239398fb3839f0f6b2fcab82957aefd5965a",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:59:26.866297+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "b4bff9958b196d0cae945332f5deb71b1425cc436bfef1d76399e1784a33da6f",
+  "issues": [
+    {
+      "code": "identity_mismatch",
+      "path": [
+        "papers",
+        1
+      ]
+    }
+  ],
+  "key": "2612.33663v1",
+  "legacy_input_hash": "d4bc6ef8e042c740b3a6ae458085f54053ab8646c0d2d6c0d8edc573a1c07105",
+  "legacy_key": "992af45fa28891757f91c325b0b24362ed130c1edec76635bfcc42b1ce3786ad",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33663",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Units in the Group Ring $RC_3$ for Imaginary Quadratic $R$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "identity_mismatch",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7c56f07d0c27440db409d95e1316f228",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

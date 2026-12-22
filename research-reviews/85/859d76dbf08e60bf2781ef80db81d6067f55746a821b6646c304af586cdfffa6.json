@@ -1,7 +1,87 @@
 {
+  "arxiv_id": "2612.33963",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "859d76dbf08e60bf2781ef80db81d6067f55746a821b6646c304af586cdfffa6",
+  "comparison_key": "a959367f0d3c5653cd08fe58cdaadc2122b2016a53f700187eacb2d7f6102cf6",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:59:26.866297+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "7f0b4d70774856eb8ee02a964d22cf8a4f544909c2966bbc73c6aa630cbe4f0d",
+  "issues": [
+    {
+      "code": "identity_mismatch",
+      "path": [
+        "papers",
+        1
+      ]
+    }
+  ],
+  "key": "2612.33963v1",
+  "legacy_input_hash": "125a3987bd30cae7901dff43d01a46d74bb824507651b17585ac808880381997",
+  "legacy_key": "c586e64062ef7c878639219d90e4b490dd8d4902b6db6236a47ea05ce8dc034b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33963",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Heights in algebraic extensions of bounded root discriminant",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "identity_mismatch",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7c56f07d0c27440db409d95e1316f228",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
