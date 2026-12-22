@@ -1,0 +1,164 @@
+{
+  "arxiv_id": "2612.27515",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "b7fa3cb410486c842f644744f7a26784be1026f0f161ab7ba209b54194b5e603",
+  "comparison_key": "1d79cf26798732acde4283eb180f3e8ce1519b1286ce5207e9c965e51f35c99d",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:11:49.457671+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "e904081d1346481f54057bce880537a8e7b0c043360055b3f12902a6e3f52316",
+  "issues": [],
+  "key": "2612.27515v1",
+  "legacy_input_hash": "5ae51e86f2970a367f33d88d4b62ba7ca1635998426a19269bd70b7330420dc0",
+  "legacy_key": "37ef49dc41de45ce4c809b32dcc2fd033db94b98d45127bc04d9c60dc6aa9f4f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27515",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Weil--Deligne representations of curves via semistable reduction",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "b7e69a754fd44595afd95980cccbf1bc",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.27515",
+    "evidence_spans": [
+      {
+        "end": 154,
+        "id": 1,
+        "start": 0,
+        "text": "We give a method for computing the Weil--Deligne representation of a smooth, projective, absolutely irreducible curve over a non-archimedean local field. "
+      },
+      {
+        "end": 258,
+        "id": 2,
+        "start": 154,
+        "text": "The input for the general algorithm is a potentially semistable model and a resolving Galois extension. "
+      },
+      {
+        "end": 415,
+        "id": 4,
+        "start": 335,
+        "text": "We have implemented the method in SageMath and illustrate its use with examples."
+      }
+    ],
+    "inference": "ガロア表現やエタール・p進コホモロジーの計算における半安定還元やアルゴリズム的側面の理解に寄与する。",
+    "rationale": "非アルキメデス的局所体上の曲線に対するヴェイユ・ドリーニュ表現の計算アルゴリズムを与えており、ガロア表現や算術幾何学の主要な対象および関心に直接関連している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "p-adic cohomology",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "実装されたSageMathコードの具体的な対応範囲によって学習有用性が変動しうる",
+    "unknowns": [
+      "対応する曲線の種数や定義体の制限"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
