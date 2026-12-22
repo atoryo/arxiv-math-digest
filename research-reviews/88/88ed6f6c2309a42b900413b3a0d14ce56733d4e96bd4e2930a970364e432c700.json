@@ -1,7 +1,126 @@
 {
+  "arxiv_id": "2612.33425",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "88ed6f6c2309a42b900413b3a0d14ce56733d4e96bd4e2930a970364e432c700",
+  "comparison_key": "fd873cc77c888faa88055e5de719b332e78becea2c9f953db9092efdc3501392",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:56:22.013582+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "3100142542b98d8e61b814c4b472da2ed46bd5707dc30431abd46f9b756b566d",
+  "issues": [],
+  "key": "2612.33425v1",
+  "legacy_input_hash": "3936d5c121308c8276d46e4348ba9c33dd4b5d856946589e49e9d932a7bb53b1",
+  "legacy_key": "8d356f60814f72fd84efc901cf5767c8fbdc7ac32079112ab89472a279b15c4c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33425",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "comparison theorem",
+            "cohomology"
+          ]
+        ],
+        "field": "cohomological comparison theorems",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "cohomological comparison theorems"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Vanishing near the virtual cohomological dimension of $\\mathrm{Sp}_{2n}(\\mathbb Z)$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "bf6b5bbffdf1408ba2542c7139f1c409",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.33425",
+    "evidence_spans": [
+      {
+        "end": 198,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that \\[\n  H^{n^2-i}(\\mathrm{Sp}_{2n}(\\mathbb Z);\\mathbb Q)=0,\\qquad n\\ge1,\\quad 0\\le i<n. \\] This answers a question of Br\\\"uck, Santos Rego and Sroka for the integral symplectic groups.\n  "
+      }
+    ],
+    "inference": null,
+    "rationale": "整数係数シンプレクティック群の群コホモロジーの消滅定理を証明しているが、代数幾何学やp進コホモロジーといった登録関心との直接の接点は見当たらない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

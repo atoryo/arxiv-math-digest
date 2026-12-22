@@ -1,7 +1,154 @@
 {
+  "arxiv_id": "2612.33992",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "08d2f5f74240d1475a6b9572b8320b485efa96f760f45e685bfc561c6eeb4eec",
+  "comparison_key": "59f17f7da7b189e5c08f495a4191b734794870253e9f9c49739babf02fe16a1f",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:56:22.013582+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "882a0d854e5b709d02eb6aff004bfbefcadc3387a5383d25a9cf52cb2eaa662c",
+  "issues": [],
+  "key": "2612.33992v1",
+  "legacy_input_hash": "1c1bd13462428cd8575dcbf42c18dfe63bcb6dbcf00f6dafa0f90ba34412dc94",
+  "legacy_key": "c47bfc9bb82699536d2bc75a3f0e72ef7501af228a7f017135eb4c00805e3ff7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33992",
+    "categories": [
+      "cs.CR",
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "rational points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Elligator Prime in Genus Two: Injective Encodings to Hyperelliptic Curves and Their Jacobians",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "bf6b5bbffdf1408ba2542c7139f1c409",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.33992",
+    "evidence_spans": [
+      {
+        "end": 547,
+        "id": 3,
+        "start": 293,
+        "text": "For hyperelliptic curves of genus two, however, the known injective encodings apply only to special families, which rely on extra symmetries, in most cases force points of order two in the Jacobian, and require congruence conditions on the field size.\n  "
+      },
+      {
+        "end": 1368,
+        "id": 6,
+        "start": 938,
+        "text": "This approach yields (i) an injective encoding into hyperelliptic curves of genus two, with about half of the rational points in the image and an efficient inverse; (ii) an injective encoding onto about one eighth of the elements of the Jacobians of these curves, with an efficient inverse; (iii) a polynomial-time search for the admissible points of a given curve, and a construction of curves together with an admissible point. "
+      },
+      {
+        "end": 1551,
+        "id": 7,
+        "start": 1368,
+        "text": "The construction requires no assumption on rational $2$-torsion in the Jacobian and applies to both odd- and even-degree models, including curves without a rational Weierstrass point."
+      }
+    ],
+    "inference": null,
+    "rationale": "種数2の超楕円曲線とヤコビ多様体への単射的エンコーディングに関する構成的結果であり、算術幾何学やアーベル多様体の文脈に微かに触れるが、中核的な理論的対象は暗号理論や構成的代数幾何に属する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
