@@ -1,7 +1,165 @@
 {
+  "arxiv_id": "2612.27414",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "1172c4edfb0effa02f66d36abfb431928811e237e9a1acb886794560ff7b2251",
+  "comparison_key": "c172fc678885507d0f7d4d6ca2a503a87c498bc41078b7a28293c9e766f31ccc",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
   "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:10:53.449925+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "076b9497e9cf93d2ab78fe6e10fa137dabed9bf22176e594f74931dcafb4a86d",
+  "issues": [],
+  "key": "2612.27414v1",
+  "legacy_input_hash": "858336afbfd6a8f5e31b73e9a1785f899ce3671cba4acb9bfb31b216ff867f81",
+  "legacy_key": "1c9afe4a8f6cfbc32332e39ab8ed2fc0919b08fbb79fb9fdf7362cbae9aab1a2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27414",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "rational points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Diophantine Chains and Elliptic Curves of Rank Two and Three",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "2b0b140731104e8a8198bc7005b328dd",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        7,
+        10
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        10,
+        11,
+        12
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.27414",
+    "evidence_spans": [
+      {
+        "end": 948,
+        "id": 7,
+        "start": 808,
+        "text": "We then give a simple criterion producing rational points on $y^2=(ax+1)(bx+1)(cx+1)$ from a linear relation $\\alpha a+\\beta b+\\gamma c=0$. "
+      },
+      {
+        "end": 1473,
+        "id": 10,
+        "start": 1204,
+        "text": "The corresponding family \\[ \\{9k+3,\\;25k+5,\\;64k+16\\} \\] induces a rational elliptic surface whose Mordell--Weil group over $\\overline{\\mathbb{Q}}(k)$ is generated, modulo torsion, by two explicit sections; in particular its rank over $$\\mathbb{Q}(k)$$ is exactly $2$. "
+      },
+      {
+        "end": 1631,
+        "id": 11,
+        "start": 1473,
+        "text": "On the genus-zero subfamily where four consecutive terms of the chain form a rational Diophantine quadruple, the rank over the function field is exactly $3$. "
+      },
+      {
+        "end": 1790,
+        "id": 12,
+        "start": 1631,
+        "text": "We also present numerical data on the ranks, the $2$-Selmer ranks and the $2$-primary parts of the Tate--Shafarevich groups in the family $n=4$ for $k\\le1000$."
+      }
+    ],
+    "inference": "楕円曲線や数論的ダイナミクス、代数的数論の典型的な計算手法を含み、数論的幾何学の具体例として有益。",
+    "rationale": "フィボナッチ数に関連するディオファントス数から楕円曲線や有理楕円曲面のランクを計算し、具体的な生成元を与えている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
