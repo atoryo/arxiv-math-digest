@@ -1,7 +1,134 @@
 {
+  "arxiv_id": "2612.32249",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2ef261d258f9739efcd0e6c47fe09f6466c03cec24b60b5cf2b2ff66cd647dd3",
+  "comparison_key": "99240723d2ef4356796605a20a4a08224ca5633044d0726743efa7d84cfe50fe",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:58:13.951041+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "9e2ea0d1fb9ef52ce729447a298e65d64dbf8dbf7d5b424b3a5e4eaa64e3e194",
+  "issues": [],
+  "key": "2612.32249v1",
+  "legacy_input_hash": "1851c8896ef0acd7511f8c4bcda8f6b078795a411568ca503ebe28a0f1385244",
+  "legacy_key": "f03fe4a1172be97af9be6d4f34a4b6a20345b5cdc9d96de9359dc5dc39a981d7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.32249",
+    "categories": [
+      "math.AT",
+      "math.CT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "The Arnold spectrum and higher polylogarithms",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "2c37e73f75ec49bfb3a742487b675308",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.32249",
+    "evidence_spans": [
+      {
+        "end": 1171,
+        "id": 5,
+        "start": 843,
+        "text": "Computations at $n = 4, 5, 6$ establish the $5$-term relation over $\\mathbb{Z}$ together with its Rogers and Bloch--Wigner dilogarithm realizations via boundary stabilization and degeneration, the $5$-simplex resolution of quadratic Arnold relations at $n = 6$, and the $22$-term trilogarithm relation through the Lie coalgebra."
+      }
+    ],
+    "inference": "ホモトピー論的構成と高次ポリログや代数的K理論・モチーフ的コホモロジー周辺の対象との接続が示唆されるが、主要な結果は無限圏論的・ホモトピー論的枠組みの構築にある。",
+    "rationale": "モジュライ空間のアーノルドスペクトラムと高次ポリログ（ブロッヒ・ウィグナーの2対数関数など）の関係を扱っており、モチーフや特殊値に関連する用語や対象の現れ方が部分的である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic K-theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

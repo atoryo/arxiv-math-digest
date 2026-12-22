@@ -1,0 +1,140 @@
+{
+  "arxiv_id": "2612.31896",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "2ba3c61910d6a6f07ea3d68ca0be4f6e1a79244a8b3a82ceff885a97dfff6aef",
+  "comparison_key": "ee420b4e5c67d60d50f2f4fc83ff68f4b7e3ebd33a2609d52c6bcf559a430769",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:58:13.951041+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "bff7a870b58f10640e4e8a4351a8a2121298fc21facb8db008bd3758b7c204c5",
+  "issues": [],
+  "key": "2612.31896v1",
+  "legacy_input_hash": "5cad1135b0b25c0684645f908d55ef500354a24bc6f5282ff3f91e44fd98685c",
+  "legacy_key": "e3883c800b103f14840956e805e00854046feb54960a0656e26fddd78b9b8c59",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31896",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Geometry from B-model categorical enumerative invariants",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2c37e73f75ec49bfb3a742487b675308",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.31896",
+    "evidence_spans": [
+      {
+        "end": 198,
+        "id": 1,
+        "start": 0,
+        "text": "Let $\\widetilde{M}$ be a miniversal moduli space of pairs $(X,\\Omega)$ consisting of a simply connected smooth projective Calabi-Yau threefold and a nowhere-vanishing holomorphic volume form on it. "
+      },
+      {
+        "end": 511,
+        "id": 3,
+        "start": 464,
+        "text": "In this paper, we prove Costello's conjecture. "
+      }
+    ],
+    "inference": null,
+    "rationale": "Calabi-Yau三次元多様体のモジュライ空間上のBモデル的・圏論的数え上げ不変量とコステロ予想の証明に関する論文であり、代数幾何学の範疇だが算術幾何学やP進的コホモロジーとは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
