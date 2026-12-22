@@ -1,7 +1,152 @@
 {
+  "arxiv_id": "2612.31454",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "8cf717fdbd6bd4934d91a4ea196f7bedda5763f65554c4b2d1531fae9e5ee43e",
+  "comparison_key": "b7afacc35ca3ae14b9869a97d1116f6f3cccf58091746527fe08b7a09c3d913d",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:56:04.634416+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "3d1124e734067a9d6a8c233e37175f7c5ae9802ba0266b6ba302a4555d659ae0",
+  "issues": [],
+  "key": "2612.31454v1",
+  "legacy_input_hash": "2079235467f7a5d680751d62b2c60cfa06369379ac346a4386556ba847e39013",
+  "legacy_key": "49e491b7eebdf2e2cf22668c686d754b85593c23e02d4139a2764e212f8595e0",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31454",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Balanced varieties via the Lefschetz Standard Conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "cab057e7213e44c59bc57634f882f424",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.31454",
+    "evidence_spans": [
+      {
+        "end": 349,
+        "id": 1,
+        "start": 0,
+        "text": "We show that Grothendieck's Lefschetz Standard Conjecture~$B$, the Generalized Hodge Conjecture in coniveau~$1$, and Voevodsky's Nilpotence Conjecture imply the Balancing Conjecture characterizing balanced varieties of weight $\\le w$ by $H^0(X, \\Omega_X^q) = 0$ for $q > w$, removing all classical Hodge Conjecture hypotheses on auxiliary products. "
+      },
+      {
+        "end": 671,
+        "id": 2,
+        "start": 349,
+        "text": "As applications, we establish the Balancing Conjecture for all finite quotients of complex abelian threefolds (via Markman's theorem) and of stably nondegenerate abelian varieties of Albert type~I or~II, and---working on the averaging projector $p_G$---for all finite quotients of CM abelian varieties in every dimension. "
+      },
+      {
+        "end": 829,
+        "id": 3,
+        "start": 671,
+        "text": "Finally, we prove weight-$0$ balancing for an infinite family of resolutions of anti-symplectic Borcea--Voisin Calabi--Yau threefold quotients with $b_3 > 0$."
+      }
+    ],
+    "inference": "標準予想やモティーフ関連の予想の相互関係を解明する基盤的成果である。",
+    "rationale": "Lefschetz標準予想や一般Hodge予想等からBalancing予想が導かれること、およびアーベル多様体の有限商などへの応用が示されている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "motives",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
