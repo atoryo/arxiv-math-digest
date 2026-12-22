@@ -1,0 +1,164 @@
+{
+  "arxiv_id": "2612.34549",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0f0b3503fb89cbb84f201bc9ee91f7ed6f2b410ce6561efe9d1acd95fb9c2ade",
+  "comparison_key": "ce2d004d31b3e6556da0cc971d2f9b3faedb01ad3fc2fd4e101cb655709c243d",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:59:45.227829+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "a1585ea0777f342f9f4cc40ecc54a2a3862d53dfbaf577fbe9fe4854a4beb8c0",
+  "issues": [],
+  "key": "2612.34549v1",
+  "legacy_input_hash": "bbe5bd7627ddc760c6594110e67b355fbe92b0f1ac5136228fa480160baac0d4",
+  "legacy_key": "07f8bd9262580bf77e98ec2efb0c5f037fe7989be8018156d2d725cee70407c9",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.34549",
+    "categories": [
+      "math.AC",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "class group",
+            "number field"
+          ],
+          [
+            "class groups",
+            "number fields"
+          ]
+        ],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "A Sum Formula for Higher Fitting Ideals and Its Arithmetic Applications",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "032f58f9ede644f2b276a480299780ef",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        7
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        7
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        7
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        7
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.34549",
+    "evidence_spans": [
+      {
+        "end": 452,
+        "id": 3,
+        "start": 257,
+        "text": "For abelian CM-extensions of totally real number fields, we apply this result over the Iwasawa algebra and deduce the algebraic higher Coates--Sinnott conjecture by Tate twisting and co-descent. "
+      },
+      {
+        "end": 1186,
+        "id": 7,
+        "start": 984,
+        "text": "For an abelian CM-extension $K/F$ of a totally real number field, we also express the higher Fitting ideals of the minus part of the $p$-primary class group of $K$ as sums of those of ray class groups. "
+      }
+    ],
+    "inference": "Fittingイデアルの和公式が岩上代数上の加群やイデアルクラス群の構造解析に応用されている。",
+    "rationale": "岩泉代数を用いたアーベルCM拡大に対する代数的コーツ・シノット予想（Coates--Sinnott conjecture）の証明や、p進イデアルクラス群への応用が述べられており、特殊値予想や代数的整数論・算術幾何学に深く関係する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "special value conjectures",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
