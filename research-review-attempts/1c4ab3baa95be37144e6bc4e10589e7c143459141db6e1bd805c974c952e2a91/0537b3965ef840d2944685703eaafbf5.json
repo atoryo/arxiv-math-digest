@@ -1,0 +1,162 @@
+{
+  "arxiv_id": "2612.28072",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "1c4ab3baa95be37144e6bc4e10589e7c143459141db6e1bd805c974c952e2a91",
+  "comparison_key": "fa9b78919939c29e44cbf6c8a01339d41e8c577cacb4275f03984c9a953a4bc1",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:12:03.042672+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "956ef993ba1a0f09e501d5a776016b6752be1f8aaee63fad3617edc39a63acf1",
+  "issues": [],
+  "key": "2612.28072v1",
+  "legacy_input_hash": "d0f29e3ab90d646ab480addc7a6ab399ba3504ebccf976bfad1d3d3c805c7db2",
+  "legacy_key": "82f3ac5cf62e799fb2a1b3fc109104054d16ac3a60df96dabdc4a8e14d2eaccf",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28072",
+    "categories": [
+      "math.LO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Diophantine representations over global fields with three unknowns",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "0537b3965ef840d2944685703eaafbf5",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.28072",
+    "evidence_spans": [
+      {
+        "end": 186,
+        "id": 1,
+        "start": 0,
+        "text": "We construct an explicit polynomial $H\\in\\mathbb Z[x,u,v,w]$ of total degree $20$ such that $x\\in\\mathbb Q$ is not an integer if and only if $H(x,u,v,w)=0$ for some $u,v,w\\in\\mathbb Q$. "
+      },
+      {
+        "end": 559,
+        "id": 2,
+        "start": 186,
+        "text": "Combining this with a recent result of Sun and Xie, we obtain that there is no algorithm to decide for any polynomial $G(a,b,c,d,x,y,z)$ with integer coefficients whether $$\\forall a,b,c,d\\in\\mathbb Q\\,\\exists x,y,z\\in\\mathbb Q\\,[G(a,b,c,d,x,y,z)=0].$$\n  We also give a three-unknown definition of the complement of any ring of $S$-integers in every global function field. "
+      },
+      {
+        "end": 747,
+        "id": 3,
+        "start": 559,
+        "text": "For every global field, we give unconditional three-unknown definitions for poles at places nonsplit in both of two quadratic extensions and, outside a finite set, for poles of odd order. "
+      },
+      {
+        "end": 1023,
+        "id": 4,
+        "start": 747,
+        "text": "For number fields, we deduce a four-unknown definition of the complement of any ring of $S$-integers, give a sufficient condition in terms of prime quadratic twists for a three-unknown definition, and obtain a sharp lower bound for the exceptions to a class of norm equations."
+      }
+    ],
+    "inference": "数論的幾何学や代数的数論の範囲に含まれるが、コホモロジー理論やモチーフの直接的展開ではない。",
+    "rationale": "大域体におけるディオファントス方程式の表現可能性とS整数環の補集合の定義可能性に関する明確な多変数多項式の構成と結果を与えている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "素数二次ねじれに関する十分条件の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

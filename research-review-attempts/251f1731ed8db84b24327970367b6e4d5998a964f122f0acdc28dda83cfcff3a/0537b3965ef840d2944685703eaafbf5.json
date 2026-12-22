@@ -1,0 +1,143 @@
+{
+  "arxiv_id": "2612.27762",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "251f1731ed8db84b24327970367b6e4d5998a964f122f0acdc28dda83cfcff3a",
+  "comparison_key": "4dc4cd9a19d509672358cef304bafb408f69d7cf3e09d6969ceaf4ec1ec4d306",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
+  "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:12:03.042672+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "24ae6d943076f29d3bfdfce4252b4a5bf049603a6be8010a16f79a14b40b674b",
+  "issues": [],
+  "key": "2612.27762v1",
+  "legacy_input_hash": "470adc13c2d6bec5a4fb993018a2dd82b18644987824b2cae2f104234f29e525",
+  "legacy_key": "278c9b45c6c0d04fdb136bb9d3c7b4e7c808b77c22a69f1df7292aa4284ee3c4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27762",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "An $\\ell$-adic approach to Ramanujan's partition congruences I",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "0537b3965ef840d2944685703eaafbf5",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.27762",
+    "evidence_spans": [
+      {
+        "end": 129,
+        "id": 1,
+        "start": 0,
+        "text": "In this article, we develop an approach to Ramanujan's partition congruences modulo powers of 5 using $\\ell$-adic modular forms. "
+      },
+      {
+        "end": 202,
+        "id": 2,
+        "start": 129,
+        "text": "We apply this approach to prove the congruences modulo every power of 5. "
+      }
+    ],
+    "inference": "l進モジュラー形式の理論を用いるが、p進コホモロジーやアーベル幾何等の直接的な主対象とは薄い接点にとどまる。",
+    "rationale": "ラマヌジャンの分割数合同式に関するl進モジュラー形式を用いた新しいアプローチを開発し、5の累乗に関する合同式を証明している。代数的整数論・モジュラー形式に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "l進モジュラー形式の具体的な構成手法"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
