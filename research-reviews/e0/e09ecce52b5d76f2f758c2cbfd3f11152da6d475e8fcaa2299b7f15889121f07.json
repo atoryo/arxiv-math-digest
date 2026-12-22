@@ -1,7 +1,152 @@
 {
+  "arxiv_id": "2612.32612",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e09ecce52b5d76f2f758c2cbfd3f11152da6d475e8fcaa2299b7f15889121f07",
+  "comparison_key": "685b36ee6d159f23336762810a5d8f5c9ada16f3a839d0c7010898498297ddd4",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:58:31.847434+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "64498c91b4fa2563ce16504463dc3822fc28ce9d7b578c68486bceb17eb1637a",
+  "issues": [],
+  "key": "2612.32612v1",
+  "legacy_input_hash": "bbce9fc0e9ff973ef82538edc8f5a1950bc49d7d8bd8c8d352e3cfcd40f5b4a4",
+  "legacy_key": "d6d2d0236c2123936836e76df0f95d7bc4e1fb47ed182d02ac63644a0fd5720c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.32612",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular form"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Moments of Ramanujan's Elliptic Functions and Supercongruences I",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "635500198daa4878933817a724070353",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        4,
+        7,
+        8
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.32612",
+    "evidence_spans": [
+      {
+        "end": 592,
+        "id": 4,
+        "start": 450,
+        "text": "We prove that, for every prime $p\\geq7$, $p^2V_p\\equiv pS_p\\equiv a_p(g)\\pmod{p^3}$, where $a_p(g)$ is the $p$-th Fourier coefficient of $g$. "
+      },
+      {
+        "end": 982,
+        "id": 7,
+        "start": 835,
+        "text": "At split primes, symmetric $p$-adic gamma quotients identify the normalized truncations with the unit root of the Hecke polynomial modulo $p^3$.\n  "
+      },
+      {
+        "end": 1142,
+        "id": 8,
+        "start": 982,
+        "text": "The finite comparison between the two hypergeometric truncations reveals an arithmetic counterpart of the identities relating their associated elliptic moments."
+      }
+    ],
+    "inference": "超合同式とp進的な単位根の挙動の関連付けは、局所的なp進的性質やガロア表現・コホモロジー的視点に通じる構造を持つ。",
+    "rationale": "モジュラー形式のフーリエ係数と超幾何級数の超合同式、およびp進的な性質やHecke多項式との関連を扱っており、代数的整数論やp進的性質に関する深い内容が含まれている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

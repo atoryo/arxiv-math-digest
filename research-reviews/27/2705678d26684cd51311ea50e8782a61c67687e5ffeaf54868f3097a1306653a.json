@@ -1,7 +1,134 @@
 {
+  "arxiv_id": "2612.32434",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2705678d26684cd51311ea50e8782a61c67687e5ffeaf54868f3097a1306653a",
+  "comparison_key": "8fe7e0e29796d0163bebd1480947d0fac284fd5aa3de785cf07e97e0ed388967",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:58:31.847434+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "3200f23aac575ca494376db0aee8a10b662119681af75ff9c80c0ddc832256fa",
+  "issues": [],
+  "key": "2612.32434v1",
+  "legacy_input_hash": "9bf635412546bc1a05ba502fcd87140928cc38b9ccdd6c691fdb2522c9fae3b1",
+  "legacy_key": "cd86ce526fcd51cc855422eec4d667d471c704295f8358b3799e92739982b14c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.32434",
+    "categories": [
+      "math.AG",
+      "math.OC"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic variety"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Linear Optimization Degrees of Varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "635500198daa4878933817a724070353",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.32434",
+    "evidence_spans": [
+      {
+        "end": 107,
+        "id": 1,
+        "start": 0,
+        "text": "We determine the algebraic degree of linear optimization over linear sections of a real algebraic variety. "
+      },
+      {
+        "end": 359,
+        "id": 4,
+        "start": 264,
+        "text": "We derive an exact formula for the sectional LO degrees of arbitrary Segre-Veronese varieties. "
+      }
+    ],
+    "inference": null,
+    "rationale": "代数多様体上の線形最適化に関する論文であり、代数幾何学との接点はあるものの、登録された主要な数論的あるいは幾何学的コホモロジー理論やモチーフの話題とは直接の関連がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
