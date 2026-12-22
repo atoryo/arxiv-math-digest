@@ -1,7 +1,149 @@
 {
+  "arxiv_id": "2612.28053",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "73c44efdf57b353627cc1a61ec1c9ddbd2f061e6eeb97ee162cc1429b636030b",
+  "comparison_key": "4621b3d2616cef8cd8c8081c4823af6b5bf76aaa05f4256c4a198c713a088d4c",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
   "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:11:21.371614+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "d4b2572e7d056a1cf3c689eda81b4dccefe93a28e134524473da1631f504d789",
+  "issues": [],
+  "key": "2612.28053v1",
+  "legacy_input_hash": "b45207cfac5c93b091ea07caf0f6dedbfb4f574a77a7293bdf2b208eb0aff985",
+  "legacy_key": "e6dc2909c72b91700869da57d3b61c4eb5c248904e3453cf4e586fa3f024bb35",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28053",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "quadratic fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Asymptotic Fermat over almost all real quadratic fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7a74dfd221a849a289de75268a2a0fc9",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.28053",
+    "evidence_spans": [
+      {
+        "end": 150,
+        "id": 1,
+        "start": 0,
+        "text": "We prove asymptotic Fermat's Last Theorem for a set of real quadratic fields of density one, improving upon the 5/6 density result of Freitas--Siksek."
+      }
+    ],
+    "inference": "モジュラー性リフティングやガロア表現の変形理論が背後で用いられていると推測される。",
+    "rationale": "実二次体の密度1の集合に対する漸近的フェルマーの最終定理の証明が主結果であり、代数的数論や算術幾何学に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "具体的なモジュラー性リフティングの手法の詳細により学習有用性の評価が変わりうる。",
+    "unknowns": [
+      "使用されているフロベニウスの固有値評価や保型形式のレベル下げの具体的手法"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

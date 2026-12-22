@@ -1,7 +1,159 @@
 {
+  "arxiv_id": "2612.28611",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "60a23f08dd4d9ad1239be4e158c7b3698b05c3ed19bdc4ac8d4ce659144d35e7",
+  "comparison_key": "0ece6ee61a8e112d25335d3540338a93e0443bba7d2f4223e2b0a70d28ba5bea",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
   "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:11:21.371614+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "cdf029e2cb67fe2a1a6273a07d130661debd9dfc7295211a26683f6956ea1005",
+  "issues": [],
+  "key": "2612.28611v1",
+  "legacy_input_hash": "a3ae073911c9691c6dc2408082dff9491df999c69824adc129cd0d1f63415a11",
+  "legacy_key": "e763420dcbe463b2c11b4b73d848ab30821b32b7bbaabfdbd459774a93c4d53f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.28611",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "An explicit integral basis for the space of Drinfeld modular forms of level $\\Gamma_0(\\mathfrak{n})$ with $\\mathrm{deg}\\mathfrak{n}=2$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7a74dfd221a849a289de75268a2a0fc9",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.28611",
+    "evidence_spans": [
+      {
+        "end": 330,
+        "id": 1,
+        "start": 0,
+        "text": "In this article, we explicitly construct a basis for the space of Drinfeld modular forms of weight $k$, type $l$ for $\\Gamma_0(\\mathfrak{n})$ consisting of Drinfeld modular forms with coefficients in $\\mathbb{F}_q[T]$, where $\\mathfrak{n}\\in\\mathbb{F}_q[T]$ is a monic polynomial of degree $2$ and $q$ is a power of an odd prime. "
+      },
+      {
+        "end": 435,
+        "id": 2,
+        "start": 330,
+        "text": "As a consequence, we prove the existence of a Victor Miller basis with coefficients in $\\mathbb{F}_q[T]$."
+      }
+    ],
+    "inference": "関数体上の代数幾何学やドリンフェルト加群の理論に直接関連する。",
+    "rationale": "ドリンフェルトモジュラー形式の明示的な整数基底の構成とビクター・ミラー基底の存在証明を行っている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "p進的手法やコホモロジー論との直接的な結びつきはアブストラクトからは確認できない。",
+    "unknowns": [
+      "基底の構成における明示的な計算アルゴリズムの詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
