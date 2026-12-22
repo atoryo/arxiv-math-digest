@@ -1,7 +1,151 @@
 {
+  "arxiv_id": "2612.29321",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "bdbccc2ef22b888f8dd688721a5be990f26674790040186e510966a0de86bd76",
+  "comparison_key": "2e0d0fa130a08f29c726280f45d766ef5cd12aac0c9c6c9ab965db08b02f0af9",
+  "data_commit": "3bb6ed4d1ce4765f70fa690a1f5cad42ca6ee43a",
   "day": "2026-12-21",
+  "digest_date": "2026-12-19",
+  "evaluated_at": "2026-12-22T03:12:20.286129+00:00",
+  "first_candidate_date": "2026-12-19",
+  "input_hash": "393ad0cae153394a31982f7ab96bbe44b221b16eac3deaaefb25eb7b0590f980",
+  "issues": [],
+  "key": "2612.29321v1",
+  "legacy_input_hash": "b2e825710d9541003ce06ad1b8dfb768ee7885435659b09591187abd0326e96c",
+  "legacy_key": "bdb11c623818369a2593871e2188890d087c1052cda0dfd6e503632dcba2f364",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29321",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T03:10:31.055899+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Quadratic integral points of bounded height",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "a137e8deb2c449ea9341edd9c06979c5",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.29321",
+    "evidence_spans": [
+      {
+        "end": 205,
+        "id": 1,
+        "start": 0,
+        "text": "In 1995 Schmidt proved a quantitative version of Northcott's theorem for quadratic points, by counting the number of algebraic points of bounded height in affine $n$-space that generate a quadratic field. "
+      },
+      {
+        "end": 403,
+        "id": 3,
+        "start": 271,
+        "text": "When the coordinates are restricted to algebraic integers then the asymptotics were previously known only when $n=1$ or $n\\geq 10$. "
+      },
+      {
+        "end": 526,
+        "id": 4,
+        "start": 403,
+        "text": "Here we establish the correct asymptotics in all cases, hence providing the full integral counterpart to Schmidt's theorem."
+      }
+    ],
+    "inference": "ディオファントス幾何学や数論の基礎的な数え上げ問題であり、代数多様体の有理点・整数点に関する一般的な枠組みに寄与する。",
+    "rationale": "有界な高さを持つ二次体上の整数点（quadratic integral points）の数え上げについて、すべての次元において正しい漸近挙動を確立している。代数的整数論における数論的高さの理論やディオファントス幾何学の古典的かつ重要な問題の解決である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "証明に用いられる幾何学的不変量や全高の評価方法"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
