@@ -1,7 +1,152 @@
 {
+  "arxiv_id": "2612.31656",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "333919f442efcd03d1d4ea926841fbc1f544e096f3e90a65cc7c644f81bb6a2f",
+  "comparison_key": "5714d3aa9eb127d4f3f51875f97194ac7668635a6e5a49f5790071f6038eb9b7",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:57:40.760593+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "f2c13521d9ddeb8cc2a83c83e311a73b9775f06110443029eb2e8571b9e234d2",
+  "issues": [],
+  "key": "2612.31656v1",
+  "legacy_input_hash": "0c8ebdd26b38438082a24fbcbf38fbdeffa7af4c655e4fdcf28a1dbba36f3df2",
+  "legacy_key": "c0c5f2221f17e5992973ab2aae3a1ad9f79aaf35c8765d7f41586b86e735c7a7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31656",
+    "categories": [
+      "math.NT",
+      "math.QA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Surjectivity of the p-adic character map for the Heisenberg vertex operator algebra",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7046eb3b300547b79fd27961103505a2",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.31656",
+    "evidence_spans": [
+      {
+        "end": 132,
+        "id": 1,
+        "start": 0,
+        "text": "The normalized character map of the p-adic Heisenberg vertex operator algebra takes values in Serre's ring of p-adic modular forms. "
+      },
+      {
+        "end": 205,
+        "id": 2,
+        "start": 132,
+        "text": "We prove that it is surjective for every odd prime p, and integrally so. "
+      },
+      {
+        "end": 278,
+        "id": 3,
+        "start": 205,
+        "text": "At p=2 the integral statement fails, and we determine the image exactly. "
+      }
+    ],
+    "inference": "p進モジュラー形式とp進ホッジ理論やp進コホモロジー周辺の話題との類似・接続が期待される。",
+    "rationale": "p進モジュラー形式の環へのp進ハイゼンベルグ頂点作用素代数の文字写像の全射性を証明しており、p進代数的整数論やモジュラー形式の文脈と強く結びついている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "頂点作用素代数とp進幾何学の直接的関係"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

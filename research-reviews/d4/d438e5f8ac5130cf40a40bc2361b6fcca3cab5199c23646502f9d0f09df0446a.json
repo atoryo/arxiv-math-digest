@@ -1,7 +1,158 @@
 {
+  "arxiv_id": "2612.31387",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "d438e5f8ac5130cf40a40bc2361b6fcca3cab5199c23646502f9d0f09df0446a",
+  "comparison_key": "3c7a7306c4188bdef3dcab03a9d4bab93e626aaaf01b251c0c9238928440887b",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
   "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-22T23:57:40.760593+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "00a43d03284524b0db2f5576a49d3cc3f7a84b318df21d758bce351b9aad9c1c",
+  "issues": [],
+  "key": "2612.31387v1",
+  "legacy_input_hash": "bb0d663fc9b5df8e424351521c321e7ff00ed54eb698b4801dc439e40672e605",
+  "legacy_key": "e7431661fc80f329d1ce28d07269119b36942dce0c09b1170f222f6691859b48",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31387",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Local constructions for the local Langlands correspondence for $\\mathrm{GL}_4$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7046eb3b300547b79fd27961103505a2",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.31387",
+    "evidence_spans": [
+      {
+        "end": 137,
+        "id": 1,
+        "start": 0,
+        "text": "We give explicit, purely local constructions of the local Langlands correspondence for $\\GL_4$ in both directions over all local fields. "
+      },
+      {
+        "end": 282,
+        "id": 2,
+        "start": 137,
+        "text": "For nonarchimedean fields we pass between the extended maximal simple type of a supercuspidal representation and its irreducible Weil parameter. "
+      },
+      {
+        "end": 462,
+        "id": 3,
+        "start": 282,
+        "text": "In residue characteristic two we use local Fourier transformation in equal characteristic and a direct comparison of characters and quadratic restrictions in mixed characteristic. "
+      },
+      {
+        "end": 592,
+        "id": 4,
+        "start": 462,
+        "text": "The resulting bijection matches central characters with determinants and preserves local factors for twists of ranks one and two. "
+      }
+    ],
+    "inference": "Weilパラメータを通じたガロア表現との接続が示唆されるが、主眼は表現論的構成にある。",
+    "rationale": "GL_4上の局所ラングランズ対応の明示的構成を扱っており、算術幾何学やガロア表現の文脈と背景的な接点があるが、主たる対象は表現論と数論の交点にあるGL_4の局所的構成である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "ガロア表現との具体的な対応の記述の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
