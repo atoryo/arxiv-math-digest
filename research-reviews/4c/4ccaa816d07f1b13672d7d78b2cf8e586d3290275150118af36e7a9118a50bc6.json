@@ -1,7 +1,133 @@
 {
+  "arxiv_id": "2612.35775",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "4ccaa816d07f1b13672d7d78b2cf8e586d3290275150118af36e7a9118a50bc6",
+  "comparison_key": "f9b93584c04c6da715efea3982a38c6d55ecf5d89b985da9edc9333da4dec9cf",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
   "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:04:00.970016+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "a253e2ed8f757c1c1f8d124201cb8f1b73174c6f4d8d0bd99b93afb3b0e8c32e",
+  "issues": [],
+  "key": "2612.35775v1",
+  "legacy_input_hash": "7840962732db535872873b15dcf4de66e0feb3fd0c50f3dc936860e99f3f9776",
+  "legacy_key": "ed3e7162e8509668dd48bbae4f9a9c67cbcdba5a70452756f1d516a6b5a70bfe",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35775",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Legendre descent for generalized Fermat equations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5ed387a64c1b4b5fa87d1eaf1e91bc57",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.35775",
+    "evidence_spans": [
+      {
+        "end": 127,
+        "id": 1,
+        "start": 0,
+        "text": "Let $5\\leq r<3000$ be a prime such that $2$ is inert in the maximal totally real subfield of the \\(r\\)th cyclotomic extension. "
+      },
+      {
+        "end": 547,
+        "id": 2,
+        "start": 127,
+        "text": "We prove that, for primes~$p$ sufficiently large, there are no nontrivial primitive solutions $(a,b,c)$ with $c$ odd and $r\\mid c$ to the generalized Fermat equation \\[ x^r+y^r=z^p. \\] The proof combines the modular method using a hyperelliptic Frey curve due to Kraus, with a new mod $p$ to mod $r$ contradiction switching argument we call Legendre descent, and results on the nonexistence of certain Kummer extensions."
+      }
+    ],
+    "inference": "フレイ曲線を用いたモジュラー法やガロア表現の制約を通じて、数論やガロア表現に関する手法の応用例として位置づけられる。",
+    "rationale": "フェルマー方程式の解の非存在に関する数論的結果であり、モジュラー法やガロア表現に関連するが、p進コホモロジーやモティーフ等との直接の接点は示されていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "mention"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
