@@ -29,7 +29,7 @@ class RecoveryTests(DailyFixture):
     def run_phase(self, phase, day=DAY, fail_at=0, summary_error=False):
         def review(model, payload, *args):
             self.calls.append(("review", [p["arxiv_id"] for p in json.loads(payload)["papers"]]))
-            if len(self.calls) == fail_at:
+            if sum(k == "review" for k, _ in self.calls) == fail_at:
                 raise Unavailable
             return self.review(model, payload)
 
@@ -60,7 +60,7 @@ class RecoveryTests(DailyFixture):
         self.seed()
         cooling = self.calls[-1][1]
         self.now += timedelta(minutes=57)
-        second = self.run_phase("prepare", fail_at=3)
+        second = self.run_phase("prepare", fail_at=1)
         self.assertEqual([k for k, _ in self.calls], ["summary", "summary", "review"])
         self.assertTrue(set(cooling).isdisjoint(self.calls[-1][1]))
         self.assertEqual(second["review_stop"], "http_503")
@@ -157,3 +157,159 @@ class RecoveryTests(DailyFixture):
                 self.run_phase("prepare")
         self.assertFalse(self.calls)
         self.webhook.assert_not_called()
+
+    def test_exhausted_shared_quota_stops_before_new_review(self):
+        self.seed()
+        cfg = json.loads(dp.GEMINI.read_text())
+        cfg["project_limits"]["rpd"] = 3  # 2予約済み。要約1件だけ可能。
+        limits = self.root / "limits.json"
+        limits.write_text(json.dumps(cfg))
+        with patch.object(dp, "GEMINI", limits):
+            report = self.run_phase("prepare")
+            self.assertEqual(len(self.calls), 1)
+            self.assertEqual(self.calls[0][0], "summary")
+            self.assertEqual(report["shared_budget"]["remaining"], 0)
+            self.assertEqual(report["exit_code"], 1)
+            self.assertIn("budget_limited", report["signals"])
+            self.now = END
+            published = self.run_phase("publish")
+            self.assertEqual(published["delivery"], {"sent": 1})
+            self.assertFalse(self.calls)
+            self.assertIsNone(dp.choose_day(self.root, "recover", DAY, END))
+
+    def test_partial_ranking_and_shared_summary_limit(self):
+        for n in range(1, 15):
+            self.paper(n)
+        self.commit()
+        report = self.run_phase("prepare", fail_at=7)
+        self.assertEqual(report["review_status"]["evaluated"], 12)
+        group, = dp.saved_groups(self.root, DAY)
+        self.assertEqual([p["position"] for p in group["selected"]], list(range(1, 11)))
+        self.assertEqual([p["arxiv_id"] for p in group["selected"]],
+                         [f"2612.{n:05}" for n in range(1, 11)])
+        self.now += timedelta(hours=1)
+        report = self.run_phase("prepare")
+        self.assertEqual(report["summary_requests"], 10)
+        self.assertEqual(report["evaluation_requests"], 1)
+        self.assertEqual(report["counts"]["selected"], 10)
+        self.assertEqual(len(set(self.calls[i][1] for i in range(10))), 10)
+        self.assertEqual(len(report["route_carryover"]), 4)
+
+    def test_recover_sends_after_new_failure(self):
+        self.seed()
+        self.now = END
+        report = self.run_phase("recover", fail_at=1)
+        self.assertEqual(report["exit_code"], 1)
+        self.assertIn("transient_stopped", report["signals"])
+        self.assertEqual(report["delivery"], {"sent": 2})
+        self.assertEqual(len(self.calls), 3)
+        self.assertIn("今回の一時障害", report["notice_preview"])
+
+    def test_missing_input_becomes_eligible(self):
+        self.paper(1)
+        path = paper_path(self.root, "2612.00001")
+        doc = read(path)
+        doc["versions"]["1"]["metadata"]["abstract"] = ""
+        write(path, doc)
+        self.commit()
+        self.now = END
+        report = self.run_phase("publish")
+        self.assertTrue(report["retryable"])
+        self.assertEqual(report["recovery_work"], {"missing_input": 1})
+        self.assertIsNone(dp.choose_day(self.root, "recover", DAY, END))
+        self.paper(1)
+        self.assertEqual(dp.choose_day(self.root, "recover", DAY, END), DAY)
+
+    def test_summary_finalize_failure_keeps_open_reservation(self):
+        self.seed()
+        with patch.object(dp.summarize, "finish", side_effect=OSError):
+            with self.assertRaises(OSError):
+                self.run_phase("prepare")
+        self.assertEqual(len(self.calls), 1)
+        ledger = dp.events(self.root, dp.quota_day(self.now))
+        self.assertEqual(sum(e["status"] == "reserved" for e in ledger.values()), 1)
+        self.now = END
+        report = self.run_phase("publish")
+        self.assertIn("reservation_pending", report["signals"])
+        self.assertEqual(report["exit_code"], 1)
+        self.assertFalse(self.calls)
+
+    def test_corrupt_selection_stops_before_reservation(self):
+        self.seed()
+        path, = (self.root / "summary-selections" / str(DAY)).glob("*.json")
+        group = read(path)
+        group["selected"].reverse()
+        write(path, group)
+        with self.assertRaises(ValueError):
+            self.run_phase("prepare")
+        self.assertFalse(self.calls)
+
+    def test_actions_outputs(self):
+        import sys
+        from contextlib import chdir
+        self.seed()
+        self.now = END
+        report = self.run_phase("publish")
+        summary = self.root / "summary.md"
+        with chdir(self.root), patch.dict(os.environ, GITHUB_STEP_SUMMARY=str(summary), GITHUB_EVENT_NAME="test"), \
+                patch.object(sys, "argv", ["daily_pipeline.py", "publish", "--date", str(DAY)]), \
+                patch.object(dp, "pipeline", return_value=report):
+            self.assertEqual(dp.main(), 0)
+        artifact = json.loads((self.root / "daily-pipeline.json").read_text())
+        self.assertEqual(artifact["outcome"], "partial")
+        self.assertIn("transient_hold", artifact["signals"])
+        self.assertNotIn("transient_stopped", artifact["signals"])
+        self.assertIn("exit_code　0", summary.read_text())
+        self.assertIn("transient_hold", summary.read_text())
+
+    def test_ready_delivery_precedes_summary_and_review(self):
+        first = DAY - 2*dp.DAY
+        self.now = END
+        for n in range(3):
+            self.paper(1+n, START-n*dp.DAY)
+        self.commit()
+        self.run_phase("publish", first)
+        self.run_phase("prepare", DAY-dp.DAY, summary_error=True)
+        self.run_phase("publish", DAY-dp.DAY)
+        self.run_phase("prepare")
+        self.now += timedelta(hours=1)
+        scan = {}
+        self.assertEqual(dp.bind_dispatch(self.root, "777", "recover", first, self.now, scan), DAY)
+        self.assertEqual(scan[str(first)], {"review": 1})
+        self.assertEqual(scan[str(DAY-dp.DAY)], {"summary": 1})
+        self.assertEqual(scan[str(DAY)], {"delivery": 1})
+        self.run_phase("recover")
+        self.assertEqual(dp.choose_day(self.root, "recover", first, self.now), DAY-dp.DAY)
+        self.assertEqual(dp.bind_dispatch(self.root, "777", "recover", first, self.now), DAY)
+        self.run_phase("recover")
+        self.assertEqual(len(self.paper_calls()), 1)
+
+    def test_summary_transport_error_halts_current_execution(self):
+        self.seed()
+        with patch.object(dp.summarize, "api_failure", return_value="transport_error"):
+            report = self.run_phase("prepare", summary_error=True)
+        self.assertEqual(len(self.calls), 1)
+        self.assertEqual(report["summary_stops"], ["transport_error"])
+        self.assertEqual(report["exit_code"], 1)
+
+    def test_cache_identity_and_corrupt_attribution(self):
+        self.paper(1)
+        self.commit()
+        self.run_phase("prepare")
+        path, = (self.root / "research-reviews").glob("*/*.json")
+        saved = read(path)
+        profile = json.loads(dp.PROFILE.read_text())
+        model = dp.summarize.SMOKE_MODEL
+
+        def key(name):
+            rows, _ = dp.evaluate_research.candidates(self.root, profile, dp.review_settings(), "other", name)
+            return rows[0]["cache_key"]
+
+        self.assertEqual(key(model), saved["cache_key"])
+        self.assertNotEqual(key("different"), saved["cache_key"])
+        profile["fields"][0]["terms"].append("other")
+        self.assertNotEqual(key(model), saved["cache_key"])
+        write(path, dict(saved, key="2612.99999v1"))
+        with self.assertRaises(ValueError):
+            self.run_phase("prepare")
+        self.assertFalse(self.calls)

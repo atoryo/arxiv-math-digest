@@ -178,7 +178,7 @@ def recovery_work(root, day, groups, review, cfg, now):
     return dict(work)
 
 
-def recovery_priority(root, day, saved, now):
+def recovery_priority(root, day, saved, now, diagnostics):
     attempts = saved["attempts"]
     last = stamp(attempts[-1]["started"]).timestamp() if attempts else 0
     work = {}
@@ -195,6 +195,7 @@ def recovery_priority(root, day, saved, now):
             pending = {r["key"] for r in review["papers"] if r["status"] != "evaluated"}
             groups, _ = manifests(root, day, new, "plan", pending)
         work = recovery_work(root, day, groups, review, cfg, now)
+    diagnostics[str(day)] = work
     # 初回配信（正常0件を含む）と明確に拒否された状態通知も実行可能。
     notice = not saved.get("published") or (attempts and attempts[-1].get("notice") == "failed")
     kinds = ("delivery", "summary", "retry", "review")
@@ -204,7 +205,7 @@ def recovery_priority(root, day, saved, now):
     return (remaining > DAY, *(not work.get(k) for k in kinds), last, day)
 
 
-def choose_day(root, phase, first, now):
+def choose_day(root, phase, first, now, diagnostics=None):
     """当日の準備・配信を優先し、期限内の滞留は復旧枠で1日ずつ扱う。"""
     today = now.astimezone(JST).date()
     if phase != "recover":
@@ -212,6 +213,8 @@ def choose_day(root, phase, first, now):
             return None
         return today if phase == "prepare" or now >= window(today)[1] else None
 
+    if diagnostics is None:
+        diagnostics = {}
     latest = today if now >= window(today)[1] else today - DAY
     candidates = []
     for offset in range(RETRY_DAYS):
@@ -219,14 +222,15 @@ def choose_day(root, phase, first, now):
         if d < first or now >= window(d)[1] + RETRY_DAYS * DAY:
             continue
         s = state(root, d)
-        if not s.get("published") or s.get("retryable") or (s["attempts"] and s["attempts"][-1].get("status") == "started"):
-            priority = recovery_priority(root, d, s, now)
+        interrupted = s["attempts"] and s["attempts"][-1].get("status") == "started"
+        if not s.get("published") or s.get("retryable") or interrupted:
+            priority = recovery_priority(root, d, s, now, diagnostics)
             if priority is not None:
                 candidates.append(priority)
     return min(candidates)[-1] if candidates else None
 
 
-def bind_dispatch(root, run_id, phase, first, now):
+def bind_dispatch(root, run_id, phase, first, now, diagnostics=None):
     """同一Actions runの再実行は、最初に確定した日（対象なしを含む）を使う。"""
     if not run_id.isascii() or not run_id.isdecimal():
         raise ValueError("Actions run IDが不正です")
@@ -235,10 +239,15 @@ def bind_dispatch(root, run_id, phase, first, now):
         saved = read(path)
         if saved["phase"] != phase:
             raise ValueError("保存済みの実行フェーズが一致しません")
+        if diagnostics is not None:
+            diagnostics.update(saved.get("recovery_scan", {}))
         bound = date.fromisoformat(saved["day"]) if saved["day"] else None
         return bound if bound and bound >= first else None
-    day = choose_day(root, phase, first, now)
-    write(path, dict(phase=phase, day=str(day) if day else None))
+    day = choose_day(root, phase, first, now, diagnostics)
+    record = dict(phase=phase, day=str(day) if day else None)
+    if diagnostics:
+        record["recovery_scan"] = diagnostics
+    write(path, record)
     return day
 
 
@@ -333,7 +342,6 @@ def manifests(root, day, new, phase, pending_ids):
             s["prepared"] = prepared
         else:
             s["selections"] = [g["selection_id"] for g in groups]
-            s["prepared"] = []
         write(ledger_path(root, day), s)
     overflow = sorted(set(overflow) - taken)
     return groups, overflow
@@ -568,13 +576,14 @@ def main():
     if not args.date and not args.first_day:
         p.error("対象日または運用開始日を指定してください")
     day = args.date
+    diagnostics = {}
     try:
         if day is None:
             if args.phase == "plan":
                 day = snapshot(lambda root: choose_day(root, args.phase, args.first_day, now))
             else:
                 day = transaction(lambda root: bind_dispatch(
-                    root, os.environ["GITHUB_RUN_ID"], args.phase, args.first_day, now))
+                    root, os.environ["GITHUB_RUN_ID"], args.phase, args.first_day, now, diagnostics))
         result = pipeline(day, args.phase, snapshot, transaction, now) if day else {"outcome": "not_due"}
     except Exception as exc:
         # 外部例外の本文・認証情報はArtifactへ入れない。中断したattemptは履歴に残る。
@@ -588,6 +597,15 @@ def main():
             except Exception:
                 result["notice"] = "storage_unavailable"
 
+    if diagnostics:
+        result["recovery_scan"] = diagnostics
+        if result["outcome"] == "not_due":
+            blocked = {kind for work in diagnostics.values() for kind in work}
+            signals = {"budget": "budget_limited", "api_blocked": "review_stopped",
+                       "reserved": "reservation_pending", "unknown": "delivery_unknown"}
+            result["signals"] = sorted(signals[k] for k in blocked & signals.keys())
+            if result["signals"]:
+                result["outcome"] = "partial"
     result["exit_code"] = exit_code(result)
     text = json.dumps(result, ensure_ascii=False, indent=2)
     Path("daily-pipeline.json").write_text(text + "\n")
@@ -597,7 +615,7 @@ def main():
             summary.write(f"## 日次処理 {result.get('day', '')}　{result['outcome']}\n\n")
             for key in ("exit_code", "signals", "observed", "review_status", "counts", "delivery",
                         "evaluation_requests", "summary_requests", "review_stop", "summary_stops",
-                        "reused_evaluations", "primary_changed", "retryable", "recovery_work",
+                        "reused_evaluations", "primary_changed", "retryable", "recovery_work", "recovery_scan",
                         "delivery_pending", "shared_budget"):
                 if key in result:
                     summary.write(f"- {key}　{json.dumps(result[key], ensure_ascii=False)}\n")
