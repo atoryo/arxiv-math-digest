@@ -1,0 +1,122 @@
+{
+  "arxiv_id": "2612.24504",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "e2f9f0a1e74ec8c89b7fc5cd38b1c4613428737836b5d3bed05f2c44d024e93e",
+  "comparison_key": "df53dc2ff1f210ba175f4f7dea56a52535f1fd91f6519738d0489daa0c0c9018",
+  "data_commit": "ab0910e95e1720dda45782ffb062acde5b71cadd",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-23T03:09:59.616780+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "e7bd535986a297f1aba3a25524eac3c02cc0092b3149dabcf1e586b4a4c463ed",
+  "issues": [],
+  "key": "2612.24504v1",
+  "legacy_input_hash": "ac8741dd53ac7a7ea6e99289d561b5c02f1b613f5e2c6b293ad94cfb034bd03a",
+  "legacy_key": "67f47099261d532700984ad65e8793126ad74b4908dc940f6180266e61e2e8e8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24504",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T03:07:52.630546+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Finite covers and quotient singularities",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "dfcaba908b974454964acee3fedf00bd",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.24504",
+    "evidence_spans": [
+      {
+        "end": 96,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that a normal variety admitting a finite smooth cover has only quotient singularities. "
+      },
+      {
+        "end": 246,
+        "id": 2,
+        "start": 96,
+        "text": "In particular, the base of a Lagrangian fibration from a hyperk\\\"ahler manifold has only quotient singularities, recovering a recent result by OpenAI."
+      }
+    ],
+    "inference": null,
+    "rationale": "超ケーラー多様体上のラグランジュ写像の底空間の特異点に関する代数幾何学の話題が含まれるが、算術幾何学やモティーフ等との固有の接点は薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
