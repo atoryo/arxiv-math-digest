@@ -1,7 +1,141 @@
 {
+  "arxiv_id": "2612.36478",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "eee6da90f0685c2f13981c7e510b4491393e42e5c7168e7d551553f5e93c9b0b",
+  "comparison_key": "e1febd3a324af0f3cee83a39d0757d1768110a68a2715cb56cfc8be450d18016",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
   "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:00:20.752314+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "60f5c3a1bf9ba81dcdae0567a30c2378388925795f332fbbfe2225c598913df0",
+  "issues": [],
+  "key": "2612.36478v1",
+  "legacy_input_hash": "e2c6145ad9acce00960ba36109d54a138ab2defe28d3793a28c5e6d566370a45",
+  "legacy_key": "3085f740ddc9ad4b48b47b1750f139c5198fc11421a13bbedeaac66d9d51fbcc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36478",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "local fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Compactness of Hecke operators for $\\operatorname{PGL}_2$-bundles over local fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "d1dbb2d70c9d442bade312f2d360f117",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.36478",
+    "evidence_spans": [
+      {
+        "end": 338,
+        "id": 1,
+        "start": 0,
+        "text": "We prove compactness of Hecke operators on the $L^2$-spaces associated with $\\operatorname{PGL}_2$-bundles with parabolic structures at $N$ marked points for a curve of genus $g$ (where $N/2+g-1>0$) over a local field (assuming that the characteristic is zero in the case $N=0$), confirming the conjecture of Etingof, Frenkel and Kazhdan."
+      }
+    ],
+    "inference": null,
+    "rationale": "局所体上のPGL_2束に対するHecke作用素のL^2空間上でのコンパクト性を証明し、Etingof-Frenkel-Kazhdan予想を解決しているが、p進コホモロジーやモティーフなどの登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
