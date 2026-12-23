@@ -1,0 +1,161 @@
+{
+  "arxiv_id": "2612.36353",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0f36cd89c1591269f163152f9520c400b10b3ebd9375a2dda8dfa5e8e175aec4",
+  "comparison_key": "9a2433f5be16ca91ab0586683a245c436f28bd87915498939960a85a330c89bf",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:00:07.118312+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "98f82bb0dab303ccab2939b96ee53c3ffb76c1d29ecb62aa995e226e9d8bf008",
+  "issues": [],
+  "key": "2612.36353v1",
+  "legacy_input_hash": "261d6b7327d7589b6cd18647a36e67d26f2a8c25fe4888fa6a84050c6d9d82f6",
+  "legacy_key": "d02bb30c6bcd9c9206ad35a6e35e953618ab60388d1ac158e1811f0f38e4bbb2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36353",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Projectivity of Bridgeland moduli spaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ba5c8f3fe6e443f9bee9547cd6b794e0",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.36353",
+    "evidence_spans": [
+      {
+        "end": 50,
+        "id": 1,
+        "start": 0,
+        "text": "Let $X$ be a projective scheme over $\\mathbb{C}$. "
+      },
+      {
+        "end": 292,
+        "id": 2,
+        "start": 50,
+        "text": "For every stability condition in the distinguished component of the stability manifold $\\mathrm{Stab}(X)$, we prove that the Bayer--Macr\\`i divisor is ample on each nonempty good moduli space of semistable objects of a fixed numerical class. "
+      },
+      {
+        "end": 342,
+        "id": 3,
+        "start": 292,
+        "text": "In particular, these moduli spaces are projective."
+      }
+    ],
+    "inference": "代数多様体のモジュライ理論や派生圏の安定性条件に関する結果であるが、算術幾何学やモチーフの中心命題とは直接結びつかない。",
+    "rationale": "射影スキーム上のBridgeland安定性条件に対する安定対象のモジュライ空間の射影性を、Bayer-Macrì因子の豊富性から証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "基礎体が標数pの場合や算術的設定へ拡張されるかによって応用範囲が変わる。",
+    "unknowns": [
+      "標数pの代数多様体や算術スキームへの同様の結果の適用可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

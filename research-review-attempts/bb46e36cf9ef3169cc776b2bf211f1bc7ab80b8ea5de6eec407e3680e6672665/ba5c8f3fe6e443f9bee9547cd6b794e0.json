@@ -1,0 +1,169 @@
+{
+  "arxiv_id": "2612.35767",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "bb46e36cf9ef3169cc776b2bf211f1bc7ab80b8ea5de6eec407e3680e6672665",
+  "comparison_key": "773d01b5e32338e1406f92a2a35a5fe47582bb84f0565c06e127455bab32f178",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:00:07.118312+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "165d1179b5138a186a24310875104378e4bc7eb7152cd14d967ed9763b06b2a2",
+  "issues": [],
+  "key": "2612.35767v1",
+  "legacy_input_hash": "519dd2c32b463a05ab737dd9426c6d99feaaa8de9238c959401ce92e7493ddba",
+  "legacy_key": "8052b2b3a441897ed859b4726c169b08097c2ac75c2cf82f5e0f5ba8f97dd431",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35767",
+    "categories": [
+      "math.AG",
+      "math.CV"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Analytic Good Moduli Spaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ba5c8f3fe6e443f9bee9547cd6b794e0",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.35767",
+    "evidence_spans": [
+      {
+        "end": 101,
+        "id": 1,
+        "start": 0,
+        "text": "We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change. "
+      },
+      {
+        "end": 343,
+        "id": 3,
+        "start": 172,
+        "text": "Let $\\mathcal{X}$ be an algebraic stack of finite type over $\\mathbb{C}$ with affine diagonal and let $Y$ be a separated algebraic space of finite type over $\\mathbb{C}$. "
+      },
+      {
+        "end": 504,
+        "id": 4,
+        "start": 343,
+        "text": "We prove a GAGA-type theorem: a morphism $\\pi\\colon\\mathcal{X}\\to Y$ is a good moduli space if and only if its analytification is an analytic good moduli space. "
+      },
+      {
+        "end": 599,
+        "id": 5,
+        "start": 504,
+        "text": "As a key ingredient in the proof, we establish an analytic version of Luna's fundamental lemma."
+      }
+    ],
+    "inference": "代数幾何学のモジュライ理論や解析空間への拡張に関係するが、p進コホモロジーやモチーフ等の直接の対象とは異なる。",
+    "rationale": "複素解析空間上のグッドモジュライ空間の概念を導入し、代数的なグッドモジュライ空間との間のGAGA型定理を証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "数論的スキームやp進解析幾何学への拡張が示されれば関連性が高まる。",
+    "unknowns": [
+      "非アルキメデス的解析空間やp進的状況への一般化の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
