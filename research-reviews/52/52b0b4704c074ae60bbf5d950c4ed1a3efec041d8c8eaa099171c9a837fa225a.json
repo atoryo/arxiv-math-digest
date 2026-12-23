@@ -1,7 +1,99 @@
 {
+  "arxiv_id": "2612.35850",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "52b0b4704c074ae60bbf5d950c4ed1a3efec041d8c8eaa099171c9a837fa225a",
+  "comparison_key": "ee7f374c9ac5b3e3168974902b479f2a8f92491d6d5137b9bbaf0d6f9e453334",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
   "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T22:59:25.008516+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "6513428454999926e9333ba734ea8f0cec5c5701f5d41ca2d748d2d4e852531b",
+  "issues": [
+    {
+      "characters": 170,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.35850v1",
+  "legacy_input_hash": "c083bee3b3013191efd9ae6608b7fae5c92b3e2e7bc34ccc3010bee2fa5bcc37",
+  "legacy_key": "b5bb7547b53b561ab583fa33b899186942c77362b7df0a7856238d0818977362",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35850",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 99,
+    "title": "Infinitely many supersingular primes for abelian varieties parametrized by Shimura curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "8eeec94f1a3b461f950102eacec9f6b0",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
