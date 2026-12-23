@@ -1,0 +1,131 @@
+{
+  "arxiv_id": "2612.35639",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "f126d6703faceb8646fb8c7f5ee1e0eb7008c418c9e65473fcbca5f74273752b",
+  "comparison_key": "0dc4d7e93934d1e6624447d590f1345ff0db22d8365a22840cb986662c2771d9",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:00:34.026310+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "0d3574e4bb1ac2374365dd880c4d28e44390ad1eb23e4ee7ea3216ff4591974d",
+  "issues": [],
+  "key": "2612.35639v1",
+  "legacy_input_hash": "d2d198a5f76f1f4362a8d084df7f5c703618e6e62a3f9fcc959a3dc7c8f76b29",
+  "legacy_key": "b0e13f2dd8db62b3df5782c894424292c07bd3a7dd68ffc5f33c67e743b0c846",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35639",
+    "categories": [
+      "cond-mat.stat-mech",
+      "cond-mat.str-el",
+      "math-ph",
+      "math.MP",
+      "quant-ph"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "algebraic geometry"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "The Algebraic Geometry of Frustration-Free Ferromagnets: From Ground State Manifolds to Unitary Designs",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "9e111b02c21b4249822c7c72ace70fbc",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.35639",
+    "evidence_spans": [
+      {
+        "end": 877,
+        "id": 3,
+        "start": 582,
+        "text": "In general, the ground state manifold of a ferromagnetic Hamiltonian is not always smooth and forms a complex projective variety, potentially with singularities, and we develop an algebraic geometry based mathematical framework to compute it efficiently from the local terms of the Hamiltonian. "
+      }
+    ],
+    "inference": null,
+    "rationale": "量子情報・統計力学のフラストレーションフリー強磁性体の基底状態多様体と複素射影代数多様体に関する研究であり、数論的代数幾何学やP進コホモロジー等の関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

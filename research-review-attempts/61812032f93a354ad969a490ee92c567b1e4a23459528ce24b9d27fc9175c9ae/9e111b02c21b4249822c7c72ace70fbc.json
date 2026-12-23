@@ -1,0 +1,155 @@
+{
+  "arxiv_id": "2612.37630",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "61812032f93a354ad969a490ee92c567b1e4a23459528ce24b9d27fc9175c9ae",
+  "comparison_key": "784a7f076b14012a959caec63d36ebb7740d78b40ea33760fbab88e9525f658c",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:00:34.026310+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "50efdeded0d2340d9493d6188cf97e7074462b2eb6374a8f8c39907a705f3811",
+  "issues": [],
+  "key": "2612.37630v1",
+  "legacy_input_hash": "602051fdaa43ba646a37a6c5f2249cbb416e54b79f6e48591b969a4e0d877ddc",
+  "legacy_key": "d7b3fe98c47dbdf5b11beb9f6fcca8feffd77d6d042f0a6cbdf07f6d960a5aa7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.37630",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular form",
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Shifted convolutions, cycle integrals and nearly holomorphic modular forms",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "9e111b02c21b4249822c7c72ace70fbc",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.37630",
+    "evidence_spans": [
+      {
+        "end": 556,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we establish the modularity properties of the generating series of automorphic objects (with integral weights) in the following two situations:\n  (i) A suitably weighted generating series of the shifted convolution of an elliptic cusp form with a nearly holomorphic form (at special values) under mild conditions -- this is a weakly holomorphic modular form of integral weight.\n  (ii) Certain generating series of traces of cycle integrals of nearly holomorphic modular forms -- this is a holomorphic modular form of half integral weight.\n  "
+      },
+      {
+        "end": 619,
+        "id": 2,
+        "start": 556,
+        "text": "In both cases, we employ the method of holomorphic projection. "
+      }
+    ],
+    "inference": "保型形式の解析的・代数的性質を通じて、数論的対象の特殊値やモジュラリティ研究への接続が示唆される。",
+    "rationale": "非正則保型形式の生成関数のモジュラリティに関する結果を示している。代数的整数論・保型形式の範囲と接点がある。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "生成関数の係数や特殊値が具体的な数論的L関数やガロア表現とどう結びつくか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
