@@ -1,7 +1,108 @@
 {
+  "arxiv_id": "2612.24239",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "66ba752e3fee37f18ae4315c1b0fa9a5e08cbc8dd2261b27e20e4ead868c4034",
+  "comparison_key": "d9f7fc968939f147b99a187b74385f0610d83ca7a5758f5a02df0c9ffa6b2f97",
+  "data_commit": "ab0910e95e1720dda45782ffb062acde5b71cadd",
   "day": "2026-12-22",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-23T03:09:29.826837+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "d3aea49f9fc3effad2f794a9c9394e845eee8af92491269283b5fbdde81d9c6e",
+  "issues": [],
+  "key": "2612.24239v1",
+  "legacy_input_hash": "637adc3efaee9fce8a33168d8537add15e9fb57ce3d12245e2e27d255a01a746",
+  "legacy_key": "f93fc1ee7ccc7658b9d170c562341db18a3f3b87e66ba31d63db068c699332fe",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24239",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T03:07:52.630546+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Sign changes of Kloosterman sums",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "fbc30b706fb243b89e1667f5d0a2cb76",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.24239",
+    "evidence_spans": [
+      {
+        "end": 801,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that there exist $\\gg X/\\log X$ square-free integers $n\\in (X,2X]$ such that the Kloosterman sum $\\mathrm{Kl}(1,n)$ is positive (or respectively negative) and $n$ has at most 3 prime factors. In the proof we use a sieve method to detect products of at most three primes, and estimate the resulting sums using vertical equidistribution results for Kloosterman sums.\n  The main difference compared to previous works on the topic is our different sieve set-up. In particular we use the $\\beta$-sieve while all the previous works used Selberg's sieve. The use of the more combinatorial $\\beta$-sieve simplifies the argument and allows us to take more advantage of the equidistribution results. In addition to introducing the new sieve set-up, we also prove and use new equidistribution estimates."
+      }
+    ],
+    "inference": null,
+    "rationale": "クルースターマン和の符号変化に関する数論の成果であり、幾何学的なコホモロジーや動機的理論等の登録関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

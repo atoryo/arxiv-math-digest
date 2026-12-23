@@ -1,7 +1,108 @@
 {
+  "arxiv_id": "2612.24251",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "764c50e203b923db14d48fd63fb983ce3d0d4d5b0078aeecd6369e29f449beba",
+  "comparison_key": "27e1ed068e560df832c41df4bf33ee22eaf0ccf7d33bcefac660f1c32cd692c3",
+  "data_commit": "ab0910e95e1720dda45782ffb062acde5b71cadd",
   "day": "2026-12-22",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-23T03:09:29.826837+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "25f82e7deebc5efaca17d1773b50bba28b022897ee2de9fe4e3d1b541aaf25cf",
+  "issues": [],
+  "key": "2612.24251v1",
+  "legacy_input_hash": "3012e4f58b85cd1ec6ece2157aa9ae0840be0ed20294edc2643527b66f004d7e",
+  "legacy_key": "90a6922ab188c243ca6fab53e981e94877bbb33a85adfb15507a58d9f9aa5c3e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24251",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T03:07:52.630546+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Signs of Kloosterman sums on squarefree moduli with at most three prime factors",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "fbc30b706fb243b89e1667f5d0a2cb76",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.24251",
+    "evidence_spans": [
+      {
+        "end": 795,
+        "id": 2,
+        "start": 154,
+        "text": "For all sufficiently large $X$ and each $\\sigma\\in\\{-1,1\\}$, we prove that $$ \\#\\{n\\in\\mathbb{Z}\\cap(X,2X] : \\mu^2(n)=1,\\ \\omega(n)\\le3,\\ \\sigma\\mathrm{Kl}(1;n)>0\\}\\gg\\frac{X}{\\log X}. $$ Using a quadratic divisor weight and marginal Sato--Tate laws, we obtain a lower bound for the first absolute moment of the weighted Kloosterman sums over moduli with two or three prime factors. Second-moment estimates and a Fourier representation of the limiting weight show that the total contribution from moduli with at least four prime factors is smaller than this lower bound. Cancellation in the weighted sum then gives the result for both signs."
+      }
+    ],
+    "inference": null,
+    "rationale": "クルースターマン和の符号やサトー・テイト則の応用に関する解析的数論の論文であり、登録関心との直接の接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
