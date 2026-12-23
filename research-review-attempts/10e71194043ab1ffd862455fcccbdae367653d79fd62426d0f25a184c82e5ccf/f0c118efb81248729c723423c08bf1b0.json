@@ -1,0 +1,162 @@
+{
+  "arxiv_id": "2612.36845",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "10e71194043ab1ffd862455fcccbdae367653d79fd62426d0f25a184c82e5ccf",
+  "comparison_key": "3444353099c171e3d50982fb1f501679b27fbd8108b9c2c6846d7a7005ea2355",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:01:45.415147+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "d5835c8e707d3fc105c9045e44d6476f5b443995e9db1fa29627efe36018e3ae",
+  "issues": [],
+  "key": "2612.36845v1",
+  "legacy_input_hash": "d80b8a2e08acaeec856606c52c6fecda3c090ebbe6f879debf3547e5aee82134",
+  "legacy_key": "198a67502ad5a8fb947750ccd5362199dd0ba2b9c3bea24710f8b01075ffc9fb",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36845",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "On positivity of $\\psi$-classes on spaces of stable maps",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f0c118efb81248729c723423c08bf1b0",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.36845",
+    "evidence_spans": [
+      {
+        "end": 185,
+        "id": 1,
+        "start": 0,
+        "text": "Keel established the nefness of the psi-classes on the moduli space of stable pointed curves in his paper \"Basepoint freeness for nef and big line bundles in positive characteristic''. "
+      },
+      {
+        "end": 298,
+        "id": 2,
+        "start": 185,
+        "text": "We show that nefness can fail on moduli spaces of genus-zero stable maps to a product of partial flag varieties. "
+      },
+      {
+        "end": 445,
+        "id": 3,
+        "start": 298,
+        "text": "We quantify this failure by expressing each psi-class as a linear combination of nef classes and determining the negative coefficients explicitly. "
+      },
+      {
+        "end": 614,
+        "id": 4,
+        "start": 445,
+        "text": "In particular, we characterise the tuples of line bundles $L_1,\\ldots,L_n$ on the target for which $\\mathbb L_i\\otimes\\bigotimes_{r=1}^n\\operatorname{ev}_r^*L_r$ is nef."
+      }
+    ],
+    "inference": "ターゲットの多様体として旗多様体が用いられているが、代数幾何学的な交点理論やモジュライ空間の一般論の範疇であり、算術幾何やコホモロジー理論への直接的接続はない。",
+    "rationale": "モジュライ空間上のpsi-classのネフ性の反例の構成と、ネフ性からのずれの定量的評価が明示されている。代数幾何学の周辺に位置するが、特定の関心領域との深い接点は示されていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "フラッグ多様体への安定写像のモジュライにおける結果が算術的スキームやp進的状況へ拡張可能か"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

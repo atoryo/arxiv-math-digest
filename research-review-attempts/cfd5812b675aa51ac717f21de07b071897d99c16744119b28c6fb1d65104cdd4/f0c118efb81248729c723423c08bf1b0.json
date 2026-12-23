@@ -1,0 +1,145 @@
+{
+  "arxiv_id": "2612.36872",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "cfd5812b675aa51ac717f21de07b071897d99c16744119b28c6fb1d65104cdd4",
+  "comparison_key": "a1cb36e0edc83d76a17d523cab8af91d14bfb4880f481f9f44396658a8606b0b",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:01:45.415147+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "77edbf864b2c9bdd48574a404f5c740f73103d5a701ebf8ee993745c5d772987",
+  "issues": [],
+  "key": "2612.36872v1",
+  "legacy_input_hash": "1ae6dcf8467ccf2781762ea7fca65b513f57510ad620d6d590cb37934e4c4e47",
+  "legacy_key": "59c7e48bb17e87f7c9f8ea666e31738075cc9cb8b1146edb56a2819b2539dc8e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36872",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Congruences for Cubic Partition Triples",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f0c118efb81248729c723423c08bf1b0",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.36872",
+    "evidence_spans": [
+      {
+        "end": 386,
+        "id": 3,
+        "start": 321,
+        "text": "We establish congruences for $b_3(n)$ modulo primes $5$ and $7$. "
+      },
+      {
+        "end": 476,
+        "id": 4,
+        "start": 386,
+        "text": "We construct holomorphic modular forms and use Sturm's criterion to prove our congruences."
+      }
+    ],
+    "inference": "モジュラー形式の理論は代数的整数論や数論の広範な基礎と繋がるが、本論文の結果は分割数に関する具体的かつ素朴な合同式に終始している。",
+    "rationale": "立方分割の拡張である「cubic partition triples」の定義と、法5および7に関する合同式の証明が行われている。モジュラー形式とSturmの判定法が道具として用いられている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "これらの分割数合同式がガロア表現やL関数の特殊値とどのように関連するか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
