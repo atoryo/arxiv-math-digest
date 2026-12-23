@@ -1,7 +1,136 @@
 {
+  "arxiv_id": "2612.36187",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "61ee45267456a1b852da08549aea5d78af4bd3b0cd029d4ec631a457206e6e77",
+  "comparison_key": "28cce9ac6950296c67a41359d52b1a2874df434cea3f449b527187ba7ee4ace4",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
   "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:03:17.213579+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "bb0fcd0cf8dad684b29e806f4618a699d0f4deeb702729680ecb56510c9847ac",
+  "issues": [],
+  "key": "2612.36187v1",
+  "legacy_input_hash": "829c39d106ebea3e72f45184fedad9d94af121fd841119f0b940a75fd785065f",
+  "legacy_key": "5b4697efd927bdda87fac6541378b69816b08eec2456d9bd78174518efa2700f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36187",
+    "categories": [
+      "math.CT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 59,
+    "title": "Triangle equivalences for Q-shaped homotopy categories induced by balanced pairs",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "aaa12aecf9a2490fab4d73dd989d082e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.36187",
+    "evidence_spans": [
+      {
+        "end": 476,
+        "id": 2,
+        "start": 236,
+        "text": "For every admissible balanced pair $(\\X,\\Y)$ of finite dimension in $\\Mod{A}$, we establish a triangle equivalence $\\mathbf K_{\\Q}(\\X)\\simeq\\mathbf K_{\\Q}(\\Y)$ between $Q$-shaped homotopy categories, extending Chen's theorem for complexes. "
+      },
+      {
+        "end": 782,
+        "id": 4,
+        "start": 607,
+        "text": "This restriction is compatible with localization to the $Q$-shaped derived category $\\DQ$ and yields a recollement of $\\KP$ by its full subcategory of exact objects and $\\DQ$."
+      }
+    ],
+    "inference": null,
+    "rationale": "ホモロジー代数や圏論における三角同値や準同型ホモトピー圏、再糊付けを扱っており、登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

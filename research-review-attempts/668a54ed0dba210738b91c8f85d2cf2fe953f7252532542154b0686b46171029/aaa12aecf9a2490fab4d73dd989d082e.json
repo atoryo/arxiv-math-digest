@@ -1,0 +1,153 @@
+{
+  "arxiv_id": "2612.35693",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "668a54ed0dba210738b91c8f85d2cf2fe953f7252532542154b0686b46171029",
+  "comparison_key": "52859ba2a7b247fe513798d15f2de0bccb079493e78214723286d637c2fa7f7a",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:03:17.213579+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "e03a31c85665887ea5f77c5011fafdfcdf6428a22210ee144be22009f3f5f632",
+  "issues": [],
+  "key": "2612.35693v1",
+  "legacy_input_hash": "c5074b49f987a872b7c0e65940bf7d9a66b5a056d379f49f7ff5dd2bcf741b79",
+  "legacy_key": "e18fcb8403833a2549f4b823eb9571423a1fe8533a610910b5f2dfed8ee9c078",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35693",
+    "categories": [
+      "math.AG",
+      "math.CT",
+      "math.RT",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 59,
+    "title": "Homological mirror symmetry via tensor-triangular geometry",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "aaa12aecf9a2490fab4d73dd989d082e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.35693",
+    "evidence_spans": [
+      {
+        "end": 94,
+        "id": 1,
+        "start": 0,
+        "text": "We discuss a tensor-triangular geometric approach to the homological mirror symmetry program. "
+      },
+      {
+        "end": 285,
+        "id": 2,
+        "start": 94,
+        "text": "In particular, we present a necessary and sufficient condition (the mirror condition) for a Fukaya category to be equivalent to the perfect derived category of a separated Noetherian scheme. "
+      },
+      {
+        "end": 456,
+        "id": 3,
+        "start": 285,
+        "text": "Under this condition, the mirror scheme can be obtained as the Balmer spectrum of the Fukaya category with a rigid tensor-triangulated structure on its homotopy category. "
+      },
+      {
+        "end": 602,
+        "id": 4,
+        "start": 456,
+        "text": "As applications, we give new proofs of homological mirror symmetry for elliptic curves and for nodal chains/cycles of affine and projective lines."
+      }
+    ],
+    "inference": null,
+    "rationale": "ホモロジカル対称性やテンソル三角幾何を扱っており、代数幾何学や圏論の文脈であるが、算術幾何学や動機的コホモロジーといった登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
