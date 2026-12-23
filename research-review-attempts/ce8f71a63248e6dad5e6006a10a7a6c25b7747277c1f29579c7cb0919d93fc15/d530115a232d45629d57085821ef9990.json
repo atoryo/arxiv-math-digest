@@ -1,0 +1,121 @@
+{
+  "arxiv_id": "2612.36526",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ce8f71a63248e6dad5e6006a10a7a6c25b7747277c1f29579c7cb0919d93fc15",
+  "comparison_key": "eb31d75ac77af110687fccce2e878cae0ca69d755dd517d10a44a90c13d40e61",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:03:03.103476+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "ae996c055767c3c929cb3e7d5f70c65fd57f185686c5a5a2ed359ef121b22a31",
+  "issues": [],
+  "key": "2612.36526v1",
+  "legacy_input_hash": "8b8b325e3c744922c127dc4c8e3e2719f94cc519d9d5094328b52d230aa2ff42",
+  "legacy_key": "1aec514a2cc9aa4e065022f016f4e912f71c20fad522d453cca91e31bc6da21f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36526",
+    "categories": [
+      "cs.NA",
+      "math-ph",
+      "math.MP",
+      "math.NA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Elastodynamic Homogenization of Particulate Composites: Computation, Theory and Spectral Analysis",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d530115a232d45629d57085821ef9990",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.36526",
+    "evidence_spans": [
+      {
+        "end": 238,
+        "id": 1,
+        "start": 0,
+        "text": "This paper develops an elastodynamic homogenization framework for particulate composites subjected to time-harmonic excitation, which enables the extraction of unique effective constitutive properties without introducing residual fields. "
+      }
+    ],
+    "inference": null,
+    "rationale": "弾性力学の均質化理論と数値解析に関する論文であり、登録された数理科学のどの関心分野とも接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
