@@ -159,6 +159,30 @@ def delivery_status(root, day):
     return dict(status)
 
 
+def saved_groups(root, day):
+    s = state(root, day)
+    keys = dict.fromkeys(s["selections"] + s.get("prepared", []))
+    return [daily_digest.load_selection(root, str(day), key) for key in keys]
+
+
+def pending_targets(root, groups, cfg, attempted):
+    # 分割済みの送信計画は内容を固定し、他日の所有分も生成しない。
+    owned = {base for path in (root / "deliveries").glob("*.json") for base in read(path)["papers"]}
+    pending = []
+    seen = set(attempted)
+    for group in groups:
+        targets = []
+        summary = selected_summaries.inspect(root, group, cfg)
+        for target, row in zip(group["selected"], summary["papers"], strict=True):
+            base = target["arxiv_id"]
+            if row["status"] == "pending" and base not in owned and base not in seen and len(seen) < 10:
+                targets.append(target)
+                seen.add(base)
+        if targets:
+            pending.append(dict(group, selected=targets))
+    return pending
+
+
 def manifests(root, day, new, phase, pending_ids):
     """送信後の選出ID・順位を維持し、空いた枠にだけ新規候補を追加する。"""
     s = state(root, day)
@@ -242,8 +266,45 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
             s.update(published=True, retryable=report["retryable"])
         write(ledger_path(root, day), s)
 
+    attempted = set()
+    summary_seconds = 300
+
+    def summarize_pending(group):
+        nonlocal summary_seconds
+        targets = group["selected"]
+        if summary_seconds < 1:
+            report["signals"].append("summary_deadline")
+            return False
+        started = clock.monotonic()
+        stats = {}
+        try:
+            summarize_fn("persist", cfg, Path.cwd(),
+                         transaction=lambda code, dry, fn: (snapshot if dry else transaction)(fn),
+                         selection=group, max_papers=len(targets),
+                         max_seconds=int(summary_seconds), result_report=stats)
+        except summarize.Blocked:
+            stats.update(stop="summary_blocked")
+            stats.setdefault("reservations", 0)
+        summary_seconds -= clock.monotonic() - started
+        attempted.update(t["arxiv_id"] for t in targets)
+        reason = stats["stop"]
+        report["summary_stops"].append(reason)
+        report["summary_requests"] += stats["reservations"]
+        if reason in ("no_candidates", "max_papers"):
+            return True
+        if reason == "quota_limit":
+            report["signals"].append("budget_limited")
+        else:
+            report["signals"].append("summary_stopped")
+            if reason in ("http_503", "http_504", "transport_error"):
+                report["signals"].append("transient_hold")
+        return False
+
     if live:
         transaction(record)
+    if generate:
+        prior = snapshot(lambda root: pending_targets(root, saved_groups(root, day), cfg, attempted))
+        generate = all(summarize_pending(group) for group in prior)
     with TemporaryDirectory() as tmp:
         data = Path(tmp)
 
@@ -287,33 +348,9 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
 
         groups, overflow = (transaction if live else snapshot)(select_groups)
 
-    def summary_transaction(code, dry_run, fn):
-        return (snapshot if dry_run else transaction)(fn)
-
-    summary_deadline = clock.monotonic() + 300
-    for group in groups:
-        if generate and (headroom or stop in ("completed", "completed_with_failures")):
-            stats = {}
-            seconds = int(summary_deadline - clock.monotonic())
-            if seconds <= 0:
-                report["signals"].append("summary_deadline")
-                break
-            try:
-                summarize_fn("persist", cfg, Path.cwd(), transaction=summary_transaction,
-                             selection=group, max_papers=len(group["selected"]), max_seconds=seconds,
-                             result_report=stats)
-            except summarize.Blocked:
-                stats.update(stop="summary_blocked")
-                stats.setdefault("reservations", 0)
-            report["summary_stops"].append(stats["stop"])
-            report["summary_requests"] += stats["reservations"]
-            if stats["stop"] not in ("no_candidates", "max_papers"):
-                if stats["stop"] == "quota_limit":
-                    report["signals"].append("budget_limited")
-                elif stats["stop"] in ("http_503", "http_504", "transport_error"):
-                    report["signals"].append("transient_hold")
-                else:
-                    report["signals"].append("summary_stopped")
+    if generate and (headroom or stop in ("completed", "completed_with_failures")):
+        for group in snapshot(lambda root: pending_targets(root, groups, cfg, attempted)):
+            if not summarize_pending(group):
                 break
 
     counts = Counter(dict(selected=0, summary_complete=0, summary_failed=0))

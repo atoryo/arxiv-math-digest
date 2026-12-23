@@ -45,7 +45,7 @@ def messages(header, target, summary, review):
     return [*result, current]
 
 
-def build(root, day, selection_id):
+def load_selection(root, day, selection_id):
     if date.fromisoformat(day).isoformat() != day or not re.fullmatch("[0-9a-f]{64}", selection_id):
         raise ValueError("対象日または選出IDが不正です")
     m = read(root / "summary-selections" / day / (selection_id + ".json"))
@@ -53,16 +53,23 @@ def build(root, day, selection_id):
     if (signature != selection_id or m["selection_id"] != signature or m["digest_date"] != day
             or len(m["selected"]) > 10):
         raise ValueError("選出記録に不整合があります")
-    cfg = json.loads(CONFIG.read_text())
-    rows = []
     seen = set()
     for position, target in enumerate(m["selected"], 1):
         base = target["arxiv_id"]
         if base in seen or position != target["position"] or target["key"] != base + "v1" or target["version"] != 1:
             raise ValueError("選出版または順序が不正です")
         seen.add(base)
+    return m
+
+
+def build(root, day, selection_id):
+    m = load_selection(root, day, selection_id)
+    cfg = json.loads(CONFIG.read_text())
+    rows = []
+    for target in m["selected"]:
+        base = target["arxiv_id"]
         entry = read(paper_path(root, base))["versions"]["1"]
-        row = dict(base=base, key=target["key"], position=position, messages=[])
+        row = dict(base=base, key=target["key"], position=target["position"], messages=[])
         rows.append(row)
         row["reason"] = entry.get("summary_failure") or entry["summary_status"]
         if entry["summary_status"] != "complete":
