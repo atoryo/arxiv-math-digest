@@ -1,7 +1,175 @@
 {
+  "arxiv_id": "2612.37293",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a5d2d11d2a4e27ae725f79b34e1d9533c4069cbe588f74c1b0949f1d22ac7e5b",
+  "comparison_key": "099391d3eb169be3ac690e265276ac1f076cbbeb7f94d063b63ecc84dd7c850d",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
   "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T22:59:38.682352+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "5df2a3991ce816b59f9f63cce4d89de15d91893fc23f7bdb605077947411d728",
+  "issues": [],
+  "key": "2612.37293v1",
+  "legacy_input_hash": "8e1c81d5f72771ae88870d339ca0254c161619c07dd17b527e9dda13295e7ab9",
+  "legacy_key": "52417aff0f18608ec0f213b0d4d3180f4dbfa748795db38ea76cf2f6525c4ff5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.37293",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "rigid cohomology",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "overconvergent isocrystals"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry",
+      "rigid cohomology"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 89,
+    "title": "A Lefschetz fixed-point formula for moduli of isocrystals",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "fe067b6d95204bb2ba65e417ac8271c3",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.37293",
+    "evidence_spans": [
+      {
+        "end": 125,
+        "id": 1,
+        "start": 0,
+        "text": "We construct a Verschiebung morphism on an analytic open subspace of the moduli space of irreducible integrable connections. "
+      },
+      {
+        "end": 292,
+        "id": 2,
+        "start": 125,
+        "text": "We relate its periodic points to irreducible overconvergent isocrystals admitting a Frobenius structure and express their number by a Lefschetz fixed-point formula.\n  "
+      },
+      {
+        "end": 532,
+        "id": 4,
+        "start": 363,
+        "text": "More generally, we allow logarithmic poles along a simple normal crossings divisor and extend these results to tame overconvergent isocrystals with prescribed exponents."
+      }
+    ],
+    "inference": "Verschiebung morphismの構成とレフシェッツ不動点公式の証明は、p進係数コホモロジーの数論的・幾何学的性質の理解を深め、過収束アイソクリスタルの大域的挙動の解明に資する。",
+    "rationale": "オーバーコンバージェント・アイソクリスタルとフロベニウス構造、レフシェッツの不動点公式を扱っており、p進コホモロジーおよび剛体コホモロジーの主要結果に直接寄与する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "rigid cohomology",
+        "role": "main"
+      },
+      {
+        "interest": "p-adic cohomology",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
