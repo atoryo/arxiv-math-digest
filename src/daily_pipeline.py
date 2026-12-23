@@ -97,6 +97,97 @@ def state(root, day):
     return read(p) if p.exists() else dict(day=str(day), selections=[], attempts=[])
 
 
+FUTURE_WORK = {"delivery", "summary", "retry", "review", "cooldown", "budget", "missing_input",
+               "api_blocked"}
+
+
+def recovery_work(root, day, groups, review, cfg, now):
+    """未処理件数と自動処理可否を分離。実行時の予約・再照合は省略しない。"""
+    work = Counter()
+    model = summarize.SMOKE_MODEL
+    try:
+        summarize.require_running(root)
+        history = summarize.checked_history(root, now)
+    except summarize.Blocked:
+        history = None
+
+    def add_api(kind, tokens=0):
+        if history is None:
+            work["api_blocked"] += 1
+            return
+        reserve = HEADROOM if kind in ("review", "retry") else 0
+        if evaluate_research.quota_wait(history, cfg, model, now, tokens, reserve) is None:
+            work["budget"] += 1
+            return
+        work[kind] += 1
+
+    for row in review["papers"]:
+        status = row["status"]
+        if status == "evaluated":
+            continue
+        if row.get("reason") == "size_limit":
+            work["size_limit"] += 1
+        elif status == "unevaluated":
+            add_api("review")
+        elif status == "system_error" and row.get("retry_state") == "retry":
+            add_api("retry")
+        elif status == "system_error":
+            work[row["retry_state"]] += 1
+        else:
+            work[{"failed": "validation_failed", "insufficient": "missing_input"}.get(status, status)] += 1
+
+    owners = {base: (path.stem, record) for path in (root / "deliveries").glob("*.json")
+              for base, record in read(path)["papers"].items()}
+    for group in groups:
+        rows = selected_summaries.inspect(root, group, cfg, now)["papers"]
+        for target, row in zip(group["selected"], rows, strict=True):
+            owner, saved = owners.get(target["arxiv_id"], (None, None))
+            status = row["status"]
+            if saved:
+                if owner != str(day) or saved["selection_id"] != group["selection_id"]:
+                    continue
+                parts = {part["status"] for part in saved["parts"]}
+                if "unknown" in parts:
+                    work["unknown"] += 1
+                    continue
+                if parts == {"sent"}:
+                    continue
+            if status == "reused":
+                work["delivery"] += 1
+            elif status == "pending" and not saved:
+                add_api("summary", row["reserved_input_estimate"])
+            else:
+                work[{"transient_cooldown": "cooldown", "transient_daily_limit": "budget",
+                      "missing_abstract": "missing_input"}.get(status, status)] += 1
+    return dict(work)
+
+
+def recovery_priority(root, day, saved, now):
+    attempts = saved["attempts"]
+    last = stamp(attempts[-1]["started"]).timestamp() if attempts else 0
+    work = {}
+    if saved.get("published") or saved.get("prepared") or saved["selections"]:
+        cfg = json.loads(GEMINI.read_text())
+        with TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            cohort(root, data, day)
+            review, _ = evaluate_research.run(
+                "plan", data, "recovery", json.loads(PROFILE.read_text()), review_settings(),
+                cfg, root, None, maximum=40, daily_retry_at=now)
+            # 評価確定後、選出保存前に中断した場合も最新の選出を復元する。
+            new = selected_summaries.selection(data, root, "recovery", "recovery", str(day), cfg)
+            pending = {r["key"] for r in review["papers"] if r["status"] != "evaluated"}
+            groups, _ = manifests(root, day, new, "plan", pending)
+        work = recovery_work(root, day, groups, review, cfg, now)
+    # 初回配信（正常0件を含む）と明確に拒否された状態通知も実行可能。
+    notice = not saved.get("published") or (attempts and attempts[-1].get("notice") == "failed")
+    kinds = ("delivery", "summary", "retry", "review")
+    if not notice and not any(work.get(k) for k in kinds):
+        return None
+    remaining = window(day)[1] + RETRY_DAYS * DAY - now
+    return (remaining > DAY, *(not work.get(k) for k in kinds), last, day)
+
+
 def choose_day(root, phase, first, now):
     """当日の準備・配信を優先し、期限内の滞留は復旧枠で1日ずつ扱う。"""
     today = now.astimezone(JST).date()
@@ -112,10 +203,11 @@ def choose_day(root, phase, first, now):
         if d < first or now >= window(d)[1] + RETRY_DAYS * DAY:
             continue
         s = state(root, d)
-        if not s.get("published") or s.get("retryable"):
-            last = s["attempts"][-1]["started"] if s["attempts"] else ""
-            candidates.append((last, d))
-    return min(candidates)[1] if candidates else None
+        if not s.get("published") or s.get("retryable") or (s["attempts"] and s["attempts"][-1].get("status") == "started"):
+            priority = recovery_priority(root, d, s, now)
+            if priority is not None:
+                candidates.append(priority)
+    return min(candidates)[-1] if candidates else None
 
 
 def bind_dispatch(root, run_id, phase, first, now):
@@ -161,7 +253,7 @@ def delivery_status(root, day):
 
 def saved_groups(root, day):
     s = state(root, day)
-    keys = dict.fromkeys(s["selections"] + s.get("prepared", []))
+    keys = dict.fromkeys(s["selections"] + ([] if s.get("published") else s.get("prepared", [])))
     return [daily_digest.load_selection(root, str(day), key) for key in keys]
 
 
@@ -192,14 +284,13 @@ def manifests(root, day, new, phase, pending_ids):
         for paper in read(delivery)["papers"].values():
             if paper["selection_id"] not in existing:
                 existing.append(paper["selection_id"])
-    folder = root / "summary-selections" / str(day)
-    groups = [read(folder / (key + ".json")) for key in existing]
+    groups = [daily_digest.load_selection(root, str(day), key) for key in existing]
     taken = {p["key"] for group in groups for p in group["selected"]}
     overflow = [p["key"] for p in new["carryover"] if p["key"] not in taken]
     prepared = []
     # 配信時にAtom補完で評価キーが変化しても、用意済みの版と入力の帰属を保つ。
     # 新しい採点が確定していれば現在の経路判定を優先する。
-    sources = [new] + [read(folder / (key + ".json")) for key in s.get("prepared", [])
+    sources = [new] + [daily_digest.load_selection(root, str(day), key) for key in s.get("prepared", [])
                        if key not in existing]
     for index, source in enumerate(sources):
         eligible = [p for p in source["selected"] if p["key"] not in taken
@@ -226,6 +317,7 @@ def manifests(root, day, new, phase, pending_ids):
             s["prepared"] = prepared
         else:
             s["selections"] = [g["selection_id"] for g in groups]
+            s["prepared"] = []
         write(ledger_path(root, day), s)
     overflow = sorted(set(overflow) - taken)
     return groups, overflow
@@ -394,14 +486,13 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
     report["signals"] = sorted(set(report["signals"]))
     report["outcome"] = ("partial" if report["signals"] or not obs["closed"]
                          else "with_candidates" if counts["selected"] else "empty")
-    report["retryable"] = (len(outstanding) > delivery.get("unknown", 0) or
-                           any(r["status"] in ("unevaluated", "system_error", "insufficient")
-                               for r in report["review_outstanding"].values()))
+    report["recovery_work"] = snapshot(lambda root: recovery_work(root, day, groups, review, cfg, now))
+    report["retryable"] = bool(FUTURE_WORK.intersection(report["recovery_work"]))
     report["delivery_pending"] = len(outstanding)
     report["failures"] = (review["status"].get("failed", 0) + review["status"].get("system_error", 0)
                           + counts["failed"] + counts["summary_failed"])
     def budget(root):
-        current = quota_day(datetime.now(UTC))
+        current = quota_day(now)
         used = len(events(root, current))
         limit = cfg["project_limits"]["rpd"]
         return dict(pacific_day=str(current), reservations=used, remaining=max(0, limit - used),
