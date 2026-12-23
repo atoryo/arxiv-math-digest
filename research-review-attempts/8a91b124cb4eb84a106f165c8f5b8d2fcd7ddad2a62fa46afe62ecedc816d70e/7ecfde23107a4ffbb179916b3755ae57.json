@@ -1,0 +1,118 @@
+{
+  "arxiv_id": "2612.36948",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8a91b124cb4eb84a106f165c8f5b8d2fcd7ddad2a62fa46afe62ecedc816d70e",
+  "comparison_key": "92444ea929fa64e073b847b51455c8b20c8807523b5e156289b8381dee39f817",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:03:30.801602+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "1eb92539b9a2ee8773e7e560207e1792d4090827256eb1a562786b16328ca263",
+  "issues": [],
+  "key": "2612.36948v1",
+  "legacy_input_hash": "81d7f2750caa5484a8fc506955ed1cbdf569bdbd08f5d3b633aef98b8404e096",
+  "legacy_key": "34159b9edc349dc2aaad75e8ecbfaf3dafb61aa26aa0fc30cdc024f8d3c71430",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36948",
+    "categories": [
+      "math.AP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "category theory"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 51,
+    "title": "Concentration of solutions to Finsler double-phase problems with nonlocal reaction via penalization method",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "7ecfde23107a4ffbb179916b3755ae57",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.36948",
+    "evidence_spans": [
+      {
+        "end": 1673,
+        "id": 1,
+        "start": 0,
+        "text": "The present paper is devoted to the study of the following Finsler double-phase problem involving a Choquard-type reaction: \\begin{equation*}\n  \\begin{aligned}\n  &-\\operatorname{div}\\big(\n  H(\\nabla u)^{p-1}\\nabla_\\xi H(\\nabla u)\n  +a_\\epsilon(x)H(\\nabla u)^{q-1}\\nabla_\\xi H(\\nabla u)\n  \\big) +V_\\epsilon(x)\\big(\n  |u|^{p-2}u+a_\\epsilon(x)|u|^{q-2}u\n  \\big)\n  &\\qquad \\qquad \\qquad \\qquad \\qquad \\qquad=\n  \\left(\\int_{\\mathbb{R}^N}\n  \\frac{F(u(y))}{H^0(x-y)^\\mu}\\,dy\\right)f(u)\n  \\quad\\text{in }\\mathbb{R}^N,\n  \\end{aligned} \\end{equation*} where $N\\geq 2$, $H:\\mathbb{R}^N\\to[0,\\infty)$ is a Minkowski norm, $H^0$ denotes its dual norm, $1<p<q<N$, $q<\\min\\{2p,p^*\\}$ with $p^*=\\frac{Np}{N-p}$, $0<\\mu<p$, and $\\epsilon>0$ is a small parameter. The weight function $a:\\mathbb{R}^N\\to\\mathbb{R}$ is continuous and nonnegative, with $a_\\epsilon(x)=a(\\epsilon x)$, while $V:\\mathbb{R}^N\\to\\mathbb{R}$ is a positive potential satisfying a local minimum condition, with $V_\\epsilon(x)=V(\\epsilon x)$. The nonlinearity $f:\\mathbb{R}\\to\\mathbb{R}$ is continuous with subcritical growth, and $F$ denotes its primitive. Under suitable assumptions on $a$, $V$, and $f$, we establish the existence and multiplicity of positive solutions for sufficiently small $\\epsilon>0$ by combining the Nehari manifold method, penalization technique, and Lusternik--Schnirelmann category theory. Furthermore, we show that these solutions concentrate near the common minimum points of $V$ and $a$ as $\\epsilon\\to0$. We also establish uniform exponential decay estimates in terms of the dual Finsler norm $H^0$, without imposing additional differentiability or strict positivity assumptions on $a$."
+      }
+    ],
+    "inference": null,
+    "rationale": "非線形偏微分方程式論およびFinsler多様体上のダブルフェーズ問題に関する研究であり、代数幾何学や数論に関連する要素はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

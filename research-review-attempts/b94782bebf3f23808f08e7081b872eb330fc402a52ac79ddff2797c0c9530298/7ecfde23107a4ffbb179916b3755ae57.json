@@ -1,0 +1,129 @@
+{
+  "arxiv_id": "2612.36041",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "b94782bebf3f23808f08e7081b872eb330fc402a52ac79ddff2797c0c9530298",
+  "comparison_key": "87479c0d765c9dcac6354eacb6374a0a5ebb987200b6730ca62b517e1aae5029",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:03:30.801602+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "e1e655fc3225ea3f8d06848b2c71ba4fc69551354ad645a8832824775c5d466d",
+  "issues": [],
+  "key": "2612.36041v1",
+  "legacy_input_hash": "ea5d6a127c521652075e83eceeb4eb38f6167930b228eb75a9e8e840628ce2e5",
+  "legacy_key": "de9fb76f400439032c9867522a4bf86799279c846973d586137c8c894f6ee2e9",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36041",
+    "categories": [
+      "math.AC"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "On Tor modules and derived tensor products of finite homological dimension",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "7ecfde23107a4ffbb179916b3755ae57",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.36041",
+    "evidence_spans": [
+      {
+        "end": 378,
+        "id": 1,
+        "start": 0,
+        "text": "We study the implications of having Tor modules or derived tensor products of finite homological dimension, and especially investigate how the finiteness of homological dimensions of the derived tensor products (resp. certain Tor modules) influences the homological dimensions of the complexes (resp. modules) from which these derived tensor products (resp. Tor modules) arise. "
+      },
+      {
+        "end": 569,
+        "id": 2,
+        "start": 378,
+        "text": "When a derived tensor product and one of its factors both have finite Gorenstein injective dimension, we prove that a certain tensor evaluation map is an isomorphism in the derived category. "
+      }
+    ],
+    "inference": null,
+    "rationale": "可換環論におけるTor加群や導来テンソル積のホモロジー次元を扱っており、算術幾何学やp進コホモロジー等の主要な関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "可換環の一般論を超えた代数幾何学・数論幾何学への具体的な応用があるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
