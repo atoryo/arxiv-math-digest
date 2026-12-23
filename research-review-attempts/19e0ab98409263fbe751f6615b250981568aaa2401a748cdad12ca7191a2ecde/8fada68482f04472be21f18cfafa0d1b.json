@@ -1,0 +1,163 @@
+{
+  "arxiv_id": "2612.37200",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "19e0ab98409263fbe751f6615b250981568aaa2401a748cdad12ca7191a2ecde",
+  "comparison_key": "ddcc4e2bcdaa909c3f0f9df562f18a443b03f6783deedd38bc38a0d28a8991d5",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:00:47.465621+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "3438a69c7ab9179bf4e3d1935b2bc5b18d4ec76feec4f788bde1366c673544a0",
+  "issues": [],
+  "key": "2612.37200v1",
+  "legacy_input_hash": "3c4a6f2036334f6fb9f6e083fc03fc4bc8ae701a32e3ea38ff142601f8fa90e8",
+  "legacy_key": "459091098821c2cd6e6a7e24e8a8339561e14ef4e2b28170951acd1f87ca423a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.37200",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representation"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 68
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 72,
+    "title": "The section conjecture for projective Fermat curves over the rational numbers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "8fada68482f04472be21f18cfafa0d1b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        4,
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.37200",
+    "evidence_spans": [
+      {
+        "end": 133,
+        "id": 1,
+        "start": 0,
+        "text": "We prove Grothendieck's section conjecture over $\\mathbb Q$ for the projective Fermat curves $X^n+Y^n=Z^n$ of every degree $n\\geq4$. "
+      },
+      {
+        "end": 535,
+        "id": 4,
+        "start": 411,
+        "text": "We lift its composite with a section to a linear Galois representation and use modularity to show that it preserves a line. "
+      },
+      {
+        "end": 642,
+        "id": 5,
+        "start": 535,
+        "text": "This gives a finite \\'etale cover to which the section lifts and which maps nonconstantly to $X_0(4\\ell)$. "
+      },
+      {
+        "end": 703,
+        "id": 6,
+        "start": 642,
+        "text": "Stoll's results on finite descent then identify the section. "
+      }
+    ],
+    "inference": "ガロア表現のモジュラリティや楕円曲線・モジュラー曲線の手法が用いられており、代数的整数論や算術幾何学の技術的基盤と深く接続している。",
+    "rationale": "Grothendieckのセクション予想をフェルマー曲線に対してすべての次数n>=4で証明した。算術幾何学およびガロア表現に関する主要な結果である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "supporting"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
