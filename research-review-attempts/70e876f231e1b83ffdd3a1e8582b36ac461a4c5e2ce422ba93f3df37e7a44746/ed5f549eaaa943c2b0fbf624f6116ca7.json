@@ -1,0 +1,131 @@
+{
+  "arxiv_id": "2612.36619",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "70e876f231e1b83ffdd3a1e8582b36ac461a4c5e2ce422ba93f3df37e7a44746",
+  "comparison_key": "c42b3141cc5fa4dbaf07825847f8d31149db80e6b6a7d8fc61da37dbdb343aa8",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:01:17.195205+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "54e89b0d7b4bafa73f4f00c11deaad4cea6713788a9dfdc27a5627f950779061",
+  "issues": [],
+  "key": "2612.36619v1",
+  "legacy_input_hash": "488a5968f26ea3e85165eb8c597d5116ee8bb42d30bdacecd3d12588e54ab5c0",
+  "legacy_key": "3a9f8b1cc98a375e4501860ec002cde3c9510a96b866895cae4a8cd78960d38c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36619",
+    "categories": [
+      "hep-th",
+      "math.AG",
+      "math.CO",
+      "math.DG"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Maslov dequantization of the Bogomolny equations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ed5f549eaaa943c2b0fbf624f6116ca7",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.36619",
+    "evidence_spans": [
+      {
+        "end": 416,
+        "id": 2,
+        "start": 140,
+        "text": "We prove that, for $N$ singularities on the line, the dequantization of each component of the monopole moduli space is a piecewise linear convex function $F$ on the $k$th dilate of the coordinate simplex, and that the charges are recovered from its slopes along the boundary. "
+      },
+      {
+        "end": 1008,
+        "id": 5,
+        "start": 717,
+        "text": "We write down one-parameter deformations of $\\mathrm{Gr}_{>0}(k,kN)$, in closed form, which become monopoles when the parameter is continued to the complex coordinate transverse to the line; every component arises in this way, and the Pl\\\"ucker coordinates vanish at the rates given by $F$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "ボゴモルニー方程式のマスロフ量子化やモノポール moduli 空間のトロピカル幾何的記述を扱っており、代数幾何学・数論の関心領域とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
