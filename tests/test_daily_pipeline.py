@@ -22,7 +22,7 @@ DAY = dp.date(2026, 12, 8)
 START, END = dp.window(DAY)
 
 
-class DailyTests(unittest.TestCase):
+class DailyFixture(unittest.TestCase):
     def setUp(self):
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -67,6 +67,7 @@ class DailyTests(unittest.TestCase):
     def paper_calls(self):
         return [c.args[0] for c in self.webhook.call_args_list if not c.args[0].startswith("数学ダイジェスト運用状況")]
 
+class DailyTests(DailyFixture):
     def test_status_messages_are_distinct_and_idempotent(self):
         first = self.execute("publish")
         self.assertEqual(first["notice"], "sent")

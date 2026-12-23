@@ -63,6 +63,12 @@ def load_history(root, row):
     if not path.exists():
         return {}
     record = read(path)
+    if record["status"] == "evaluated" and row.get("method_version") == independent.METHOD:
+        result = record["result"]
+        if (record["key"] != row["key"] or record["cache_key"] != row["cache_key"]
+                or result["arxiv_id"] != row["arxiv_id"] or type(result["version"]) is not int
+                or result["version"] != row["version"]):
+            raise ValueError("評価履歴の帰属が一致しません")
     if record["status"] == "reserved":
         event = events(root, record["day"])[record["request_id"]]
         if event["status"] == "released_unknown":
@@ -94,6 +100,29 @@ def legacy_failure(root, row):
     return legacy if legacy.get("status") == "failed" else {}
 
 
+def daily_retry_state(saved, cfg, now):
+    if saved.get("reason") not in ("http_503", "http_504"):
+        return "system_error"
+    if saved["attempts"] >= cfg["max_attempts_per_input"]:
+        return "retry_limit"
+    if now - datetime.fromisoformat(saved["evaluated_at"]) < timedelta(hours=1):
+        return "cooldown"
+    return "retry"
+
+
+def quota_wait(history, limits, model, now, budget, headroom):
+    waits = []
+    for records, cap in (
+        (history, limits["project_limits"]),
+        ([e for e in history if e["model"] == model], limits["models"][model]),
+    ):
+        wait = available_in(records, cap | {"rpd": cap["rpd"] - headroom}, now, budget)
+        if wait is None:
+            return None
+        waits.append(wait)
+    return max(waits)
+
+
 def reserve(root, batch, model, budget, limits, key, parent, cfg):
     now = datetime.now(UTC)
     require_running(root)
@@ -121,17 +150,11 @@ def reserve(root, batch, model, budget, limits, key, parent, cfg):
     headroom = cfg.get("summary_rpd_headroom", 0)
     if type(headroom) is not int or headroom < 0:
         raise Blocked("要約に残す日次枠は非負の整数で指定してください")
-    waits = []
-    for records, cap in (
-        (history, limits["project_limits"]),
-        ([e for e in history if e["model"] == model], limits["models"][model]),
-    ):
-        wait = available_in(records, cap | {"rpd": cap["rpd"] - headroom}, now, budget)
-        if wait is None:
-            raise Blocked("日次または単発利用上限")
-        waits.append(wait)
-    if max(waits) > 0:
-        raise ShortLimit(max(waits))
+    wait = quota_wait(history, limits, model, now, budget, headroom)
+    if wait is None:
+        raise Blocked("日次または単発利用上限")
+    if wait > 0:
+        raise ShortLimit(wait)
     event = dict(
         day=str(day(now)),
         timestamp=now.timestamp(),
@@ -281,6 +304,8 @@ def process(
                         result=results.get(r["key"]),
                     )
                 )
+                if record["status"] == "system_error":
+                    r["retry_state"] = daily_retry_state(record, cfg, timestamp)
                 write(path, record)
                 write(root / "research-review-attempts" / r["cache_key"] / (key + ".json"), record)
 
@@ -360,19 +385,21 @@ def run(
     if not new:
         locate_legacy_reviews(lookup, rows, requested)
     todo = []
+    primary_changed = []
     for r in rows:
         if r["status"] == "insufficient":
             continue
         saved = load_history(lookup, r)
+        previous_key = r.pop("before_primary_key", None)
+        if daily_retry_at is not None and not saved and previous_key:
+            old = load_history(lookup, dict(r, cache_key=previous_key))
+            if old.get("status") == "evaluated":
+                primary_changed.append(r["key"])
         if daily_retry_at is not None and saved.get("status") == "system_error":
             # 日次処理の再予約だけを制限する。元の試行と利用量は台帳に残る。
-            retryable = (
-                saved.get("reason") in ("http_503", "http_504")
-                and saved.get("attempts", 0) < cfg["max_attempts_per_input"]
-                and daily_retry_at - datetime.fromisoformat(saved["evaluated_at"]) >= timedelta(hours=1)
-            )
-            r.update(status="system_error", reason=saved.get("reason"))
-            if not retryable:
+            r.update(status="system_error", reason=saved.get("reason"),
+                     retry_state=daily_retry_state(saved, cfg, daily_retry_at))
+            if r["retry_state"] != "retry":
                 continue
         old_failure = (
             (saved or ({} if new else legacy_failure(lookup, r))) if r["key"] in requested else {}
@@ -469,6 +496,8 @@ def run(
         papers=rows,
         stop=stop,
         usage=usage,
+        reused_evaluations=sum(r["status"] == "evaluated" and bool(r.get("reused")) for r in rows),
+        primary_changed=primary_changed,
         planned_requests=len(groups),
         planned_reserved_input=sum(estimate(packet(g, sources, profile), cfg=cfg) for g in groups),
         run_requests=len(selected),

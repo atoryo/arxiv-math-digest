@@ -45,7 +45,7 @@ def messages(header, target, summary, review):
     return [*result, current]
 
 
-def build(root, day, selection_id):
+def load_selection(root, day, selection_id):
     if date.fromisoformat(day).isoformat() != day or not re.fullmatch("[0-9a-f]{64}", selection_id):
         raise ValueError("対象日または選出IDが不正です")
     m = read(root / "summary-selections" / day / (selection_id + ".json"))
@@ -53,16 +53,38 @@ def build(root, day, selection_id):
     if (signature != selection_id or m["selection_id"] != signature or m["digest_date"] != day
             or len(m["selected"]) > 10):
         raise ValueError("選出記録に不整合があります")
-    cfg = json.loads(CONFIG.read_text())
-    rows = []
     seen = set()
     for position, target in enumerate(m["selected"], 1):
         base = target["arxiv_id"]
         if base in seen or position != target["position"] or target["key"] != base + "v1" or target["version"] != 1:
             raise ValueError("選出版または順序が不正です")
         seen.add(base)
+    return m
+
+
+def selected_review(root, target):
+    rk, req = target["review_key"], target["review_request"]
+    if not re.fullmatch("[a-f0-9]{64}", rk) or not re.fullmatch("[a-f0-9]{32}", req):
+        raise ValueError("不正な評価参照")
+    saved = read(root / "research-review-attempts" / rk / (req + ".json"))
+    review = saved["result"]
+    if (saved["status"], saved["cache_key"], saved["request_id"], saved["key"], review["arxiv_id"], review["version"]) != (
+            "evaluated", rk, req, target["key"], target["arxiv_id"], 1):
+        raise ValueError("評価の帰属が一致しません")
+    return review
+
+
+def build(root, day, selection_id, *, keys=None):
+    m = load_selection(root, day, selection_id)
+    if keys is not None:
+        # 一部だけが送信計画に固定された旧選出から、対象外になった論文を再掲しない。
+        m["selected"] = [p for p in m["selected"] if p["key"] in keys]
+    cfg = json.loads(CONFIG.read_text())
+    rows = []
+    for target in m["selected"]:
+        base = target["arxiv_id"]
         entry = read(paper_path(root, base))["versions"]["1"]
-        row = dict(base=base, key=target["key"], position=position, messages=[])
+        row = dict(base=base, key=target["key"], position=target["position"], messages=[])
         rows.append(row)
         row["reason"] = entry.get("summary_failure") or entry["summary_status"]
         if entry["summary_status"] != "complete":
@@ -76,14 +98,8 @@ def build(root, day, selection_id):
                 or item["version"] != target["version"] or not reusable(entry, item, cfg, grade)):
             row["reason"] = "summary_contract_mismatch"
             continue
-        rk, req = target["review_key"], target["review_request"]
-        if not re.fullmatch("[a-f0-9]{64}", rk) or not re.fullmatch("[a-f0-9]{32}", req):
-            raise ValueError("不正な評価参照")
-        saved = read(root / "research-review-attempts" / rk / (req + ".json"))
-        review = saved["result"]
-        if (saved["status"], saved["cache_key"], saved["request_id"], saved["key"], review["arxiv_id"], review["version"]) != (
-                "evaluated", rk, req, row["key"], base, 1):
-            raise ValueError("評価の帰属が一致しません")
+        review = selected_review(root, target)
+        req = target["review_request"]
         row.update(reason="ready", review_request=req, summary_request=entry["summary_result"]["request_id"])
         row["messages"] = messages("", target, entry["summary_result"]["content"], review)
     # 観測データの固定コミットでの累積保存数。対象日の新着数とは区別する。
