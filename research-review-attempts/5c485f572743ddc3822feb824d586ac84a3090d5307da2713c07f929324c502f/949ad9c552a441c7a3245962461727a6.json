@@ -1,0 +1,139 @@
+{
+  "arxiv_id": "2612.23839",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "5c485f572743ddc3822feb824d586ac84a3090d5307da2713c07f929324c502f",
+  "comparison_key": "50ea0c1a0da822af312741f8543ddf942c66bca31af760c30ef3123e68a04fd5",
+  "data_commit": "ab0910e95e1720dda45782ffb062acde5b71cadd",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-23T03:08:15.900547+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "51516a9702940f2e9701969df685e9e36520760ed6e1ffe0e4f880eb99df0571",
+  "issues": [],
+  "key": "2612.23839v1",
+  "legacy_input_hash": "428775e1da8e33776f68c4a21bab0452044031e6f8cbcc6e857a77d0bb1665a2",
+  "legacy_key": "9f7819e2362f2fab22aa5151330251ad64eba2a8175c9f81b7aafde421de3e49",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23839",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T03:07:52.630546+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On the relative Morrison-Kawamata cone conjecture (III): fundamental domains for degenerate cones",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "949ad9c552a441c7a3245962461727a6",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.23839",
+    "evidence_spans": [
+      {
+        "end": 106,
+        "id": 1,
+        "start": 0,
+        "text": "We study rational polyhedral fundamental domains under group actions on possibly degenerate convex cones. "
+      },
+      {
+        "end": 230,
+        "id": 2,
+        "start": 106,
+        "text": "We prove that cones of polyhedral type still admit rational polyhedral fundamental domains under some additional structure. "
+      },
+      {
+        "end": 366,
+        "id": 3,
+        "start": 230,
+        "text": "This structure is verified for the effective and movable cones of klt Calabi-Yau fibrations and of Morrison-Kawamata dream fiber spaces."
+      }
+    ],
+    "inference": "Calabi-Yau多様体のモライ理論や双有理幾何学における錐の構造解析は、代数多様体の分類理論に寄与する可能性がある。",
+    "rationale": "Calabi-Yauファイブレーションやモーショングラフ錐に関するMorrison-Kawamata錐予想の相対版を扱っており、代数幾何学的な双有理幾何と関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "極小モデルプログラムにおける具体的応用範囲"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
