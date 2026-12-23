@@ -1,0 +1,177 @@
+{
+  "arxiv_id": "2612.36476",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "f9665ad022dac4ee7d4fad8438f218f5c15ac7ab9e05730d7e1da7d6aa7b78b3",
+  "comparison_key": "f551a3a1f0bee00efd01d922df4ff9716827a6a0037ccc21a5c8b2089238ecad",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T22:59:52.842611+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "e8ef4cbcd3fab54bbe429e3231c6016c1662ef19195aa9638ce8c0d98c7abb72",
+  "issues": [],
+  "key": "2612.36476v1",
+  "legacy_input_hash": "96606f1c81cfeac410217b1e73033b67a452a903e743f883c6fc4c7580ee5abe",
+  "legacy_key": "af4da32936c11d275d564ab6163eb741a5cedafc241b370b3ea2f27827dad1a4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36476",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Uniform Lifting of Points on Local Models with Prescribed Residue Fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "a560b086797241fabdb49b72fb5487c9",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        9
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        8
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        5,
+        8
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        9
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.36476",
+    "evidence_spans": [
+      {
+        "end": 130,
+        "id": 1,
+        "start": 0,
+        "text": "We study the lifting of points in the special fibers of local models of Shimura varieties without extending their residue fields. "
+      },
+      {
+        "end": 282,
+        "id": 2,
+        "start": 130,
+        "text": "For each generalized Pappas--Zhu local model attached to a split connected reductive group, we prove the existence of a uniform ramification bound $N$. "
+      },
+      {
+        "end": 499,
+        "id": 3,
+        "start": 282,
+        "text": "For every finite extension $k$ of the base residue field, every $k$-point of the special fiber lifts over every complete DVR extending the base DVR with residue field $k$ and relative ramification index at least $N$. "
+      },
+      {
+        "end": 778,
+        "id": 5,
+        "start": 653,
+        "text": "At Iwahori level, the strand and Grassmann necklace constructions give explicit lifts of the standard orbit representatives. "
+      },
+      {
+        "end": 973,
+        "id": 7,
+        "start": 854,
+        "text": "In particular, the Grassmann necklace construction shows that $N=n$ and $N=2g$ suffice in the two cases, respectively. "
+      },
+      {
+        "end": 1076,
+        "id": 8,
+        "start": 973,
+        "text": "The third method uses curves in the special fiber and establishes the general uniform lifting theorem. "
+      },
+      {
+        "end": 1224,
+        "id": 9,
+        "start": 1076,
+        "text": "Via the local model diagram, these results also yield lifts with unchanged residue fields on the corresponding integral models of Shimura varieties."
+      }
+    ],
+    "inference": "局所モデルおよびShimura多様体の積分モデルの幾何学的性質は、p進ホッジ理論やp進コホモロジーの幾何学的基盤と深く結びついている。",
+    "rationale": "Shimuralの局所モデルにおける点の持ち上げと分岐束縛を研究し、整数モデル上の結果を導いている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

@@ -1,7 +1,172 @@
 {
+  "arxiv_id": "2612.37126",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "9158417ff157c4e394ce04a84e076b4a53fdd8cb4f566c75f44bbdd7ec2ff446",
+  "comparison_key": "16f05c0f10c6e48486ce5c77c1d948f057dd75b2225c2136afda9279a45a4129",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
   "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T22:59:52.842611+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "2d84ad0c5c856118b69a2e2dc49fd681cc7d1452ad86a7405a02976918268641",
+  "issues": [],
+  "key": "2612.37126v1",
+  "legacy_input_hash": "8f6909acadaeb1bc5dbb421bb9f6149421a0f79030b7e880f3b6ca427de02ae1",
+  "legacy_key": "230d95e9e499d9ded55c7508e5323c11cb03ec6b8983b7a3c76319a07b8f03e1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.37126",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "title",
+        "points": 80,
+        "terms": [
+          "galois representations"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations",
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Lifting mod $p$ Galois representations over global fields with prescribed ramification",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "a560b086797241fabdb49b72fb5487c9",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.37126",
+    "evidence_spans": [
+      {
+        "end": 349,
+        "id": 2,
+        "start": 49,
+        "text": "In this paper, we investigate the characteristic zero lifting problem for continuous representations $\\overline{\\rho} : G_{K,S} \\to \\mathrm{GL}_n(k)$ over a global field $K$ and any set $S$ of primes of $K$, where $G_{K,S}$ is the Galois group of the maximal extension of $K$ unramified outside $S$. "
+      },
+      {
+        "end": 529,
+        "id": 3,
+        "start": 349,
+        "text": "Motivated by dimension conjectures for Galois deformation rings over number fields and a conjecture of de Jong over function fields, we propose a comprehensive lifting conjecture. "
+      },
+      {
+        "end": 951,
+        "id": 4,
+        "start": 529,
+        "text": "We show that this conjecture follows from these conjectures and establish it in several cases, including over global function fields of characteristic different from $p$ for odd $p$, for $n\\leq2$, or for odd $n$ when $k\\neq\\mathbb{F}_2$ and the residual image contains $\\mathrm{SL}_n(k)$, as well as for totally odd two-dimensional representations over totally real number fields, excluding the exceptional case at $p=5$. "
+      },
+      {
+        "end": 1119,
+        "id": 5,
+        "start": 951,
+        "text": "Moreover, we provide counterexamples showing the necessity of our hypotheses, namely semisimplicity, the choice of $S$, and ramified extensions of the coefficient ring."
+      }
+    ],
+    "inference": "ガロア表現の変形環や持ち上げ問題は、ガロア表現や代数的数論の中核をなす。",
+    "rationale": "大域体上のmod pガロア表現の標数ゼロへの持ち上げ問題を扱い、新しい包括的予想を提案して特定の場合を証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
