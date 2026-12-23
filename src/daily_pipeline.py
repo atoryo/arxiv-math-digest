@@ -4,6 +4,7 @@ import argparse
 import json
 import os
 import shutil
+import subprocess
 import time as clock
 import uuid
 from collections import Counter
@@ -32,6 +33,21 @@ JST = ZoneInfo("Asia/Tokyo")
 DAY = timedelta(days=1)
 RETRY_DAYS = 7
 HEADROOM = 20
+TRANSIENT_ERRORS = {"http_503", "http_504", "transport_error"}
+
+
+class HistoryError(RuntimeError):
+    """履歴の読み取り・予約・確定に失敗して処理を中断した。"""
+
+
+def exit_code(report):
+    if report.get("phase") == "plan":
+        return int(report["outcome"] == "interrupted")
+    failures = {"delivery_stopped", "review_stopped", "summary_stopped", "budget_limited",
+                "transient_stopped", "summary_deadline", "stage_error", "missed_deadline",
+                "delivery_unknown", "notice_unknown", "notice_failed", "reservation_pending",
+                "delivery_failed"}
+    return int(bool(failures.intersection(report.get("signals", []))))
 
 
 def window(day):
@@ -374,7 +390,9 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
                          transaction=lambda code, dry, fn: (snapshot if dry else transaction)(fn),
                          selection=group, max_papers=len(targets),
                          max_seconds=int(summary_seconds), result_report=stats)
-        except summarize.Blocked:
+        except summarize.Blocked as exc:
+            if stats.get("unconfirmed"):
+                raise HistoryError from exc
             stats.update(stop="summary_blocked")
             stats.setdefault("reservations", 0)
         summary_seconds -= clock.monotonic() - started
@@ -388,8 +406,8 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
             report["signals"].append("budget_limited")
         else:
             report["signals"].append("summary_stopped")
-            if reason in ("http_503", "http_504", "transport_error"):
-                report["signals"].append("transient_hold")
+            if reason in TRANSIENT_ERRORS:
+                report["signals"].extend(["transient_stopped", "transient_hold"])
         return False
 
     if live:
@@ -425,15 +443,18 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
             report["signals"].append("evaluation_incomplete")
         stop = review["stop"]
         if stop.startswith("履歴の予約・保存"):
-            raise RuntimeError("評価履歴の整合性を確認してください")
+            raise HistoryError("評価履歴の整合性を確認してください")
         headroom = stop == "日次または単発利用上限"
         if headroom:
             report["signals"].append("budget_limited")
         elif stop not in ("completed", "completed_with_failures", "plan"):
             report["signals"].append("review_stopped")
-        if (stop in ("http_503", "http_504", "transport_error")
-                or any(r.get("reason") in ("http_503", "http_504") for r in report["review_outstanding"].values())):
+        if stop in TRANSIENT_ERRORS:
+            report["signals"].append("transient_stopped")
+        if any(r["reason"] in TRANSIENT_ERRORS for r in report["review_outstanding"].values()):
             report["signals"].append("transient_hold")
+        if review["status"].get("reserved"):
+            report["signals"].append("reservation_pending")
 
         def select_groups(root):
             new = selected_summaries.selection(data, root, commit, git(root, "rev-parse", "HEAD"),
@@ -465,13 +486,17 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
         for p in summary["papers"]:
             if p["last_status"] == "failed":
                 counts["summary_failed"] += 1
-            if p["status"].startswith("transient_"):
+            if p["status"] == "reserved":
+                report["signals"].append("reservation_pending")
+            if p["status"].startswith("transient_") or p["failure"] in TRANSIENT_ERRORS:
                 report["signals"].append("transient_hold")
     if counts["summary_complete"] < counts["selected"]:
         report["signals"].append("summary_incomplete")
     delivery = snapshot(lambda root: delivery_status(root, day))
     if delivery.get("unknown"):
         report["signals"].append("delivery_unknown")
+    if delivery.get("failed"):
+        report["signals"].append("delivery_failed")
     counts.update(already_sent=delivery.get("sent", 0), failed=delivery.get("failed", 0))
     def remaining(root):
         path = deliver_digest.path(root, str(day))
@@ -505,8 +530,10 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
     if phase in ("publish", "recover"):
         report["notice"] = daily_notice.notify(transaction, day, report["notice_preview"], send)
         if report["notice"] != "sent":
+            report["outcome"] = "partial"
             report["signals"].append("notice_" + report["notice"])
             report["retryable"] |= report["notice"] == "failed"
+    report["exit_code"] = exit_code(report)
     if live:
         transaction(lambda root: record(root, final=True))
     return report
@@ -549,32 +576,32 @@ def main():
                 day = transaction(lambda root: bind_dispatch(
                     root, os.environ["GITHUB_RUN_ID"], args.phase, args.first_day, now))
         result = pipeline(day, args.phase, snapshot, transaction, now) if day else {"outcome": "not_due"}
-    except Exception:
+    except Exception as exc:
         # 外部例外の本文・認証情報はArtifactへ入れない。中断したattemptは履歴に残る。
         result = dict(day=str(day), phase=args.phase, outcome="interrupted", signals=["stage_error"])
 
+        if isinstance(exc, (HistoryError, OSError, subprocess.CalledProcessError)):
+            result["signals"].append("history_error")
         if day and args.phase in ("publish", "recover"):
             try:
                 result["notice"] = daily_notice.notify(transaction, day, daily_notice.message(result), send_message)
             except Exception:
                 result["notice"] = "storage_unavailable"
 
+    result["exit_code"] = exit_code(result)
     text = json.dumps(result, ensure_ascii=False, indent=2)
     Path("daily-pipeline.json").write_text(text + "\n")
     print(text)
     if summary_path := os.getenv("GITHUB_STEP_SUMMARY"):
         with Path(summary_path).open("a") as summary:
             summary.write(f"## 日次処理 {result.get('day', '')}　{result['outcome']}\n\n")
-            for key in ("signals", "observed", "review_status", "counts", "delivery",
+            for key in ("exit_code", "signals", "observed", "review_status", "counts", "delivery",
+                        "evaluation_requests", "summary_requests", "review_stop", "summary_stops",
+                        "reused_evaluations", "primary_changed", "retryable", "recovery_work",
                         "delivery_pending", "shared_budget"):
                 if key in result:
                     summary.write(f"- {key}　{json.dumps(result[key], ensure_ascii=False)}\n")
-    if args.phase == "plan":
-        return int(result["outcome"] == "interrupted")
-    return int(any(s in result.get("signals", []) for s in (
-        "delivery_stopped", "review_stopped", "summary_stopped", "budget_limited", "transient_hold",
-        "stage_error", "missed_deadline", "delivery_unknown", "notice_unknown", "notice_failed"
-    )))
+    return result["exit_code"]
 
 
 if __name__ == "__main__":
