@@ -44,8 +44,140 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "5b5b0dee40664e9281fa98885b41e273",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.36476",
+          "assumptions": "分割された連結簡約群 (split connected reductive group) に付随する一般化された Pappas--Zhu 局所モデルを仮定する。",
+          "background": "Shimura 多様体の整モデルに対応する局所モデルの特殊ファイバーにおける点の持ち上げについて研究されている。",
+          "concepts": [
+            "Shimura 多様体 (Shimura varieties)",
+            "局所モデル (local models)",
+            "Pappas--Zhu 局所モデル (Pappas--Zhu local models)",
+            "分岐 (ramification)",
+            "Grassmann necklace 構築"
+          ],
+          "conclusions": "任意の $k$-点が、剰余体 $k$ を持ち相対分岐指数が $N$ 以上である基底 DVR を拡張するすべての完全 DVR 上で持ち上がる。",
+          "japanese_title": "規定された剰余体を伴う局所モデル上の点の均一リフティング",
+          "main_results": "一般化された Pappas--Zhu 局所モデルに対して一様な分岐の限界 $N$ の存在を証明し、任意の有限拡張 $k$ に対して $k$-点が適切な条件を満たす完全 DVR 上で持ち上げられることを示した。また、特定のモデルに対して具体的な構成や曲線を用いた証明を与えた。",
+          "methods": "Iwahori レベルでの strand 構築および Grassmann necklace 構築、特殊ファイバー内の曲線を用いた手法 (local model diagram を経由する)。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$N$",
+                "offset": 277
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$k$",
+                "offset": 309
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$k$",
+                "offset": 346
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$k$",
+                "offset": 449
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$N$",
+                "offset": 494
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{GL}_n$",
+                "offset": 543
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{GSp}_{2g}$",
+                "offset": 591
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb Z_p$",
+                "offset": 616
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$N=n$",
+                "offset": 916
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$N=2g$",
+                "offset": 926
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_008]]",
+              "[[MATH_TOKEN_1_009]]",
+              "[[MATH_TOKEN_1_010]]"
+            ]
+          },
+          "question": "剰余体を拡張することなく、局所モデルの特殊ファイバーの点をどのように持ち上げられるか、また一様な分岐の限界はどのように得られるか。",
+          "results": [
+            {
+              "assumptions": [
+                "分割された連結簡約群に付随する一般化された Pappas--Zhu 局所モデル",
+                "基底剰余体の任意の有限拡張 $k$"
+              ],
+              "conclusion": "すべての $k$-点は、剰余体 $k$ を持ち相対分岐指数が $N$ 以上である基底 DVR を拡張するすべての完全 DVR 上で持ち上がる。",
+              "evidence": "For each generalized Pappas--Zhu local model attached to a split connected reductive group, we prove the existence of a uniform ramification bound $N$. For every finite extension $k$ of the base residue field, every $k$-point of the special fiber lifts over every complete DVR extending the base DVR with residue field $k$ and relative ramification index at least $N$.",
+              "evidence_span": [
+                130,
+                498
+              ],
+              "methods": [
+                "特殊ファイバー内の曲線を使用する第三の方法"
+              ],
+              "name": "一般一様リフティング定理 (general uniform lifting theorem)",
+              "object": "一般化された Pappas--Zhu 局所モデルの特殊ファイバーの点",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "Shimuar 多様体の対応する整モデル上でも剰余体が変わらない持ち上げが得られる。",
+          "subject": "Shimuar 多様体の局所モデルの特殊ファイバーにおける点の持ち上げ (lifting of points in the special fibers of local models of Shimura varieties)",
+          "summary": "本論文では、分割された連結簡約群に付随する一般化された Pappas--Zhu 局所モデルの特殊ファイバーにおける点の持ち上げについて、剰余体を拡張せずに考察している。一様な分岐の限界 $N$ の存在を証明し、任意の有限拡張 $k$ に対して、特殊ファイバーの $k$-点が適切な完全 DVR 上で持ち上げられることを示した。さらに、$\\mathrm{GL}_n$ に対する標準 minuscule 局所モデルや $\\mathrm{GSp}_{2g}$ に対する Siegel 局所モデルに対して、Iwahori レベルでの具体的な構成や特殊ファイバー内の曲線を用いた複数の証明を与えている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "b1d95c630ab2059c3235b3cf9218f980a9773f04332a471e4d4e17ed4761cf94",
+        "generated_at": "2026-12-23T23:55:09.906898+00:00",
+        "input_contract_hash": "eb9f8b415efc9556d15397d3655196972daec065a253ebd833c4747890d1f113",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "5b5b0dee40664e9281fa98885b41e273",
+        "request_tokens": {
+          "candidates_token_count": 1071,
+          "prompt_token_count": 1009,
+          "thoughts_token_count": null,
+          "total_token_count": 2080
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
