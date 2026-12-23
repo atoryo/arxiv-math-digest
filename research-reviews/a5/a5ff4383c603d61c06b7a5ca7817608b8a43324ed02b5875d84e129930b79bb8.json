@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.36249",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a5ff4383c603d61c06b7a5ca7817608b8a43324ed02b5875d84e129930b79bb8",
+  "comparison_key": "025c40b8364ace883f33e2fc215eb69403497232e2d8f501315aba28690a880c",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
   "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:01:04.255771+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "edb981e002b4f117920efdd4e7bab963a98118071a05ee13340ec1cf8e992d5c",
+  "issues": [],
+  "key": "2612.36249v1",
+  "legacy_input_hash": "4c9b3cb51a1a1df734b0f08923de46f52a02686dcae569d6d25d82d05d88e67d",
+  "legacy_key": "5e60a104922df06f9e5ac39dd70b6af23ecf1c504d3ba47e11ced1b6088f6415",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36249",
+    "categories": [
+      "hep-ph",
+      "hep-th",
+      "math.NT"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Arithmetic Structure of Type IIB Flux Vacua: Complex Multiplication, Hecke Correspondences and Farey Structures",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "ca129ed31cc8480aad3fcd9905e7528f",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.36249",
+    "evidence_spans": [
+      {
+        "end": 392,
+        "id": 3,
+        "start": 195,
+        "text": "For $W=0$, the stabilized values of the complex structure modulus and axio-dilaton are related by a M\\\"obius transformation and they belong to the imaginary quadratic field $\\mathbb{Q}(\\sqrt{D})$. "
+      },
+      {
+        "end": 560,
+        "id": 5,
+        "start": 478,
+        "text": "The vacua with the same discriminant $D$ are related by the Hecke correspondence. "
+      }
+    ],
+    "inference": "虚二次体やHecke対応の出現は代数的整数論・数論的幾何学と共通するが、物理的文脈での応用が中心。",
+    "rationale": "虚二次体や複素乗法、Hecke対応といった数論的対象が現れるが、主目的は弦理論におけるフラックス・コンパクト化とモジュライ安定化である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "物理的モジュライ安定化と数論的L関数の具体的な接続"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

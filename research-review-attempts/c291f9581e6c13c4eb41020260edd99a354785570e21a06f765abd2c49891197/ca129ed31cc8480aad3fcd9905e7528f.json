@@ -1,0 +1,148 @@
+{
+  "arxiv_id": "2612.36175",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "c291f9581e6c13c4eb41020260edd99a354785570e21a06f765abd2c49891197",
+  "comparison_key": "0db2a3fb0d7635c03a80a0b14230552dc4c2989c40e798bfc2156c05bb9eb97f",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:01:04.255771+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "fdd2d98c704e6edfcc50710120238c1dc540c30fc0c1dcef4255850b62f74195",
+  "issues": [],
+  "key": "2612.36175v1",
+  "legacy_input_hash": "8af507115d9c466d77c15a96b880fbc9b4577e80fe1417138794184f6855ec94",
+  "legacy_key": "076ae85836c4c2aced6ec6f822b1800a606a35ce1ed307c75cdf57fd832dd699",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36175",
+    "categories": [
+      "math.AG",
+      "math.GR",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Recovering plane trees from quasiplatonic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ca129ed31cc8480aad3fcd9905e7528f",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        7
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        7
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.36175",
+    "evidence_spans": [
+      {
+        "end": 82,
+        "id": 1,
+        "start": 0,
+        "text": "Given a number field $K$, we construct a plane tree $T$ with field of moduli $K$. "
+      },
+      {
+        "end": 816,
+        "id": 7,
+        "start": 685,
+        "text": "We also show that the field of moduli of a regular dessin of genus $g>1$ has degree at most $14(g-1)$, a bound linear in the genus."
+      }
+    ],
+    "inference": "dessin d'enfantや曲線のモジュライの体に関する結果であり、アルゴンヌ的・算術的幾何学の文脈に接続可能だが本質的ではない。",
+    "rationale": "数論の代数的側面として数体やガロア共役、Dessin d'enfantを扱うが、p進コホモロジーやモチーフとの直接的な接点は薄く、数論的幾何学の一般的な背景に留まる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "数論的モチーフとの具体的な関連性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
