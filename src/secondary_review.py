@@ -69,6 +69,21 @@ def contract(cfg):
     return METHOD_VERSION, PROMPT, SYSTEM, Output
 
 
+def cache_identity(profile, cfg, model):
+    method, prompt, instruction, schema = contract(cfg)
+    contract_hash = digest(
+        [
+            instruction,
+            schema.model_json_schema(),
+            model_interests(profile),
+            cfg["output_tokens_per_paper"],
+        ]
+    )
+    if method == independent.METHOD:
+        contract_hash = digest([contract_hash, independent.VALIDATION])
+    return [digest(profile), method, SEGMENT_VERSION, prompt, model, contract_hash]
+
+
 def candidates(root, profile, cfg, commit, model, target_ids=()):
     ranks = [cfg["ranks"][k] for k in ("S+", "S", "A", "B", "C")]
     if not (100 >= ranks[0] > ranks[1] > ranks[2] > ranks[3] > ranks[4] == 0):
@@ -79,7 +94,7 @@ def candidates(root, profile, cfg, commit, model, target_ids=()):
         and min(cfg["sample_size"], cfg["delivery_limit"]) >= 0
     ):
         raise ValueError("件数または出力設定が不正です")
-    method, prompt, instruction, schema = contract(cfg)
+    method, prompt, _, _ = contract(cfg)
     first = screen(root, profile, commit)
     rows, pool = [], []
     context = dict(
@@ -141,16 +156,7 @@ def candidates(root, profile, cfg, commit, model, target_ids=()):
             cfg.get("legacy_output_budget", cfg["output_tokens_per_paper"]),
         ]
     )
-    contract_hash = digest(
-        [
-            instruction,
-            schema.model_json_schema(),
-            model_interests(profile),
-            cfg["output_tokens_per_paper"],
-        ]
-    )
-    if method == independent.METHOD:
-        contract_hash = digest([contract_hash, independent.VALIDATION])
+    identity = cache_identity(profile, cfg, model)
     for row in rows:
         if method == independent.METHOD:
             row["validation_version"] = independent.VALIDATION
@@ -174,7 +180,6 @@ def candidates(root, profile, cfg, commit, model, target_ids=()):
             sources[row["key"]] = source
             row["segment_version"] = SEGMENT_VERSION
             row["input_hash"] = digest(source)
-            identity = [context["profile_hash"], method, SEGMENT_VERSION, prompt, model, contract_hash]
             row["cache_key"] = digest([row["input_hash"], *identity])
             if method == independent.METHOD and source["primary_category"] is not None:
                 # 補完前の評価があったかを診断するためだけの参照。入力は同一ではない。

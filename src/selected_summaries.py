@@ -17,12 +17,12 @@ from history_branch import git, update
 from math_quality import QualityError, prepare
 from research_screen import PROFILE
 from review_sample import REGRESSION
-from secondary_review import CONFIG as REVIEW, candidates
+from secondary_review import CONFIG as REVIEW, cache_identity, candidates, digest
 from summary_transient import retry_history
 from summarize import SMOKE_MODEL, execute, selected_state
 
 
-def selection(data, reviews, data_commit, review_commit, digest_date, cfg, ids=()):
+def selection(data, reviews, data_commit, review_commit, digest_date, cfg, ids=(), *, previous=None):
     """現契約のキャッシュを読み、未評価・失敗に点数を与えず日別経路を適用する。"""
     profile = json.loads(PROFILE.read_text())
     settings = json.loads(REVIEW.read_text())
@@ -31,7 +31,7 @@ def selection(data, reviews, data_commit, review_commit, digest_date, cfg, ids=(
         legacy_output_budget=settings["output_tokens_per_paper"],
         output_tokens_per_paper=settings["independent_output_tokens_per_paper"],
     )
-    rows, _ = candidates(data, profile, settings, data_commit, SMOKE_MODEL, ids)
+    rows, sources = candidates(data, profile, settings, data_commit, SMOKE_MODEL, ids)
     wanted = set(ids)
     if wanted - {row["key"] for row in rows}:
         raise ValueError("対象母集団に存在しない版付きIDです")
@@ -69,7 +69,50 @@ def selection(data, reviews, data_commit, review_commit, digest_date, cfg, ids=(
         selected=[target(k) | {"position": n} for n, k in enumerate(preview["delivery"], 1)],
         carryover=[target(k) for k in preview["carryover"]],
     )
-    return manifest | {"selection_id": summary_inputs.fingerprint(manifest)}
+    if previous is None:
+        return manifest | {"selection_id": summary_inputs.fingerprint(manifest)}
+
+    # 採点結果は現在の経路判定だけで決める。旧選出の要約入力は別に照合する。
+    identity = cache_identity(profile, settings, SMOKE_MODEL)
+    selected = {p["key"]: p for p in manifest["selected"]}
+    fallback, holds = [], {}
+    for group in previous:
+        keep = []
+        for paper in group["selected"]:
+            key = paper["key"]
+            row = indexed.get(key)
+            if row and row["status"] == "evaluated" and key not in selected:
+                continue
+            reason = None
+            if not row or key not in sources:
+                reason = "missing_input"
+            else:
+                frozen = paper["source"]
+                primary = frozen["primary_category"]
+                original = dict(sources[key], primary_category=primary)
+                meta = read(paper_path(data, paper["arxiv_id"]))["versions"][str(paper["version"])]["metadata"]
+                if dict(summary_inputs.source(meta, cfg), primary_category=primary) != frozen:
+                    reason = "source_changed"
+                elif (primary is not None and primary != meta.get("primary_category")
+                      and selected_state(reviews, cfg, paper)[0] != "reused"):
+                    # 既知の主カテゴリの訂正は補完とは区別する。既存の完成要約のみ照合可能。
+                    reason = "source_changed"
+                elif group["policy_version"] != manifest["policy_version"]:
+                    reason = "contract_changed"
+                elif paper["review_key"] not in (row["cache_key"], digest([digest(original), *identity])):
+                    reason = "contract_changed"
+            if key in selected:
+                # 再選出時も、先行して完成した要約は固定入力のまま利用。採点参照・順位は現行。
+                if (not reason and selected[key]["source"] != frozen
+                        and selected_state(reviews, cfg, paper)[0] == "reused"):
+                    selected[key]["source"] = frozen
+            elif reason:
+                holds[key] = dict(reason=reason, selection_id=group["selection_id"])
+            else:
+                keep.append(paper)
+        if keep:
+            fallback.append(dict(group, selected=keep))
+    return manifest | {"selection_id": summary_inputs.fingerprint(manifest)}, fallback, holds
 
 
 def inspect(root, manifest, cfg, now=None):

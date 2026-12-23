@@ -313,3 +313,213 @@ class RecoveryTests(DailyFixture):
         with self.assertRaises(ValueError):
             self.run_phase("prepare")
         self.assertFalse(self.calls)
+
+    def update_metadata(self, **changes):
+        for path in (self.root / "papers").glob("*/*.json"):
+            doc = read(path)
+            doc["versions"]["1"]["metadata"].update(changes)
+            write(path, doc)
+        self.commit()
+
+    def supplemented(self):
+        for n in range(1, 5):
+            self.paper(n)
+        self.update_metadata(primary_category=None)
+        report = self.run_phase("prepare", fail_at=2)
+        self.assertEqual(report["counts"]["selected"], 2)
+        self.update_metadata(primary_category="math.AG")
+        self.now += timedelta(minutes=57)
+        return report["selections"][0]
+
+    def scan(self):
+        scan = {}
+        self.assertEqual(dp.choose_day(self.root, "recover", DAY, self.now, scan), DAY)
+        return scan[str(DAY)]
+
+    def test_r1_01_second_prepare_summary_503(self):
+        original = self.supplemented()
+        second = self.run_phase("prepare", summary_error=True)
+        self.assertEqual(second["counts"]["selected"], 2)
+        self.assertEqual(dp.state(self.root, DAY)["prepared"], [original])
+        self.assertEqual(second["summary_stops"], ["http_503"])
+        self.assertEqual(second["evaluation_requests"], 0)
+        self.now = END
+        self.assertEqual(self.run_phase("publish")["counts"]["selected"], 2)
+        self.assertFalse(self.calls)
+        self.now += timedelta(hours=2)
+        report = self.run_phase("recover", fail_at=1)
+        self.assertEqual([k for k, _ in self.calls], ["summary", "summary", "review"])
+        self.assertEqual(report["delivery"], {"sent": 2})
+        self.assertEqual(report["review_stop"], "http_503")
+        self.assertEqual(report["reused_evaluations"], 0)
+
+    def test_r1_02_publish_without_second_prepare(self):
+        original = self.supplemented()
+        self.now = END
+        report = self.run_phase("publish")
+        self.assertEqual(report["selections"], [original])
+        self.assertFalse(self.calls)
+        self.assertEqual(self.scan(), {"review": 4, "summary": 2})
+        self.now += timedelta(hours=2)
+        report = self.run_phase("recover", fail_at=1)
+        self.assertEqual(report["delivery"], {"sent": 2})
+        self.assertEqual(self.calls[0][0], "summary")
+
+    def test_r1_03_cooldown_retains_both(self):
+        self.supplemented()
+        self.run_phase("prepare", summary_error=True)
+        self.now += timedelta(minutes=59)
+        report = self.run_phase("publish")
+        self.assertEqual(report["delivery_pending"], 2)
+        self.assertEqual(self.scan(), {"summary": 1, "cooldown": 1, "review": 4})
+        self.run_phase("recover", fail_at=1)
+        self.assertEqual(self.calls[0], ("summary", "2612.00002"))
+        self.assertEqual(len(self.calls), 2)
+
+    def test_r1_04_exact_cooldown_boundary(self):
+        self.supplemented()
+        self.run_phase("prepare", summary_error=True)
+        self.now += timedelta(minutes=60)
+        self.run_phase("publish")
+        self.assertEqual(self.scan()["summary"], 2)
+        report = self.run_phase("recover", fail_at=1)
+        self.assertEqual(report["summary_requests"], 2)
+        self.assertEqual(report["delivery"], {"sent": 2})
+
+    def test_r1_05_changed_title_or_abstract(self):
+        original = self.supplemented()
+        self.now = END
+        for change in [dict(title="Changed"), dict(title="A curve", abstract="Changed.")]:
+            self.update_metadata(**change)
+            report = self.run_phase("publish")
+            self.assertEqual(report["counts"]["selected"], 0)
+            self.assertEqual(len(report["selection_holds"]), 2)
+            for item in report["selection_holds"].values():
+                self.assertEqual(item, dict(selection_id=original, reason="source_changed"))
+            self.assertNotIn("summary", self.scan())
+        self.run_phase("recover", fail_at=1)
+        self.assertEqual([k for k, _ in self.calls], ["review"])
+        self.assertFalse(self.paper_calls())
+
+    def test_r1_06_new_scores_exclude_previous_selection(self):
+        from test_independent_review import scored
+        self.supplemented()
+        self.now = END
+        self.run_phase("publish")
+        def below_threshold(model, payload):
+            return json.dumps(dict(papers=[scored(p["arxiv_id"], R=10, F=10, I=10, L=10)
+                                           for p in json.loads(payload)["papers"]])), {}
+        with patch.object(self, "review", side_effect=below_threshold):
+            report = self.run_phase("recover")
+        self.assertEqual(report["review_status"], {"evaluated": 4})
+        self.assertEqual(report["counts"]["selected"], 0)
+        self.assertFalse(self.paper_calls())
+        self.run_phase("recover")
+        self.assertFalse(self.calls)
+        self.assertFalse(self.paper_calls())
+
+    def test_r1_07_current_ranking_precedes_old_at_daily_limit(self):
+        self.supplemented()
+        for n in range(5, 15):
+            self.paper(n)
+        self.commit()
+        # 現在の10件だけの評価を確定し、選出保存直前の状態を作る。
+        tx = lambda fn: fn(self.root)
+        ids = [f"2612.{n:05}v1" for n in range(5, 15)]
+        dp.evaluate_research.run("evaluate", self.root, "fixture", json.loads(dp.PROFILE.read_text()),
+                                 dp.review_settings(), json.loads(dp.GEMINI.read_text()), self.root,
+                                 tx, send=self.review, maximum=10, target_ids=ids)
+        self.now = END
+        report = self.run_phase("publish")
+        self.assertEqual(report["counts"]["selected"], 10)
+        self.assertEqual(report["outstanding"], ids)
+        self.assertEqual(report["route_carryover"], ["2612.00001v1", "2612.00002v1"])
+        self.assertEqual(self.scan()["summary"], 10)
+
+    def test_r1_08_sent_unknown_and_other_owner(self):
+        self.supplemented()
+        self.now = END
+        self.run_phase("publish")
+        self.webhook.side_effect = [None, TimeoutError, None]
+        report = self.run_phase("recover", fail_at=1)
+        self.assertEqual(report["delivery"], {"sent": 1, "unknown": 1})
+        self.webhook.side_effect = None
+        write(dp.deliver_digest.path(self.root, str(DAY-dp.DAY)),
+              dict(papers={"2612.00003": dict(selection_id="other", parts=[dict(status="sent")])}))
+        self.now += timedelta(hours=2)
+        report = self.run_phase("recover")
+        self.assertEqual([v for k, v in self.calls if k == "summary"], ["2612.00004"])
+        self.assertEqual(report["delivery"], {"sent": 2, "unknown": 1})
+        self.assertEqual(len(set(self.paper_calls())), 3)
+        self.assertEqual(len(self.paper_calls()), 3)
+
+    def test_r1_09_published_legacy_prepared_only(self):
+        original = self.supplemented()
+        self.now = END
+        for selections in ([original], []):
+            write(dp.ledger_path(self.root, DAY), dict(day=str(DAY), published=True, retryable=True,
+                  attempts=[], prepared=[original], selections=selections))
+            self.assertEqual(self.scan()["summary"], 2)
+        self.assertEqual(self.run_phase("recover", fail_at=1)["delivery"], {"sent": 2})
+
+    def test_r1_10_scan_matches_execution_and_reselection(self):
+        self.supplemented()
+        self.now = END
+        self.run_phase("publish")
+        planned = self.scan()
+        report = self.run_phase("recover")
+        first_review = next(i for i, (kind, _) in enumerate(self.calls) if kind == "review")
+        self.assertEqual(first_review, planned["summary"])
+        self.assertEqual([v for k, v in self.calls if k == "summary"],
+                         [f"2612.{n:05}" for n in range(1, 5)])
+        self.assertEqual(report["review_status"], {"evaluated": 4})
+        self.assertEqual(report["delivery"], {"sent": 4})
+        self.assertEqual([k for k, _ in self.calls][:3], ["summary", "summary", "review"])
+        self.run_phase("recover")
+        self.assertEqual(len(self.paper_calls()), 4)
+
+    def test_r1_contract_change_holds_old_selection(self):
+        self.supplemented()
+        self.now = END
+        with patch.object(dp.independent_review, "VALIDATION", "new"):
+            report = self.run_phase("publish")
+            self.assertEqual(len(report["selection_holds"]), 2)
+            self.assertNotIn("summary", self.scan())
+            self.run_phase("recover", fail_at=1)
+        self.assertEqual([k for k, _ in self.calls], ["review"])
+
+    def test_r1_partial_delivery_does_not_revive_excluded_sibling(self):
+        from test_independent_review import scored
+        self.supplemented()
+        self.run_phase("prepare", summary_error=True)
+        self.now = END
+        self.run_phase("publish")
+        # 先頭は待機中。後続の1件だけ同一選出から送信する。
+        first = self.run_phase("recover", fail_at=1)
+        self.assertEqual(first["delivery"], {"sent": 1})
+        owner = read(dp.deliver_digest.path(self.root, str(DAY)))["papers"]["2612.00002"]
+        self.now += timedelta(hours=2)
+
+        def below_threshold(model, payload):
+            return json.dumps(dict(papers=[scored(p["arxiv_id"], R=10, F=10, I=10, L=10)
+                                           for p in json.loads(payload)["papers"]])), {}
+
+        with patch.object(self, "review", side_effect=below_threshold):
+            second = self.run_phase("recover")
+        self.assertEqual(second["review_status"], {"evaluated": 4})
+        self.assertEqual(second["counts"]["selected"], 1)
+        self.assertEqual(second["delivery_pending"], 0)
+        self.assertEqual(len(self.paper_calls()), 1)
+        self.assertEqual(read(dp.deliver_digest.path(self.root, str(DAY)))["papers"],
+                         {"2612.00002": owner})
+
+    def test_r1_category_correction_is_not_null_completion(self):
+        self.seed(4)
+        self.update_metadata(primary_category="math.NT")
+        self.now = END
+        report = self.run_phase("publish")
+        self.assertEqual(len(report["selection_holds"]), 2)
+        self.assertIn("selection_held", report["signals"])
+        self.assertNotIn("summary", self.scan())
+        self.run_phase("recover", fail_at=1)
+        self.assertEqual([k for k, _ in self.calls], ["review"])

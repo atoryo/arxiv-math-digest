@@ -191,10 +191,10 @@ def recovery_priority(root, day, saved, now, diagnostics):
                 "plan", data, "recovery", json.loads(PROFILE.read_text()), review_settings(),
                 cfg, root, None, maximum=40, daily_retry_at=now)
             # 評価確定後、選出保存前に中断した場合も最新の選出を復元する。
-            new = selected_summaries.selection(data, root, "recovery", "recovery", str(day), cfg)
-            pending = {r["key"] for r in review["papers"] if r["status"] != "evaluated"}
-            groups, _ = manifests(root, day, new, "plan", pending)
+            groups, _, holds = manifests(root, day, data, "recovery", cfg, "plan")
         work = recovery_work(root, day, groups, review, cfg, now)
+        if holds:
+            work["selection_held"] = len(holds)
     diagnostics[str(day)] = work
     # 初回配信（正常0件を含む）と明確に拒否された状態通知も実行可能。
     notice = not saved.get("published") or (attempts and attempts[-1].get("notice") == "failed")
@@ -276,10 +276,17 @@ def delivery_status(root, day):
     return dict(status)
 
 
-def saved_groups(root, day):
+def saved_groups(root, day, extra=()):
     s = state(root, day)
-    keys = dict.fromkeys(s["selections"] + ([] if s.get("published") else s.get("prepared", [])))
-    return [daily_digest.load_selection(root, str(day), key) for key in keys]
+    keys = dict.fromkeys([*s["selections"], *s.get("prepared", []), *extra])
+    groups = [daily_digest.load_selection(root, str(day), key) for key in keys]
+    held = s.get("selection_holds", {})
+    for key in dict.fromkeys(item["selection_id"] for item in held.values()):
+        if key not in keys:
+            group = daily_digest.load_selection(root, str(day), key)
+            groups.append(dict(group, selected=[p for p in group["selected"]
+                               if held.get(p["key"], {}).get("selection_id") == key]))
+    return groups
 
 
 def pending_targets(root, groups, cfg, attempted):
@@ -293,6 +300,7 @@ def pending_targets(root, groups, cfg, attempted):
         for target, row in zip(group["selected"], summary["papers"], strict=True):
             base = target["arxiv_id"]
             if row["status"] == "pending" and base not in owned and base not in seen and len(seen) < 10:
+                daily_digest.selected_review(root, target)
                 targets.append(target)
                 seen.add(base)
         if targets:
@@ -300,33 +308,53 @@ def pending_targets(root, groups, cfg, attempted):
     return pending
 
 
-def manifests(root, day, new, phase, pending_ids):
-    """送信後の選出ID・順位を維持し、空いた枠にだけ新規候補を追加する。"""
+def persist_selection(root, group):
+    day, key = group["digest_date"], group["selection_id"]
+    if (root / "summary-selections" / day / (key + ".json")).exists():
+        daily_digest.load_selection(root, day, key)
+    else:
+        selected_summaries.persist(root, group)
+
+
+def manifests(root, day, data, commit, cfg, phase):
+    """送信計画を固定し、現行の選出、未確定の旧選出の順に空き枠を割り当てる。"""
     s = state(root, day)
-    existing = list(s["selections"])
-    delivery = deliver_digest.path(root, str(day))
-    if delivery.exists():
-        for paper in read(delivery)["papers"].values():
-            if paper["selection_id"] not in existing:
-                existing.append(paper["selection_id"])
-    groups = [daily_digest.load_selection(root, str(day), key) for key in existing]
-    taken = {p["key"] for group in groups for p in group["selected"]}
-    overflow = [p["key"] for p in new["carryover"] if p["key"] not in taken]
+    path = deliver_digest.path(root, str(day))
+    records = read(path)["papers"] if path.exists() else {}
+    other = {base for file in (root / "deliveries").glob("*.json") if file != path
+             for base in read(file)["papers"]}
+    previous = saved_groups(root, day, (r["selection_id"] for r in records.values()))
+    groups, candidates = [], []
+    taken = set()
+    for source in previous:
+        fixed, free = [], []
+        for paper in source["selected"]:
+            base = paper["arxiv_id"]
+            if base in records:
+                if records[base]["selection_id"] == source["selection_id"]:
+                    fixed.append(paper)
+                    taken.add(paper["key"])
+            elif base not in other:
+                free.append(paper)
+        if fixed:
+            groups.append(dict(source, selected=fixed))
+        if free:
+            candidates.append(dict(source, selected=free))
+    if len(taken) != len(records) or len(taken) > 10:
+        raise HistoryError("送信計画と選出が一致しません")
+
+    new, fallback, holds = selected_summaries.selection(
+        data, root, commit, git(root, "rev-parse", "HEAD"), str(day), cfg,
+        previous=candidates)
+    overflow = [p["key"] for p in new["carryover"]]
     prepared = []
-    # 配信時にAtom補完で評価キーが変化しても、用意済みの版と入力の帰属を保つ。
-    # 新しい採点が確定していれば現在の経路判定を優先する。
-    sources = [new] + [daily_digest.load_selection(root, str(day), key) for key in s.get("prepared", [])
-                       if key not in existing]
-    for index, source in enumerate(sources):
-        eligible = [p for p in source["selected"] if p["key"] not in taken
-                    and (index == 0 or p["key"] in pending_ids)]
-        if index and eligible:
-            cached = selected_summaries.inspect(root, dict(source, selected=eligible),
-                                                json.loads(GEMINI.read_text()))
-            complete = {p["key"] for p in cached["papers"] if p["status"] == "reused"}
-            eligible = [p for p in eligible if p["key"] in complete]
-        slots = max(0, 10 - len(taken))
-        overflow.extend(p["key"] for p in eligible[slots:])
+    for source in [new, *fallback]:
+        eligible = [p for p in source["selected"] if p["key"] not in taken and p["arxiv_id"] not in other]
+        slots = 10 - len(taken)
+        for paper in eligible[slots:]:
+            overflow.append(paper["key"])
+            if source is not new:
+                holds[paper["key"]] = dict(reason="daily_limit", selection_id=source["selection_id"])
         if not eligible[:slots]:
             continue
         wave = {k: v for k, v in source.items() if k not in ("schema_version", "selection_id")}
@@ -336,15 +364,16 @@ def manifests(root, day, new, phase, pending_ids):
         taken.update(p["key"] for p in wave["selected"])
         prepared.append(wave["selection_id"])
         if phase != "plan":
-            selected_summaries.persist(root, wave)
+            persist_selection(root, wave)
     if phase != "plan":
+        s["selection_holds"] = holds
         if phase == "prepare":
             s["prepared"] = prepared
         else:
             s["selections"] = [g["selection_id"] for g in groups]
+            s["prepared"] = []
         write(ledger_path(root, day), s)
-    overflow = sorted(set(overflow) - taken)
-    return groups, overflow
+    return groups, sorted(set(overflow) - taken), holds
 
 
 def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_research.run,
@@ -420,9 +449,6 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
 
     if live:
         transaction(record)
-    if generate:
-        prior = snapshot(lambda root: pending_targets(root, saved_groups(root, day), cfg, attempted))
-        generate = all(summarize_pending(group) for group in prior)
     with TemporaryDirectory() as tmp:
         data = Path(tmp)
 
@@ -435,6 +461,19 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
             report["signals"].append("observation_gap")
         if obs["metadata"].get("incomplete_runs"):
             report["signals"].append("observation_incomplete")
+        if generate:
+            def prior_targets(root):
+                groups, _, _ = manifests(root, day, data, commit, cfg, "plan")
+                pending = pending_targets(root, groups, cfg, attempted)
+                # 予約の参照先には対象を絞る前の署名済み選出を保存する。
+                needed = {g["selection_id"] for g in pending}
+                for group in groups:
+                    if group["selection_id"] in needed:
+                        persist_selection(root, group)
+                return pending
+
+            prior = transaction(prior_targets)
+            generate = all(summarize_pending(group) for group in prior)
         primary = screen(data, profile, commit)
         report.update(screened=primary["evaluated"], primary_passed=primary["selected"])
         review, _ = snapshot(lambda root: evaluate(
@@ -465,11 +504,12 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
             report["signals"].append("reservation_pending")
 
         def select_groups(root):
-            new = selected_summaries.selection(data, root, commit, git(root, "rev-parse", "HEAD"),
-                                              str(day), cfg)
-            return manifests(root, day, new, phase, report["review_outstanding"])
+            return manifests(root, day, data, commit, cfg, phase)
 
-        groups, overflow = (transaction if live else snapshot)(select_groups)
+        groups, overflow, report["selection_holds"] = (transaction if live else snapshot)(select_groups)
+
+    if report["selection_holds"]:
+        report["signals"].append("selection_held")
 
     if generate and (headroom or stop in ("completed", "completed_with_failures")):
         for group in snapshot(lambda root: pending_targets(root, groups, cfg, attempted)):
@@ -483,7 +523,7 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
         key = group["selection_id"]
 
         def digest(root):
-            return daily_digest.build(root, str(day), key)
+            return daily_digest.build(root, str(day), key, keys={p["key"] for p in group["selected"]})
 
         if phase in ("publish", "recover") and "delivery_stopped" not in report["signals"]:
             if not deliver_digest.deliver(transaction, digest, send, lambda _: None, skip_known_unknown=True):
@@ -520,7 +560,8 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
     report["outcome"] = ("partial" if report["signals"] or not obs["closed"]
                          else "with_candidates" if counts["selected"] else "empty")
     report["recovery_work"] = snapshot(lambda root: recovery_work(root, day, groups, review, cfg, now))
-    report["retryable"] = bool(FUTURE_WORK.intersection(report["recovery_work"]))
+    report["retryable"] = (bool(FUTURE_WORK.intersection(report["recovery_work"]))
+                           or any(h["reason"] == "missing_input" for h in report["selection_holds"].values()))
     report["delivery_pending"] = len(outstanding)
     report["failures"] = (review["status"].get("failed", 0) + review["status"].get("system_error", 0)
                           + counts["failed"] + counts["summary_failed"])
@@ -615,7 +656,7 @@ def main():
             summary.write(f"## 日次処理 {result.get('day', '')}　{result['outcome']}\n\n")
             for key in ("exit_code", "signals", "observed", "review_status", "counts", "delivery",
                         "evaluation_requests", "summary_requests", "review_stop", "summary_stops",
-                        "reused_evaluations", "primary_changed", "retryable", "recovery_work", "recovery_scan",
+                        "reused_evaluations", "primary_changed", "selection_holds", "retryable", "recovery_work", "recovery_scan",
                         "delivery_pending", "shared_budget"):
                 if key in result:
                     summary.write(f"- {key}　{json.dumps(result[key], ensure_ascii=False)}\n")

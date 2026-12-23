@@ -62,8 +62,23 @@ def load_selection(root, day, selection_id):
     return m
 
 
-def build(root, day, selection_id):
+def selected_review(root, target):
+    rk, req = target["review_key"], target["review_request"]
+    if not re.fullmatch("[a-f0-9]{64}", rk) or not re.fullmatch("[a-f0-9]{32}", req):
+        raise ValueError("不正な評価参照")
+    saved = read(root / "research-review-attempts" / rk / (req + ".json"))
+    review = saved["result"]
+    if (saved["status"], saved["cache_key"], saved["request_id"], saved["key"], review["arxiv_id"], review["version"]) != (
+            "evaluated", rk, req, target["key"], target["arxiv_id"], 1):
+        raise ValueError("評価の帰属が一致しません")
+    return review
+
+
+def build(root, day, selection_id, *, keys=None):
     m = load_selection(root, day, selection_id)
+    if keys is not None:
+        # 一部だけが送信計画に固定された旧選出から、対象外になった論文を再掲しない。
+        m["selected"] = [p for p in m["selected"] if p["key"] in keys]
     cfg = json.loads(CONFIG.read_text())
     rows = []
     for target in m["selected"]:
@@ -83,14 +98,8 @@ def build(root, day, selection_id):
                 or item["version"] != target["version"] or not reusable(entry, item, cfg, grade)):
             row["reason"] = "summary_contract_mismatch"
             continue
-        rk, req = target["review_key"], target["review_request"]
-        if not re.fullmatch("[a-f0-9]{64}", rk) or not re.fullmatch("[a-f0-9]{32}", req):
-            raise ValueError("不正な評価参照")
-        saved = read(root / "research-review-attempts" / rk / (req + ".json"))
-        review = saved["result"]
-        if (saved["status"], saved["cache_key"], saved["request_id"], saved["key"], review["arxiv_id"], review["version"]) != (
-                "evaluated", rk, req, row["key"], base, 1):
-            raise ValueError("評価の帰属が一致しません")
+        review = selected_review(root, target)
+        req = target["review_request"]
         row.update(reason="ready", review_request=req, summary_request=entry["summary_result"]["request_id"])
         row["messages"] = messages("", target, entry["summary_result"]["content"], review)
     # 観測データの固定コミットでの累積保存数。対象日の新着数とは区別する。

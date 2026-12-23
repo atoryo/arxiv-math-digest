@@ -8,6 +8,7 @@ LABELS = {
     "observation_gap": "観測に欠測・遅延あり",
     "observation_incomplete": "観測後のメタデータ補完・一覧照合が未完了",
     "evaluation_incomplete": "二次評価が未完了",
+    "selection_held": "旧選出の一部を保留（入力・契約・日別枠を確認）",
     "summary_incomplete": "要約が未完了",
     "budget_limited": "API予算不足",
     "transient_hold": "未解消の一時障害あり",
