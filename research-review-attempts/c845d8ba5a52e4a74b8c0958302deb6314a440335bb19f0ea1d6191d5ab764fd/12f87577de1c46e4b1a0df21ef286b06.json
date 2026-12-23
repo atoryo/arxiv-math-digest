@@ -1,0 +1,155 @@
+{
+  "arxiv_id": "2612.35143",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "c845d8ba5a52e4a74b8c0958302deb6314a440335bb19f0ea1d6191d5ab764fd",
+  "comparison_key": "1b96bd0fddee8bb19186d846755e42d26a38e9e279bf39e53b0a08262c86cca8",
+  "data_commit": "1115c8cf2ff4dcf6c681c99f5b25cba7ab90283e",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-23T00:00:21.891030+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "1a779415a4ff80b8d8779066deef8396028988cdd6814deff44e5630bd0bfd69",
+  "issues": [],
+  "key": "2612.35143v1",
+  "legacy_input_hash": "3bfb9d4db137f70c5eccc654d8ca5725d970bbfb7f3b222d90f797a23cdae4b9",
+  "legacy_key": "8e691b5feeedaaa88c4e10740934f444daccb5e2e1b4c1ba52526c406f7ab2ac",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35143",
+    "categories": [
+      "math.AG",
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-22T23:55:29.952709+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Les contributions unipotentes dans la formule des traces d'Arthur",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "12f87577de1c46e4b1a0df21ef286b06",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.35143",
+    "evidence_spans": [
+      {
+        "end": 128,
+        "id": 1,
+        "start": 0,
+        "text": "We make explicit, for each nilpotent orbit, the corresponding contribution in the trace formula for the Lie algebra of $GL(n)$. "
+      },
+      {
+        "end": 367,
+        "id": 2,
+        "start": 128,
+        "text": "In particular, we give a combinatorial expression for all the global coefficients of Arthur's trace formula in terms of logarithmic derivatives of partial Dedekind zeta functions (attached to number fields) evaluated at positive integers. "
+      },
+      {
+        "end": 769,
+        "id": 4,
+        "start": 478,
+        "text": "Moreover, for a large class of functions, called ``almost invariant'', which contains the ``unit functions'', we relate the nilpotent weighted orbital integrals to more accessible distributions, namely certain zeta functions attached to nilpotent orbits and introduced in a previous article."
+      }
+    ],
+    "inference": "保型形式やL関数、数論的幾何学における跡公式の幾何学的側面の主要な未解決問題に貢献するが、P進コホモロジー等との直接の結合は不明。",
+    "rationale": "アーサーの跡公式におけるべき零軌道の寄与を明示し、デデキント・ゼータ関数の対数微分で係数を表現した。数論的幾何学や保型形式に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "GL(n)以外の群への一般化の困難さ"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
