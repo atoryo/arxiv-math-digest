@@ -3,7 +3,7 @@ import json
 import os
 from datetime import datetime, timedelta
 from functools import partial
-from unittest.mock import Mock, patch
+from unittest.mock import patch
 
 from test_daily_pipeline import DailyFixture, DAY, END, START, dp, paper_path, read, write, response
 
@@ -105,7 +105,11 @@ class RecoveryTests(DailyFixture):
             doc["versions"]["1"]["metadata"].update(change)
             write(path, doc)
             self.commit()
-            self.assertEqual(self.run_phase("prepare")["evaluation_requests"], count)
+            report = self.run_phase("prepare")
+            self.assertEqual(report["evaluation_requests"], count)
+            self.assertEqual(report["reused_evaluations"], 1-count)
+            self.assertEqual(report["primary_changed"], ["2612.00001v1"] if
+                             change.get("primary_category") else [])
         with patch.object(dp.independent_review, "VALIDATION", "different"):
             self.assertEqual(self.run_phase("prepare")["evaluation_requests"], 1)
 

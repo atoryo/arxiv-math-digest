@@ -174,17 +174,12 @@ def candidates(root, profile, cfg, commit, model, target_ids=()):
             sources[row["key"]] = source
             row["segment_version"] = SEGMENT_VERSION
             row["input_hash"] = digest(source)
-            row["cache_key"] = digest(
-                [
-                    row["input_hash"],
-                    context["profile_hash"],
-                    method,
-                    SEGMENT_VERSION,
-                    prompt,
-                    model,
-                    contract_hash,
-                ]
-            )
+            identity = [context["profile_hash"], method, SEGMENT_VERSION, prompt, model, contract_hash]
+            row["cache_key"] = digest([row["input_hash"], *identity])
+            if method == independent.METHOD and source["primary_category"] is not None:
+                # 補完前の評価があったかを診断するためだけの参照。入力は同一ではない。
+                previous = digest(dict(source, primary_category=None))
+                row["before_primary_key"] = digest([previous, *identity])
             if method == independent.METHOD:
                 row["comparison_key"] = digest(
                     [

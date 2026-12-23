@@ -42,14 +42,6 @@ def selection(data, reviews, data_commit, review_commit, digest_date, cfg, ids=(
         saved = load_history(reviews, row)
         if saved.get("status") == "evaluated":
             result = saved["result"]
-            if (
-                saved["key"] != row["key"]
-                or result["arxiv_id"] != row["arxiv_id"]
-                or type(result["version"]) is not int
-                or result["version"] != row["version"]
-                or saved["cache_key"] != row["cache_key"]
-            ):
-                raise ValueError("評価履歴の帰属が一致しません")
             row.update(status="evaluated", result=result, request_id=saved["request_id"])
         elif saved:
             row["status"] = saved["status"]
@@ -80,10 +72,10 @@ def selection(data, reviews, data_commit, review_commit, digest_date, cfg, ids=(
     return manifest | {"selection_id": summary_inputs.fingerprint(manifest)}
 
 
-def inspect(root, manifest, cfg):
+def inspect(root, manifest, cfg, now=None):
     """現在の要約履歴を読む。単一論文の初回予約見積もりを共有台帳の利用前に返す。"""
     papers = []
-    now = datetime.now(UTC)
+    now = now or datetime.now(UTC)
     history = retry_history(root, now)
     for target in manifest["selected"]:
         status, item, grade = selected_state(root, cfg, target, now, history)

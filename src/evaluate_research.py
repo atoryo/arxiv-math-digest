@@ -63,6 +63,12 @@ def load_history(root, row):
     if not path.exists():
         return {}
     record = read(path)
+    if record["status"] == "evaluated" and row.get("method_version") == independent.METHOD:
+        result = record["result"]
+        if (record["key"] != row["key"] or record["cache_key"] != row["cache_key"]
+                or result["arxiv_id"] != row["arxiv_id"] or type(result["version"]) is not int
+                or result["version"] != row["version"]):
+            raise ValueError("評価履歴の帰属が一致しません")
     if record["status"] == "reserved":
         event = events(root, record["day"])[record["request_id"]]
         if event["status"] == "released_unknown":
@@ -360,10 +366,16 @@ def run(
     if not new:
         locate_legacy_reviews(lookup, rows, requested)
     todo = []
+    primary_changed = []
     for r in rows:
         if r["status"] == "insufficient":
             continue
         saved = load_history(lookup, r)
+        previous_key = r.pop("before_primary_key", None)
+        if daily_retry_at is not None and not saved and previous_key:
+            old = load_history(lookup, dict(r, cache_key=previous_key))
+            if old.get("status") == "evaluated":
+                primary_changed.append(r["key"])
         if daily_retry_at is not None and saved.get("status") == "system_error":
             # 日次処理の再予約だけを制限する。元の試行と利用量は台帳に残る。
             retryable = (
@@ -469,6 +481,8 @@ def run(
         papers=rows,
         stop=stop,
         usage=usage,
+        reused_evaluations=sum(r["status"] == "evaluated" and bool(r.get("reused")) for r in rows),
+        primary_changed=primary_changed,
         planned_requests=len(groups),
         planned_reserved_input=sum(estimate(packet(g, sources, profile), cfg=cfg) for g in groups),
         run_requests=len(selected),

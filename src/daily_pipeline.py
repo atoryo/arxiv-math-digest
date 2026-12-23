@@ -322,7 +322,9 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
         review, _ = snapshot(lambda root: evaluate(
             "evaluate" if generate else "plan", data, commit, profile, settings, cfg, root,
             transaction, maximum=40, daily_retry_at=now))
-        report.update(review_outstanding={r["key"]: dict(status=r["status"], reason=r.get("reason"))
+        report.update(reused_evaluations=review["reused_evaluations"],
+                      primary_changed=review["primary_changed"],
+                      review_outstanding={r["key"]: dict(status=r["status"], reason=r.get("reason"))
                                           for r in review["papers"] if r["status"] != "evaluated"},
                       review_status=dict(review["status"]), evaluation_requests=review["usage"]["requests"],
                       review_stop=review["stop"], planned_evaluation_requests=review["planned_requests"])
