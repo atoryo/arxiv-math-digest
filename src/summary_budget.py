@@ -59,3 +59,52 @@ def available_in(history, limits, now, tokens):
         if delay > 0 and fits(history, limits, now + timedelta(seconds=delay), tokens):
             return delay
     return None
+
+
+# #39では予約保存開始から送信前判定まで約1.88秒。履歴取得後にも5秒を確保する。
+RESERVATION_MARGIN = 5
+SEND_WINDOW = timedelta(seconds=30)
+EXPIRATIONS = {"execution_deadline", "reservation_age", "clock_reversal", "pacific_boundary"}
+
+
+class ReservationDeferred(Exception):
+    """まだ予約していない。未着手のまま次回に繰り越す。"""
+
+
+def check_start(now, remaining):
+    if remaining < RESERVATION_MARGIN:
+        raise ReservationDeferred("time_deferred")
+    # 予約後30秒未満での送信と、送信時点から30秒先の日付確認の両方を見込む。
+    if day(now + 2 * SEND_WINDOW) != day(now):
+        raise ReservationDeferred("pacific_deferred")
+
+
+def expiration(event, now, remaining):
+    if remaining <= 0:
+        return "execution_deadline"
+    age = now.timestamp() - event["timestamp"]
+    if age < 0:
+        return "clock_reversal"
+    if age >= SEND_WINDOW.total_seconds():
+        return "reservation_age"
+    if str(day(now + SEND_WINDOW)) != event["day"]:
+        return "pacific_boundary"
+    return None
+
+
+def unsent_expiration(event, key, mode, identifier):
+    """確定済みの送信前分岐だけを照合する。旧評価は呼出側で個別試行とも突合する。"""
+    diagnostic = event.get("diagnostic") or {}
+    if not (event.get("status") == "failed" and event.get("mode") == mode
+            and event.get("reason") == diagnostic.get("reason") == "reservation_expired"
+            and diagnostic.get("request_id") == key and identifier in event.get("ids", [])
+            and diagnostic.get("finish_reason", False) is None and diagnostic.get("issues") == []
+            and event.get("tokens") == {} and event.get("finished_at")
+            and diagnostic.get("retry_of") == event.get("retry_of")
+            and event.get("reserved_input", 0) > 0):
+        return False
+    if "request_sent" in event or "expiration_cause" in event or "reservation_version" in event:
+        return (event.get("reservation_version") == 2 and event.get("request_sent") is False
+                and event.get("expiration_cause") in EXPIRATIONS)
+    # 旧コードで確認できた形式は二次評価のみ。要約の旧記録は自動判定しない。
+    return mode == "research_review" and "outcomes" in diagnostic
