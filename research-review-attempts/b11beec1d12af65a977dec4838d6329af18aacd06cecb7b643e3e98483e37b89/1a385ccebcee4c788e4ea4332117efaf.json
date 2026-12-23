@@ -1,0 +1,118 @@
+{
+  "arxiv_id": "2612.24474",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "b11beec1d12af65a977dec4838d6329af18aacd06cecb7b643e3e98483e37b89",
+  "comparison_key": "9e3ded240c4b894d78cfbb42a12580747842ae2e1d598bc0032c598d08c3e9e0",
+  "data_commit": "ab0910e95e1720dda45782ffb062acde5b71cadd",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-23T03:09:45.716333+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "463d9e3adc7a2571716c0ef1e769148c84ba7818a6b71bee75395f401821184e",
+  "issues": [],
+  "key": "2612.24474v1",
+  "legacy_input_hash": "e94ad84697732c947be992ed46ff93474cda0627321bc1ced7e539b669d6c301",
+  "legacy_key": "862d467efe9fe4be4fcec570db08d1f055e53687ed9a90591c5e6d5a65a373d3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.24474",
+    "categories": [
+      "math.MG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T03:07:52.630546+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Degeneracy of certain functionals in the Geometry of Numbers over function fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "1a385ccebcee4c788e4ea4332117efaf",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.24474",
+    "evidence_spans": [
+      {
+        "end": 341,
+        "id": 2,
+        "start": 217,
+        "text": "We prove that in the function field setting, these objects are degenerate and are closely related to the successive minima. "
+      },
+      {
+        "end": 482,
+        "id": 3,
+        "start": 341,
+        "text": "The degeneracy of covering minima in this setting provides a flatness constant only depending on the characteristic of the underlying field. "
+      }
+    ],
+    "inference": null,
+    "rationale": "関数体上の数論幾何・幾何学的数論に関する結果であり、被覆極小等の退化やフラットネス定数について述べているが、登録された中心的なコホモロジー理論やモチーフの枠組みとは直接接続しない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
