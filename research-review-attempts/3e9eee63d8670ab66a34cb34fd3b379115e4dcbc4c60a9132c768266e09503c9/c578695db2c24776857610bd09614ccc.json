@@ -1,0 +1,134 @@
+{
+  "arxiv_id": "2612.23944",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "3e9eee63d8670ab66a34cb34fd3b379115e4dcbc4c60a9132c768266e09503c9",
+  "comparison_key": "9fea6cf81994b4ed25cf4b416fd8b0a5be8d8d7da6563ab327b193751675a202",
+  "data_commit": "ab0910e95e1720dda45782ffb062acde5b71cadd",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-23T03:08:47.827182+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "977a08d23fdf58fc5e83d1df993e96a43eb126765fb1ff2ba8803f1d44419767",
+  "issues": [],
+  "key": "2612.23944v1",
+  "legacy_input_hash": "d8638a450022763508500211501d9a333f2c82b98f7482ee6332d6b4db47011b",
+  "legacy_key": "7e611f71e8cfe6910ccd552b248777cc01440da965243d387ecdde97e87fb81d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23944",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T03:07:52.630546+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Quasi-polynomial tractability of the star discrepancy via Korobov's $p$-sets",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "c578695db2c24776857610bd09614ccc",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.23944",
+    "evidence_spans": [
+      {
+        "end": 139,
+        "id": 1,
+        "start": 0,
+        "text": "We show that Korobov's $p$-sets give an explicit construction for which the (unweighted) star discrepancy is quasi-polynomially tractable. "
+      },
+      {
+        "end": 411,
+        "id": 2,
+        "start": 139,
+        "text": "For every dimension $s$ and every $\\varepsilon\\in(0,1)$ there is a prime $p \\le 4\\exp(50\\,(1+\\log s)(1+\\log \\varepsilon^{-1}))$ such that the $p$-point set $\\mathcal{P}_{p,s}=\\{(\\{n/p\\},\\{n^2/p\\},\\ldots,\\{n^s/p\\}) : 0\\le n<p\\}$ has star discrepancy at most $\\varepsilon$. "
+      },
+      {
+        "end": 569,
+        "id": 3,
+        "start": 411,
+        "text": "The proof combines bounds on the discrepancy of low-dimensional projections, which follow from the Weil bound, with a truncated inclusion-exclusion argument. "
+      }
+    ],
+    "inference": "ヴェイユの評価の利用が含まれるが、主結果は数値積分や不覚評価に関するものであり、中心的な関心領域とは独立している。",
+    "rationale": "コロボフのp集合を用いたスター不覚の準多項式的可撤性を示している。ヴェイユの評価を用いている点を除けば、数論的代数幾何やコホモロジー理論との直接的な接点は見られない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
