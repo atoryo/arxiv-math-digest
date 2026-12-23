@@ -1,0 +1,144 @@
+{
+  "arxiv_id": "2612.36211",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "4fa83222eb8ccd679ef92df9b953955ea346172742caa908c8e1fc4191512462",
+  "comparison_key": "5ca4f594a753b139df5a7fe39a7424ca35044709cbf90f74e6aff7824ca35b2e",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:02:32.226129+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "4fa5dbf2f6e1e19b2731dbb35b983d1fb63b24f36685918aac9861f0bd4b2735",
+  "issues": [],
+  "key": "2612.36211v1",
+  "legacy_input_hash": "553468657f60529a455aa46456666c055bef8f107be00b3762361a143d94c334",
+  "legacy_key": "8b7f6d2e549f378e9a93ee381a91c93396397d38f53c9744a185cd15b228ffd1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36211",
+    "categories": [
+      "math.CO",
+      "math.DS"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Khintchine recurrence along VIP-systems beyond finite generation",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "8f6ec55c7b2d4041b2bf7aa768fe5489",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.36211",
+    "evidence_spans": [
+      {
+        "end": 261,
+        "id": 2,
+        "start": 66,
+        "text": "If the derived group of $v$ is finitely generated, then weak IP-limits along $v$ are orthogonal projections, and Khintchine's recurrence theorem holds along $v$ with IP$^*$ sets of return times. "
+      },
+      {
+        "end": 433,
+        "id": 3,
+        "start": 261,
+        "text": "We show that finite generation can be replaced by the weaker hypothesis that the derived group is minimax, that is, has a finite series with cyclic or quasicyclic factors. "
+      },
+      {
+        "end": 742,
+        "id": 4,
+        "start": 433,
+        "text": "As an application we obtain IP$^*$ Khintchine recurrence for polynomials over every commutative ring whose additive group is minimax, for instance $\\mathcal O_K[1/m]$ for a number field $K$; already over $\\mathbb Z[1/p]$ the systems involved need not have finitely generated derived groups along any IP-ring. "
+      }
+    ],
+    "inference": "環の加法群のミニマックス性を用いて数論的環上での多項式に対する再帰を得ているが、代数的整数論や数論的スキームの核心的構造を直接扱うものではない。",
+    "rationale": "数論的環（数体の局所化など）を例として挙げているが、論文の主内容は力学系およびエルゴード理論におけるKhintchineの再帰定理に関するものであるため、算術幾何学や数論との接点は限定的である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "力学系的手法が数論的なL関数やガロア表現へ応用される視点が示されれば、関心が高まる。",
+    "unknowns": [
+      "VIPシステムのエルゴード理論的結果が代数的整数論の特定の問題にどう結びつくか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
