@@ -33,7 +33,8 @@ JST = ZoneInfo("Asia/Tokyo")
 DAY = timedelta(days=1)
 RETRY_DAYS = 7
 HEADROOM = 20
-TRANSIENT_ERRORS = {"http_503", "http_504", "transport_error"}
+TRANSIENT_ERRORS = {"http_503", "http_504", "transport_error", "api_timeout"}
+DEFERRED = {"time_deferred", "pacific_deferred"}
 
 
 class HistoryError(RuntimeError):
@@ -46,7 +47,7 @@ def exit_code(report):
     failures = {"delivery_stopped", "review_stopped", "summary_stopped", "budget_limited",
                 "transient_stopped", "summary_deadline", "stage_error", "missed_deadline",
                 "delivery_unknown", "notice_unknown", "notice_failed", "reservation_pending",
-                "delivery_failed"}
+                "delivery_failed", "reservation_unverified", "api_unknown", "reservation_expired"}
     return int(bool(failures.intersection(report.get("signals", []))))
 
 
@@ -418,7 +419,7 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
         nonlocal summary_seconds
         targets = group["selected"]
         if summary_seconds < 1:
-            report["signals"].append("summary_deadline")
+            report["signals"].append("time_deferred")
             return False
         started = clock.monotonic()
         stats = {}
@@ -439,10 +440,17 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
         report["summary_requests"] += stats["reservations"]
         if reason in ("no_candidates", "max_papers"):
             return True
-        if reason == "quota_limit":
+        if reason in DEFERRED:
+            report["signals"].append(reason)
+        elif reason in ("quota_limit", "short_limit_deadline"):
             report["signals"].append("budget_limited")
         else:
             report["signals"].append("summary_stopped")
+            if stats.get("expiration_cause"):
+                report["expiration_cause"] = stats["expiration_cause"]
+                report["signals"].append("reservation_expired")
+            if reason == "api_timeout":
+                report["signals"].append("api_timeout")
             if reason in TRANSIENT_ERRORS:
                 report["signals"].extend(["transient_stopped", "transient_hold"])
         return False
@@ -492,10 +500,17 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
         if stop.startswith("履歴の予約・保存"):
             raise HistoryError("評価履歴の整合性を確認してください")
         headroom = stop == "日次または単発利用上限"
-        if headroom:
+        if stop in DEFERRED:
+            report["signals"].append(stop)
+        elif headroom or stop == "短期上限の解除が期限外":
             report["signals"].append("budget_limited")
         elif stop not in ("completed", "completed_with_failures", "plan"):
             report["signals"].append("review_stopped")
+        if review["usage"].get("expiration_cause"):
+            report["expiration_cause"] = review["usage"]["expiration_cause"]
+            report["signals"].append("reservation_expired")
+        if stop == "api_timeout":
+            report["signals"].append("api_timeout")
         if stop in TRANSIENT_ERRORS:
             report["signals"].append("transient_stopped")
         if any(r["reason"] in TRANSIENT_ERRORS for r in report["review_outstanding"].values()):
@@ -511,7 +526,7 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
     if report["selection_holds"]:
         report["signals"].append("selection_held")
 
-    if generate and (headroom or stop in ("completed", "completed_with_failures")):
+    if generate and (headroom or stop in DEFERRED or stop in ("completed", "completed_with_failures")):
         for group in snapshot(lambda root: pending_targets(root, groups, cfg, attempted)):
             if not summarize_pending(group):
                 break
@@ -536,7 +551,9 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
                 counts["summary_failed"] += 1
             if p["status"] == "reserved":
                 report["signals"].append("reservation_pending")
-            if p["status"].startswith("transient_") or p["failure"] in TRANSIENT_ERRORS:
+            if p["failure"] == "reservation_expired":
+                report["signals"].append("expiration_hold")
+            elif p["status"].startswith("transient_") or p["failure"] in TRANSIENT_ERRORS:
                 report["signals"].append("transient_hold")
     if counts["summary_complete"] < counts["selected"]:
         report["signals"].append("summary_incomplete")
@@ -556,10 +573,15 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
     report.update(delivery=delivery,
                   counts=dict(counts), selections=[g["selection_id"] for g in groups],
                   route_carryover=overflow, outstanding=outstanding)
+    report["recovery_work"] = snapshot(lambda root: recovery_work(root, day, groups, review, cfg, now))
+    if any(r["reason"] == "reservation_expired" for r in report["review_outstanding"].values()):
+        report["signals"].append("expiration_hold")
+    for signal in ("reservation_unverified", "api_unknown"):
+        if report["recovery_work"].get(signal):
+            report["signals"].append(signal)
     report["signals"] = sorted(set(report["signals"]))
     report["outcome"] = ("partial" if report["signals"] or not obs["closed"]
                          else "with_candidates" if counts["selected"] else "empty")
-    report["recovery_work"] = snapshot(lambda root: recovery_work(root, day, groups, review, cfg, now))
     report["retryable"] = (bool(FUTURE_WORK.intersection(report["recovery_work"]))
                            or any(h["reason"] == "missing_input" for h in report["selection_holds"].values()))
     report["delivery_pending"] = len(outstanding)
@@ -643,6 +665,7 @@ def main():
         if result["outcome"] == "not_due":
             blocked = {kind for work in diagnostics.values() for kind in work}
             signals = {"budget": "budget_limited", "api_blocked": "review_stopped",
+                       "reservation_unverified": "reservation_unverified", "api_unknown": "api_unknown",
                        "reserved": "reservation_pending", "unknown": "delivery_unknown"}
             result["signals"] = sorted(signals[k] for k in blocked & signals.keys())
             if result["signals"]:
@@ -655,7 +678,7 @@ def main():
         with Path(summary_path).open("a") as summary:
             summary.write(f"## 日次処理 {result.get('day', '')}　{result['outcome']}\n\n")
             for key in ("exit_code", "signals", "observed", "review_status", "counts", "delivery",
-                        "evaluation_requests", "summary_requests", "review_stop", "summary_stops",
+                        "evaluation_requests", "summary_requests", "review_stop", "summary_stops", "expiration_cause",
                         "reused_evaluations", "primary_changed", "selection_holds", "retryable", "recovery_work", "recovery_scan",
                         "delivery_pending", "shared_budget"):
                 if key in result:
