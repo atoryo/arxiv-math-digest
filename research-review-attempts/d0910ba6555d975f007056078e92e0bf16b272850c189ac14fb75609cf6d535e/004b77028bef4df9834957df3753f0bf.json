@@ -1,0 +1,127 @@
+{
+  "arxiv_id": "2612.36402",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "d0910ba6555d975f007056078e92e0bf16b272850c189ac14fb75609cf6d535e",
+  "comparison_key": "379e56bb9b499652973af3d668adb9be3f97d95154a9f403939eea65d97ad298",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:02:46.074416+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "9d47e39d0169767a61b8cd32e7f6cc95073878a84d4f95106e25c1f34fcfa909",
+  "issues": [],
+  "key": "2612.36402v1",
+  "legacy_input_hash": "fab2eaba8afd2b06e2e7cb0634b8121aa0a8c88965886fc1598d4b6945148a43",
+  "legacy_key": "505739c89d2513b944085cd5ebeec7d1e43e3189b090532252422d4d42320c23",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36402",
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "math.MP"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Refined Argyres--Douglas free energies from geometry, matrix models and irregular blocks",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "004b77028bef4df9834957df3753f0bf",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.36402",
+    "evidence_spans": [
+      {
+        "end": 146,
+        "id": 1,
+        "start": 0,
+        "text": "We compute the refined free energies of the Argyres--Douglas chain $H_2\\to H_1\\to H_0$ from Seiberg--Witten geometry and formal matrix integrals. "
+      },
+      {
+        "end": 335,
+        "id": 2,
+        "start": 146,
+        "text": "We embed the chain as limiting points in the moduli space of the mirror of the elliptic $(-3)$ Calabi--Yau threefold, and successively show that it supplies all four deformations of $H_2$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "Seiberg-Witten幾何学やCalabi-Yau多様体、自由エネルギーの計算に関する数理物理・高エネルギー物理の論文であり、数論や代数幾何学の主要な関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

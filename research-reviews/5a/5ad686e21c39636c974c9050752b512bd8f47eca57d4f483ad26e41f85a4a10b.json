@@ -1,7 +1,126 @@
 {
+  "arxiv_id": "2612.36352",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "5ad686e21c39636c974c9050752b512bd8f47eca57d4f483ad26e41f85a4a10b",
+  "comparison_key": "bd6a48b97893dd0da4739137ab76515792c14bb71acbbceb6a3d2e162debd0cf",
+  "data_commit": "0f3760f287ac6e560f4f257dbfd0112d3f59203c",
   "day": "2026-12-23",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-23T23:02:46.074416+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "dbf3c251ac85efaa2d552fc27fa70f1e7b5776628f93f034ea4032957075fdb3",
+  "issues": [],
+  "key": "2612.36352v1",
+  "legacy_input_hash": "2d1ec88f8496976ecc1a27dfa0a70651ef1f0253946d8dc35b670fbf565b9c37",
+  "legacy_key": "a1dea129a2d02115ed64d1e115be447f2f649c42653bb68b1f3e5751c29c9231",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36352",
+    "categories": [
+      "hep-th",
+      "math.AT"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-23T22:59:16.521074+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "From Chiral Fermionic CFTs to TMF Torsions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "004b77028bef4df9834957df3753f0bf",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.36352",
+    "evidence_spans": [
+      {
+        "end": 202,
+        "id": 1,
+        "start": 0,
+        "text": "Assuming an equivariant generalization of the Segal--Stolz--Teichner (SST) conjecture, we determine the torsion classes in Topological Modular Forms (TMFs) represented by certain chiral fermionic CFTs. "
+      },
+      {
+        "end": 878,
+        "id": 5,
+        "start": 635,
+        "text": "To demonstrate the power of our approach, we consider the range $0\\leq c_L\\leq24$, using the classification of self-dual chiral fermionic CFTs and the known kernels $A_{-n}\\subset\\pi_{-n}\\mathrm{TMF}$ of the primary invariant, where $n=2c_L$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "位相的モジュラー形式(TMF)や共形場理論に関する論文であり、代数幾何学や数論の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
