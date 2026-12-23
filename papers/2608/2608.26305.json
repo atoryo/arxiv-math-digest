@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2608.26305",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a general framework for instantaneous arithmetic computation using chemical reaction networks. Numerical values are encoded by ratios of species concentrations: an extended nonnegative value $a\\in[0,+\\infty]$ is represented by a computational pair $(A_0,A_1)$ through the ratio $a=a_1/a_0$. For this ratio encoding, our main theoretical result is a feedforward compositionality theorem: if a collection of modules satisfies two easily checked structural conditions, then any admissible finite feedforward composition computes the corresponding arithmetic expression instantaneously, meaning that every intermediate and output ratio is correct at every positive time for which the solution exists. We make this framework concrete by constructing reaction network modules for four elementary operations (identification, inversion, multiplication, and addition) and verifying that each satisfies these structural conditions, and we establish global existence for all finite feedforward compositions of these modules. As applications, we show that truncated power series and matrix products can be computed instantaneously using reaction networks whose size reflects the number of arithmetic operations in the underlying computation. We also extend the nonnegative ratio encoding to signed quantities by representing a real number as the difference of two nonnegative ratio-encoded values, allowing addition and multiplication over real inputs. We show that the time needed to read an output to a fixed accuracy scales like $\\eta^{1/e}$ as the measurement error $\\eta\\to0$, where $e$ is the number of module evaluations that produce the output. Numerical simulations illustrate these results. We discuss the practical implications of instantaneous computation, including its relationship to other resource constraints such as the number of chemical species required and the cost of reading out the final answer.",
+        "abstract_url": "https://arxiv.org/abs/2608.26305v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.26305",
+        "authors": null,
+        "categories": [
+          "math.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.26305v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "David F. Anderson, Badal Joshi",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Instantaneous arithmetic computation via ratio-encoding in chemical reaction networks",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

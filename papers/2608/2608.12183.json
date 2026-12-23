@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2608.12183",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Recovering a low-dimensional latent subspace from nonlinear observations of high-dimensional Gaussian covariates is a fundamental problem in feature learning. We study Gaussian multi-index models in which the response $\\boldsymbol{y}_i$ depends on a standard Gaussian covariate $\\boldsymbol{x}_i\\in\\mathbb{R}^d$ only through its projection onto an unknown $r$-dimensional subspace. Earlier work on approximate message passing (AMP) identified a sharp instability threshold for weak recovery [Troiani et al., 2025], raising the question of whether spectral methods can attain it without side information or an informative initialization. We answer this question affirmatively and develop a general random matrix theory for matrix-valued spectral estimators of the form \\[\\boldsymbol{D}_n=\\frac{1}{n}\\sum_{i=1}^n\\boldsymbol{T}(\\boldsymbol{y}_i)\\otimes\\boldsymbol{x}_i\\boldsymbol{x}_i^\\top,\\] where $\\boldsymbol{T}$ is any nontrivial bounded symmetric matrix-valued preprocessing map of fixed dimension. As $n,d \\to \\infty$ with $n/d\\to\\alpha$, we characterize the limiting spectral distribution of $\\boldsymbol{D}_n$ through a matrix Dyson equation and establish a spectral phase transition for its largest eigenvalue. In the strictly subcritical regime, it converges to the upper bulk edge and the estimator has vanishing overlap with the latent subspace. In the supercritical regime, an outlier separates from the bulk and the estimator achieves weak recovery. Finally, we optimize the spectral threshold over all admissible maps and fixed dimensions. For channels with vanishing conditional first moment, the optimal threshold coincides with the AMP instability threshold, as predicted in [Defilippis et al., 2025]. Under uniform non-degeneracy of the conditional second moment, the AMP-derived preprocessing map attains this threshold, while bounded regularizations approach it arbitrarily closely in general.",
+        "abstract_url": "https://arxiv.org/abs/2608.12183v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.12183",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "math.PR",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.12183v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Florent Krzakala, Pierre Mergny, Vanessa Piccolo",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Spectral phase transitions in Gaussian multi-index models",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

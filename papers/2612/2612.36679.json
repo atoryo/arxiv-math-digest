@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.36679",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Online Newton Step (ONS) achieves $O(d\\log T)$ regret for exponentially concave losses in $d$ dimensions over $T$ rounds, but its Mahalanobis projection can be computationally expensive even on a Euclidean ball. In this paper, we propose Normalized ONS, a simple and efficient variant of ONS that completely eliminates Mahalanobis projections while retaining the regret guarantee. In each round, our algorithm updates an unconstrained iterate via a Newton step and uses its Euclidean projection for prediction. The main challenge is that the linearized regret at an unconstrained iterate can grow arbitrarily large and thereby invalidate the quadratic bound underlying ONS. Our key observation is that, after a standard gradient correction, moving from the prediction to the unconstrained iterate adds the same nonnegative amount to the linearized regret for every comparator. By rescaling the corrected gradient according to this common increase, we keep the linearized regret bounded and preserve the quadratic bound, thereby retaining the $O(d\\log T)$ regret bound. Overall, Normalized ONS requires only one Euclidean projection and $O(d^2)$ additional time per round on any compact convex set. We further illustrate its applications to online regression, stochastic optimization, and logistic bandits.",
+        "abstract_url": "https://arxiv.org/abs/2612.36679v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.36679",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36679v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Haomin Bai, Yihan Zhang, Lijun Zhang",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Online Newton Step without Mahalanobis Projections",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2607.01515",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider the problem of synthesizing feedback controllers for discrete-time linear systems that ensure the satisfaction of context-dependent linear temporal logic specifications in the presence of additive bounded disturbances. Building on existing results that reduce context-triggered temporal logic synthesis to the realization of context-dependent reach-avoid-stay (cRAS) objectives, we focus on the corresponding low-level control synthesis problem for a single cRAS objective. We first employ certificate-based conditions for the almost-sure satisfaction of RAS specifications. Based on these conditions, we propose a switching control architecture that combines robust model predictive control (MPC) with a local invariant controller, and show that the cost of the applied MPC plan serves as a reachability certificate while avoidance is enforced through robust constraints and the stay is enforced via the local controller. Avoid and stay hold for every disturbance realization, and reach holds with probability one. We give sufficient conditions under which these controllers can be composed to satisfy the original temporal logic specification almost surely. We employ convex duality to reformulate the robust avoidance constraints into equivalent deterministic, generally nonconvex, optimization problems for relevant geometric settings. The proposed framework is demonstrated on a robot navigation problem with context-triggered logical switches, for a single-integrator robot in both static and moving environments and for a double-integrator robot in a static one.",
+        "abstract_url": "https://arxiv.org/abs/2607.01515v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2607.01515",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2607.01515v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Arash Bahari Kordabad, Satya Prakash Nayak, Sadegh Soudjani, Anne-Kathrin Schmuck",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Context-Triggered Robust MPC for Temporal Logic Specifications",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

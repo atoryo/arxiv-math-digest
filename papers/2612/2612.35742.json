@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.35742",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Predicting the divertor heat-flux falloff length, $\\lambda_q$, is central to assessing power handling in tokamaks. We investigate how uncertainties in blob dynamics and background fields affect predictions of $\\lambda_q$ using GEMX/CST, a computationally efficient gyrokinetic particle model of scrape-off-layer transport that combines an analytical blob model with equilibrium electric fields and temperature profiles from SOLPS-ITER. We employ sensitivity-driven dimension-adaptive sparse grids to perform forward uncertainty quantification and global sensitivity analysis with respect to five uncertain inputs: blob amplitude, blob width, blob propagation distance, magnetic-field strength, and radial electric-field strength. Our results reveal that blob amplitude, blob propagation distance, and magnetic-field strength dominate the variability of $\\lambda_q$, whereas the background radial electric field has little influence. Both the propagated uncertainty and the sensitivity structure are largely preserved across the ion sourcing methods considered. We further reuse the sparse grid evaluations to construct compact, interpretable regression models for $\\lambda_q$. Among these, a log-quadratic model provides accurate predictions both within and beyond the training domain, even when all three blob parameters simultaneously exceed their upper training bounds. To assess the potential for further improvements in predictive accuracy, we construct bi-fidelity models by augmenting each regression model with a multiplicative Gaussian process correction. Overall, our results demonstrate that adaptive sparse grids can simultaneously support uncertainty quantification and global sensitivity analysis while providing the training data for predictive reduced models.",
+        "abstract_url": "https://arxiv.org/abs/2612.35742v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.35742",
+        "authors": null,
+        "categories": [
+          "physics.plasm-ph",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35742v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Calder Haubrich, Ionu\\c{t}-Gabriel Farca\\c{s}, Zhichen Feng, James Myra, Yang Chen, Scott Parker",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sparse-grid sensitivity analysis and reduced modeling of the GEMX/CST gyrokinetic model for power handling",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

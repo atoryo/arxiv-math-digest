@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.36017",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Two-Sided L-BFGS improves standard L-BFGS on large-scale, ill-conditioned nonconvex problems by filtering secant pairs $(s_k, y_k)$ through a two-sided geometric envelope, $\\epsilon \\le y_k^T s_k / \\|s_k\\|^2$ and $\\|y_k\\|^2 / (y_k^T s_k) \\le M$, while preserving $O(mn)$ space and per-iteration time complexities and ensuring $\\kappa(H_k) \\le \\kappa_{\\max} < \\infty$ for all $k$. Building on prior trace-determinant analysis in the style of Byrd and Nocedal, we restrict the argument to the active low-rank subspace spanned by the stored curvature pairs. This yields a bound $\\kappa_{\\max}$ depending solely on the memory depth $m$ and envelope parameters $(\\epsilon, M)$, sidestepping the curse of dimensionality in full-space spectral bounds. Leveraging this dimension-independent conditioning guarantee under strong Wolfe line searches, we derive an explicit $O(1/\\sqrt{T})$ non-asymptotic ergodic convergence rate for general smooth nonconvex objectives, an $R$-linear rate of $O(\\rho^{T/2})$ with $\\rho \\in (0, 1)$ under local strong convexity, and an eventual envelope-acceptance guarantee near nondegenerate local minimizers. We evaluate Two-Sided L-BFGS on two scientific computing benchmarks: 2D Ginzburg--Landau superconducting vortex lattice minimization across refined meshes and 3D Lennard-Jones molecular cluster relaxation with $r^{-12}$ steric singularities. Empirical results demonstrate strong performance in preventing line-search stagnation, controlling inverse Hessian approximation conditioning, and achieving fast wall-clock convergence compared to L-BFGS with Oren-Spedicato scaling, Li-Fukushima cautious L-BFGS, and Hager-Zhang conjugate gradient (HZ-CG).",
+        "abstract_url": "https://arxiv.org/abs/2612.36017v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.36017",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36017v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Don Li",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Two-Sided L-BFGS: Safeguarded Quasi-Newton Optimization with Convergence Rates for Ill-Conditioned Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

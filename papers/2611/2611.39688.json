@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.39688",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Pseudorandom error-correcting codes (PRCs) give undetectable and robust watermarks for large language models (LLMs). To our knowledge, the permuted Reed--Solomon code (PRSC) is the most robust PRC against worst-case edits, and its security rests on an asymptotic conjecture that has not been tested at deployable sizes. We give a keyless distinguisher for PRSC that counts the symbols at which two responses agree, a count that the secret permutations leave unchanged. We derive the exact distribution of the agreement count and the resulting sample cost $T\\approx 6/\\sqrt{D}$, where $D$ is the information per pair of responses. The cost $T$ grows as $2^{\\Theta(k\\log k)}$ in the message dimension $k$, which is superpolynomial in the code length $n$, so it does not contradict the conjecture, which requires $T=\\mathrm{poly}(n)$. Expressed in tokens, the cost depends on the language model only through its mean bit-flip probability $\\bar p$ and its embedded bits per token $\\kappa$. Under an i.i.d.\\ symbol model, we show that no dimension $k\\ge3$ is decodable within the Guruswami--Sudan radius once $\\bar p\\ge1-1/\\sqrt2$. With measured GPT-2 and Llama-2-7B statistics at gate $\\tau=0.2$, this distinguisher needs only $2^{29}$ to $2^{58}$ responses for $300$-word responses (extra channel noise $\\eta=0.1$ or $0.2$), and raising its cost to $2^{128}$ takes about 1000--1600 words for GPT-2 and 3500--4400 for Llama-2-7B. A second distinguisher, based on the exact agreement-count distribution and accounting for pairs that share a codeword, lowers the cost by up to $15$ bits. End-to-end experiments with oracle alignment support the predicted cost on both models.",
+        "abstract_url": "https://arxiv.org/abs/2611.39688v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.39688",
+        "authors": null,
+        "categories": [
+          "cs.CR",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.39688v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Shuiyin Liu, Amin Sakzad",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

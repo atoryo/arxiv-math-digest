@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.35705",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The Network Pricing Problem (NPP) is a bilevel problem in which a leader sets tolls on some arcs of a network and users respond by taking shortest paths. Exact mixed-integer linear programming (MILP) formulations become slow on large networks, and local search depends strongly on where it starts. Because operators often solve similar NPP instances repeatedly, we propose to learn good starting points from previously solved instances. An ensemble of graph neural networks, trained on solutions produced by heuristics, predicts toll vectors for a new instance. A breakpoint coordinate search then refines these predictions, evaluating each candidate with the exact response of the users. On 200 public benchmark instances, under a 60-second budget that includes inference, the learned starting points reach 93.5% of the best-known revenue, 1.5 percentage points above the best method without learning. This gain grows to 3.2 and 3.6 points on two classes of larger networks unseen during training, one of which has a topology absent from the training data, and all three gains are statistically significant. We also find that cheap heuristic labels train better starting points than time-limited MILP labels, and that high-revenue toll vectors are usually concentrated in a single region, so a point regressor is sufficient.",
+        "abstract_url": "https://arxiv.org/abs/2612.35705v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.35705",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35705v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Nazim Abdeerhmane Aouni",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning to Warm-Start the Network Pricing Problem",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.37371",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Non-invasively recovering the sources of cardiac arrhythmias, such as premature ventricular contractions (PVCs), can guide their ablation and shorten the invasive procedure. Existing inverse approaches typically return a single deterministic solution, and therefore do not quantify the uncertainty arising from the ill-posedness of the inverse problem, uncertain biophysical parameters and measurement noise. We propose a Bayesian framework, based on a reversible-jump Markov chain Monte Carlo sampler, that jointly reconstructs the earliest activation sites, quantifies the uncertainty on their number and locations, and assesses the presence of a scar. The method was first evaluated on synthetic data with increasing levels of modeling error, then on in-vivo datasets. On real data, the method reduced the localization error of epicardial ectopies compared with a deterministic baseline.\n  Our method provides clinically relevant indicators to help clinicians plan the ablation of ventricular arrhythmias. Posterior probability maps of the earliest activation sites delineate candidate regions for the arrhythmia origin, whose size reflects the confidence in the localization. We also assess the presence of tissue scars, by estimating the posterior probability of several candidate scar configurations.\n  For proposed sets of earliest activation sites, the activation front is represented as a union of geodesic balls centered on these sites. Their time-varying radii form a low-dimensional hidden state, which is marginalized with an unscented Kalman filter to approximate the likelihood of this set. This likelihood is embedded in a reversible-jump Markov chain Monte Carlo sampler, allowing posterior inference on both the number and the locations of the sites. Candidate geodesic metrics incorporating possible scars are added to the sampler state, yielding the posterior probability of each scar hypothesis.",
+        "abstract_url": "https://arxiv.org/abs/2612.37371v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.37371",
+        "authors": null,
+        "categories": [
+          "stat.AP",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.37371v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Luc de Montella, Emma Lagracie, Laura R Bear",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Monte Carlo Estimation of Earliest Activation Sites and Scar Assessment in Electrocardiographic Imaging",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

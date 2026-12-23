@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.36842",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "High-dimensional problems have system sizes that increase exponentially with increasing resolution, such that resolutions in practical applications give rise to systems with exorbitant storage costs. An example of such a system is that of a collisional plasma described by the kinetic, non-linear Vlasov-Poisson-Fokker-Planck (VPFP) equation in the Rosenbluth form, where the phase space consists of position and velocity. Given $N_x$ and $N_v$ degrees of freedom along each of the $d_{\\mathbf{x}}$ and $d_{\\mathbf{v}}$ dimensions in position and velocity, respectively, the highest computational cost in solving the VPFP equation is due to evaluating the collision term, which is expressed as a convolution in velocity space, growing as $\\mathcal{O}(N_x^{d_{\\mathbf{x}}}N_v^{2d_{\\mathbf{v}}})$ for a naive evaluation. We solve the 3D3V VPFP equation ($d_{\\mathbf{x}} = d_{\\mathbf{v}} = 3$) using dynamical low-rank approximation (DLRA), where the starting high-dimensional problem is projected into several lower-dimensional problems, the size of each of which is subject to the system rank $r$. These lower-dimensional problems can then be solved using standard methods. Several aspects are addressed to ensure the scalability of our method. For example, the Rosenbluth form of the collision term admits efficient evaluation via solving auxiliary Poisson equations in velocity space. Moreover, local basis functions are employed in velocity space, allowing for sparse tensor calculations, where the number of non-zero elements is a function of the parameter $k$. Our scheme reduces the computational bottleneck to $\\mathcal{O}(N_v^{d_{\\mathbf{v}}}(r^3 + k^{d_{\\mathbf{v}}} r^2) + N_x^{d_{\\mathbf{x}}} r^3)$, where $k,r \\ll \\min\\{N_x^{d_{\\mathbf{x}}},N_v^{d_{\\mathbf{v}}}\\}$, and can be applied to problems with general boundary conditions. We conclude with numerical experiments for benchmarks in plasma physics.",
+        "abstract_url": "https://arxiv.org/abs/2612.36842v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.36842",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.plasm-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36842v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Omar Malik, Katharina Kormann",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Dynamical Low-Rank Approximation of the Non-Linear Vlasov-Poisson-Fokker-Planck Equation for Weakly Collisional Plasmas",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

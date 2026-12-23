@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.37149",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Conjugate gradients (CG) on large sparse matrices is limited by memory bandwidth on GPUs: every iteration streams all matrix entries from off-chip memory. A wafer-scale chip can keep the matrix in on-chip SRAM and skip that trip. We ask when this pays off for a complete solver, FP32 CG inside FP64 iterative refinement run to a true residual of 1e-10. We compare it with an NVIDIA A100, H100 and H200 and an AMD MI300A, each running the fastest of three vendor-library variants that reach the same residual (including iterative refinement), on seven matrices (median of five right-hand sides, setup excluded). On five structural matrices with 29-78 million nonzeros the wafer solves 2.2-4.3 times faster than the A100, 1.2-2.3 times faster than the H200 and 1.5-2.9 times faster than the MI300A. On two matrices with 4-5 million nonzeros it is 0.92 and 1.25 times as fast as the A100, and slower than the H200 (0.51-0.64) and the MI300A (0.70-0.80). The speed has a price: 98-198 s of setup per matrix plus a compile of about 20 minutes. Counting setup but not the compile, the wafer is ahead of the A100 after 5-117 solves and of the H200 after 14-551 on the large matrices, and never ahead of the MI300A or H200 on the small ones. A wafer therefore pays off for repeated solves with one large matrix, not for one-off solves, and setup is the largest lever we found. We compare Jacobi-scaled CG, not the best solver on each machine.",
+        "abstract_url": "https://arxiv.org/abs/2612.37149v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.37149",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "cs.NA",
+          "cs.PF",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.37149v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Daniel Renschler, Jonathan Sch\\\"afer, Jona Schober, Adrian Jackson, Johannes Gebert",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "FP32 In, 1e-10 Out: Conjugate Gradients on a Wafer",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

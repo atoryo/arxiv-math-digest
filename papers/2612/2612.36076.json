@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.36076",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Near-field localization with reconfigurable intelligent surfaces (RISs) offers a promising approach to high-precision three-dimensional (3-D) positioning. However, existing approaches often assume known user counts, perfect channel knowledge, or collision-free pilots. These assumptions are difficult to satisfy in practical grant-free networks. In particular, when several users select the same pilot, stronger signals can mask weaker users, making both user counting and localization difficult. To tackle this challenge, we propose Residual Source-Set Estimation (RSSE), a hybrid framework that recovers complete user sets directly from superimposed signals without a known user count or prior signal separation. RSSE exploits near-field wavefront curvature and diverse RIS states, combining pre-cancellation refinement with iterative residual search to unmask weaker same-pilot users and identify candidate locations. Since several candidates may correspond to one user, a pilot-aware Transformer jointly compares and ranks them while estimating how many users share each pilot. Joint selection uses the estimated base-station-RIS channel to evaluate candidate sets against the received measurements, combining candidate-selection and signal-consistency scores before refining the selected locations. On 20,000 simulated scenes with up to three synchronized users, RSSE recovers complete user sets within the prescribed tolerances in 93.9% of cases using 64 RIS states and 64 tones, compared with 67.8% for Group-FISTA.",
+        "abstract_url": "https://arxiv.org/abs/2612.36076v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.36076",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36076v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Tahmid Zaman Tahi, Syed Samiul Alam, Haolin Tang, Changqing Luo, Wei Wang, Yanxiao Zhao",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

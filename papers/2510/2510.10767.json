@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2510.10767",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Reinforcement Learning from Human Feedback (RLHF) is a powerful technique to align generative models with human preferences and has also been explored in fine-tuning diffusion models. Most existing methods' derivation relies on the equivalence between stochastic and deterministic samplers for likelihood estimation, yet whether such equivalence still holds for RL fine-tuned models remains questionable. This mismatch induces a difference in reward evaluation, raising concerns about whether SDE-trained parameters transfer to high-quality ODE inference. We theoretically characterize this difference and show it is jointly controlled by sampler stochasticity $\\eta$ and reward scale $\\lambda$. We prove under quadratic rewards and affine score corrections that the resulting reward gap is uniformly bounded in $\\eta$ and decays at rate $O(\\lambda^{-1})$ for each fixed $\\eta > 0$ under mild distributional assumptions. Methodologically, we adopt the generalized denoising diffusion implicit models (gDDIM) framework to support arbitrary $\\eta > 1$ exploration. Empirically, we validate our analysis through synthetic Swiss-roll benchmarks and text-to-image experiments across multiple diffusion RLHF algorithms up to gDDIM parameter $\\eta = 5.0$.",
+        "abstract_url": "https://arxiv.org/abs/2510.10767v3",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2510.10767",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2510.10767v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Jiayuan Sheng, Hanyang Zhao, Haoxian Chen, David D. Yao, Wenpin Tang",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Understanding Sampler Stochasticity in Diffusion RLHF",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.35860",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose a curvature- and stabilization-informed neural mesh-adaptation framework in which existing mesh vertices are relocated using a pretrained Universal Mesh Movement Network (UM2N). The adaptation indicators combine recovered solution curvature with shock-capturing activity for transport problems and stabilization-weighted momentum and incompressibility residuals for incompressible flows. The network is employed without retraining or fine-tuning, preserving mesh connectivity and the number of degrees of freedom. Four two-dimensional benchmarks are considered: stationary convection-diffusion, transient viscous Burgers flow, stationary incompressible flow, and unsteady flow past a circular cylinder. For the two transport problems, the stationary and final-time global root-mean-square errors (RMSEs) of the streamline-upwind/Petrov-Galerkin (SUPG) solutions decrease by 62.1% and 57.8%, respectively. For the Burgers problem, online adaptation reduces the space-time RMSE of the standard Galerkin and SUPG solutions by 35.8% and 30.3%, respectively. For stationary incompressible flow, hybrid adaptation reduces velocity and pressure RMSEs by 28.1% and 4.3%, respectively, and the discrete continuity residual norm by 30.9%. For cylinder flow, final-time-informed adaptation reduces the relative error in the maximum surface-based drag coefficient from 2.248% to 0.035%, whereas online adaptation improves lift and temporal continuity-residual measures. Sensitivity and ablation studies examine the accuracy-mesh quality trade-off. Comparisons with classical Monge-Ampere mesh adaptation address accuracy, mesh quality, robustness, and cost. Memory-efficient GPU inference and mesh-topology reuse reduce adaptation costs, with 24--34-fold inference speedups over the original CPU implementation. Benefits depend on the formulation, adaptation strategy, and quantity of interest.",
+        "abstract_url": "https://arxiv.org/abs/2612.35860v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.35860",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35860v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "S\\\"uleyman Cengizci, B. Emek Abali",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Curvature- and stabilization-informed neural mesh adaptation for finite element formulations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

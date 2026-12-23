@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2608.14593",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Vehicle-to-Everything (V2X) communications require timely and reliable message delivery under highly dynamic wireless conditions. Existing approaches that integrate forward error correction (FEC) into QUIC rely mainly on proactive redundancy and fall back to retransmission once losses exceed the correction capability of the configured code, leading to inefficient recovery under burst loss and unnecessary overhead when network conditions are favorable. This paper presents a Bandit-Controlled Deadline-Aware Incremental Redundancy (BC-DIR) framework for QUIC-based V2X transport. BC-DIR combines rateless coding with a soft decoding deadline and a redundancy margin, enabling repair to be triggered within the available delivery budget while injecting additional repair symbols beyond the immediate deficit to improve recovery under burst loss. The underlying deadline-aware incremental redundancy (DIR) mechanism operates independently of the bandit controller, while the controller adapts the redundancy configuration online according to end-to-end feedback. We also develop a deadline-constrained reliability analysis under burst loss, showing that DIR can achieve a smaller expected terminal deficit than conventional retransmission under the derived condition. Monte Carlo simulations validate the analytical results. BC-DIR is implemented in a QUIC-based transport stack and evaluated in Veins/OMNeT++ under both congested urban V2X scenarios and stable network conditions. Experimental results show that, across different traffic congestion levels, BC-DIR achieves absolute completion-ratio gains of 10\\%--40\\% over benchmark schemes in congested V2X scenarios, while under favorable network conditions it maintains an overhead level close to native QUIC.",
+        "abstract_url": "https://arxiv.org/abs/2608.14593v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2608.14593",
+        "authors": null,
+        "categories": [
+          "cs.NI",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.14593v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Weihao Liu, He Sun, Chen-Khong Tham",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "BC-DIR: Bandit-Controlled Deadline-Aware Incremental Redundancy for QUIC in V2X Networks",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

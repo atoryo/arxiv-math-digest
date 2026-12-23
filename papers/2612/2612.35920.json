@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.35920",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study algebraic flux correction (AFC) and jump stabilization (JMP) on the nonconforming Rannacher-Turek element $\\tilde Q_1$, the stress element of our viscoelastic flow solver. Its smoothness sensor stalls, even for the exact interpolant, except on uniform square meshes, the only test meshes on which the jump matrix annihilates all quadratics; and since its basis functions take negative values, AFC bounds the edge means but not the field, which overshoots by about 10 % at unresolved layers on every level. We repair both with the conforming reconstruction R1, whose vertex values are convex combinations of the edge means: R1 inherits their bounds and lets the sensor tend to zero at smooth extrema. We assess AFC + R1 and a hybrid scheme (HYB), AFC with the jump-stabilized matrix as target, whose bounds the sensor relaxes toward the global ones at smooth extrema. We prove that, at a converged solution and under a connectivity condition, HYB with monolithic convex limiting keeps the edge means and R1 within the bounds of the data without a source, and one bound for a load vector of one sign. In scalar tests and on the DFG benchmark, AFC + R1 loses accuracy at smooth extrema, whereas HYB keeps the accuracy of JMP on fine meshes and does not blow up in time under a reaction of the wrong sign, though it grows slowly on the coarsest mesh. Where bounds are required, we recommend HYB; for the log-conformation stress, positive definite by construction, component-wise JMP remains the natural choice.",
+        "abstract_url": "https://arxiv.org/abs/2612.35920v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.35920",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35920v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Abderrahim Ouazzi",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Algebraic flux correction and jump stabilization on the nonconforming Rannacher-Turek element: a conforming reconstruction for a bounded field and for the smoothness sensor",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

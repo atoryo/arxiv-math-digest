@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.36920",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Physics-informed neural surrogates can reduce the cost of PDE-constrained optimization, but an optimizer itself can drive iterates into regions where the surrogate is least reliable. We introduce SA-CPITR, a solver-assisted certified trust-region method that treats a learned PDE surrogate as an inexact optimization oracle whose errors are bounded online. A posteriori majorants convert PDE residual information into computable error bounds for the state and sensitivities, which we assemble into certificates for the reduced objective and its gradient. Since the majorants hold for any conforming candidate, the same formulas certify both the neural surrogate and the high-fidelity solver outputs. These certificates control trust-region acceptance and termination, guaranteeing objective descent for every accepted step without evaluating the true objective. When a certificate becomes insufficient, the method spends state or gradient high-fidelity solves to generate a reusable anchor that tightens subsequent certificates. If the target tolerance cannot be certified within the anchor event budget, the algorithm returns its best certified bound rather than an uncertified solution. We prove certificate validity, guaranteed descent, and convergence to first-order criticality under explicit assumptions. On five PDE control problems, from linear elliptic to nonlinear and hyperbolic classes, SA-CPITR certifies terminal criticality on all five with a total of only three anchor events, while the corresponding solver-free variant certifies two. A sixth problem extends the method to state constraints, with certified feasibility and descent. The experiments use a fixed quadrature grid to evaluate integrals inside the optimization loop, and then independently re-verify certificates at every returned point by exact integration or continuum-valid enclosures.",
+        "abstract_url": "https://arxiv.org/abs/2612.36920v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.36920",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.AI"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36920v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Smajil Halilovic, Oliver Heinzel",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Certifying Physics-Informed Surrogates for PDE-Constrained Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

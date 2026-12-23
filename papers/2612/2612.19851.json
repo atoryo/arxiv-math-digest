@@ -2,7 +2,7 @@
   "arxiv_id": "2612.19851",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When does a finite element solution satisfy the discrete maximum principle (DMP) for every diffusion coefficient within given bounds? For first-order Galerkin elements we compute the largest value of each stiffness entry over the coefficient class. Nonpositive values for all offdiagonal entries guarantee the DMP and are necessary on mesh families that contain vertex stars. By freezing coefficients, the results apply to nonlinear problems. On simplices we obtain one inequality per edge and free endpoint for scalar or tensor diffusion with drift, reaction and Robin terms. For pure tensor diffusion in two dimensions it reads $\\tan(\\alpha_1/2)\\tan(\\alpha_2/2)\\le\\mu_0/\\mu_1$, where $\\alpha_1,\\alpha_2$ are the angles opposite an interior edge and $\\mu_0,\\mu_1$ are the diffusion bounds. For bilinear elements, the entry of an edge is an average of triangle entries. For pure scalar diffusion on squares, with arbitrary variation inside the cells, all offdiagonal entries stay nonpositive up to the contrast $\\mu_1/\\mu_0=1+32/(3\\pi)\\approx4.395$ under exact integration and $2+\\sqrt3$ under two-point Gauss quadrature. On larger meshes the DMP can survive positive entries, because a coefficient that makes one entry positive also strengthens a two-step path between the same nodes. For pure scalar diffusion with full Dirichlet boundary, this can guarantee contrasts above one on Delaunay triangulations where the edge inequality allows none. Under exact integration it gives the DMP up to contrast $4.69$ on square grids with at least three cells in each direction, and on the $3\\times3$ grid the DMP can fail at $4.82$. We also treat prisms, straight interfaces and Lipschitz coefficients.",
+        "abstract_url": "https://arxiv.org/abs/2612.19851v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.19851",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19851v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "G\\'abor Maros",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sharp mesh and contrast conditions for discrete maximum principles with variable diffusion",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

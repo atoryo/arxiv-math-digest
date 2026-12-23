@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2609.38497",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a novel algorithm for calculating the preimage of an affine space through a product ${J}={J}_{T-1}\\cdots{J}_0$ of matrices ${J}_t$ of special form: finding the largest input space $\\mathbf{X}$ such that $\\mathbf{x}\\in\\mathbf{X}$ implies ${J}\\mathbf{x}\\in \\mathbf{Y}$, where $\\mathbf{Y}$ is a given output affine space. These special matrices arise in AD, where the Jacobians $J$ describing the linearized computation have precisely this structure: the product of a series of linearized primitive numeric operations. This allows us to use the new algorithm to formulate Null-A mode preimage AD, which finds the affine preimage through the Jacobian or Jacobian transpose of a numeric computation. This is a generalization of the inverse AD problem of solving ${J}\\acute{\\mathbf{x}}^{\\ast}=\\acute{\\mathbf{y}}^{\\ast}$ or ${{J}}^{T}\\grave{\\mathbf{y}}^{\\ast}=\\grave{\\mathbf{x}}^{\\ast}$. The key is to represent affine spaces in a fashion which lends itself to efficient preimage calculation, in a compositional and quasi-local fashion, through a succession of matrices ${J}_t$.\n  Unlike previous methods, Null-A preimage mode AD allows the ${J}_t$ matrices to be non-square, corresponding to a computer program whose number of active variables swells and shrinks during the computation. When ${J}$ is square and the initial affine space is a single point, this finds the conventional inverse. But in the more general case, having the entire affine space provides freedom which can be leveraged in a problem-specific manner. We apply the method to small problems on-CPU where the $J_t$ are linearized scalar unary or binary numeric functions; and to larger problems on-GPU where the $J_t$ are linearized aggregate array operations like convolution and attention.",
+        "abstract_url": "https://arxiv.org/abs/2609.38497v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.38497",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "cs.PL"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.38497v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Barak A. Pearlmutter, Jeffrey Mark Siskind",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Mode of Null-A: Compositional Computation of a Generalized Inverse",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

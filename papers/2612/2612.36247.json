@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.36247",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In diffusion codecs, an index edit can increase feature error yet improve reconstruction. To explain this quantization--reconstruction mismatch, we measure the $L^2$ distance between reconstructions under shared noise. In this generative geometry, expected mean squared error (MSE) is the squared distance to the source. From the reconstruction residual, we derive an exact bound on how far the output can shift in each direction under an MSE budget. Linearizing the decoder also reveals a source-dependent quantization center. We combine expected MSE with contextual coding cost in generative entropy-constrained vector quantization (G-ECVQ). A learned predictor estimates relative MSE changes to guide add--remove--swap (ARS) search without trial decoding. We evaluate assignment and search separately on 200 Open Images crops. At one byte below the entropy-coded baseline, G-ECVQ gains 0.038~dB in PSNR over Contextual ECVQ, closing 59.4\\% of the gap to the best measured maps on the same ARS lists. When targeting no MSE increase, ARS improves feasible savings over fixed lists (1.170 versus 0.760 bytes per crop), although 34.67\\% of ARS decisions exceed the target. Both gains persist on Kodak and CLIC 2020 without refitting.",
+        "abstract_url": "https://arxiv.org/abs/2612.36247v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.36247",
+        "authors": null,
+        "categories": [
+          "eess.IV",
+          "cs.CV",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36247v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Sanxin Jiang, Jiro Katto, Heming Sun",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "arxiv_id": "2612.07889",
   "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-08T04:19:27.113334+00:00",
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a database of 15,019,032 binary cyclic codes with exactly computed minimum distances. For every length $n \\le 256$ except 252, 254 and 255 it lists one code from each of the 7,855,077 classes of cyclic codes that are equal or equivalent under a multiplier; it also lists every class of length 252 with $k \\le 74$, and every class of length 255 whose distance reaches a per-cell threshold near the lower bound of Grassl's tables. No cyclic code of length up to 256 other than 255 has a minimum distance above the lower bound of the tables (snapshot of 29 November 2026). Cyclic codes of length 255 beat the tables in exactly 24 cells, and in each of them the best distance of a cyclic code is now determined. Used as components in Constructions X, XX and Y1 (shortening on up to three dual codewords), together with the standard modifications, its codes of odd length yield 778 binary linear codes of lengths 108 to 256 whose minimum distance exceeds the lower bound by up to 4, including the 666 of the first version of this paper. The distances were computed with an exact algorithm that restricts a Brouwer-Zimmermann style enumeration by a staircase condition derived from the cycle lemma of Dvoretzky and Motzkin; a new enumeration kernel cuts the time for the hardest codes, [255,145,31] and [255,144,32], from about 56 hours to about 12 hours with the same memory budget of 16 GiB, and to about one hour with 54 GiB. The database can be browsed at https://binarycycliccodes.org/ and is archived at https://doi.org/10.5281/zenodo.25473074. The 778 codes with their constructions, Magma and GAP scripts that rebuild them, the run logs and the source code, with a 37 MB construction database that reproduces the results, are at https://doi.org/10.5281/zenodo.25472920.",
+        "abstract_url": "https://arxiv.org/abs/2612.07889v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.07889",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.CO",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.07889v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Scott Duplichan",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Database of Binary Cyclic Codes of Length up to 256, and 778 Improved Binary Linear Codes",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

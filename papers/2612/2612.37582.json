@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.37582",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Gomory's finite cutting-plane methods order the solutions of a mixed- or pure-integer linear program lexicographically, and solve a sequence of linear programs with the lexicographic rule for choosing the leaving variable, which orders the basic solutions totally (thus preventing cycling), by the same order. Bland-type pivoting rules also prevent cycling, but they order the basic solutions only partially, and it is natural to seek a finite Gomory method that uses them. In Gomory's method, the lexicographic order amounts to perturbing the linear programs with a fixed sequence of vectors, one for each variable. We make the sequence adaptive, which decouples the lexicographic ordering of the integer solutions from the prevention of cycling. A new vector is added only when the current ones are all integral at the optimal solution, and the later vectors are removed when the optimal value of an earlier objective changes. Each perturbed linear program may then be solved by any LP algorithm that finds an optimal basis, for example, the primal simplex algorithm with Bland's rule. We prove finiteness for pure- and mixed-integer programs, in the mixed-integer case without assuming integral data, and give a family of examples in fixed dimension on which every fixed order of the coordinates needs exponentially many cuts, while the adaptive perturbation needs at most two. Our experiments, in exact arithmetic and with provably finite pivoting rules (not meant to compete with state-of-the-art mixed-integer solvers), measure what adaptive perturbations gain.",
+        "abstract_url": "https://arxiv.org/abs/2612.37582v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.37582",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.37582v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Jon Lee",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Pivot-rule-agnostic finite Gomory methods for pure- and mixed-integer linear optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

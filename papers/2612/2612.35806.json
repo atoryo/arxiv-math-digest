@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.35806",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Consider, for $n\\ge3$, dice with $n$ faces whose face values lie in $\\{1,\\dots,n\\}$, and let $G_n$ be the directed graph on these dice in which $X\\to Y$ if $X$ beats $Y$ in exactly $\\lfloor n^2/2\\rfloor+1$ of the $n^2$ pairs of faces, the smallest possible advantage above one half. Easlick conjectured that $n=6$ is the largest $n$ for which the longest directed cycle of $G_n$ has length exactly $n$; this was proved in a Lean 4 formalisation by the Omega Institute on 30 October 2026, the day after the conjecture appeared, and again by Levinstein on 25 November 2026, with the part for $n\\ge7$ formalised in Lean. We show that for every $n\\ge7$ the graph $G_n$ contains directed cycles of every length from $3$ to $(15n-67)/2$. We determine the length $c(n)$ of the longest cycles for $7\\le n\\le12$: it is $797$, $3482$, $18 893$, $77 403$, $319 115$ and $1 255 103$, and in each case it equals the largest number of dice that can be covered by vertex-disjoint cycles. The upper bounds are certified by integral dual solutions of the assignment linear program. Moreover, $c(n)\\ge 19195962^{\\lfloor (n-7)/14\\rfloor}$ for $n\\ge35$, so that $\\liminf_{n}\\frac1n\\log_2c(n)>1.728$, while trivially $c(n)<4^n$. The constructions embed direct products of smaller graphs $G_a$, and of neutral graphs (whose arcs join dice that win exactly half of the pairs of faces), into $G_n$, and combine them with a detour lemma, computer-verified seed cycles and a phase-shifted product of cycles whose lengths are not coprime. Finally, every cycle uses at least five distinct face values, and five suffice exactly when $n=7$ or $n\\ge9$.",
+        "abstract_url": "https://arxiv.org/abs/2612.35806v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.35806",
+        "authors": null,
+        "categories": [
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35806v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Vadim Genkin",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Long non-transitive cycles of dice",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

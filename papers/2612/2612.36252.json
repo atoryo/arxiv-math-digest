@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.36252",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper develops a certifying framework that computes trade-off solutions together with rigorous, independently checkable guarantees of their quality. A configuration linear program (LP) is formulated which provides dual certificates that bound the front at every trade-off level. LP rounding and Kempe-chain Pareto local search generate feasible solutions, including trade-offs missed by weighted-sum optimization. The certificates prove that every true Pareto point is approximated within a factor $1+\\varepsilon$ in every objective, and give a lower bound on the fraction of true hypervolume captured by the returned front. A decomposition of the certified gap explains why non-convex trade-offs can remain unresolved by scalarized relaxations. A proof-carrying branch and bound searches these remaining regions. An independent checker verifies the dual certificates and branching proofs using exact integer arithmetic, without an LP solver.\n  Experiments on $\\NInst$ benchmark instances yield mean certified $\\varepsilon$ values of $\\epsMeanSyn\\%$, $\\epsMeanPub\\%$, and $\\epsMeanSnd\\%$ for synthetic graphs, public graphs, and SNDlib networks, respectively, with SNDlib measured before branching. Branch and bound certifies exact fronts within the reference box on all $\\nBnb$ SNDlib networks. On random geometric and Erd\\H{o}s--R\\'enyi graphs with approximately $10^5$ edges, the returned fronts provably capture at least $\\pct{\\qRggHundredK}\\%$ and $\\pct{\\qErHundredK}\\%$ of the true hypervolume, respectively, at a reference point equal to $1.1$ times each front's componentwise maximum. The framework makes the quality of approximate scheduling trade-offs independently auditable at scale.",
+        "abstract_url": "https://arxiv.org/abs/2612.36252v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.36252",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36252v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Om Amol Tathed, Md Abu Talhamainuddin Ansary, Bikash Chandra Nayak",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Certified Pareto Fronts for Multi-Objective Edge Coloring: Exact Dual Certificates, Kempe Search, and Proof-Carrying Branch and Bound",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

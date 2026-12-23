@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.37686",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We establish optimal $L^2$ error estimates for a second-order Runge--Kutta discontinuous Galerkin (RKDG) method with stage-dependent polynomial spaces. We consider variable-coefficient linear advection and nonlinear scalar conservation laws in one space dimension. The method uses piecewise linear approximations in space and the explicit midpoint rule in time. Compared with the classical RKDG method, it reduces the polynomial degree of the inner-stage DG operator by one, using piecewise constants to approximate the flux divergence at this stage. For smooth periodic solutions on quasi-uniform meshes, we prove an $O(h^2+\\tau^2)$ error bound under a sufficiently small hyperbolic CFL condition. The analysis permits finitely many isolated zeros of the characteristic speed, with or without a change of sign. The main ingredients are a variable-coefficient stability estimate and a stage-matching reference approximation constructed from a fixed, flux-compatible spatial projection. In the nonlinear case, a contraction argument establishes that the stage-matching approximation is well defined, and a flux-increment estimate controls the temporal variation of the reference error. Numerical experiments for variable-coefficient advection, Burgers' equation, and the Buckley--Leverett equation on uniform and nonuniform meshes support the predicted second-order convergence.",
+        "abstract_url": "https://arxiv.org/abs/2612.37686v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.37686",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.37686v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Benjamin Atawiah, Zheng Sun",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal Error Estimates for a Second-Order RKDG Method with Stage-Dependent Polynomial Spaces: Variable-Coefficient Linear Advection and Nonlinear Scalar Conservation Laws",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

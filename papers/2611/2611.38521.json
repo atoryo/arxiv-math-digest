@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.38521",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Interpolating a parametrized family of fields $u(\\cdot;\\mu)$ from a few snapshots is difficult when its features move. When only a few snapshots are available, commonly used classical and neural methods, such as linear reduced bases, Hyper-SIRENs and DeepONets, interpolate such families by cross-fading. We show that low-rank neural representations (LRNRs) instead interpolate by multi-layer displacement, that is, by moving the level sets of their units, in the first layer and, where needed, in deeper layers. A LRNR is a network whose weights and biases are low-rank combinations of fixed bases, with coefficients produced by a hypernetwork of $\\mu$. As a diagnostic, we define a fade ratio that compares an interpolant with the cross-fade of its neighboring snapshots. For seven one- and two-dimensional families (translating, splitting, spiraling and oscillatory features, and a control that does not move), we use it to determine the smallest number of snapshots $N^\\ast$ from which a LRNR displaces rather than fades. At $N^\\ast$ the LRNR is as accurate as or more accurate than the most accurate of eleven neural and classical baselines on every family with moving features, except two oscillatory families whose carriers dilate smoothly (rings and a wave packet), on which registration and shifted POD given the exact shifts are more accurate. Taken over all non-oscillatory families, the worst-case error of the LRNR is also the smallest. On a linear wave and a Burgers family, where the fade ratio is not informative, we compare held-out errors only, and the LRNR has the lowest mean held-out error on both. In the trained models the latent path is nearly straight, and on translating families 89-98% of the change with $\\mu$ comes from the bias coefficients, most of it from the first layer.",
+        "abstract_url": "https://arxiv.org/abs/2611.38521v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.38521",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.38521v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Swarup Dhar, Donsub Rim, Xiaoyue Yuan",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multi-layer displacement: interpolating moving fronts from few snapshots with low-rank neural representations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

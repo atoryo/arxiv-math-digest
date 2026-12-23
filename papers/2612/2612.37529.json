@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.37529",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The Cut LP for weighted tree augmentation has one constraint for each tree edge. It requires the links covering that edge to have total fractional value at least one. We prove that the integrality gap of this relaxation is at most $1.85998001$ for arbitrary nonnegative link costs. More precisely, given any feasible solution $x$, we obtain a distribution on augmentations in which each link $\\ell$ is chosen with probability at most $1.85998001 x_\\ell$. The improvement over two is independent of the smallest positive entry of $x$.\n  Root the tree and split each link path at its highest vertex. Rounding the two arms separately loses a factor of two. We expand the tree so that each vertex has at most two children. For links with the same highest vertex, the coverage constraints then form two laminar families, allowing us to round these links jointly. We reserve part of each link's probability budget for later purchases. Keeping the first unit of fractional coverage on each edge in top-down order tells us how long a purchase can wait. We find one schedule that works simultaneously for all edges.\n  For rational costs we obtain a deterministic polynomial-time algorithm. We have formalized the proof in Lean, including the numerical bound, the optimization of the Cut LP and the polynomial running time in the Turing machine model.",
+        "abstract_url": "https://arxiv.org/abs/2612.37529v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.37529",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.37529v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Morteza Alimi, Jaros{\\l}aw Byrka, Tobias M\\\"omke",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Cut LP for Weighted Tree Augmentation Has Integrality Gap Below Two",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

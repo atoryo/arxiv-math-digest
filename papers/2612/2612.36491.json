@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.36491",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Tensor neural networks (TNNs) have proved effective for high-dimensional partial differential equations (PDEs), particularly by reducing the integrals over tensor-product domains to one-dimensional Gaussian quadratures without Monte Carlo sampling. However, the underlying canonical polyadic (CP) representations may require large ranks, and best approximations of prescribed CP rank may not exist. Here we introduce a new tensor-train tensor neural network (TT-TNN) Galerkin architecture to enhance the approximation capability, stability, and accuracy of TNNs for solving high-dimensional second-order elliptic boundary-value and eigenvalue problems. We parameterize the TT cores by one-dimensional neural networks and then incorporate a matrix $C$ of linear parameters to form a TT-TNN with parameters $(\\theta,C)$. Such a parameterization naturally suggests an alternating training procedure. For fixed $\\theta$, we determine $C$ by Galerkin projection, while for fixed $C$, we update $\\theta$ using the residual loss, as in TNN methods. In the Galerkin step, the unknown matrix $C$ (whose size is determined by the bond rank of two neighboring TT cores) is typically small, so we directly solve the resulting linear systems or eigenvalue problems with proper orthogonal decomposition (POD) stabilization. To handle general variable coefficients and non-separable data, we employ TT-cross approximation to construct highly accurate TT representations tailored to the proposed architecture and training procedure. Numerical experiments on Dirichlet, Neumann, variable-coefficient, and eigenvalue problems up to $d = 20$, including oscillatory solutions with high wave numbers, demonstrate its accuracy.",
+        "abstract_url": "https://arxiv.org/abs/2612.36491v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.36491",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36491v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Tong Wang, Li-Lian Wang, Sheng Chen, Tao Tang",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

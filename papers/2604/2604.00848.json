@@ -2,7 +2,7 @@
   "arxiv_id": "2604.00848",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-22T04:31:40.921351+00:00",
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "schema_version": 1,
   "versions": {
     "3": {
@@ -97,6 +97,49 @@
         "version": 4
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "High-dimensional statistical settings ($p \\gg n$) pose fundamental challenges for classical inference, largely due to bias introduced by regularized estimators such as the Lasso. To address this, Javanmard and Montanari (2014) proposed a debiased estimator that enables valid hypothesis testing and confidence interval construction. This report examines their debiased Lasso framework, which yields asymptotically normal estimators in high-dimensional settings. The key theoretical results underlying this approach are presented: specifically, the construction of an optimized debiased estimator that restores asymptotic normality and enables the computation of valid confidence intervals and p-values. To evaluate the claims of Javanmard and Montanari, a subset of the original simulation study and the real-data analysis are presented. The original empirical analysis is extended to the Lasso projection estimator, which is referenced but not implemented in the original study. The simulation results suggest that while the debiased Lasso achieves reliable coverage, the Lasso projection estimator may offer improved power in idealized low-signal settings. In the real-data application, Javanmard and Montanari's method yields narrower intervals and more discoveries. Although the absence of empirical ground truth precludes claims of absolute superiority, this divergence highlights how explicitly optimized debiasing adapts to complex, real-world correlation structures that challenge standard projection methods.",
+        "abstract_url": "https://arxiv.org/abs/2604.00848v5",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2604.00848",
+        "authors": null,
+        "categories": [
+          "stat.OT",
+          "math.ST",
+          "stat.ME",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2604.00848v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Benjamin Smith, Jacob Smith",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Debiased Lasso for High-Dimensional Inference: A Review and Replication",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

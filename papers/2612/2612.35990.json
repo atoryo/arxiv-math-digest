@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.35990",
+  "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Deterministic multigroup thermal radiation transport (TRT) simulations require substantial memory to store the high-dimensional angular intensity. We develop an implicit multigroup TRT approach that combines an element-local tensor train representation of the intensity with the parallel transport sweeps and second moment acceleration used by robust implicit $S_N$ codes. The method retains the structure of a classical sweep-based high-order/low-order method. On each element and each sector of directions with a common sweep ordering, the intensity is stored as a tensor train over angular indices, element-local nodal degrees of freedom, and energy groups. A parallel transport sweep solves the direction--group transport problem on each element, applies a standard local positivity fixup, and compresses the result before advancing downstream. This ordering allows the tensor ranks to adapt independently on each element while retaining the full local transport solves and parallelism of the spatial sweep. The tensor trains supply closures to an uncompressed second moment system for the coupled radiation and material energy balance. To make the truncation robust for multigroup problems, we scale the energy groups using their global norms to reduce the loss of weak spectral contributions, clip selected tensor reads, and tie the nonlinear tolerance to the truncation tolerance, with safeguarded Anderson acceleration. On two-dimensional multigroup, multimaterial benchmarks, the temperature error relative to the uncompressed method follows the truncation tolerance approximately linearly over most of the tested range. Compared with a state-of-the-art uncompressed sweep-based moment method in the same code, the method reduces peak memory by up to $25\\times$ and, at equal iteration counts, is up to $1.6\\times$ faster per time step, scaling to 896 cores.",
+        "abstract_url": "https://arxiv.org/abs/2612.35990v1",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "new",
+        "arxiv_id": "2612.35990",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35990v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Ben S. Southworth, Steven Walton, Pierson Guthrey, William A. Sands",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Tensor Train Transport Sweeps for Implicit Multigroup Thermal Radiation Transport",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

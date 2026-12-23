@@ -2,7 +2,7 @@
   "arxiv_id": "2501.02943",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "schema_version": 1,
   "versions": {
     "3": {
@@ -48,6 +48,46 @@
         "version": 3
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce the first numerical method for Brownian dynamics with a general position-dependent diffusion tensor that is second-order accurate for the invariant measure while requiring only one evaluation of the drift per step, the same cost as Euler-Maruyama. The method reduces to the Leimkuhler-Matthews scheme for constant diffusion and can be combined with any weak second-order integrator for the noise. We prove second-order accuracy using exotic aromatic Butcher series: integration by parts with respect to the invariant measure reduces the 93 order conditions of a direct construction to a single operator identity. We also analyze its mean-square stability. In numerical experiments, the new method converges at second order and dramatically improves accuracy compared with Euler-Maruyama for the same number of force evaluations.",
+        "abstract_url": "https://arxiv.org/abs/2501.02943v4",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace",
+        "arxiv_id": "2501.02943",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2501.02943v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Eugen Bronasco, Benedict Leimkuhler, Dominic Phillips, Gilles Vilmart",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Efficient Langevin sampling with position-dependent diffusion",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -2,7 +2,7 @@
   "arxiv_id": "2612.21391",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -49,6 +49,48 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The invariant imbedding $T$-matrix method (IITM) solves electromagnetic scattering problems for irregular and inhomogeneous dielectric targets. Where a spherical shell intersects a material interface, traditional IITM truncates spherical harmonic expansions of discontinuous material parameters and electric fields. The resulting Gibbs effect can limit the convergence of the scattering amplitude to first order in the spherical harmonic truncation order $L$. We propose the interface-consistent IITM (IC-IITM). Starting from the volume integral equation, we use the interface normal to construct two material coupling matrices $\\mathbf{U}$ that preserve the continuity of the tangential electric field and normal electric displacement. These yield the fast numerical factorization (FNF-IITM) and continuous-field reconstruction (CFR-IITM) algorithms. The boundary-conforming spherical harmonic transform (BC-SHT) controls quadrature errors across interfaces. Given the required spectral coefficients, we reduce the computational cost of both CFR material elimination and radial propagation from $O(L^6)$ to $O(L^5)$ per step without explicitly forming $\\mathbf{U}$. We establish five upper bounds on the scattering amplitude error and formally verify them in Lean 4. With $h=(L+1)^{-1}$, the bounds are $O(h)$ for traditional IITM and $O(h^3)$ for CFR. For FNF, we obtain $O(h^2\\log(1/h))$ in lossless media, $O(h^2)$ for a lossless prolate spheroid with a concentric normal extension, and $O(h^{2-\\arg(\\varepsilon_r)/(2\\pi)})$ in absorbing media. On a prolate spheroid, FNF and CFR reduce the scattering amplitude error by roughly 3 to 5 orders of magnitude relative to traditional IITM at the same $L$. In tests on a lossy triaxial ellipsoid, FNF and CFR jointly form the Pareto frontier between computational cost and scattering accuracy.",
+        "abstract_url": "https://arxiv.org/abs/2612.21391v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.21391",
+        "authors": null,
+        "categories": [
+          "physics.optics",
+          "cs.NA",
+          "math.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21391v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Zhanyang Weng, Niutao Liu, Ya-Qiu Jin",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A high-order interface-consistent invariant imbedding T-matrix method",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

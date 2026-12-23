@@ -2,7 +2,7 @@
   "arxiv_id": "2610.06983",
   "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-23T04:32:58.414883+00:00",
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "schema_version": 1,
   "versions": {
     "2": {
@@ -48,6 +48,46 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "How accurately does directed distance predict when a change at one cell first affects another? We study binary linear cellular automata of maximum period on prescribed near-square regions of $N$ cells. We give two constructions with null boundary, Moore-local dependencies, fewer than $2N-2$ nonself arcs and directed diameter $D<2\\sqrt N$. Each cell reads or is read by at most three distinct cells in total, counting itself if it has a loop.\n  For $36\\le N\\le999$, we certify examples on directed cacti with $2N-4$ arcs in which first influence time equals directed distance for every ordered pair. For $99\\le N\\le999$ a second choice uses at most $2N-12$ arcs. For every $N\\ge2^{68}$, local changes of basis arranged by perfect matchings give fewer than $(2-1/150000)N-2$ arcs. The worst and mean first influence times are $N-1$ and $N/3+O(\\sqrt N)$, respectively. Both ratios to $D$ attain the largest possible order, $\\sqrt N$. For a uniformly chosen ordered pair, the first influence time divided by $N$ has limiting distribution function $2x-x^2$ on $[0,1]$. By time $D$, only a fraction $2D/N+O(N^{-1})$ of pairs show influence. From each source it takes $\\Theta(N)$ steps to affect every cell at least once. The range $1000\\le N<2^{68}$ remains open.",
+        "abstract_url": "https://arxiv.org/abs/2610.06983v3",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.06983",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "math.RA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.06983v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Lizhong Chen, Chumin Sun, Cheng Cao, Jie Sun",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Directed diameter and first influence time in sparse maximum-period cellular automata",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

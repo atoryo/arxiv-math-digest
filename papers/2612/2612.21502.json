@@ -2,7 +2,7 @@
   "arxiv_id": "2612.21502",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-23T00:00:00-05:00",
+          "item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Let $T$ be a Markov semigroup on $\\ell^1$ with generator $A$. We prove that $A$ is bounded if and only if there exist $a > 0$ and $c \\in (0,1]$ such that $\\|T(a)x\\| \\ge c\\|x\\|$ for every vector $x$ of zero mass. This settles Kendall's Markov group conjecture, which asserts that $A$ is bounded whenever $T$ extends to a strongly continuous group. The same lower-bound criterion holds for real contraction semigroups and for positive semigroups. Our proof rests on a sharp bound on the exit rates of a Markov chain. We derive it by comparing the distributions of the chain at a fixed time with and without its first holding time.\n  As a quantitative strengthening of Kendall's conjecture, we establish the two-sided estimate $\\log M \\le a\\|A\\| \\le M - 1$ for every Markov group $T$ and all $a > 0$, where $M = \\|T(-a)\\|$. This estimate remains valid for strongly continuous groups on real $\\ell^1$ that are contractive for positive times. In particular, $a\\|A\\| \\sim \\log M$ as $M \\to 1^+$. We show, however, that $M - 1$ cannot in general be replaced by $C\\log M$, even if $C$ depends on $T$.\n  Our counterexample to this logarithmic upper bound also gives a negative answer to a long-standing question of Huijsmans and de Pagter. They asked whether a positive operator $P$ on a Banach lattice must dominate the identity if $\\sigma(P) = \\{1\\}$. We construct an irreducible stochastic matrix $P$ on $\\mathbb{N}$ with spectrum $\\{1\\}$ and a zero diagonal entry. Thus $P$ dominates no positive multiple of $I$. The compact operator $A = P - I$ has norm two and spectrum $\\{0\\}$, and it generates a Markov group with $\\log M = o(a)$ as $a \\to +\\infty$.",
+        "abstract_url": "https://arxiv.org/abs/2612.21502v2",
+        "announcement_date": "2026-12-23",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.21502",
+        "authors": null,
+        "categories": [
+          "math.PR",
+          "math.AP",
+          "math.FA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-23T06:30:44.718960+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21502v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-23T06:30:44.763155+00:00",
+        "rss_creator": "Adam Gregosiewicz",
+        "rss_item_pub_date": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Markov group conjecture and the Huijsmans-de Pagter problem",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }
