@@ -1,0 +1,126 @@
+{
+  "arxiv_id": "2612.23688",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "4750e491414bf7c352430faa0f1ee6226403af3a10486992dc076ffcf5ba3c64",
+  "comparison_key": "03f7fb47902dc84bce037428bb1ebdf5baf06a83cc0a2ffaef81f9f663aa58c0",
+  "data_commit": "ab0910e95e1720dda45782ffb062acde5b71cadd",
+  "day": "2026-12-22",
+  "digest_date": "2026-12-17",
+  "evaluated_at": "2026-12-23T03:08:01.892848+00:00",
+  "first_candidate_date": "2026-12-17",
+  "input_hash": "6b5083a882e322d795b876f01ea80969813962a0c3ba791df588aaca3de410cf",
+  "issues": [],
+  "key": "2612.23688v1",
+  "legacy_input_hash": "6cd3384e3f8c1f23f8cd77d887c38311139cbf78e8294c64dbb697373b37529a",
+  "legacy_key": "f35c105eab8425c74de0eb98570b9c8868a9afeb49f033ad6d7bce1fa4d847dd",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.23688",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-23T03:07:52.630546+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Arithmetic progressions in primes with restricted digits",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f210dde83ac04013b4e6079ff4e44b26",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.23688",
+    "evidence_spans": [
+      {
+        "end": 157,
+        "id": 2,
+        "start": 62,
+        "text": "Write $\\mathcal{P}_{g, a}$ for the set of primes whose base-$g$ expansions omit the digit $a$. "
+      },
+      {
+        "end": 481,
+        "id": 4,
+        "start": 258,
+        "text": "We prove that if $A\\subseteq\\mathcal{P}_{g, a}$ has positive relative upper density in $\\mathcal{P}_{g, a}$, then $A$ contains infinitely many nontrivial arithmetic progressions of every length from $3$ to $(g-1)\\beta(g)$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "素数の部分集合における等差数列の存在を扱った加法的数論の結果であり、代数的数論や算術幾何学の主要な関心事であるL関数、モティーフ、p進コホモロジー等とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "特になし"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
