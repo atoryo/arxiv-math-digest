@@ -179,6 +179,8 @@ def exclusion(version, entry, limit, *, attempts=None, now=None):
     if entry["summary_status"] in {"complete", "reserved"}:
         return entry["summary_status"]
     attempts = attempts or Attempts()
+    if hold := attempts.hold_reason(entry):
+        return hold
     if attempts.at_quality_limit(entry, limit):
         return "retry_limit"
     if not data.get("abstract"):

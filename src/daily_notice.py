@@ -10,6 +10,13 @@ LABELS = {
     "evaluation_incomplete": "二次評価が未完了",
     "selection_held": "旧選出の一部を保留（入力・契約・日別枠を確認）",
     "summary_incomplete": "要約が未完了",
+    "time_deferred": "実行残り時間不足のため予約前に繰越",
+    "pacific_deferred": "太平洋時間の日付境界のため予約前に繰越",
+    "reservation_expired": "API送信前に予約期限切れ、今回の生成を停止",
+    "expiration_hold": "期限切れ予約の未完了案件あり",
+    "reservation_unverified": "期限切れ予約の未送信を確認できず保留（履歴要照合）",
+    "api_timeout": "API呼び出し開始後にタイムアウト",
+    "api_unknown": "API送信結果不明（要照合）",
     "budget_limited": "API予算不足",
     "transient_hold": "未解消の一時障害あり",
     "transient_stopped": "今回の一時障害でAPI呼び出しを停止",
@@ -42,7 +49,8 @@ def message(report, previous=None):
     if previous and signals & {"evaluation_incomplete", "summary_incomplete"}:
         if previous.get("status") == "started":
             lines.append("直近の準備処理は完了を確認できません。")
-        causes = set(previous["signals"]) & {"budget_limited", "transient_hold", "summary_stopped", "review_stopped"}
+        causes = set(previous["signals"]) & {"time_deferred", "pacific_deferred", "reservation_expired",
+                                             "api_timeout", "budget_limited", "transient_hold", "summary_stopped", "review_stopped"}
         if causes:
             lines.append("直近の準備時　" + "、".join(LABELS[s] for s in sorted(causes)))
     return "\n".join(lines)

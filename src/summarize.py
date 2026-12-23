@@ -6,7 +6,7 @@ import os
 import time
 import uuid
 import subprocess
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime
 from pathlib import Path
 
 from digest_history import paper_path, read, write
@@ -26,7 +26,7 @@ from gemini_summary import (
 import summary_inputs
 from history_branch import update
 from math_quality import QualityError, prepare
-from summary_budget import day, events, available_in, prior, put
+from summary_budget import ReservationDeferred, check_start, expiration, day, events, available_in, prior, put
 from summary_transient import DAILY_LIMIT, retry_history
 from summary_retry import Attempt, FIXES
 from summary_recovery import list_open, manage
@@ -127,7 +127,7 @@ def archive_complete(root, entry):
         write(root / "summary-archive" / (summary_inputs.fingerprint(old) + ".json"), old)
 
 
-def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None, selection=None):
+def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None, selection=None, guard=None):
     require_running(root)
     persist = mode == "persist"
     attempts = retry_history(root, now) if persist else None
@@ -253,6 +253,9 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
             event["input_contract_hashes"] = {
                 p["arxiv_id"]: summary_inputs.signature(p, model, base_options) for p in canonical
             }
+        if guard:
+            guard()
+        event["reservation_version"] = 2
         retry_allowed = not retry and len(inputs) == 1
         if persist:
             for p in inputs:
@@ -280,12 +283,15 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
     raise Blocked("利用可能な確認済み無料モデルがありません")
 
 
-def finish(root, key, event, summaries, reason, tokens, now, diagnostic=None):
+def finish(root, key, event, summaries, reason, tokens, now, diagnostic=None, *, cause=None):
     when = datetime.fromtimestamp(event["timestamp"], UTC)
     stored = events(root, day(when))[key]
-    if stored["status"] != "reserved":
+    if stored["status"] != "reserved" or stored != event:
         raise Blocked("確定済みの予約")
+    if cause:
+        stored["expiration_cause"] = cause
     stored.update(
+        request_sent=cause is None,
         status="failed" if reason else "success",
         reason=reason,
         tokens=tokens,
@@ -336,6 +342,8 @@ def api_failure(exc):
         return "http_429"
     if type(code) is int:
         return f"http_{code}" if 400 <= code <= 599 else "api_error"
+    if isinstance(exc, TimeoutError) or "timeout" in type(exc).__name__.lower():
+        return "api_timeout"
     return "transport_error"
 
 
@@ -395,7 +403,7 @@ def execute(
         reserved_input=0,
         reported_tokens={},
         unconfirmed=0,
-        stop="deadline",
+        stop="time_deferred",
     )
     try:
         while (remaining or retry) and monotonic() < deadline:
@@ -420,6 +428,9 @@ def execute(
                     report,
                     selection=selection,
                 )
+            except ReservationDeferred as deferred:
+                report["stop"] = str(deferred)
+                break
             except ShortLimit as limit:
                 if limit.delay >= deadline - monotonic():
                     report["stop"] = "short_limit_deadline"
@@ -480,6 +491,11 @@ def one(
         raise Blocked("未課金設定の確認と API キーが必要")
     key = uuid.uuid4().hex
 
+    def guard():
+        check_start(datetime.now(UTC), deadline - monotonic())
+
+    guard()
+
     def reserve(root):
         # 新しい履歴形式であることを検証。履歴ブランチの初期化は観測処理が担当。
         read(root / "cursor.json")
@@ -491,6 +507,7 @@ def one(
             datetime.now(UTC),
             key,
             paper,
+            guard=guard,
             skip=seen,
             retry=retry,
             selection=selection,
@@ -509,11 +526,10 @@ def one(
     summaries, tokens, reason = {}, {}, None
     diagnostic = {"finish_reason": None, "issues": []}
     now = datetime.now(UTC)
-    if (
-        monotonic() >= deadline
-        or not 0 <= now.timestamp() - event["timestamp"] < 30
-        or str(day(now + timedelta(seconds=30))) != event["day"]
-    ):
+    remaining = deadline - monotonic()
+    cause = expiration(event, now, remaining)
+    if cause:
+        report["expiration_cause"] = cause
         reason = "reservation_expired"
     else:
         try:
@@ -524,7 +540,7 @@ def one(
                 payload,
                 dict(
                     event["options"],
-                    timeout_ms=max(1, min(60000, int((deadline - monotonic()) * 1000))),
+                    timeout_ms=max(1, min(60000, int(remaining * 1000))),
                 ),
             )
             diagnostic["finish_reason"] = "STOP"
@@ -557,7 +573,7 @@ def one(
         code,
         False,
         lambda root: finish(
-            root, key, event, summaries, reason, tokens, datetime.now(UTC), diagnostic
+            root, key, event, summaries, reason, tokens, datetime.now(UTC), diagnostic, cause=cause
         ),
     )
     report["unconfirmed"] -= 1

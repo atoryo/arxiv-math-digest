@@ -7,7 +7,7 @@ import subprocess
 import time
 import uuid
 from collections import Counter
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime
 from pathlib import Path
 
 import independent_review as independent
@@ -38,7 +38,9 @@ from summarize import (
     finish,
     require_running,
 )
-from summary_budget import available_in, day, events, put
+from summary_budget import (ReservationDeferred, available_in, check_start, day, events,
+                            expiration, put, unsent_expiration)
+from summary_transient import COOLDOWN, RETRY_WINDOW
 from summary_retry import FIXES
 
 REVIEW_FIXES = (
@@ -69,6 +71,9 @@ def load_history(root, row):
                 or result["arxiv_id"] != row["arxiv_id"] or type(result["version"]) is not int
                 or result["version"] != row["version"]):
             raise ValueError("評価履歴の帰属が一致しません")
+    if record.get("reason") == "reservation_expired" and (
+            record.get("key") != row["key"] or record.get("cache_key") != row["cache_key"]):
+        raise ValueError("期限切れ評価の帰属が一致しません")
     if record["status"] == "reserved":
         event = events(root, record["day"])[record["request_id"]]
         if event["status"] == "released_unknown":
@@ -100,12 +105,45 @@ def legacy_failure(root, row):
     return legacy if legacy.get("status") == "failed" else {}
 
 
-def daily_retry_state(saved, cfg, now):
-    if saved.get("reason") not in ("http_503", "http_504"):
+def verified_expiration(root, saved, event):
+    key, identifier = saved["request_id"], saved["key"]
+    if not unsent_expiration(event, key, "research_review", identifier):
+        return False
+    diagnostic = event["diagnostic"]
+    outcome = diagnostic.get("outcomes", {}).get(identifier, {})
+    path = root / "research-review-attempts" / saved["cache_key"] / (key + ".json")
+    return (event["day"] == saved["day"] == str(day(datetime.fromtimestamp(event["timestamp"], UTC)))
+            and event["model"] == saved["model"] and event["finished_at"] == saved["evaluated_at"]
+            and saved.get("attempts", 0) >= 1
+            and set(diagnostic.get("outcomes", {})) == set(event["ids"])
+            and outcome.get("regenerated") == saved.get("regenerated") == bool(event.get("retry_of"))
+            and outcome.get("status") == saved["status"] == "system_error"
+            and outcome.get("reason") == saved["reason"] == "reservation_expired"
+            and outcome.get("issues") == saved.get("issues") == [] and saved.get("result") is None
+            and path.exists() and read(path) == saved)
+
+
+def daily_retry_state(saved, cfg, now, root=None):
+    reason = saved.get("reason")
+    if reason == "reservation_expired":
+        if root is None:
+            return "reservation_unverified"
+        event = events(root, saved["day"]).get(saved["request_id"], {})
+        if not verified_expiration(root, saved, event):
+            return "reservation_unverified"
+    elif reason in ("api_timeout", "transport_error"):
+        return "api_unknown"
+    elif reason not in ("http_503", "http_504"):
         return "system_error"
     if saved["attempts"] >= cfg["max_attempts_per_input"]:
         return "retry_limit"
-    if now - datetime.fromisoformat(saved["evaluated_at"]) < timedelta(hours=1):
+    finished = datetime.fromisoformat(saved["evaluated_at"])
+    if reason == "reservation_expired":
+        finished = max(finished, datetime.fromtimestamp(event["timestamp"], UTC))
+    elapsed = now - finished
+    if reason == "reservation_expired" and elapsed >= RETRY_WINDOW:
+        return "transient_window_expired"
+    if elapsed < COOLDOWN:
         return "cooldown"
     return "retry"
 
@@ -123,7 +161,7 @@ def quota_wait(history, limits, model, now, budget, headroom):
     return max(waits)
 
 
-def reserve(root, batch, model, budget, limits, key, parent, cfg):
+def reserve(root, batch, model, budget, limits, key, parent, cfg, guard=None):
     now = datetime.now(UTC)
     require_running(root)
     history = checked_history(root, now)
@@ -144,6 +182,10 @@ def reserve(root, batch, model, budget, limits, key, parent, cfg):
                 raise Blocked("再評価対象の状態が変更されました")
         elif saved.get("status") in ("evaluated", "reserved", "failed"):
             raise Blocked("評価履歴が更新されています")
+        if saved.get("reason") in ("transport_error", "api_timeout"):
+            raise Blocked("API送信結果不明。履歴を確認してください")
+        if saved.get("reason") == "reservation_expired" and daily_retry_state(saved, cfg, now, root) != "retry":
+            raise Blocked("期限切れ予約の再試行条件が未成立です")
         attempts[row["key"]] = saved.get("attempts", 0) + 1
         if attempts[row["key"]] > cfg["max_attempts_per_input"]:
             raise Blocked("論文別の累積予約上限")
@@ -155,7 +197,10 @@ def reserve(root, batch, model, budget, limits, key, parent, cfg):
         raise Blocked("日次または単発利用上限")
     if wait > 0:
         raise ShortLimit(wait)
+    if guard:
+        guard()
     event = dict(
+        reservation_version=2,
         day=str(day(now)),
         timestamp=now.timestamp(),
         status="reserved",
@@ -190,12 +235,15 @@ def process(
         if usage["requests"] >= cfg["max_requests"]:
             raise Blocked("実行リクエスト上限")
         key = uuid.uuid4().hex
+
+        def guard():
+            check_start(datetime.now(UTC), deadline - clock())
+
         while True:
-            if clock() >= deadline:
-                raise Blocked("実行期限")
+            guard()
             try:
                 event = transaction(
-                    lambda root: reserve(root, batch, model, budget, limits, key, parent, cfg)
+                    lambda root: reserve(root, batch, model, budget, limits, key, parent, cfg, guard)
                 )
                 break
             except ShortLimit as limit:
@@ -215,11 +263,9 @@ def process(
         stop = None
         now = datetime.now(UTC)
         remaining = deadline - clock()
-        if (
-            remaining <= 0
-            or not 0 <= now.timestamp() - event["timestamp"] < 30
-            or str(day(now + timedelta(seconds=30))) != event["day"]
-        ):
+        cause = expiration(event, now, remaining)
+        if cause:
+            usage["expiration_cause"] = cause
             reason = "reservation_expired"
         else:
             try:
@@ -284,7 +330,7 @@ def process(
         )
 
         def finalize(root):
-            finish(root, key, event, {}, request_reason, tokens, timestamp, diagnostic)
+            finish(root, key, event, {}, request_reason, tokens, timestamp, diagnostic, cause=cause)
             if results and failures:
                 record = events(root, event["day"])[key]
                 put(root, event["day"], key, record | {"status": "partial"})
@@ -304,10 +350,11 @@ def process(
                         result=results.get(r["key"]),
                     )
                 )
-                if record["status"] == "system_error":
-                    r["retry_state"] = daily_retry_state(record, cfg, timestamp)
+                record.pop("retry_state", None)
                 write(path, record)
                 write(root / "research-review-attempts" / r["cache_key"] / (key + ".json"), record)
+                if record["status"] == "system_error":
+                    r["retry_state"] = daily_retry_state(read(path), cfg, timestamp, root)
 
         usage["tokens"].update({k: v for k, v in tokens.items() if isinstance(v, int)})
         transaction(finalize)
@@ -395,10 +442,11 @@ def run(
             old = load_history(lookup, dict(r, cache_key=previous_key))
             if old.get("status") == "evaluated":
                 primary_changed.append(r["key"])
-        if daily_retry_at is not None and saved.get("status") == "system_error":
-            # 日次処理の再予約だけを制限する。元の試行と利用量は台帳に残る。
+        if saved.get("status") == "system_error" and (
+                daily_retry_at is not None or saved.get("reason") in ("reservation_expired", "api_timeout", "transport_error")):
+            # 未送信の根拠と送信結果不明の保留は、手動評価でも同じ条件で扱う。
             r.update(status="system_error", reason=saved.get("reason"),
-                     retry_state=daily_retry_state(saved, cfg, daily_retry_at))
+                     retry_state=daily_retry_state(saved, cfg, daily_retry_at or datetime.now(UTC), lookup))
             if r["retry_state"] != "retry":
                 continue
         old_failure = (
@@ -462,7 +510,7 @@ def run(
                     clock,
                     sleep,
                 )
-        except Blocked as exc:
+        except (Blocked, ReservationDeferred) as exc:
             stop = str(exc)
         except (OSError, RuntimeError, ValueError, KeyError, subprocess.CalledProcessError):
             stop = "履歴の予約・保存・読み取りに失敗。台帳を確認してください"
