@@ -1,7 +1,141 @@
 {
+  "arxiv_id": "2612.38335",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "83430dd64bee4557694a7cd71c28a3ba52b66ded00dde48735ededf28d8f084a",
+  "comparison_key": "d3273e35326e95b70a299909ccf38b43bab5d9a41b2861097018888232b4ee42",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:02:19.247316+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "b7500b1ef40ac249c9150dc6d52ef74bcab7913c0aad2ce08e87457be1b0e009",
+  "issues": [],
+  "key": "2612.38335v1",
+  "legacy_input_hash": "62931cfbec8d6604414e14a6ffd8ec2837770bd69cab747c586dc194503c1768",
+  "legacy_key": "4f7f15e65fab585afe52496c9be6ec4143e971fe5a52b1f6c099915d39be5542",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38335",
+    "categories": [
+      "math.AC"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "toric varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "toric variety"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Betti Numbers of Toric Varieties and Their Projective Closures",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "690137dc56474bb4a5a14d21de6a60aa",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38335",
+    "evidence_spans": [
+      {
+        "end": 104,
+        "id": 1,
+        "start": 0,
+        "text": "We study when the Betti numbers of an affine semigroup ring agree with those of its projective closure. "
+      },
+      {
+        "end": 360,
+        "id": 2,
+        "start": 104,
+        "text": "By employing Gr\\\"{o}bner basis methods, we establish the conditions under which a projective toric variety of a simplicial cone is arithmetically Cohen--Macaulay, and prove that these conditions force the affine and projective Betti sequences to coincide. "
+      },
+      {
+        "end": 590,
+        "id": 4,
+        "start": 518,
+        "text": "Finally, we give necessary and sufficient conditions for Gorensteinness."
+      }
+    ],
+    "inference": null,
+    "rationale": "トーリック多様体のアフィン半群環と射影閉包のベッチ数の一致やゴレンスタイン性を扱っており、代数幾何や数論的幾何との直接的な接点はないが、記述は明瞭である。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
