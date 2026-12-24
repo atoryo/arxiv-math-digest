@@ -43,8 +43,139 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "8f8e0f16d51a4078bb521e2d04b3fc63",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.38582",
+          "assumptions": "完全体上の代数的多様体、標数 $p > 0$",
+          "background": null,
+          "concepts": [
+            "セール条件 (Serre's conditions)",
+            "ウィット・ベクトル (Witt vectors)",
+            "消滅定理 (vanishing theorems)",
+            "対数標準的3次元特異点 (log canonical threefold singularities)"
+          ],
+          "conclusions": "新しい消滅定理の成立、対数標準的中心でない点が Witt-$S_3$ であること、局所安定なファミリーのファイバーが普遍同相を除いて $S_2$ （ Witt-$S_2$ ）であること",
+          "japanese_title": "対数標準的3次元多様体のウィット・コーエン・マコーレー性",
+          "main_results": "ウィット・ベクトル・コホモロジーに関する新しい消滅定理の確立、対数標準的3次元特異点上の対数標準的中心でない点が Witt-$S_3$ であることの証明、および局所安定なファミリーのファイバーが普遍同相を除いて $S_2$ （したがって Witt-$S_2$ ）であることを証明したこと。",
+          "methods": "ウィット・ベクトルを用いた手法",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$p > 0$",
+                "offset": 124
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$S_3$",
+                "offset": 339
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$S_2$",
+                "offset": 393
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$S_2$",
+                "offset": 444
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "標数 $p > 0$ の完全体上の代数的多様体の深さに関するセール条件の様々な弱まりをウィット・ベクトルを通じて研究すること",
+          "results": [
+            {
+              "assumptions": [
+                "完全体上の代数的多様体",
+                "標数 $p > 0$"
+              ],
+              "conclusion": "新しい消滅定理が成り立つ",
+              "evidence": "We study various weakenings of Serre's conditions on the depth of algebraic varieties over perfect fields of characteristic $p > 0$ via Witt vectors, and establish new vanishing theorems for Witt vector cohomology.",
+              "evidence_span": [
+                0,
+                214
+              ],
+              "methods": [
+                "ウィット・ベクトルを通じたセール条件の弱まりの研究"
+              ],
+              "name": "ウィット・ベクトル・コホモロジーの消滅定理",
+              "object": "代数的多様体上のウィット・ベクトル・コホモロジー",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "対数標準的中心ではない点"
+              ],
+              "conclusion": "点は Witt-$S_3$ である",
+              "evidence": "As applications, we prove that points on log canonical threefold singularities that are not log canonical centers are Witt--$S_3$,",
+              "evidence_span": [
+                215,
+                345
+              ],
+              "methods": [],
+              "name": "対数標準的3次元特異点のウィット・コーエン・マコーレー性",
+              "object": "対数標準的3次元特異点上の点",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "局所安定なファミリー"
+              ],
+              "conclusion": "ファイバーは普遍同相を除いて $S_2$ であり、したがって Witt-$S_2$ である",
+              "evidence": "and that fibers of locally stable families are $S_2$ up to universal homeomorphism (and thus Witt-$S_2$).",
+              "evidence_span": [
+                346,
+                451
+              ],
+              "methods": [],
+              "name": "局所安定ファミリーのファイバーの深さに関する結果",
+              "object": "局所安定なファミリーのファイバー",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "代数的多様体の深さに関するセール条件の弱め、およびウィット・ベクトル・コホモロジーの消滅定理",
+          "summary": "本論文では、標数 p > 0 の完全体上の代数的多様体における深さに関するセール条件の様々な弱まりをウィット・ベクトルを介して研究し、ウィット・ベクトル・コホモロジーに関する新しい消滅定理を確立している。その応用として、対数標準的3次元特異点上で対数標準的中心ではない点が Witt-S_3 であること、および局所安定なファミリーのファイバーが普遍同相を除いて S_2 （したがって Witt-S_2 ）であることを証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "85c60c7c0119faa4f90565c37887ec004e386e63fda1cacfb62c3060ecae360c",
+        "generated_at": "2026-12-24T23:06:19.447089+00:00",
+        "input_contract_hash": "91b76a5c6c87535a9f99514ca703074613ab0ffa302f4e45ed277d2b70394fe1",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "8f8e0f16d51a4078bb521e2d04b3fc63",
+        "request_tokens": {
+          "candidates_token_count": 1122,
+          "prompt_token_count": 710,
+          "thoughts_token_count": null,
+          "total_token_count": 1832
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
