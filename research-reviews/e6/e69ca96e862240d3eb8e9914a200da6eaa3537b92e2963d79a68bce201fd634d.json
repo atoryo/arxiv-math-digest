@@ -1,7 +1,144 @@
 {
+  "arxiv_id": "2612.27129",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e69ca96e862240d3eb8e9914a200da6eaa3537b92e2963d79a68bce201fd634d",
+  "comparison_key": "372c0717054c9eaa1052dd2251891c589bce33ed5139727fb485b0e1d35592c2",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:12:49.340138+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "625b69f986ee55f2cd9a5c6a6e47b90d07b7d2a7365c133d62d480ecbe907576",
+  "issues": [],
+  "key": "2612.27129v1",
+  "legacy_input_hash": "35e798af5b6ad61e880a381febe2f34b6f4eb3e51a9db98f89c9bd89ec2e90e0",
+  "legacy_key": "b3992161b85952b21f263c6e0d795a84eb8e87e38c2e228d6e867d5cf0b45ceb",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27129",
+    "categories": [
+      "math.AG",
+      "math.CV",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Mirrors of $q$-Painlev\\'e surfaces and mock modularity",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "398fca697e9441808e77bdd840aecf3b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.27129",
+    "evidence_spans": [
+      {
+        "end": 123,
+        "id": 1,
+        "start": 0,
+        "text": "We consider a $q$-Painlev\\'e surface (a rational surface $Y$ with a nef anticanonical nodal cycle $D$ satisfying $D^2=0$). "
+      },
+      {
+        "end": 373,
+        "id": 2,
+        "start": 123,
+        "text": "We show that the genus-$0$ log Gromov--Witten generating series and the structure constants of the theta basis of the mirror algebra converge absolutely for every character $\\chi:\\operatorname{Pic}(Y)\\to\\mathbb{C}^\\times$ satisfying $0<|\\chi(D)|<1$. "
+      },
+      {
+        "end": 651,
+        "id": 4,
+        "start": 478,
+        "text": "After a suitable normalization, these series admit completions satisfying holomorphic anomaly equations and Jacobi transformation laws, and are weak mixed mock Jacobi forms."
+      }
+    ],
+    "inference": null,
+    "rationale": "有理曲面のミラー対称性、グロモフ・ウィッテン理論、モック保型形式を扱い、代数幾何学の一部として背景的言及にとどまる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,0 +1,155 @@
+{
+  "arxiv_id": "2612.27120",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "268f3621747c3146516e9d146dbb8350ed26939f61be55e8820877781ff4d083",
+  "comparison_key": "aea8e16792dcf8fbe56e84dfc573565aeda4ea80f83ea589ba74ba130cf4bf61",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:12:49.340138+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "8c6df5fa4535f10af5554b2e166ad973bf29094380c99cf52f07a64daa816221",
+  "issues": [],
+  "key": "2612.27120v1",
+  "legacy_input_hash": "a2686111b5aa9f9d4ba9fc3a40e130c3e36564772b3a2ab6ac3ba0fb4efcd164",
+  "legacy_key": "4c1e02fc1621c0a647803e1e4babc14b23b534467e17578cdd76fb596475a100",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27120",
+    "categories": [
+      "math.AG",
+      "math.DS",
+      "math.GT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Real Rational Surface Automorphisms: Mapping Class Factorizations and Artin Groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "398fca697e9441808e77bdd840aecf3b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        8
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        5,
+        6,
+        8
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        6,
+        8
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        8
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.27120",
+    "evidence_spans": [
+      {
+        "end": 174,
+        "id": 1,
+        "start": 0,
+        "text": "We consider a family of real quadratic birational maps of the projective plane that preserve a cuspidal cubic and lift to automorphisms $F$ of complex rational surfaces $X$. "
+      },
+      {
+        "end": 365,
+        "id": 3,
+        "start": 294,
+        "text": "Let $N=n_1+n_2+n_3\\geq 10$, so that the Picard rank of $X$ is $N+1$.\n  "
+      },
+      {
+        "end": 638,
+        "id": 5,
+        "start": 524,
+        "text": "From the orbit data, we compute the outer automorphism of $\\pi_1(\\Sigma_N)\\cong\\mathbb{F}_N$ induced by $F^{-1}$. "
+      },
+      {
+        "end": 875,
+        "id": 6,
+        "start": 638,
+        "text": "For each fixed $N$, we obtain explicit Dehn twist factorizations of all the resulting mapping classes using a single collection $\\mathcal{D}_N$ of $N$ simple closed curves filling $\\Sigma_N$ whose configuration graph is of type $E_N$.\n  "
+      },
+      {
+        "end": 1003,
+        "id": 7,
+        "start": 875,
+        "text": "Furthermore, these factorizations give rise to explicit lifts of the corresponding mapping classes to the Artin group $A(E_N)$. "
+      },
+      {
+        "end": 1217,
+        "id": 8,
+        "start": 1003,
+        "text": "We show that, under the canonical projection to the Coxeter group $W(E_N)$, these Artin lifts recover, up to conjugacy, the actions of $F^{-1}$ on the Picard lattices of the corresponding complex rational surfaces."
+      }
+    ],
+    "inference": null,
+    "rationale": "実有理曲面の自己同写像やマッピングクラス群、アルティン群に関する論文であり、算術幾何学やコホモロジー理論との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
