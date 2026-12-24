@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.39149",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "352fcf909a6c3975789f3fa29beabd59a8dc7eec2a488612f70ed61b606b310f",
+  "comparison_key": "a3b4b038a09b29bf0c05435185175b305446d75c69f2b20be2f594d016526fdd",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:02:45.697933+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "27e87215fa2bdc2ccaaef6806831d9e3466731e2f4935411ec6fda5dce187a8e",
+  "issues": [],
+  "key": "2612.39149v1",
+  "legacy_input_hash": "356ca1180b87cbd59357032d5c5585c015ec6111a2f552b5ae150ed603296eea",
+  "legacy_key": "c24742e836c0d7004798ac4a54a7656d12acfe24e18b16fe12c8ef67b27aa191",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39149",
+    "categories": [
+      "math.AG",
+      "math.CV",
+      "math.DS"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "The Baum-Bott rationality conjecture in codimension one",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "4214d144e72a45518d35a130c022e457",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.39149",
+    "evidence_spans": [
+      {
+        "end": 135,
+        "id": 1,
+        "start": 0,
+        "text": "We prove the Baum--Bott rationality conjecture for codimension-one holomorphic foliations on complex manifolds of arbitrary dimension. "
+      }
+    ],
+    "inference": null,
+    "rationale": "複素多様体上の正則葉層構造に対するBaum-Bott予想の解決を扱っており、代数幾何学的な用語や複素多様体が含まれるものの、算術幾何学や登録された他の主要な興味分野との直接的な接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "特異点や特性類に関する結果が代数的サイクルや葉層の代数的側面へどう影響するか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
