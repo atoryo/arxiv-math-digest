@@ -1,7 +1,129 @@
 {
+  "arxiv_id": "2612.37867",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a7736f720af0235be48235e5dfd9212fdc1e7b125c3c817674dfa184a5ee1934",
+  "comparison_key": "bbb8b7b51d66938d722e6a354bd7d1b7a8eda4997d6b3934748c34bb09b8d5c9",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:03:37.906249+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "925b37ee2bfb272403841e1a55ee756281a7a2f280bf040465ee14ad8f75a4ef",
+  "issues": [],
+  "key": "2612.37867v1",
+  "legacy_input_hash": "129c08e6056db38ba4d757c5d1ba597612ea446dc9fd5c3ae2f7fc7ad37b9325",
+  "legacy_key": "30155b7c63c4fdcfff4e158557ea36c1d8a17a23e15d5dbcd99ba55a648a92cb",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.37867",
+    "categories": [
+      "math.AC",
+      "math.AG",
+      "math.AT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "On a question of Bhatt",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "06c8f209814145598f026f4fc5827cc5",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.37867",
+    "evidence_spans": [
+      {
+        "end": 171,
+        "id": 2,
+        "start": 43,
+        "text": "We discuss a family of examples of $k$-algebras $A$ which have vanishing cotangent complexes, but are not ind-\\'etale over $k$. "
+      },
+      {
+        "end": 310,
+        "id": 3,
+        "start": 171,
+        "text": "We explain applications of these examples to Hodge-completed derived de Rham cohomology, periodic cyclic homology, and Adams-completeness. "
+      },
+      {
+        "end": 538,
+        "id": 4,
+        "start": 310,
+        "text": "As a counterpart, we also establish a comonadicity result for weakly phantom descendable functors and a descent result for maps of connective $\\mathbb{E}_\\infty$-rings under the weak phantom descendability assumption on $\\pi_0$."
+      }
+    ],
+    "inference": null,
+    "rationale": "Bhattの問いに関連する可換環論的・ホモロジー代数的な例や降下理論を扱っており、p進コホモロジーやモチーフとの直接の接点は示されていないが、ホッジ完了的誘導ド・ラームコホモロジーや周期的巡回ホモロジーへの言及があるため。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
