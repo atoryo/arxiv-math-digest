@@ -1,0 +1,129 @@
+{
+  "arxiv_id": "2612.39307",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "1cbcd96981df12b3ddea5f3e3f4c38e74821c83a68589b5c689c0ed7ea806fef",
+  "comparison_key": "f4c811735dd36026d9fd55e56e8d979b94caa0349cd667d691e03b51fd8b8a2d",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:02:58.651361+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "0350ce3bc4028a4962a576694ffeafcd406b0f3a0d8682dbb8c513b4bd30a89e",
+  "issues": [],
+  "key": "2612.39307v1",
+  "legacy_input_hash": "2695f4ee730ce43daec1bd2f59ff8ff6efb4bda5663d8590939607503386634d",
+  "legacy_key": "6f55f27389fc3fccdb24d64b5b79d5d10e8afb97dc57cc9857b765b3660a75e9",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39307",
+    "categories": [
+      "math.AG",
+      "math.DG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Flow Lines, Hecke Modifications and Cup Products: The Morse-Bott Complex for Rank Two Higgs Bundles",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "b29dbe65605b49f7b76da6038c2ee207",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.39307",
+    "evidence_spans": [
+      {
+        "end": 264,
+        "id": 1,
+        "start": 0,
+        "text": "The moduli space of $\\mathcal{L}$-twisted $\\mathrm{PGL}_2$-Higgs bundles on a compact Riemann surface $\\Sigma$ carries the Hitchin function $f=\\|\\Phi\\|^2_{L^2}$, a perfect Morse-Bott function whose nonminimal critical manifolds are symmetric products of $\\Sigma$. "
+      },
+      {
+        "end": 443,
+        "id": 2,
+        "start": 264,
+        "text": "The gradient flow of $f$ realises Hecke correspondences between these critical manifolds, and so these correspondences compute part of the multiplicative structure of cohomology. "
+      }
+    ],
+    "inference": null,
+    "rationale": "ヒッグス束、モジュライ空間、モース理論的手法を用いたコホモロジー計算に関する論文であり、算術幾何学やp進コホモロジーといった登録関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
