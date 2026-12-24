@@ -1,0 +1,149 @@
+{
+  "arxiv_id": "2612.39526",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "177a630abec90832bcc40a7920fb302e79a3d512df9474df2e2e0d8c272d5c2b",
+  "comparison_key": "90c81f66c40ac19ddb8ff220008695564ec9d807ee072daed30ebfcd51bb132e",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:02:06.121253+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "4a0788e52a00100c4c0867dbc95aabc2ff279ba1d5ec38e13f0bba3dc3554402",
+  "issues": [],
+  "key": "2612.39526v1",
+  "legacy_input_hash": "f29fde92c608c78b8a35efffb968f3267f891bbdab265b8d3528f6b03f239427",
+  "legacy_key": "729abc35dcb9c4f94ef616359519f82e29b53f8cc40bd6652b2ceedd6b80d335",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39526",
+    "categories": [
+      "cs.LG",
+      "hep-th",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Machine learning holomorphic modular forms via eta products",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "487d0a20108d4cdea7c3f453579e0358",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.39526",
+    "evidence_spans": [
+      {
+        "end": 149,
+        "id": 1,
+        "start": 0,
+        "text": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. "
+      },
+      {
+        "end": 337,
+        "id": 2,
+        "start": 149,
+        "text": "Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. "
+      }
+    ],
+    "inference": null,
+    "rationale": "モジュラー形式の機械学習による再構成に関する内容であり、数論的対象を扱うものの、p進コホモロジーやモティーフ等との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
