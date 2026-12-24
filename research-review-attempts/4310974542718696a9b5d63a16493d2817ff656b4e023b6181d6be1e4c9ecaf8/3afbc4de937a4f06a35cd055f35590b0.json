@@ -1,0 +1,128 @@
+{
+  "arxiv_id": "2612.26937",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "4310974542718696a9b5d63a16493d2817ff656b4e023b6181d6be1e4c9ecaf8",
+  "comparison_key": "e7b5a0fe1708e956265cb99680c00c10f26131dcc2fe4f1eff9b5be352850080",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:14:24.197903+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "3b2ee377724c1a67c8486bc3bf1df456056992ded809f913e84785a1af79d4ca",
+  "issues": [],
+  "key": "2612.26937v1",
+  "legacy_input_hash": "ac406b31e76b2728450ccac948007624f3b9e77500a9def08b2f4f993a2969ca",
+  "legacy_key": "a62072fc63df8960055eb4d8bd1958453e173543e33708190263074aadf8d6f0",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26937",
+    "categories": [
+      "math.CA",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Endpoint weak-type bounds for the discrete spherical maximal function",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "3afbc4de937a4f06a35cd055f35590b0",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.26937",
+    "evidence_spans": [
+      {
+        "end": 204,
+        "id": 1,
+        "start": 0,
+        "text": "For every integer $d\\ge5$, we prove that the discrete spherical maximal operator on $\\Z^d$, with the supremum taken over all positive integral squared radii, is of weak type $(p_d,p_d)$ at $p_d=d/(d-2)$. "
+      },
+      {
+        "end": 400,
+        "id": 2,
+        "start": 204,
+        "text": "This extends Ionescu's endpoint estimate for characteristic functions to all $f\\in\\ell^{p_d}(\\Z^d)$ and completes the classification of diagonal $\\ell^u$ bounds begun by Magyar, Stein and Wainger."
+      }
+    ],
+    "inference": null,
+    "rationale": "離散球面極大作用素の弱型評価（Endpoint weak-type bounds）に関する調和解析・数論的組み合わせ論の論文であり、登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "数論的応用やエルゴード理論的接続の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

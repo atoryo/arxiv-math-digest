@@ -1,7 +1,134 @@
 {
+  "arxiv_id": "2612.26740",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "0109d0e512f54893b7747de4ad5b3957ebb2ed2e60f47889e064e4bce674d0a2",
+  "comparison_key": "b2cb235628637e773182f9e503a7daaafffcd710089c362b0db36c3f5f384394",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:14:24.197903+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "e303e3ddcb4aa85d998a0c0078ea2dec20ee907955d7a843a0a5c9a5ed0524d4",
+  "issues": [],
+  "key": "2612.26740v1",
+  "legacy_input_hash": "3c53d3fe827f5fa0b0866f38347d5dfe05608287cab4e3306a1126cd8f25fc60",
+  "legacy_key": "a57902e917e493f7812c49c59cfa40b02f6c0abb513725349bff9d488d9fd83d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26740",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Relative Trace Formulas for Symplectic Periods",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "3afbc4de937a4f06a35cd055f35590b0",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.26740",
+    "evidence_spans": [
+      {
+        "end": 132,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we propose a comparison of relative trace formulas to study the symplectic periods of the quasi-split unitary group. "
+      },
+      {
+        "end": 260,
+        "id": 2,
+        "start": 132,
+        "text": "We establish the smooth transfer, the fundamental lemma for the full spherical Hecke algebra, and the full geometric comparison."
+      }
+    ],
+    "inference": "保型表現や跡公式の枠組みは数論的幾何学やL関数の特殊値等と関連し得るが、本アブストラクトからは具体的な動機や接続の記述が不足している。",
+    "rationale": "相対跡公式の比較、滑らかな移動、基本補題、幾何学的比較を確立している。表現論や数論的な周期に関する研究であり、保型形式や数論の背景を持つが、p進コホモロジーやモティーフなどの主要登録関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "どのような保型表現やL関数への応用を主眼としているかが明確になると評価が変わる可能性がある。",
+    "unknowns": [
+      "対象となる群の具体的な数論的文脈",
+      "跡公式の比較がどのようなL関数やガロア表現の情報に結びつくか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
