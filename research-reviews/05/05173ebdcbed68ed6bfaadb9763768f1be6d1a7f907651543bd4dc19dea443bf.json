@@ -1,7 +1,163 @@
 {
+  "arxiv_id": "2612.38939",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "05173ebdcbed68ed6bfaadb9763768f1be6d1a7f907651543bd4dc19dea443bf",
+  "comparison_key": "94bf089189bf39d89953f9e4278bdcfac4887c8fd207e1b52ba08ac315ba10ec",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:01:50.697486+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "3cc3251613bcaf8f4c2d3c4dd3d2a8b6394dbc6c583b9cea70439b22c0a1be5a",
+  "issues": [],
+  "key": "2612.38939v1",
+  "legacy_input_hash": "f1c1d39b5377cc156f99dadab96e66edf49f34b55096f6132c7da7f085aa7cde",
+  "legacy_key": "c43a4b5a98a76992dc2f77a422d575d30cc3f540f3f15dd10e03e6b0150e44af",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38939",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular form"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "2-adic divisibility of half-integral weight modular forms and Mahlburg's conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "3a0ae291cb674816a84304e0b2309571",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.38939",
+    "evidence_spans": [
+      {
+        "end": 139,
+        "id": 1,
+        "start": 0,
+        "text": "Let $g$ be a holomorphic modular form of half-integral weight on $\\Gamma_0(N)$ with even real character and integral Fourier coefficients. "
+      },
+      {
+        "end": 255,
+        "id": 2,
+        "start": 139,
+        "text": "We prove that, for every positive integer $\\ell$, almost all Fourier coefficients of $g$ are divisible by $2^\\ell$. "
+      },
+      {
+        "end": 703,
+        "id": 4,
+        "start": 466,
+        "text": "The proof combines a theorem of Serre on Hecke operators in integral weight with an induction on $\\ell$; at each step the theta series is dilated so that multiplication by it preserves the residue classes obtained at the preceding step. "
+      },
+      {
+        "end": 783,
+        "id": 5,
+        "start": 703,
+        "text": "As a consequence, we prove Mahlburg's conjecture on the overpartition function. "
+      }
+    ],
+    "inference": "モジュラー形式の性質は数論幾何学やガロア表現の文脈と共通の背景を持つが、本論文では明示的な記述がないため推論に留まる。",
+    "rationale": "半整数ウェイトのモジュラー形式の2進割り切れ性とMahlburg予想に関する研究であり、代数的整数論におけるモジュラー形式のフーリエ係数の性質を扱っている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

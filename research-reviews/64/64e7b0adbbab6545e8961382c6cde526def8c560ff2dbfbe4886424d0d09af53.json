@@ -1,7 +1,150 @@
 {
+  "arxiv_id": "2612.39525",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "64e7b0adbbab6545e8961382c6cde526def8c560ff2dbfbe4886424d0d09af53",
+  "comparison_key": "f29276b975dc3172b02a2ca628db51da4205b8cb1ce23be8d19b5cdff8a6d4b7",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:01:50.697486+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "465dab428d814a74da8d6ee1b5aa07d620525c4074c9aa3e4cc2ead9dbaa02f3",
+  "issues": [],
+  "key": "2612.39525v1",
+  "legacy_input_hash": "33df0ad94ac2fafc54086ab24f443a85d2e3674f5d25d65ba8162437bb57767a",
+  "legacy_key": "d51c48cc26840cabc6798db02d9c593afdfe13aaf4aa7c137a148c00e6f9d005",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39525",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Del Pezzo surfaces of degree 1 over finite fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "3a0ae291cb674816a84304e0b2309571",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.39525",
+    "evidence_spans": [
+      {
+        "end": 112,
+        "id": 1,
+        "start": 0,
+        "text": "We give a complete solution to the inverse Galois problem for del Pezzo surfaces of degree 1 over finite fields."
+      }
+    ],
+    "inference": "デルペッソ曲面は数論幾何学やモライ空間、代数多様体の分類において重要な役割を果たす。",
+    "rationale": "有限体上の次数1のデルペッソ曲面に関する逆ガロア問題の完全な解決を与えており、代数幾何学の具体的な対象を扱っている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
