@@ -1,7 +1,142 @@
 {
+  "arxiv_id": "2612.26317",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "0cf0ea1445f7b2c107f3ddea1fec20b62d9ec6e179acf6ea43de57b0d61a2be9",
+  "comparison_key": "b235842e0c2a439fe6a0453392041604dbba94944a27a6e7f26c054ab10ff4de",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:10:20.987432+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "f64a696d599851f3e871a3f4ed3b4783367c9adfcd97280df155da050158a0f2",
+  "issues": [],
+  "key": "2612.26317v1",
+  "legacy_input_hash": "02e7c3d349bcbe5cb6e014d9a788468e5b7a99f44ad1014962b92441a33acf5e",
+  "legacy_key": "d393072f9b2d50b53eec9f0e155bd79485c9fa0f8bfd8559391645c3681f5019",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26317",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Irreducible log Calabi-Yau pairs",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "6464405ab9bd40e0baa7f233ffded807",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.26317",
+    "evidence_spans": [
+      {
+        "end": 102,
+        "id": 1,
+        "start": 0,
+        "text": "In this article, we are interested in log Calabi-Yau pairs $(X,D)$ with reduced boundary divisor $D$. "
+      },
+      {
+        "end": 191,
+        "id": 2,
+        "start": 102,
+        "text": "We introduce a notion of irreducible pair in analogy with the classical case when $D=0$. "
+      },
+      {
+        "end": 440,
+        "id": 3,
+        "start": 191,
+        "text": "We then investigate various geometric properties of such pairs, e.g. fundamental groups, rational connectedness, behavior under finite covers, slope stability of the logarithmic tangent bundle $T_X(-\\log D)$, and then provide a variety of examples. "
+      },
+      {
+        "end": 575,
+        "id": 4,
+        "start": 440,
+        "text": "Finally, we give an example of a pair $(X,D)$ with $X$ Fano and $\\pi_1(X\\setminus D)=\\{1\\}$ such that $T_X(-\\log D)$ is not polystable."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数幾何学における対数Calabi-Yau対とその既約性、対数接束の安定性などを論じており、算術幾何学やコホモロジー理論との直接的な接点はうかがえない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "対数Calabi-Yau対の特性がp進コホモロジーやモチーフにどう影響するか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
