@@ -45,8 +45,216 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "62f2ea7125674b92987ee59dcdb12457",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.38636",
+          "assumptions": "ベースは準コンパクト・準分離的派生スキームであること。一部の結果では有限Krull次元のベースを仮定する。",
+          "background": "従来の発達したモティーフ的ホモトピー論や6-関数 formalism の枠組みを拡張し、圏論的スペクトラムおよび捻じれフレーム対応を用いて構築を行うこと。",
+          "concepts": [
+            "圏論的モティーフ的スペクトラム",
+            "捻じれフレーム対応",
+            "6-関数 formalism",
+            "モノイダル反射的局所化",
+            "圏論的トポロジー",
+            "代数的K理論"
+          ],
+          "conclusions": "適切なモノイダル反射的局所化を施すことで圏論的モティーフ的スペクトラムのカテゴリが定義され、6-関数 formalism が得られること、およびベクトル束等の局所性が証明されること。",
+          "japanese_title": "圏論的モティーフ的スペクトラムと圏論的モティーフ",
+          "main_results": "圏論的プレモティーフ的スペクトラムのカテゴリの構成、モノイダル反射的局所化による圏論的モティーフ的スペクトラムの定義と6-関数 formalism の展開、非A1-不変モティーフ的スペクトラムの特定、および圏論的トムスペクトラムや代数的K理論の構成と局所性の証明。",
+          "methods": "捻じれフレーム対応、圏論的スペクトラム、モノイダル反射的局所化、および圏論的Postnikov二重フィルトレーションを用いること。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{PCatSH}(S)$",
+                "offset": 191
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{PCatSH}$",
+                "offset": 342
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{CatSH}(S)$",
+                "offset": 545
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$R$",
+                "offset": 624
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$HR_S$",
+                "offset": 687
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{MS}(S)$",
+                "offset": 811
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb A^1$",
+                "offset": 835
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{PCatSH}(S)$",
+                "offset": 904
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb P^1$",
+                "offset": 992
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{MS}$",
+                "offset": 1023
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb A^1$",
+                "offset": 1232
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 1339
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{CatSH}(S)$",
+                "offset": 1411
+              },
+              "[[MATH_TOKEN_1_014]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{MS}(S)$",
+                "offset": 1434
+              },
+              "[[MATH_TOKEN_1_015]]": {
+                "field": "abstract",
+                "latex": "$HR_S$",
+                "offset": 1597
+              },
+              "[[MATH_TOKEN_1_016]]": {
+                "field": "abstract",
+                "latex": "$(0,0)$",
+                "offset": 1745
+              },
+              "[[MATH_TOKEN_1_017]]": {
+                "field": "abstract",
+                "latex": "$H\\mathbb N_S$",
+                "offset": 1758
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_002]]",
+              "[[MATH_TOKEN_1_004]]",
+              "[[MATH_TOKEN_1_005]]",
+              "[[MATH_TOKEN_1_012]]",
+              "[[MATH_TOKEN_1_013]]",
+              "[[MATH_TOKEN_1_014]]"
+            ]
+          },
+          "question": "準コンパクト・準分離的派生スキーム上で圏論的モティーフ的スペクトラムの理論を構築し、6-関数 formalism を導出すること。",
+          "results": [
+            {
+              "assumptions": [
+                "ベースは準コンパクト・準分離的派生スキームであること"
+              ],
+              "conclusion": "有限直接像とThom捻じれ滑らかな順送り写像が標準的比較写像を介して6-関数 formalism に拡張されるような適合的なモノイダル反射的局所化のうち最小のものとして、圏論的モティーフ的スペクトラムのカテゴリ $\\mathrm{CatSH}(S)$ が定まる。",
+              "evidence": "Using twisted framed correspondences and categorical spectra, we construct the category $\\mathrm{PCatSH}(S)$ of premotivic categorical spectra. We give concrete conditions characterizing the compatible monoidal reflective localizations of $\\mathrm{PCatSH}$ in which finite direct images and Thom-twisted smooth pushforwards extend to a six-functor formalism via the canonical comparison maps. The least such localization defines the category $\\mathrm{CatSH}(S)$ of categorical motivic spectra.",
+              "evidence_span": [
+                103,
+                596
+              ],
+              "methods": [
+                "捻じれフレーム対応",
+                "圏論的スペクトラム",
+                "モノイダル反射的局所化"
+              ],
+              "name": "プレモティーフ的スペクトラムと局所化",
+              "object": "準コンパクト・準分離的派生スキーム上のプレモティーフ的スペクトラムのカテゴリ $\\mathrm{PCatSH}(S)$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "カテゴリ $\\mathrm{MS}(S)$ は、$\\mathbb P^1$ に対する射影束公式を満たす対象からなる $\\mathrm{PCatSH}(S)$ の完全部分カテゴリと一致し、あらゆる固有射に対して直接像と例外direct imageが一致する適合的モノイダル反射的局所化として $\\mathrm{MS}$ が同定され、非$\\mathbb A^1$-不変モティーフ的スペクトラムの完全な6-関数 formalism が得られる。",
+              "evidence": "We identify the category $\\mathrm{MS}(S)$ of non-$\\mathbb A^1$-invariant motivic spectra with the full subcategory of $\\mathrm{PCatSH}(S)$ consisting of objects satisfying the projective bundle formula for $\\mathbb P^1$. This identifies $\\mathrm{MS}$ as a compatible monoidal reflective localization in which direct image and exceptional direct image agree for every proper morphism. In particular, we obtain a full six-functor formalism for non-$\\mathbb A^1$-invariant motivic spectra.",
+              "evidence_span": [
+                786,
+                1272
+              ],
+              "methods": [
+                "反射的局所化による部分カテゴリの同定"
+              ],
+              "name": "非A1-不変モティーフ的スペクトラムの特定",
+              "object": "非$\\mathbb A^1$-不変モティーフ的スペクトラムのカテゴリ $\\mathrm{MS}(S)$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "有限Krull次元のベース上であること"
+              ],
+              "conclusion": "ベクトル束および有限syntomicスキームの加法群完備化、ならびに任意の半環係数を持つ $HR_S$ について局所性が成り立ち、二重次数 $(0,0)$ におけるベクトル束の層が $H\\mathbb N_S$ と一致する。",
+              "evidence": "Over bases of finite Krull dimension we prove locality for the additive group completions of vector bundles and finite syntomic schemes, and for $HR_S$ with arbitrary semiring coefficients. We introduce a categorical Postnikov bifiltration and identify the layer of vector bundles in bidegree $(0,0)$ with $H\\mathbb N_S$.",
+              "evidence_span": [
+                1452,
+                1773
+              ],
+              "methods": [
+                "圏論的Postnikov二重フィルトレーションの導入"
+              ],
+              "name": "局所性とポストニコフフィルトレーション",
+              "object": "ベクトル束、有限syntomicスキーム、および $HR_S$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "モティーフ的スペクトラムおよびモティーフの理論を圏論的枠組みへと拡張し、6-関数 formalism や各種代数的K理論の解析に新たな手法を与えたこと。",
+          "subject": "準コンパクト・準分離的派生スキーム上の圏論的モティーフ的スペクトラムと圏論的モティーフの理論",
+          "summary": "本論文では、準コンパクト・準分離的派生スキーム上での圏論的モティーフ的スペクトラムの理論を構築し、捻じれフレーム対応と圏論的スペクトラムを用いてプレモティーフ的スペクトラムのカテゴリを定義している。さらに、適切なモノイダル反射的局所化を通じて6-関数 formalism を備えた圏論的モティーフ的スペクトラムおよびモティーフを導出している。非A1-不変モティーフ的スペクトラムの同定、圏論的トムスペクトラムや代数的K理論の構成に加え、有限Krull次元のベース上でのベクトル束や有限syntomicスキームの局所性、および圏論的Postnikov二重フィルトレーションによるベクトル束の層の特定を行っている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "36bee88ae7f1d5d3037716fc00acb5902158955b75ef4948f431e9d9628b198a",
+        "generated_at": "2026-12-24T23:07:04.147241+00:00",
+        "input_contract_hash": "0f0cbbff0fef5b74b5b9ea21b2d95e7914b0f9704ec509d0eacb8fdc76ad787a",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "62f2ea7125674b92987ee59dcdb12457",
+        "request_tokens": {
+          "candidates_token_count": 1773,
+          "prompt_token_count": 1347,
+          "thoughts_token_count": null,
+          "total_token_count": 3120
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
