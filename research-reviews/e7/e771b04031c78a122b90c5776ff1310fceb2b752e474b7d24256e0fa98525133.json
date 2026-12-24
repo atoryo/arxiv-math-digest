@@ -1,7 +1,117 @@
 {
+  "arxiv_id": "2612.38870",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e771b04031c78a122b90c5776ff1310fceb2b752e474b7d24256e0fa98525133",
+  "comparison_key": "321a2a90c21f52e7e1fdfbed6b8c9eed77521cdeffcc014c6bcc4d5247a91f3e",
+  "data_commit": "c083580edc4811de024deb8ef240a5480e476f2d",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:56:19.544962+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "241be9d9fe86c218a3c4dbb35e880ab5d9c3a738da037803bb7ad698e2155338",
+  "issues": [],
+  "key": "2612.38870v1",
+  "legacy_input_hash": "5556829765849c01e68591165f584be6f47af059732fe80936617b92a896472c",
+  "legacy_key": "227e7ebb341515c036e6e39aade1a5bf286fe4c395f1e622d76e1fc79c2408e1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38870",
+    "categories": [
+      "math.AG",
+      "math.CV",
+      "math.DG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:55:18.347645+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Geometric Properties and Deformations of $p$-Cyclically Hyperbolic Compact Complex Manifolds",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "db56f41b129c4bb79b78271a486612f5",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38870",
+    "evidence_spans": [
+      {
+        "end": 90,
+        "id": 1,
+        "start": 0,
+        "text": "We investigate $p$-cyclic hyperbolicity on compact complex manifolds in arbitrary degree. "
+      },
+      {
+        "end": 1099,
+        "id": 6,
+        "start": 944,
+        "text": "Finally, we prove that $p$-cyclic hyperbolicity is not closed under holomorphic deformations for any $p\\geq1$ and is not open in general for any $p\\geq2$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "複素多様体の幾何学および双曲性に関する論文であり、算術幾何学やコホモロジー理論との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
