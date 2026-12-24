@@ -1,7 +1,140 @@
 {
+  "arxiv_id": "2612.27014",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2879bfd819246549785d133252a9b41499ecc6cf7c93a022b1d720299420592b",
+  "comparison_key": "40eeed1270bc130494b4f15d0ead47769f80110ae5052038f9711961a32641f8",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:12:20.004987+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "062911d4a6815386a992d3b2961ef6767c5b28b50c0afcb82bf0a216c09412ce",
+  "issues": [],
+  "key": "2612.27014v1",
+  "legacy_input_hash": "464cbb5854528cbf3e131499bfa27bbb484cb7db8b3b4bdf71c001e350acbae9",
+  "legacy_key": "57c68cb3934b36ab816f53600c5c87306bf4ea4e1b489adbb492bf996984954d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27014",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Points of bounded height on a diagonal cubic bundle with seven terms",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "d2a1a99adf9046a08719b7e1e4e74b29",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.27014",
+    "evidence_spans": [
+      {
+        "end": 159,
+        "id": 1,
+        "start": 0,
+        "text": "We prove the Manin--Peyre conjecture for the open subset of $\\sum_{i=1}^7 x_i y_i^3=0$ in $\\mathbf P^6\\times\\mathbf P^6$ on which all coordinates are nonzero. "
+      },
+      {
+        "end": 340,
+        "id": 2,
+        "start": 159,
+        "text": "For the anticanonical height defined by the maximum norms, the number of rational points of height at most $B$ is $C_{\\mathrm P}B\\log B+C_1B+O_\\varepsilon(B^{1-1/62+\\varepsilon})$. "
+      },
+      {
+        "end": 454,
+        "id": 3,
+        "start": 340,
+        "text": "We identify Peyre's constant $C_{\\mathrm P}$ and express $C_1-C_{\\mathrm P}$ as an absolutely convergent integral."
+      }
+    ],
+    "inference": "有理点や高さの計算、Manin-Peyre予想の検証は代数多様体の幾何学的構造の理解に資するが、コホomologyやモチーフ理論との直接的な橋渡しは明示されていない。",
+    "rationale": "Manin-Peyre予想を特定の三次超曲面で証明し、定数の同定や漸近挙動を評価しているが、数論幾何や代数幾何の広範なスキーム論的モチーフ等との直接的接続は薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "ペイルの定数の表現やアーベル多様体等への一般化に関する詳細が追加されれば、数論幾何や特殊値の観点での重要性が再評価される可能性がある。",
+    "unknowns": [
+      "証明における円積分法やハーモニック解析的手法の詳細",
+      "他類型の代数多様体への拡張可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

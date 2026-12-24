@@ -1,7 +1,139 @@
 {
+  "arxiv_id": "2612.27034",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "6b8692e2453811f43b85d0df9716008c085125fb57f21a47daf38df9329636d1",
+  "comparison_key": "0d6c89e63ff7eba3309c4497f4a0c04e1bde5b860fd74cd327637995d31ec757",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:12:20.004987+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "acda0b9667ce5bcfa391b8a4a6c6d25a4b06b7185b8765c124f36eb741235d10",
+  "issues": [],
+  "key": "2612.27034v1",
+  "legacy_input_hash": "dcc093c88e8f4569cd00a19f2440261a059ef4aabb6b42b6e8471fd681048380",
+  "legacy_key": "ecae35656c750fa2b6a183e839bddcd916b0e8518e3483d2dff4709198f1ba3e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27034",
+    "categories": [
+      "math.CA",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "A note on additive energy for squares in arithmetic progressions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "d2a1a99adf9046a08719b7e1e4e74b29",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.27034",
+    "evidence_spans": [
+      {
+        "end": 81,
+        "id": 1,
+        "start": 0,
+        "text": "We establish an additive energy estimate for squares in arithmetic progressions. "
+      },
+      {
+        "end": 218,
+        "id": 2,
+        "start": 81,
+        "text": "As an immediate consequence, every arithmetic progression of length $N$ contains at most $O_\\epsilon(N^{\\frac{1}{2}+\\epsilon})$ squares. "
+      },
+      {
+        "end": 318,
+        "id": 3,
+        "start": 218,
+        "text": "This gives a direct proof (without any $abc$ input) of Rudin's conjecture up to $N^\\epsilon$-losses."
+      }
+    ],
+    "inference": "加法的組合せ論的手法による数論的対象の評価であり、代数幾何学やコホモロジー理論との接続は想定されない。",
+    "rationale": "算術進数列内の平方数に関する加法エネルギーの評価とRudin予想への帰結を扱っており、登録関心領域との接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "加法エネルギー評価の指数改善の可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
