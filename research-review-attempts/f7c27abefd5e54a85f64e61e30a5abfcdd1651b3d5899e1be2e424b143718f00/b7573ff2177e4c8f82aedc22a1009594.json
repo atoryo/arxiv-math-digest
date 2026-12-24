@@ -1,0 +1,144 @@
+{
+  "arxiv_id": "2612.38194",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "f7c27abefd5e54a85f64e61e30a5abfcdd1651b3d5899e1be2e424b143718f00",
+  "comparison_key": "56015d888b4d6fd641e88f856ad15cefe0229b03b2bdd9b1cc408ea631f404a7",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:04:16.919242+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "ad6452b4cba146da6cae51c82e76f0b21b19bd1c7e088eb35d7b070a33ecb7cb",
+  "issues": [],
+  "key": "2612.38194v1",
+  "legacy_input_hash": "3e7fd8b18eba3b275acc8eaf451f824532d8db583d5b284086620d34a8c8ae43",
+  "legacy_key": "d79212f43c83b5d1bde92b2248063b79f49ef4921cb234db2cf706135b8a92f4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38194",
+    "categories": [
+      "math.AG",
+      "math.CO",
+      "math.MG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Sharp optimal bounding constants of bounded ratios for Lorentzian matrices",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "b7573ff2177e4c8f82aedc22a1009594",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.38194",
+    "evidence_spans": [
+      {
+        "end": 141,
+        "id": 1,
+        "start": 0,
+        "text": "Lorentzian matrices appear prominently in scattering problems in quantum field theory and in the theory of mixed volumes in convex geometry. "
+      },
+      {
+        "end": 287,
+        "id": 2,
+        "start": 141,
+        "text": "Bounded ratios of monomials in their entries can be viewed as generalizations of the classical Alexandrov-Fenchel inequalities for mixed volumes. "
+      },
+      {
+        "end": 514,
+        "id": 3,
+        "start": 287,
+        "text": "For two hypermetric types \\[h_A(m)=(m-2,1,1,(-1)^{m-1}),\\qquad h_B(m)=(-(m-2),-1,1^m),\\]we determine the sharp constants \\[C_A(m)=4,\\qquad C_B(m)=2\\left(\\frac{m-1}{m-2}\\right)^{\\binom{m-1}{2}},\\]respectively for every $m\\ge3$. "
+      },
+      {
+        "end": 608,
+        "id": 4,
+        "start": 514,
+        "text": "The case $m=4$ settles the order $6$ of a conjecture proposed by Huang, Huh, Soskin and Wang. "
+      }
+    ],
+    "inference": "アレクサンドロフ・フェンシェル不等式は混合体積や代数多様体のホッジ的性質と関連する場合があるが、本論文は行列の不等式と単項式の有界な比に焦点を当てている。",
+    "rationale": "凸幾何学における混合体積のAlexandrov-Fenchel不等式やローレンツ行列を扱っており、代数幾何学や組合せ論的ホッジ理論周辺の背景を持つが、p進コホモロジーやモティーフ理論などの主要な関心とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
