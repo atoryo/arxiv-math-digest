@@ -1,7 +1,110 @@
 {
+  "arxiv_id": "2612.38690",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a5f6cd95e72128f7cfeb5d96ee1b898de9774213f5730358a850e11041c3a346",
+  "comparison_key": "dff625a8f6054fca05b0f9dd0a0975d029697b936de65ef977b7922314c68ffd",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:05:35.170549+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "1d4620a2d4f65dc891bca8fd355b12ec8ffa5fa8348db4fad67c60a089ab315f",
+  "issues": [],
+  "key": "2612.38690v1",
+  "legacy_input_hash": "3c8a0e6f342b116f64c96c02a2346a119423ab094b14d64098e785e5c5bc13ab",
+  "legacy_key": "69e18533919eab2478c54c9b4fabca9350e734e490fb6fe310ca2c9c660f9138",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38690",
+    "categories": [
+      "math-ph",
+      "math.AG",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5247c95ca8af477c96215a99b7225252",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38690",
+    "evidence_spans": [
+      {
+        "end": 102,
+        "id": 1,
+        "start": 0,
+        "text": "We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. "
+      }
+    ],
+    "inference": null,
+    "rationale": "ランダウ・ギンツブルグ模型とカラビ・ヤウ多様体の対応に関するミラー対称性およびグロモフ・ウイテン理論を扱い、算術幾何学やp進コホモロジーなどの登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
