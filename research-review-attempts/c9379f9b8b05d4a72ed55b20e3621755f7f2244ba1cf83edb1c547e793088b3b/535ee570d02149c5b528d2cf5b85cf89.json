@@ -1,0 +1,150 @@
+{
+  "arxiv_id": "2612.38639",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "c9379f9b8b05d4a72ed55b20e3621755f7f2244ba1cf83edb1c547e793088b3b",
+  "comparison_key": "c7b66ac61ea091d798298cc23339eb0a1b2dbf29e07c4b957eee298af9979cf2",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:05:09.020957+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "fa576da6792690fb1be77216e8e3c97640684e93d8d1623851acbd6ec972bab5",
+  "issues": [],
+  "key": "2612.38639v1",
+  "legacy_input_hash": "b95cb34579411995f0838d9351b71923cbd0f3bba3d58c224bb9ca3c5fb725d0",
+  "legacy_key": "9599106c1e0d94d91cdb31ebf85f67ccf1a8463c5b471067cac19aa18bd40be1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38639",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "The MMP singularities of GIT versus Baily-Borel compactifications, II: locally symmetric varieties of type IV",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "535ee570d02149c5b528d2cf5b85cf89",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.38639",
+    "evidence_spans": [
+      {
+        "end": 164,
+        "id": 1,
+        "start": 0,
+        "text": "We compare the logarithmic singularities of Baily-Borel compactifications and Looijenga compactifications of arithmetic arrangement complements in type IV domains. "
+      },
+      {
+        "end": 383,
+        "id": 2,
+        "start": 164,
+        "text": "For an arithmetic quotient of dimension at least three, it is well-known that its Baily-Borel compactification, equipped with the full divisorial orbifold boundary, is log canonical with Kawamata log terminal interior. "
+      },
+      {
+        "end": 651,
+        "id": 3,
+        "start": 383,
+        "text": "Assuming that the complement of the arrangement open set in its Looijenga compactification has codimension at least two, we show that every nonempty arrangement produces a non-log-canonical pair, although the pair remains Kawamata log terminal on the common open set. "
+      },
+      {
+        "end": 898,
+        "id": 4,
+        "start": 651,
+        "text": "Whenever a period map identifies the arrangement compactification with a GIT quotient, the birational transformation from the GIT quotient to the Baily-Borel compactification turns a non-log-canonical GIT pair to a log canonical Baily-Borel pair. "
+      }
+    ],
+    "inference": "周期写像や算術商のコンパクト化に関する結果は、シムラー多様体の幾何学や保型形式の幾何学的側面への応用が期待される。",
+    "rationale": "算術多様体（局所対称多様体）のBaily-Borelコンパクト化およびLooijengaコンパクト化の特異点をMMPの観点から比較しており、算術幾何学や代数幾何学の文脈に深く関わる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
