@@ -1,7 +1,111 @@
 {
+  "arxiv_id": "2612.38451",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3c2c7e1dcde829de3c518996831c2bd9d1991856852bb8e748ed6c028bc89ced",
+  "comparison_key": "4426f1edb534ddc9c5ce24ddb92f11a240fc53e1e1622c07ff4747815c3da21a",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:04:55.778483+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "c8f8e5b13cded320cd19c6f5b188825277b8774c76e8f0453ddfa99f11f67a97",
+  "issues": [],
+  "key": "2612.38451v1",
+  "legacy_input_hash": "7429acbfb340082b1e6490b12b5c764bdcc059ff8814f6fee13d2abb8aeb26e6",
+  "legacy_key": "00677f373fec435ea87d51e70adf561dbe532b75f3bf72f583f5ce593f0c24d4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38451",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "A proof of Tao's conjecture on sum-difference exponents and rational complexity",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "976b93c037a642b2b2472bd1cb8a4a2e",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38451",
+    "evidence_spans": [
+      {
+        "end": 654,
+        "id": 4,
+        "start": 473,
+        "text": "We prove $2-\\mathrm{SD}(R;s)\\asymp_k 1/D$, where $D$ measures the degree and coefficient size needed to express $s$ as a quotient of integer polynomials in the additional slopes.\n  "
+      }
+    ],
+    "inference": null,
+    "rationale": "additive combinatoricsにおけるTaoの予想に関する成果であり、登録関心と直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "数論的組合せ論の手法が将来的に数論の他の分野に応用される可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

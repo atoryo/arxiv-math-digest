@@ -1,0 +1,118 @@
+{
+  "arxiv_id": "2612.38562",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "6c0579690f8ccb4074ab10b91a9b1b55e4926cdc94bac15a42e9089cd7e50fa1",
+  "comparison_key": "781eaefa55a597c021a7488057b12dd712a3d9aaaa033793803bb0f7b867a3f9",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:04:55.778483+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "915cd45c26d9bebf3d7996f43b286a5f7fb7086cb50c62fc259323c6c143d250",
+  "issues": [],
+  "key": "2612.38562v1",
+  "legacy_input_hash": "ab99704289e05c100924e58153c1b9d44195dbf329fc7712f403e81e73ece94e",
+  "legacy_key": "099bf9ed4909578fd8b1640cf7a4b25c2b4ca1cc38574fb7e34dd52b641ca935",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38562",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "A Weighted GCD-Graph Obstruction to $\\mathbb{Z}$-Harmonic Tuples",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "976b93c037a642b2b2472bd1cb8a4a2e",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38562",
+    "evidence_spans": [
+      {
+        "end": 312,
+        "id": 2,
+        "start": 122,
+        "text": "For each prime $p$, we associate a weighted GCD graph to a multiset and show that $\\mathbb{Z}$-harmonicity implies the existence of a proper weighted multicoloring using at most $p$ colors. "
+      },
+      {
+        "end": 465,
+        "id": 3,
+        "start": 312,
+        "text": "This yields clique inequalities that provide obstructions to $\\mathbb{Z}$-harmonicity and, consequently, to the realizability of exact covering systems. "
+      }
+    ],
+    "inference": null,
+    "rationale": "整数論的手法を含むが、被覆系やグラフ理論に関するものであり登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "被覆系に関する結果が代数的整数論や他の分野へ波及する可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
