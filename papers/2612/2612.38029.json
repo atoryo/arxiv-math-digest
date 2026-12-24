@@ -43,8 +43,101 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "28793b42a0e04231a671f70015acfac9",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.38029",
+          "assumptions": "Annala-Hoyois-Iwasa の意味におけるモティーフスペクトルの枠組みを使用する。",
+          "background": "Annala-Hoyois-Iwasa の意味におけるモティーフスペクトルが存在する。",
+          "concepts": [
+            "モティーフスペクトル (motivic spectra)",
+            "6演算 formalism (six-functor formalism)",
+            "p 進コホモロジー理論 (p-adic cohomology theory)",
+            "シントミックコホモロジー (syntomic cohomology)"
+          ],
+          "conclusions": "非 $\\mathbb A^1$-不変モティーフ理論のための6演算 formalism が構築され、Kipp のシントミックコホモロジーにおける6演算 formalism との整合性が示された。",
+          "japanese_title": "非 $\\mathbb A^1$-不変モティーフ理論のためのグロタンディークの6演算 formalism",
+          "main_results": "Annala-Hoyois-Iwasa の意味におけるモティーフスペクトルに対して、すべての望ましい性質を満たす6演算 formalism を構築し、それを応用して p 進コホモロジー理論を研究した。さらに、モティーフの6演算 formalism がシントミックコホモロジー (syntomic cohomology) に対する Kipp の6演算 formalism と整合的であることを示した。",
+          "methods": "モティーフスペクトルの理論的構築と、p 進コホモロジー理論への応用。",
+          "prior_work": "Annala-Hoyois-Iwasa によるモティーフスペクトルの理論および Kipp によるシントミックコホモロジーの6演算 formalism が存在する。",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "title",
+                "latex": "$\\mathbb A^1$",
+                "offset": 45
+              }
+            },
+            "unknowns": {
+              "added": {},
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "非 $\\mathbb A^1$-不変モティーフ理論に対して望ましい性質を満たす6演算 formalism を構築できるか、またそれを応用して p 進コホモロジー理論をどのように研究できるか。",
+          "results": [
+            {
+              "assumptions": [
+                "Annala-Hoyois-Iwasa の意味におけるモティーフスペクトルの枠組み"
+              ],
+              "conclusion": "すべての望ましい性質を満たす6演算 formalism が構築される。",
+              "evidence": "In this paper, we construct a six-functor formalism for motivic spectra in the sense of Annala-Hoyois-Iwasa, which satisfies all desired properties.",
+              "evidence_span": [
+                0,
+                148
+              ],
+              "methods": [],
+              "name": "モティーフスペクトルの6演算 formalism の構築",
+              "object": "モティーフスペクトル (motivic spectra)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "構築されたモティーフの6演算 formalism",
+                "Kipp によるシントミックコホモロジーの6演算 formalism"
+              ],
+              "conclusion": "モティーフの6演算 formalism はシントミックコホモロジーに対する Kipp の6演算 formalism と整合的である。",
+              "evidence": "We show that the motivic six-functor formalism is compatible with Kipp's six-functor formalism for syntomic cohomology.",
+              "evidence_span": [
+                245,
+                364
+              ],
+              "methods": [],
+              "name": "シントミックコホモロジーの6演算 formalism との整合性",
+              "object": "p 進コホモロジー理論 (p-adic cohomology theory) およびモティーフの6演算 formalism",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "非 $\\mathbb A^1$-不変モティーフ理論における6演算 formalism を確立し、p 進コホモロジーおよびシントミックコホモロジーとの関係を明らかにした。",
+          "subject": "モティーフスペクトル (motivic spectra) のための6演算 formalism (six-functor formalism)",
+          "summary": "本論文では、Annala-Hoyois-Iwasa の意味におけるモティーフスペクトルに対し、すべての望ましい性質を満たす6演算 formalism を構築している。その応用として p 進コホモロジー理論を研究し、構築したモティーフの6演算 formalism がシントミックコホモロジーに関する Kipp の6演算 formalism と整合的であることを示している。",
+          "summary_schema_version": 2,
+          "unknowns": [],
+          "version": 1
+        },
+        "content_hash": "178a3fb268afc2b31578b508ee4b5c7834656417d5871ddb457fbe906d71d254",
+        "generated_at": "2026-12-24T23:06:04.272529+00:00",
+        "input_contract_hash": "732111b93fe7ef973015d874b2e071e0d9ff760a014e8ba36fd3ddcc231490ba",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "28793b42a0e04231a671f70015acfac9",
+        "request_tokens": {
+          "candidates_token_count": 995,
+          "prompt_token_count": 628,
+          "thoughts_token_count": null,
+          "total_token_count": 1623
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
