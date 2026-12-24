@@ -1,7 +1,144 @@
 {
+  "arxiv_id": "2612.26845",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "48a3623caf40b5cff204a658a8c9bcd20748b16ceac26deb33f6e27ec2bfa4de",
+  "comparison_key": "965ea1ad7aa9dd511bd4b4a7018b1e2db2e65e92d48b14c34911441ef89b062a",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:11:35.714169+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "5fb5c00f5d0cb4cbde560dbec48db9edd190dab69ba2c58f68e54f5c3fe76cfa",
+  "issues": [],
+  "key": "2612.26845v1",
+  "legacy_input_hash": "3fde0af51b63c4656a79443328f016b9fba835984aa0b3abb0d0437d32919ee1",
+  "legacy_key": "bfd68ab413d4a48b8a9b7463b569b777d9fea40a585a4d0e9d36aa0f423e756b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26845",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Bivariant Chow groups of algebraic stacks",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "fee1d2ecaab14fb4a3cd209fb1343f4b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.26845",
+    "evidence_spans": [
+      {
+        "end": 195,
+        "id": 1,
+        "start": 0,
+        "text": "We develop operational bivariant Chow theories for morphisms of algebraic stacks locally of finite type over a field, under the assumption that the relative diagonal has affine geometric fibres. "
+      },
+      {
+        "end": 412,
+        "id": 2,
+        "start": 195,
+        "text": "Using Kresch's Chow groups, we construct the basic bivariant operations, orientations associated with relative perfect obstruction theories, and Poincar\\'e duality for smooth targets stratified by global quotients.\n  "
+      },
+      {
+        "end": 660,
+        "id": 3,
+        "start": 412,
+        "text": "We compare four bivariant Chow theories, whose test morphisms are, respectively, arbitrary morphisms from stacks stratified by global quotients, representable morphisms from such stacks, morphisms from algebraic spaces, and morphisms from schemes. "
+      },
+      {
+        "end": 732,
+        "id": 4,
+        "start": 660,
+        "text": "We show that the first two theories and the last two theories coincide. "
+      }
+    ],
+    "inference": "代数スタック上のChow群の構築は、将来的に代数的サイクルを通じたモチーフ理論への応用や比較に寄与する可能性がある。",
+    "rationale": "代数スタック上の二変数Chow群や交叉理論を構築し、異なる定義の比較を行っている。代数的サイクルやChow群は代数的幾何学において重要だが、p進コホモロジーやモチーフ理論等の主関心とは直接交わらない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "モチーフ的Chow群やレギュレーター写像への具体的な言及が含まれる場合には、モチーフ理論との接続が高まる可能性がある。",
+    "unknowns": [
+      "構築されたbivariant Chow理論がプレスタックやderived moduli spacesへどの程度拡張可能か"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
