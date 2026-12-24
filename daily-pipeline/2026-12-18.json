@@ -1383,12 +1383,158 @@
       ]
     },
     {
+      "counts": {
+        "already_sent": 2,
+        "failed": 0,
+        "selected": 2,
+        "summary_complete": 2,
+        "summary_failed": 0
+      },
+      "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
       "day": "2026-12-18",
+      "delivery": {
+        "sent": 2
+      },
+      "delivery_pending": 0,
+      "evaluation_requests": 20,
+      "exit_code": 1,
+      "failures": 8,
+      "notice": "sent",
+      "notice_preview": "数学ダイジェスト運用状況　2026-12-18（JST）\n選出 2 件・要約完了 2 件・配信済み 2 件\n二次評価が未完了\n観測に欠測・遅延あり\n観測後のメタデータ補完・一覧照合が未完了\n二次評価の安全停止\n直近の準備時　二次評価の安全停止、未解消の一時障害あり",
+      "observation": {
+        "closed": true,
+        "metadata": {
+          "attempted": 1200,
+          "failure_count": 100,
+          "incomplete_runs": 2,
+          "succeeded": 1100
+        },
+        "successful_observations": 24,
+        "warnings": [
+          "observation_gap"
+        ]
+      },
+      "observed": 883,
+      "outcome": "partial",
+      "outstanding": [],
       "phase": "recover",
+      "planned_evaluation_requests": 25,
+      "primary_changed": [
+        "2612.25324v1",
+        "2612.25415v1"
+      ],
+      "primary_passed": 19,
+      "recovery_work": {
+        "review": 10,
+        "system_error": 2,
+        "validation_failed": 6
+      },
+      "retryable": true,
+      "reused_evaluations": 36,
+      "review_outstanding": {
+        "2612.25347v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.25432v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.25440v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.25578v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.25699v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.25738v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.25864v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.25967v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.26166v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.26265v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.26349v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.26370v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.26604v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.26793v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.27003v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.27057v1": {
+          "reason": "http_400",
+          "status": "system_error"
+        },
+        "2612.27074v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.27199v1": {
+          "reason": "http_400",
+          "status": "system_error"
+        }
+      },
+      "review_status": {
+        "evaluated": 72,
+        "failed": 6,
+        "system_error": 2,
+        "unevaluated": 10
+      },
+      "review_stop": "http_400",
+      "route_carryover": [],
       "run_id": "bea2b071d080419dad29a772db10723f",
-      "signals": [],
+      "screened": 622,
+      "selection_holds": {},
+      "selections": [
+        "76342e12312cb0bc84fb14f37fa2bc288f726cc3c0c8d05808b19b0b4d291149",
+        "07f7b11bc828e91d2264738c8dfaa67416b05ba81cdf111ee0775f7244f237c7"
+      ],
+      "shared_budget": {
+        "available_for_review": 336,
+        "pacific_day": "2026-12-23",
+        "remaining": 356,
+        "reservations": 44,
+        "summary_headroom": 20
+      },
+      "signals": [
+        "evaluation_incomplete",
+        "observation_gap",
+        "observation_incomplete",
+        "review_stopped"
+      ],
       "started": "2026-12-24T03:09:11.733667+00:00",
-      "status": "started",
+      "status": "finished",
       "summary_requests": 0,
       "summary_stops": [],
       "window": [
