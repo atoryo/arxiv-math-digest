@@ -1,7 +1,151 @@
 {
+  "arxiv_id": "2612.38841",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "7ff722384cadd8a014a43cf28d3653bbc22ee23dbb8b9bea638c234d06ac716e",
+  "comparison_key": "1d0b20adf00b8d4c52444b086436e62c149f01b303799b1468670181cf04fcd4",
+  "data_commit": "c083580edc4811de024deb8ef240a5480e476f2d",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:56:03.635405+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "4efea902d0b3a8607bfd328f8598337ce8be82ee9d8de6942456cec355f28c55",
+  "issues": [],
+  "key": "2612.38841v1",
+  "legacy_input_hash": "201478e3e67c4957f6a1132fda3c47d13ac0b27e17c6a9e1286369289fd55406",
+  "legacy_key": "fb9949a32b0157e7686211efb222cd952ffda5326245d6502e2761399652abc4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38841",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:55:18.347645+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "On flatness of conic fibrations over singular bases",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "6aae07e33087478ba7149dcb178732ea",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.38841",
+    "evidence_spans": [
+      {
+        "end": 112,
+        "id": 1,
+        "start": 0,
+        "text": "Let $p\\colon X\\to Y$ be a $K_X$-negative fiber type contraction with one-dimensional fibers from a klt variety. "
+      },
+      {
+        "end": 168,
+        "id": 2,
+        "start": 112,
+        "text": "If $Y$ is smooth, then $p$ is flat by Miracle Flatness. "
+      },
+      {
+        "end": 325,
+        "id": 3,
+        "start": 168,
+        "text": "In general, we observe that the non-flat locus is contained in the singular locus of $Y$, and that it coincides with it when $X$ has isolated singularities. "
+      },
+      {
+        "end": 488,
+        "id": 4,
+        "start": 325,
+        "text": "We also show that every fiber of $p$ has anticanonical degree at least $2$, and that $p$ is flat exactly over the points whose fiber has anticanonical degree $2$. "
+      },
+      {
+        "end": 809,
+        "id": 6,
+        "start": 601,
+        "text": "We deduce that the flatness statement in Cutkosky's theorem on contractions from Gorenstein terminal $\\mathbb{Q}$-factorial threefolds does not extend to $\\mathbb{Q}$-factorial varieties of higher dimension. "
+      }
+    ],
+    "inference": null,
+    "rationale": "klt多様体上の射影的収縮に関する平坦性や特異ファイバーの挙動を扱っており、代数幾何学の一般的な話題に属する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "高次元の特異ファイバーとp進コホモロジーとの関連"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

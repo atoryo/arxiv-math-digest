@@ -1,7 +1,119 @@
 {
+  "arxiv_id": "2612.38831",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "462a70cce23b52fd504c6c817dde87240d6b5e29dd2e2770c1f7360cfebdc0bd",
+  "comparison_key": "b967fcf9637a3bb37bd15614bcc9b3662c49c3647be7ab8237e6087fb20d539a",
+  "data_commit": "c083580edc4811de024deb8ef240a5480e476f2d",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:56:03.635405+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "8e5099e165877b089195c7ae56e678b8094add6582e7370e02f5360db316575c",
+  "issues": [],
+  "key": "2612.38831v1",
+  "legacy_input_hash": "7f6c22326855b92cbd59f76e2b735fe55fb307e12e6b9a0aac11f700e0ec8a33",
+  "legacy_key": "42df4f7e8240d4739093ae88956595a643cf8472181f48a85fe21111b60f112c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38831",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:55:18.347645+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Stratification of $\\mu$-constant plane branch families by poles of the complex zeta function",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "6aae07e33087478ba7149dcb178732ea",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38831",
+    "evidence_spans": [
+      {
+        "end": 162,
+        "id": 1,
+        "start": 0,
+        "text": "We provide an explicit expression for the stratification of $\\mu$-constant families of plane branches by the poles of the complex zeta function of a singularity. "
+      },
+      {
+        "end": 301,
+        "id": 2,
+        "start": 162,
+        "text": "As a consequence, we prove a result about the constructibility and rationality of the stratification of the base spaces by this invariant. "
+      }
+    ],
+    "inference": null,
+    "rationale": "複素特異点のゼータ関数の極やベルンシュタイン・佐藤多項式に関する結果であり、登録関心領域との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "特異点論の手法がp進・算術幾何へ応用できるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
