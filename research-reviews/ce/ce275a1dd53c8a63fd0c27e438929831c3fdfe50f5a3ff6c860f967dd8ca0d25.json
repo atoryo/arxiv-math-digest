@@ -1,7 +1,173 @@
 {
+  "arxiv_id": "2612.38008",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "ce275a1dd53c8a63fd0c27e438929831c3fdfe50f5a3ff6c860f967dd8ca0d25",
+  "comparison_key": "7b97df941df37b9f13ebc5afdd92c435edd604770ccb29acc7d1b6957c259477",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:01:23.555814+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "d70453422549ee046f70eb5bd8e5c760e05288c2df1e4e7325c18d9468d6363b",
+  "issues": [],
+  "key": "2612.38008v1",
+  "legacy_input_hash": "809355588a294373448ed017d689660ba30304acafd716ddb0787b73c4da8572",
+  "legacy_key": "1d8aa84a704e383de764213a997f2b395f4ca3fd05c47b13d3b3cf54ce3243b8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38008",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motives"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "p-adic Hodge theory",
+        "location": "title",
+        "points": 85,
+        "terms": [
+          "p adic hodge theoretic"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "p-adic Hodge theory",
+        "location": "abstract",
+        "points": 72,
+        "terms": [
+          "p adic hodge theoretic"
+        ]
+      }
+    ],
+    "fields": [
+      "motives",
+      "p-adic Hodge theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 89,
+    "title": "$p$-adic Hodge-theoretic multiple zeta values",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b31ebed1db4f41c5915d867d0729a35b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.38008",
+    "evidence_spans": [
+      {
+        "end": 159,
+        "id": 2,
+        "start": 22,
+        "text": "We construct $p$-adic Hodge-theoretic analogs of multiple zeta values in Fontaine's $p$-adic period ring $\\mathbb{B}_{\\mathrm{cris}}^+$. "
+      },
+      {
+        "end": 675,
+        "id": 4,
+        "start": 349,
+        "text": "We further prove that the $p$-adic Hodge-theoretic version of Grothendieck's period conjecture for mixed Tate motives over $\\mathbb{Z}$ holds if and only if $L_p(n, \\omega^{1-n}) \\neq 0$ for every odd integer $n \\geq 3$, where $L_p$ denotes the Kubota--Leopoldt $p$-adic $L$-function and $\\omega$ the Teichm\\\"uller character. "
+      }
+    ],
+    "inference": "p進Hodge理論と特殊値予想・動機的L関数の間の深い接続を示す。",
+    "rationale": "p進Hodge理論の周期環における多重ゼータ値のアナログを構成し、混成TateモチーフのGrothendieck周期予想とKubota-Leopoldt p進L関数の非消失性を結びつけているため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "main"
+      },
+      {
+        "interest": "motives",
+        "role": "main"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "非正則素数における予想の成立可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
