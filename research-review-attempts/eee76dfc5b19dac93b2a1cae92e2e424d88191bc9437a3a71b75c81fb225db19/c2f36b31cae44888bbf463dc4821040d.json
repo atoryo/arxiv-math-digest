@@ -1,0 +1,150 @@
+{
+  "arxiv_id": "2612.39733",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "eee76dfc5b19dac93b2a1cae92e2e424d88191bc9437a3a71b75c81fb225db19",
+  "comparison_key": "f7ef40f8d069a2c4a4163b9a377148cea1e28cb1f65735d99500f0e52ee74feb",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:01:37.327075+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "15e4c548f614bec16748855fbddeb1e7cdfb928cfc2506c37f640c2e9e17bd81",
+  "issues": [],
+  "key": "2612.39733v1",
+  "legacy_input_hash": "b9cc02a1fe80bcc027f56eb0b11c2f7a1182385e45cca40a233a128110d0eaf5",
+  "legacy_key": "919d43082aea609b38ddd84ce3e02fcd622a6e233982157a5a0860b01eda8093",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39733",
+    "categories": [
+      "math.CA",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "special value",
+            "l function"
+          ]
+        ],
+        "field": "special value conjectures",
+        "location": "abstract",
+        "points": 76,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "special value conjectures"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 76
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 80,
+    "title": "The Sharper Erd\\H{o}s-Tur\\'an Inequality",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "c2f36b31cae44888bbf463dc4821040d",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.39733",
+    "evidence_spans": [
+      {
+        "end": 151,
+        "id": 1,
+        "start": 0,
+        "text": "We prove the sharp Erd\\H{o}s-Tur\\'an inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. "
+      },
+      {
+        "end": 341,
+        "id": 2,
+        "start": 151,
+        "text": "The optimal constant is expressed in terms of a special value of a Dirichlet $L$-function, and equality holds exactly for polynomials whose zeros all coincide at a point of the unit circle. "
+      },
+      {
+        "end": 440,
+        "id": 3,
+        "start": 341,
+        "text": "Our method uses tools from harmonic analysis, including extremal properties of Hilbert transforms. "
+      },
+      {
+        "end": 630,
+        "id": 4,
+        "start": 440,
+        "text": "Using a variation of this method, we give a simple proof of the recent theorem of Shu and Wang, who proved a sharp inequality in terms of the maximum size of a polynomial on the unit circle."
+      }
+    ],
+    "inference": null,
+    "rationale": "多項式の零点の等分布に関する鋭いErdős-Turán不等式を証明しており、ディリクレL関数の特殊値が関与するが、登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
