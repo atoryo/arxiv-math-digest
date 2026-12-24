@@ -1,0 +1,123 @@
+{
+  "arxiv_id": "2612.26228",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "c1fe6362f0e47cc24db0878fd7a2a09b15e709a401fd826071f799bf1c6ce9df",
+  "comparison_key": "2270e4fd89d62c4bb58de3bf124bea6d7a3147505c161919352aec6398220508",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:10:05.014699+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "5eada96d2710653c966f58b99484a7a066de241fb1759ce02e264e974d2a7e78",
+  "issues": [],
+  "key": "2612.26228v1",
+  "legacy_input_hash": "795c81d7d5e7d3fe238f15dfc66e935c179d64a8a05371e61c6664b351dfd2dd",
+  "legacy_key": "8ef2f3b3a215c25a6fd1fa028c11d998573f43fd01c37d85ce8d04db9837b7a1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26228",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Nonvanishing of the Hankel determinants of Stern's diatomic sequence",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "96fe6a6c354b49ea99936bf3dcec0d99",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        6,
+        8
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26228",
+    "evidence_spans": [
+      {
+        "end": 195,
+        "id": 2,
+        "start": 79,
+        "text": "We prove that its Hankel determinants $H_n=\\det\\bigl(s(i+j)\\bigr)_{0\\le i,j\\le n-1}$ are nonzero for every $n\\ge2$. "
+      },
+      {
+        "end": 928,
+        "id": 6,
+        "start": 688,
+        "text": "We express the residue modulo~$4$ as a coefficient built from the convergents of a periodic Hankel continued fraction over~$\\F_2$ and from a solution of a quadratic equation over $\\F_2(x)$, and we prove that this coefficient is always~$1$. "
+      },
+      {
+        "end": 1161,
+        "id": 8,
+        "start": 1026,
+        "text": "Finally, we conjecture that the shifted Hankel determinants $\\det\\bigl(s(i+j+1)\\bigr)_{0\\le i,j\\le n-1}$ are nonzero for every $n\\ne4$."
+      }
+    ],
+    "inference": null,
+    "rationale": "Stern's diatomic sequenceとHankel行列式の非ゼロ性に関する組合せ論的・数論的研究であり、指定された興味分野との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

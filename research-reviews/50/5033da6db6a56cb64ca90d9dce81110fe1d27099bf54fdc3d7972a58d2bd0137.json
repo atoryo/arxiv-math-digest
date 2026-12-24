@@ -1,7 +1,122 @@
 {
+  "arxiv_id": "2612.26300",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "5033da6db6a56cb64ca90d9dce81110fe1d27099bf54fdc3d7972a58d2bd0137",
+  "comparison_key": "e86b995aa366cb9727f9d9ffeef589ee8ede516d6b403bb745735bfd1d0433b2",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:10:05.014699+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "1d1af3db54de0f531482361a4fa38b4d7af332345fe0bad7af6eba63930f3d3d",
+  "issues": [],
+  "key": "2612.26300v1",
+  "legacy_input_hash": "d9ca97c056bd79a8549df828edeebe6b18efc4248d2f1f556cd2832e9ff3bb88",
+  "legacy_key": "aa253d4f9872b1718d956d8e04f9cf076fdf591f81803c1262bd3ff59b0bafa8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26300",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Hausdorff dimension of sets with bounded or large digits in $r$-generalized continued fractions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "96fe6a6c354b49ea99936bf3dcec0d99",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5,
+        8
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26300",
+    "evidence_spans": [
+      {
+        "end": 370,
+        "id": 2,
+        "start": 193,
+        "text": "We study the Hausdorff dimension of the sets $E_r(M)$ and $F_r(\\alpha)$ of numbers in $(0,1)$ whose digits are bounded above by $M$ and bounded below by $\\alpha$, respectively. "
+      },
+      {
+        "end": 1017,
+        "id": 5,
+        "start": 781,
+        "text": "For fixed $r$ we establish the Hensley-type asymptotic expansion $\\dim_{\\mathrm H}E_r(M)=1-c_r/M-2c_r^2\\log M/M^2+O(M^{-2})$ as $M\\to\\infty$, where $1/c_r$ is the product of $\\log(1+r)$ and the entropy of the associated Gauss-type map. "
+      },
+      {
+        "end": 1599,
+        "id": 8,
+        "start": 1326,
+        "text": "This yields explicit bounds, which for $r=1$ recover and slightly improve Good's classical estimates, and the asymptotic formula $2\\log\\alpha\\,\\big(\\dim_{\\mathrm H}F_r(\\alpha)-\\frac{1}{2}\\big)=\\log\\log\\alpha-\\log\\log\\log\\alpha-\\frac{1}{2}\\log r+o(1)$ as $\\alpha\\to\\infty$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "一般化された連分数におけるハウスドルフ次元とエントロピーに関する解析的数論・力学系の論文であり、代数幾何や数論幾何に関わる内容は含まれない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
