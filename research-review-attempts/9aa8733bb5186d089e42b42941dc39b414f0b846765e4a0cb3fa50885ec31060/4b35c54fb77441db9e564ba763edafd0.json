@@ -1,0 +1,126 @@
+{
+  "arxiv_id": "2612.25990",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "9aa8733bb5186d089e42b42941dc39b414f0b846765e4a0cb3fa50885ec31060",
+  "comparison_key": "4f55e061bd1877b5baa6fc469398671f20cd8a175843574d16be82b471cff125",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:14:07.442478+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "84a8e3ac61a43bab40f74df38b558085762bfeafc79075df428e36b0d12061c3",
+  "issues": [],
+  "key": "2612.25990v1",
+  "legacy_input_hash": "3c0d7091220b131f2dac57c6313a103c1336eabd72d407341d0fc882ee9d21d1",
+  "legacy_key": "af41cbb0b12e50fbd8adbff8d76db7253b30478f0dc8df6452a93a33deb7cebc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25990",
+    "categories": [
+      "math.AG",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "GW-ideals, symplectic blowups and rational connectedness",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "4b35c54fb77441db9e564ba763edafd0",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.25990",
+    "evidence_spans": [
+      {
+        "end": 272,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we introduce the concept of GW-ideals for a connected closed symplectic manifold $(M,\\omega)$ and use the minimal GW-ideal $I_M$ to characterize symplectic rational connectedness ($\\rm{SRC}$) of $M$, i.e., $\\rm{SRC}(M)\\Leftrightarrow I_M=H^*(M;\\mathbb Q)$. "
+      },
+      {
+        "end": 1422,
+        "id": 7,
+        "start": 964,
+        "text": "Applying these structural results for GW-ideals to the minimal GW-ideal $I_Y$ of $Y$ and $I_E$ of $E$, we show \\begin{align*}\n  \\rm{SRC}(X)\\Longrightarrow \\rm{SRC}(Y),\\quad&\\text{for an arbitrary }S, \\text{ and}\\qquad\n  \\rm{SRC}(X)\\Longleftrightarrow \\rm{SRC}(Y),\\quad&\\text{when } S \\text{ is sphere-free or }i^*I_X=0, \\text{ and}\\qquad\n  \\rm{SRC}(E)\\Longleftrightarrow \\rm{SRC}(S),\\quad&\\text{for an arbitrary }S \\text{ of positive dimension}. \\end{align*}"
+      }
+    ],
+    "inference": null,
+    "rationale": "シンプレクティック多様体の有理連結性（symplectic rational connectedness）に関する論文であり、代数幾何学的な関心領域とは交差するが、算術幾何学やp進コホモロジーなどの主要関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
