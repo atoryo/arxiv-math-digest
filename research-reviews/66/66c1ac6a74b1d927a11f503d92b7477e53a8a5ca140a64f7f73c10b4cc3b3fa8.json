@@ -1,7 +1,171 @@
 {
+  "arxiv_id": "2612.37894",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "66c1ac6a74b1d927a11f503d92b7477e53a8a5ca140a64f7f73c10b4cc3b3fa8",
+  "comparison_key": "3a3df64044374ee4e922f43c38e50b13fe1b1b7ad1a2a9a607c2018d64e5e453",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:02:32.372664+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "e04773788843fb8dd4bf0ead82a5537309d5c5cf224a4272df6be627e3dff793",
+  "issues": [],
+  "key": "2612.37894v1",
+  "legacy_input_hash": "5f16b3722a11a83ae311df720e96ee1e3cc6147242cd0b3abb94ea88f3faf127",
+  "legacy_key": "78c4637d7207aeaf1b6346dbbd5ef141e8ad2d4e2180c5d3a309e3f4baa06fcf",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.37894",
+    "categories": [
+      "math.AG",
+      "math.CO"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "toric varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Smooth 3-polytopes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "d10b872a97754587ad746c9c3c933734",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.37894",
+    "evidence_spans": [
+      {
+        "end": 117,
+        "id": 1,
+        "start": 0,
+        "text": "Smooth lattice polytopes correspond to projective embeddings of smooth toric varieties via complete linear series.\n  "
+      },
+      {
+        "end": 232,
+        "id": 2,
+        "start": 117,
+        "text": "For fixed integers d and n, there are only finitely many smooth lattice d-polytopes with at most n lattice points. "
+      },
+      {
+        "end": 410,
+        "id": 3,
+        "start": 232,
+        "text": "We describe and implement a novel algorithm to classify smooth 3-polytopes, extending previous classifications to all 12,589 smooth 3-polytopes with at most 50 lattice points.\n  "
+      },
+      {
+        "end": 527,
+        "id": 4,
+        "start": 410,
+        "text": "All generated smooth polytopes satisfy Oda's Conjecture--moreover they all have a regular, unimodular triangulation. "
+      },
+      {
+        "end": 645,
+        "id": 5,
+        "start": 527,
+        "text": "We also produce the smallest smooth polytope with a negative Ehrhart coefficient, motivated by a question by Bruns.\n  "
+      },
+      {
+        "end": 782,
+        "id": 6,
+        "start": 645,
+        "text": "In terms of general obstructions, we give a new combinatorial proof that a smooth 3-polytope must have triangular or quadrilateral faces."
+      }
+    ],
+    "inference": null,
+    "rationale": "トーリック多様体や格子多面体の分類、オダ予想の検証、エルハート係数の計算を扱っており、算術幾何学やp進コホモロジー等の主要関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
