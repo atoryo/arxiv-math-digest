@@ -1,7 +1,122 @@
 {
+  "arxiv_id": "2612.26442",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "acd0a1fa7f0dbce16da457ab4744b3490704fc189464881a70301b4f9f529887",
+  "comparison_key": "3c00e83b0c403b18858aef1869e17539324983ffade45c80bf20aa7462075e60",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:10:50.638853+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "23922570dfca10f5cea77571ac5cbc3d82d7f052973b4f2f63bdd562a7b5d68b",
+  "issues": [],
+  "key": "2612.26442v1",
+  "legacy_input_hash": "86ac896fbb48696df2d9a300880a769501bcb1fcabd9908a5de11e4162f08057",
+  "legacy_key": "ec3aedb667fb291a820cef87e8ada5e815afe159662d400a9838fdc2e5aa3e39",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26442",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Approximation gains of $abc$-triples, Diagonal inequalities, Belyi maps and monodromy",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "ff7a5b7c5c1b4c3f8f2833c93e9e5b53",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        6,
+        8
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26442",
+    "evidence_spans": [
+      {
+        "end": 109,
+        "id": 1,
+        "start": 0,
+        "text": "For de Weger's real approximation gain we reduce the conjecture $G_a<3/2$ to weighted diagonal inequalities. "
+      },
+      {
+        "end": 620,
+        "id": 6,
+        "start": 438,
+        "text": "The $abc$ estimate specified below excludes larger limits and gives a formula for the limiting gain along convergents to an irrational point above $1$ on a fixed rational Belyi map. "
+      },
+      {
+        "end": 877,
+        "id": 8,
+        "start": 745,
+        "text": "Independently of $abc$, we compute the monodromy of powers of Belyi maps, including a degree-eight example with group of order $64$."
+      }
+    ],
+    "inference": null,
+    "rationale": "abc予想に関連するディオファントス近似やベライ写像、モノドロミーに関する論文であり、代数幾何や数論の用語を含むが、登録関心に直接該当する主題や手法の接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
