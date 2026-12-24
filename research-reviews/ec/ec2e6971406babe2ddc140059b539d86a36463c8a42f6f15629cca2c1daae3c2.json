@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.38379",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "ec2e6971406babe2ddc140059b539d86a36463c8a42f6f15629cca2c1daae3c2",
+  "comparison_key": "0ae4582486e05b3177aea9c348fa6312c130f3c08323eab3b5efe49408b9b14c",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:04:43.198477+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "d9428876b6de5e54619efa43e775a89bcdabcb15700db100fedf61ee0b98093d",
+  "issues": [],
+  "key": "2612.38379v1",
+  "legacy_input_hash": "a087960e25794ea6f733813a3948b0b3375ad4a6a49bf5030d6094c5a3135f32",
+  "legacy_key": "84aff66f984fab68ec0a1ceab9983b55acf8f0a8607bbec7185ba1edd88b948c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38379",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Monogenic cyclic quartic fields containing $\\mathbb{Q}(\\sqrt5)$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "f5339bd94c2d43b1bc5c37c0ea50f3a8",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        7
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.38379",
+    "evidence_spans": [
+      {
+        "end": 165,
+        "id": 1,
+        "start": 0,
+        "text": "Marie-Nicole Gras listed seven totally real monogenic cyclic quartic fields containing $\\mathbb{Q}(\\sqrt5)$ and asked whether there are infinitely many such fields. "
+      },
+      {
+        "end": 324,
+        "id": 2,
+        "start": 165,
+        "text": "We prove that her list is complete and determine all generators of power integral bases in these fields up to Galois conjugacy, sign and integral translation. "
+      },
+      {
+        "end": 733,
+        "id": 6,
+        "start": 608,
+        "text": "The proof uses Hilbert reciprocity to establish a periodicity theorem for Jacobi symbols whose moduli depend on the indices. "
+      },
+      {
+        "end": 891,
+        "id": 7,
+        "start": 733,
+        "text": "For each $p\\in\\{13,53,101,2213\\}$, we also prove that there is exactly one monogenic cyclic quartic field containing $\\mathbb{Q}(\\sqrt p)$, up to isomorphism."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数的整数論における数体の単項性（monogenicity）と累乗整数基底を扱っており、数体の具体例の決定やヒルベルトの相互法則を用いた周期性定理が示されているが、登録関心であるコホモロジーやアーベル多様体等との直接的な関わりは薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "数体の単項性に関する詳細な結果の他分野への応用可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
