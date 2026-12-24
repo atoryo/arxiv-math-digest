@@ -1,7 +1,133 @@
 {
+  "arxiv_id": "2612.38787",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e68c263c32436e4f09d4e66143a08623276959c4fca17cf1d8982354ff048b01",
+  "comparison_key": "7b19b00b84f3d075457446b50fb4648cdc217775bcc44f4e730cbf77f30ce8ef",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:03:24.641561+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "ce26c66367d16240cc9d6bc6565c98956ddb58d465c6e7089d4dbcd141ca16cf",
+  "issues": [],
+  "key": "2612.38787v1",
+  "legacy_input_hash": "0a50baf76956b0468c41606342a732a653d7e52b2c3b53b154474b0d4081f0ef",
+  "legacy_key": "6e72c9692d6a135a32ee424991e97c9e739cae3332df1fda7b9feb46f900bbd5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38787",
+    "categories": [
+      "math.CO",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "Marked combinatorial maps and locally gentle algebras",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "dfaad4e53aa24a94bc80303708f27201",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38787",
+    "evidence_spans": [
+      {
+        "end": 231,
+        "id": 1,
+        "start": 0,
+        "text": "We introduce marked combinatorial maps as a generalization of (rooted) combinatorial maps and establish a one-to-one correspondence between the isomorphism classes of marked combinatorial maps and those of locally gentle algebras. "
+      },
+      {
+        "end": 526,
+        "id": 3,
+        "start": 375,
+        "text": "For gentle algebras, we give a combinatorial description of the indecomposable objects and the morphisms between them in the bounded derived category. "
+      },
+      {
+        "end": 796,
+        "id": 5,
+        "start": 671,
+        "text": "As an application, we prove that every graded marked combinatorial map is topologically equivalent to its graded Koszul dual."
+      }
+    ],
+    "inference": null,
+    "rationale": "表現論および組合せ論におけるgentle algebrasと combinatorial maps に関する結果であり、動機やコホモロジー、p進幾何との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

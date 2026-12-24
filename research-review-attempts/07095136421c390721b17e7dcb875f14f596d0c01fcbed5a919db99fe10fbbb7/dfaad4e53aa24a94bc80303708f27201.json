@@ -1,0 +1,133 @@
+{
+  "arxiv_id": "2612.39750",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "07095136421c390721b17e7dcb875f14f596d0c01fcbed5a919db99fe10fbbb7",
+  "comparison_key": "c18812e2352fc2ceb037a48418b6cb24bf7eb49e97d52591d9766cb494695936",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:03:24.641561+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "72d06460c38607c5d9207f82baee04a4f6f430e86d6f06b891c5ff704e607c75",
+  "issues": [],
+  "key": "2612.39750v1",
+  "legacy_input_hash": "695b9a4383892d38d05f6e7f3577e64e4b1b48c59ca336a6494a735bcec39c4f",
+  "legacy_key": "842d26869791bc5a36c623728c3dfc5a275bd5d37546dd49ffa620d515ad9fe6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39750",
+    "categories": [
+      "math.CO",
+      "math.MG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Tight examples for the Szemer\\'edi--Trotter theorem",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "dfaad4e53aa24a94bc80303708f27201",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.39750",
+    "evidence_spans": [
+      {
+        "end": 106,
+        "id": 1,
+        "start": 0,
+        "text": "We give a simple construction of $n$ points and $n$ lines in the plane with $\\Theta(n^{4/3})$ incidences. "
+      },
+      {
+        "end": 552,
+        "id": 4,
+        "start": 431,
+        "text": "We show that this construction is part of a 2-dimensional family of tight examples for the Szemer\\'edi--Trotter theorem. "
+      },
+      {
+        "end": 982,
+        "id": 7,
+        "start": 802,
+        "text": "Inspired by these constructions, we state a precise conjecture that describes the structure of configurations of $n$ points and $m$ lines with $\\Theta(n^{2/3}m^{2/3})$ incidences. "
+      }
+    ],
+    "inference": null,
+    "rationale": "Szemerédi-Trotterの定理や幾何学的incidenceに関する組合せ論的構成であり、代数的整数上の言及はあるものの算術幾何学やコホモロジー理論との接点は示されていない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
