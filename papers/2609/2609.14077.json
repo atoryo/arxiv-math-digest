@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2609.14077",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quantum computing offers the potential to solve computational mechanics problems with a more favourable complexity scaling than is classically possible. To realise this potential, a quantum-compatible formulation of the finite element method is required. We present such a formulation for Poisson problems with spatially varying coefficients on general domains discretised by an immersed uniform Cartesian grid. The resulting banded sparse system matrices are encoded as the sum of diagonal matrices with polynomial entries and their products with shift matrices. The sum is formed using the linear combination of unitaries (LCU) technique. For immersed boundaries, the block-encoded system matrix is further processed using a diagonal indicator matrix with zeros and ones. The indicator matrix is defined in terms of an integer-valued level-set function composed of simple geometric primitives via Boolean set operations. The required integer operations are evaluated on the fly using quantum arithmetic. The gate count for the block encoding scales as $O(\\operatorname{polylog}(N_{\\text{tot}}))$, where $N_{\\text{tot}}$ is the number of grid points. The block-encoded linear system of equations is solved using quantum singular value transformation (QSVT). In numerical examples that confirm the theoretical complexity estimates, the solutions converge approximately linearly for immersed problems and quadratically for simply connected domains.",
+        "abstract_url": "https://arxiv.org/abs/2609.14077v2",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.14077",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.14077v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Shehara Perera, Yiren Wang, Fehmi Cirak",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "IQFEM: A quantum finite element method for heterogeneous problems with immersed boundaries",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

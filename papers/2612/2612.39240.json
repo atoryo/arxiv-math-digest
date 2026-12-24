@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.39240",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Spatial alignment (SA) establishes robots' relative positions and orientations across independently maintained local coordinate frames, providing a consistent spatial understanding for multi-robot cooperation. This article examines SA from a communications perspective, emphasizing the joint coordination of communication and computation. We first introduce key SA operations through a three-robot field experiment using LiDAR-based simultaneous localization and mapping over 5G sidelink communications. This experiment illustrates direct and indirect SA and how established spatial relationships enable robots to selectively request observations of previously unobserved regions. Building on these findings, we propose an AI-RAN coordination framework for scalable SA. The framework jointly exploits Transformer-predicted SA likelihoods and the current SA graph to avoid unnecessary feature point cloud uploads and geometric verification. Integrated wireless-robotic simulations using Isaac Sim and Sionna RT demonstrate that, with 21 robots, the proposed framework reduces mean end-to-end SA latency by 81% and 68% compared with full feature point cloud uploading and likelihood-aware coordination, respectively, while maintaining comparable alignment accuracy. Finally, we discuss practical AI-RAN implementation and promising research directions toward massive-scale SA.",
+        "abstract_url": "https://arxiv.org/abs/2612.39240v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.39240",
+        "authors": null,
+        "categories": [
+          "eess.SP",
+          "cs.IT",
+          "cs.NI",
+          "cs.RO",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39240v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Seung-Woo Ko, Chang-Jun Yun, Jae-Min Hwang, Yunmo Yang, Jihong Park, Younggun Cho, Inwook Shim",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

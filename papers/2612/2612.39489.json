@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.39489",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Unlike constant-function market makers (CFMMs), which quote a fixed curve, proprietary automated market makers (PropAMMs) are on-chain pools repriced by one maker around its fair-value estimate. We study the loss-versus-rebalancing (LVR) of a curve, or of a replenished quote, as half the price's local time integrated against the depth measure. We prove the identity for atomic depth measures and show that, for a Brownian price and a compactly supported holding density, a fixed quote ladder that is never re-centred converges to the curve's LVR as its spacing vanishes. Re-centring at every update turns a PropAMM's LVR into a charge per window rather than a rate. When the quote is centred at fair value, the information lag is $L$ and one informed taker trades at the end of the window, the expected charge net of the half-spread $h$ is the Bachelier strangle $2\\sigma\\sqrt{L}\\,\\psi(h/(\\sigma\\sqrt{L}))$. Shorter blocks leave a CFMM's LVR of $\\sigma^2/8$ unchanged and only shift it between fees and arbitrage profit, whereas a shorter information lag lowers the PropAMM's charge. On Ethereum, builder-side ordering supplies the timing condition among a set of sufficient conditions for zero gross LVR: it applies when maker and taker have equal latency and each submits as soon as it receives its information.",
+        "abstract_url": "https://arxiv.org/abs/2612.39489v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.39489",
+        "authors": null,
+        "categories": [
+          "q-fin.TR",
+          "cs.CE",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39489v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Santiago Di Paolo, Agust\\'in Mu\\~noz Gonz\\'alez, Juan Pablo Pinasco",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

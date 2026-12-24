@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.38757",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Control barrier functions (CBFs) enforce safety in real time through a quadratic-program safety filter. Under input saturation, however, the safety filter remains feasible only if the safe region of the CBF is a control invariant set. The largest such set, the maximal control invariant set (MCIS), is characterized by Hamilton-Jacobi (HJ) reachability through a value function, whose grid-based computation scales exponentially with the state dimension. This letter approximates the MCIS by running the reachability recursion over a few samples whose positions are part of the iteration. The samples migrate along the gradient of the value function estimate, obtained by Gaussian process regression, and come to rest where the HJ equation is satisfied. A CBF is then synthesized by subtracting a constant margin from the value function estimate, to keep its safe region inside the MCIS despite the estimation error. Because this safe region is not guaranteed to be control invariant, randomized verification bounds the fraction of its states that violate a finite-step return condition, with a number of test states independent of the dimension. Simulations on a Dubins vehicle show a more accurate estimate than fixed placements yield, and safe navigation under input saturation.",
+        "abstract_url": "https://arxiv.org/abs/2612.38757v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.38757",
+        "authors": null,
+        "categories": [
+          "cs.RO",
+          "cs.SY",
+          "eess.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38757v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Yeongho Song, Hongro Jang, Hyondong Oh",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Reachability-Based Approximation of Control Invariant Sets with Migrating Samples for Control Barrier Function Synthesis",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

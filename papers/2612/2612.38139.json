@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.38139",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Stabilizing nonlinear discrete-time systems over their entire domain of stabilization (DOS), or a substantial portion thereof, remains challenging, particularly under input constraints and when formal guarantees are required. In this paper we present a learning and verification framework based on recently developed set-based value functions that characterize the DOS. Their Bellman/Zubov-type difference equations guide the physics-informed training of neural value-function approximations. These approximations are then used to train neural controllers that approximate the corresponding minimizing control policies. To certify safe stabilization, we learn a Lyapunov function for the resulting closed-loop dynamics and apply formal verification tools to establish its validity over a certified region of attraction (ROA) strictly within our chosen state constraints. We demonstrate the framework through four numerical examples, each highlighting a distinct strength or essential aspect of the approach: three two-dimensional systems---the forced Van der Pol oscillator, a path-tracking system, and a sheared oscillator with an analytically characterized DOS---and a three-dimensional torque-rate pendulum. For each example, we certify an ROA for a controller that switches between neural feedback and a local linear-quadratic regulator. To emphasize the extended capacity of our framework, we identify a subset of the verified Van der Pol ROA where every admissible input increases the learned singleton evaluation of the DOS characterization. Code, additional plots, and numerical tests are available on GitHub.",
+        "abstract_url": "https://arxiv.org/abs/2612.38139v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38139",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38139v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Stryder Hamilton, Mohamed Serry, S. Sivaranjani, Jun Liu",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Certified Stabilization of Nonlinear Discrete-Time Systems with Input and State Constraints via Set-Based Value Functions and Physics-Informed Neural Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

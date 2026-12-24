@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.37943",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quantile randomized Kaczmarz (QRK) for solving sparsely corrupted linear systems has received much research interest. Under quantiles computed from all the measurements, the original work Haddock, Needell, Rebrova, and Swartworth (2022) established infinite-horizon linear convergence guarantee. More recently, Cai, Chen, Ma, and Wu (2026) showed that QRK using quantiles computed from $O(\\log T/\\log(1/\\beta))$ subsamples, where $\\beta$ is the corruption level, achieves linear convergence over the first $T$ iterations. Can a QRK algorithm combine the best of both worlds, that is to achieve infinite-horizon linear convergence using a logarithmic subsample size? While this is not possible for the original QRK algorithm, we show that this can be achieved by a simple algorithmic modification. The main idea is to compute the quantiles from a fixed family of size-$D$ subsets constructed from a uniform partition of all the $m$ measurements. It is shown that, under some assumptions on the measurement matrix, our algorithm with a logarithmic subsample size $D=O(\\log m/\\log(1/\\beta))$ achieves infinite-horizon linear convergence. We also establish a matching lower bound on the subsample size, showing that our algorithm with $D\\le c\\log m/\\log(1/\\beta)$ does not converge to the true solution. Numerical simulation results and a real-data application to X-ray tomography are provided to corroborate our theoretical guarantees and demonstrate the efficacy of the proposed algorithm.",
+        "abstract_url": "https://arxiv.org/abs/2612.37943v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.37943",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.37943v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Junren Chen, Jingyi Liu, Deanna Needell, Ming Yuan",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Quantile Randomized Kaczmarz with Logarithmic Subsample Size and Infinite-Horizon Convergence",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2606.20467",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Explicit approximate solutions of nonlinear partial differential equations (PDEs) expose the mechanisms governing the dynamics, whereas physics-informed neural networks (PINNs) reach high field accuracy without yielding analytical expressions. We present Agentic Symbolic Search (ASYS), which turns a simple starting ansatz into an accurate explicit approximation: coding agents iteratively revise both the formula and how its parameters are optimized, guided by the PDE residual. For a self-similar blow-up profile of the generalized Constantin-Lax-Majda (gCLM) equation, ASYS infers an equation-derived far-field decay term and conditions the resulting basis. Its strongest search reaches profile accuracy comparable to a specialized PINN while substantially outperforming both hand-configured and agent-guided symbolic solvers and directly determining the rate at which the field approaches its singular-time limit. For radial Fujita blow-up, ASYS separates diffusive spreading from reaction-driven amplification through a closed-form response governed by the local reaction rate across radii, capturing the concentrating trajectory far more accurately than specialized and standard PINNs. Conversely, on smooth, bounded Allen-Cahn interface dynamics, PINNs fit the field more accurately, whereas ASYS uncovers an explicit mode-coupling law governing how interface harmonics interact. These results show how agentic symbolic search can match or surpass neural surrogates where singular or concentrating structure enters the representation, while revealing interpretable mathematical mechanisms beyond numerical solutions.",
+        "abstract_url": "https://arxiv.org/abs/2606.20467v3",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2606.20467",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.20467v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Zongmin Yu, Jun Zhai, Liu Yang",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Agentic Symbolic Search: Explicit, Analyzable Approximate Solutions of Nonlinear PDEs",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

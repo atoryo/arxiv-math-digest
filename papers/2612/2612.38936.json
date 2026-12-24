@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.38936",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this paper, we implement a subcell limiting method for systems of equations of gas dynamics using continuous Galerkin spectral element methods (CGSEM) with collocated Legendre-Gauss-Lobatto (LGL) quadrature. The method, similar to those that have previously been developed for discontinuous Galerkin spectral element methods (DGSEM), blends the convective term of the high-order CGSEM method with a compatible low-order finite volume discretization at the node (subcell) level, while retaining the local conservation properties of the scheme. Using the summation-by-parts property of the continuous Galerkin operators, we rewrite the spatial discretization operator, and a high-order stabilization term based on local projection stabilization (LPS), as flux-differencing formulae. This allows a straightforward blending of the high- and low-order schemes. Depending on the desired outcome, different blending strategies can be employed to heuristically improve the quality of the solution, or provably make the method preserve certain bounds. In particular, we use monolithic convex limiting (MCL) techniques to impose physical (positivity of density and pressure) and numerical admissibility bounds. The method is locally conservative and can handle strong gradients and unphysical oscillations in the solution. We present the method in several cases, with features that are problematic to capture using the standard CGSEM, such as strong shock waves and under-resolved structures. The method is implemented within SOD2D, a GPU-accelerated CGSEM solver.",
+        "abstract_url": "https://arxiv.org/abs/2612.38936v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38936",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38936v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Cian McDonnell, Andr\\'es M. Rueda-Ram\\'irez, Oriol Lehmkuhl, Jordi Muela, Jos\\'e M. Cela-Paris, Eusebio Valero",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Subcell limiting strategies for Legendre-Gauss-Lobatto continuous Galerkin spectral element methods",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

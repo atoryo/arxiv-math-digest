@@ -2,7 +2,7 @@
   "arxiv_id": "2612.24824",
   "first_seen_at": "2026-12-16T05:50:55.630799+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-23T04:32:58.414883+00:00",
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -89,6 +89,46 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Distributed imaging systems, such as networked radar arrays, reconstruct a common scene from complementary measurements acquired by spatially separated sensors. When the measurements must remain local, consensus ADMM reconstructs the image through iterative exchanges of estimates between neighboring sensors. Existing approaches often reduce the communication by optimizing the ADMM penalties over a prescribed graph. However, different sensors measure different image components, and a common graph can force the estimates of these components along unnecessarily long paths. In this paper, we design the communication graph and the penalties jointly and assign a separate spanning tree to each image component, which does not increase the communication per iteration relative to a shared tree. For separable quadratic problems with one measuring sensor per component, we derive the exact error trajectory of ADMM and a design that minimizes the total communication over all admissible graphs, penalties, and relaxation parameters. We also give a necessary and sufficient condition on the network for strict improvement over every common graph at high accuracy, and a settling time guarantee for overlapping measurements. For general sensing operators, we propose a polynomial time construction that preserves the original reconstruction objective. In 300 simulated radar configurations, the proposed method reduces communication by approximately 50\\% on average relative to common graphs with a tuned scalar penalty. When the penalties of every edge and component are optimized independently on both sides, the average savings are 17.1\\% on a ring lattice, 12.8\\% on a small-world network, 4.5\\% on a grid, and 3.3\\% on a random geometric network.",
+        "abstract_url": "https://arxiv.org/abs/2612.24824v3",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.24824",
+        "authors": null,
+        "categories": [
+          "cs.CV",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.24824v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Priyanka Sinha, Eric de Sturler",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Coefficient-Specific Communication Trees for Consensus ADMM in Decentralized Imaging",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

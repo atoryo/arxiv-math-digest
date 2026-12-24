@@ -2,7 +2,7 @@
   "arxiv_id": "2612.12672",
   "first_seen_at": "2026-12-09T05:47:39.420623+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-10T04:58:35.703095+00:00",
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -48,6 +48,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the extremal values of Spearman's rank correlation coefficient $\\rho$ for bivariate separable ratio-type copulas, $$ C_\\theta(u,v) = \\frac{uv}{1 - \\theta f(u)g(v)}, \\qquad (u,v)\\in[0,1]^2,\\ \\theta\\in\\mathbb{R}, $$ with nonincreasing generators $f, g \\in C^1([0,1])$ satisfying $f(0)=g(0)=1$ and $f(1)=g(1)=0$. For positive dependence ($\\theta > 0$, class $\\mathcal{F}_+$), we derive a dilogarithm upper bound from an explicit generator and parameter envelope in the uniform closure $\\overline{\\mathcal{F}_+}$, showing that $\\sup_{\\mathcal{F}_+} \\rho = \\rho^* = 0.77839678\\ldots$ (attained when finitely many nondifferentiability points are allowed), well beyond the Ali--Mikhail--Haq range.\n  For negative dependence ($\\theta = -\\lambda < 0$, class $\\mathcal{F}_-$), we analyze $\\rho_* = \\inf_{\\mathcal{F}_-} \\rho$ and subclasses $\\mathcal{F}_k$ with corner density $C_{uv}(1,1)=1-k$ ($0 \\le k \\le 1$). On $\\mathcal{F}_1$, we obtain the exact infimum $\\rho_0 = 3(1-\\pi^2/8) = -0.70110165\\dots$, unique uniform limit $H_1(u,v) = (uv)^2/[uv+(1-u)(1-v)]$, and a convergence bound, then prove analytically that $\\rho_* < \\rho_0$. Rank-one and Cauchy determinants prevent any $C \\in \\overline{\\mathcal{F}_-}$ from matching the Fr\\'echet--Hoeffding lower bound $W$ on four vertices of a nondegenerate axis-parallel rectangle in $\\{u+v>1\\}$, giving zero contact measure there and $\\rho_* > -1$. Integrating this identity yields the universal bound $\\rho_* \\ge -1 + 432688375/5025836184 = -0.91390718\\dots$ (even for asymmetric generators), while a degree-$8$ Bernstein rational construction with an exact subdivision certificate gives $\\rho_* \\le -0.7543069$, placing $-0.91390719 < \\rho_* < -0.75430690$. Finally, $\\rho_*$ is unattained in $\\mathcal{F}_-$ and equals the infimum over copulas with strictly decreasing rational-polynomial generators and strictly positive density.",
+        "abstract_url": "https://arxiv.org/abs/2612.12672v2",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.12672",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "math.PR",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.12672v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Farid El Ktaibi, Alessandro Portaluri, Nicola Sottocornola",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Extremal Values for Spearman's $\\rho$ in Ratio-Type Separable Copulas",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

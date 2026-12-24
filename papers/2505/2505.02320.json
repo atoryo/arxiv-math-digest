@@ -2,7 +2,7 @@
   "arxiv_id": "2505.02320",
   "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-24T04:34:32.709153+00:00",
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "schema_version": 1,
   "versions": {
     "2": {
@@ -44,6 +44,50 @@
         "version": 2
       },
       "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this contribution, we generalize the concept of optimally accurate operators proposed and used in a series of studies on the simulation of seismic wave propagation, particularly based on Geller & Takeuchi (1995). Although these operators have been mathematically and numerically proven to be more accurate than conventional methods, the theory was specifically developed for the equations of motion in linear elastic continuous media. Furthermore, the original theory requires compensation for errors from each term due to truncation at low orders during the error estimation, which has limited its application to other types of physics described by partial differential equations.\n  Here, we present a new method that can automatically derive numerical operators for arbitrary partial differential equations. These operators, which involve a small number of nodes in time and space (compact operators), are more accurate than conventional ones. Our method evaluates the weak formulation of the equations of motion, developed with the aid of Taylor expansions.\n  We establish the link between our method and the classic optimally accurate operators, showing that they produce identical coefficients in homogeneous media. Finally, we perform a benchmark test for the 1D Poisson problem across various heterogeneous media. The benchmarks demonstrate the superiority of our method compared to conventional operators, even when using a set of linear B-spline test functions (three-point hat functions). However, the convergence rate can depend on the wavelength of the material property: when the material property has the same wavelength as that of the field, the convergence rate is O(4), whereas it can be less efficient O(2) for other models.",
+        "abstract_url": "https://arxiv.org/abs/2505.02320v3",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2505.02320",
+        "authors": [
+          "Nobuaki Fuji",
+          "Thibault Duretz"
+        ],
+        "categories": [
+          "physics.geo-ph",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2505.02320v3",
+        "primary_category": "physics.geo-ph",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Nobuaki Fuji, Thibault Duretz",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-05-05T02:29:19Z",
+        "title": "Optimally accurate operators for partial differential equations",
+        "updated_at": "2026-12-23T15:41:10Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
       "summary_status": "pending"
     }
   }

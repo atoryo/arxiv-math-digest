@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.38484",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In a quantum random number generator, a fixed-window method keeps the observation and extraction window sizes constant even when the entropy source's statistical properties change. If the source's min-entropy per bit decreases, the observation-window estimate can exceed the true value for the current extraction window, potentially leading to an excessive output length. This study aims to increase the total number of output bits while suppressing excessive output lengths. To this end, we compute a between-block heterogeneity index from blocks preceding the current extraction window by comparing differences among their min-entropy estimates with estimation error. Based on this index, we propose a window-switching method that selects the next observation and extraction window sizes, and an output-length correction term that adjusts the current extraction window's output length. We compare the proposed and fixed-window methods using eight types of simulated data in which the source's statistical properties remain constant or vary over time. The evaluation metrics are the total output length over accepted windows and the fraction of windows flagged for over-extraction. For all eight types, the proposed method's total accepted output exceeded that of the fixed-window method by 7.2% to 12.1%, but its fraction of flagged windows was higher for two. When we compared the same extraction windows before and after applying the proposed method's correction term, the largest absolute percentage change in the total accepted output across types was approximately 1.1%, and the total number of windows flagged for over-extraction decreased from 282 to 130.",
+        "abstract_url": "https://arxiv.org/abs/2612.38484v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.38484",
+        "authors": null,
+        "categories": [
+          "cs.CR",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38484v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Ki-soon Yu, Chang Nyoung Song, Minseop Choi",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive Extraction Window Length for Quantum Random Number Generators under Non-Stationary Min-Entropy",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

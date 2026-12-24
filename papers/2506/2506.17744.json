@@ -2,7 +2,7 @@
   "arxiv_id": "2506.17744",
   "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-24T04:34:32.709153+00:00",
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "schema_version": 1,
   "versions": {
     "2": {
@@ -44,6 +44,53 @@
         "version": 2
       },
       "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Effectiveness of Bayesian inference methods deteriorates quickly as the parameter dimension increases, commonly known as the \"curse of dimensionality.\" While advanced sampling techniques can alleviate the computational burden, the fundamental geometric difficulties-driven by the overly flexible model and limited data-remain poorly understood. To systematically explain and diagnose these difficulties, this paper introduces a parametrization-invariant framework that maps high-dimensional parameter space onto one-dimensional representations using the failure probability function (arisen in subset simulation) or the sorted likelihood function (defined in nested sampling), which are inverses of each other. Within this unified 1D coordinate system, three geometric diagnostics are established: (1) a high probability set to locate the posterior mass and quantify exponential volume compression, (2) a global identifiability diagnostic to detect hidden multimodality when the posterior fractures into compensating physical mechanisms, and (3) a data-constrained effective dimension based on the variance of the log-likelihood to distinguish informed parameter directions from unidentifiable null spaces. The proposed theory is validated through an analytical example of Laplace approximation and finite element model updating of a laboratory 8-story shear-type building model under varying parameterization schemes. This framework provides a geometric perspective to assist structural engineers in diagnosing posterior concentration, identifiability, and over-parameterization in high-dimensional Bayesian inference and improving model selection in structural dynamics.",
+        "abstract_url": "https://arxiv.org/abs/2506.17744v3",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2506.17744",
+        "authors": [
+          "Binbin Li",
+          "Mingzhu Chen",
+          "Sin-Chi Kuok",
+          "Zihan Liao",
+          "Armen Der Kiureghian"
+        ],
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2506.17744v3",
+        "primary_category": "stat.ME",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Binbin Li, Mingzhu Chen, Sin-Chi Kuok, Zihan Liao, Armen Der Kiureghian",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-06-21T15:48:18Z",
+        "title": "Understanding the geometry of high dimensional Bayesian inference via projected one-dimensional measures",
+        "updated_at": "2026-12-23T07:46:13Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
       "summary_status": "pending"
     }
   }

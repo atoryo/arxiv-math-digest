@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.38779",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For scalar parametric estimation under sequentially interactive local differential privacy (LDP), attaining optimal asymptotic precision requires designing privacy mechanisms that maximize private Fisher information. Although prior work has established the theoretical attainability of this precision, its practical realization remains challenging due to costly or model-specific quantizer constructions and the exponential size of the resulting staircase linear program. Existing structural characterizations of optimal mechanisms do not fully resolve these computational challenges. In this paper, we establish a general and computationally efficient approach to optimal mechanism design by exploiting the structure of the scalar score. We first show that the optimal private Fisher information depends only on the score distribution and that, at every privacy level, it suffices to consider score-threshold randomized response (STRR), which partitions the score into intervals and applies randomized response to the interval label. This characterization enables systematic quantization across models and reduces mechanism design to an interval partitioning problem. Exploiting this structure, we augment a polynomial-time dynamic program on finite score grids with a certified stopping rule for selecting the number of intervals and derive a computable bound on the information loss due to score quantization. We further show that an STRR-based two-stage estimation procedure attains the optimal asymptotic precision under suitable conditions when the parameter is unknown. Numerical results demonstrate substantial computational savings and favorable finite-sample estimation performance.",
+        "abstract_url": "https://arxiv.org/abs/2612.38779v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38779",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.CR",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38779v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Sun-Moon Yoon, Ji-Ho Jung, Si-Hyeon Lee",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Computationally Efficient Optimal Mechanism Design for Locally Private Parametric Estimation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

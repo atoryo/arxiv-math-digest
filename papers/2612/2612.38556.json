@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.38556",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We determine how much stepsize design can reduce the iteration complexity of the stochastic gradient method when performance is measured at the last iterate. We consider convex functions with $L$-Lipschitz gradients, an initial point within distance $R$ of a minimizer, and conditionally unbiased stochastic gradients with conditional variance at most $\\sigma^2$. We prove a lower bound on the iteration complexity of all nonnegative predetermined schedules and construct a schedule that matches it up to a universal constant factor. Our schedule may use stepsizes larger than $\\tfrac{2}{L}$ in the early iterations, followed by decreasing stepsizes in $[0,\\tfrac{2}{L}]$. For $\\epsilon\\in(0,\\tfrac{LR^2}{4}]$, our schedule achieves the order-optimal iteration complexity in the worst case over all dimensions, i.e., $\\Theta\\left(\\left(\\frac{LR^2}{\\epsilon}\\right)^\\rho +\\left(\\frac{LR^2}{\\epsilon}\\right)^\\rho \\left(\\frac{R\\sigma}{\\epsilon}\\right)^{2(1-\\rho)} +\\left(\\frac{R\\sigma}{\\epsilon}\\right)^2\\right)$ with $\\rho=\\log_{1+\\sqrt{2}}2$. For any prescribed number of iterations $N$ satisfying $(\\tfrac{LR}{\\sigma})^2\\in[0,\\tfrac{29N}{7}]$, our schedule uniquely minimizes the worst-case terminal error over all nonnegative predetermined schedules in every fixed dimension.",
+        "abstract_url": "https://arxiv.org/abs/2612.38556v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38556",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38556v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Luwei Bai, Baoyu Zhou",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Near Optimal Stepsize Schedule for Stochastic Gradient Method in Smooth Convex Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

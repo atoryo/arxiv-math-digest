@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.38401",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In the geometric block model (GBM), vertices have random positions and are connected within a larger radius for same-community pairs than for cross-community pairs. Existing methods for exact recovery in the GBM delete edges based on their common-neighbor counts. However, such methods face a structural limitation: same-community and cross-community edges can have similar common-neighbor counts, so removing the latter may also disconnect a community. To address this limitation, we propose a graph repair algorithm that uses information about non-adjacent pairs overlooked by the deletion method. We introduce a deterministic test that adds an edge between two non-adjacent vertices if they have sufficiently many common neighbors and these common neighbors form a clique in the original graph. For two balanced communities in the one-dimensional GBM with within- and cross-community connection radii $a\\log n/n$ and $b\\log n/n$, respectively, we derive an explicit sufficient condition under which the proposed algorithm achieves exact recovery with high probability. For moderate $b$, adding edges improves the sufficient bound on $a$. Previous recovery guarantees require $a\\ge 2b$ (Chien et al., 2020; Galhotra et al., 2023). Our new connectivity analysis of deletion alone gives a sufficient boundary of $b+\\frac{2+2\\sqrt{2}}{3}\\sqrt{b}+O(b^{1/4})$ as $b\\to\\infty$, matching the necessary condition $a\\ge b+1/2$ to leading order (Galhotra et al., 2023). We also extend parts of our analysis to $k$ balanced communities.",
+        "abstract_url": "https://arxiv.org/abs/2612.38401v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.38401",
+        "authors": null,
+        "categories": [
+          "cs.SI",
+          "cs.LG",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38401v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Feng Yu, Ying Su",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Exact Recovery in the Geometric Block Model via Graph Repair",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

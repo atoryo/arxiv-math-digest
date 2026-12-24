@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.39509",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Cut finite element methods (CutFEM) for two-phase flow have mainly been developed for interfaces with surface tension. We present an adaptive CutFEM for two-phase Navier-Stokes flow that also covers bending forces, as in the Canham-Helfrich model for vesicles. The interface is described by a level set function and can cut the background mesh arbitrarily, with ghost penalties ensuring stability. To treat surface tension and bending in a unified way, we discretize an evolution equation for the scalar mean curvature directly on the cut background mesh. The bending force follows from one further second-order equation, so that continuous finite element spaces suffice and no surface mesh is needed. A Lagrange multiplier on the interface enforces the local inextensibility of vesicle membranes. All these unknowns are computed together with velocity and pressure from a single linear system per time step. The octree meshes are refined and coarsened dynamically, so that the finest elements follow the moving interface. For a rising bubble benchmark, the errors on adaptive meshes are comparable to those on uniform meshes with 4 to 15 times more unknowns. We then simulate the dynamics of inextensible vesicles. In shear flow, the method captures both tank-treading and tumbling, and the inextensibility constraint keeps the membrane length almost unchanged. When passing through a constricted channel, the vesicles deform strongly, in qualitative agreement with results from the literature. In 3D, an initially biconcave vesicle folds into a parachute as it is squeezed into a narrow duct.",
+        "abstract_url": "https://arxiv.org/abs/2612.39509v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.39509",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39509v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Nanna Berre, Eric Neiva, Andr\\'e Massing",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An adaptive cut finite element method for two-phase flow with surface tension and bending forces",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

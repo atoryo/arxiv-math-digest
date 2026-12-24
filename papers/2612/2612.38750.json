@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.38750",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Randomized methods compute a low-rank approximation of a large matrix $A$ from a sample $B = AX$, and differ mainly in the basis of the range of $B$ that they compute: an $\\ell_2$-orthonormal basis of $B$ in the double-pass method of Halko, Martinsson and Tropp (HMT), or of its small sketch $Y^TB$ in the single-pass generalized Nystr\\\"om (GN) method. Characterizing both methods as least squares problems, in the true and in the sketched Frobenius norm, shows that this basis is a purely computational choice. We study the choice of a sketch-orthonormal basis, whose sketch by a subspace embedding is orthonormal, and derive the double-pass soHMT and single-pass soGN methods. soHMT uses the full orthogonal projector and is robust to the loss of orthogonality that degrades HMT with Gram-Schmidt. soGN rewrites GN so that its triangular factor cancels, and we bound its error for any isotropic sketching matrix. Most importantly, the two sketch-orthonormal factors of soGN yield a single-pass SVD of the approximation without computing any $\\ell_2$-orthonormal basis in the large dimensions: approximate singular values with provable bounds at the lowest cost, or the exact SVD for two additional Gram matrices that are well-conditioned by construction. Numerical experiments illustrate the robustness of the sketch-orthonormal methods, and show that the exact single-pass SVD is as accurate as existing single-pass approaches, at a lower cost.",
+        "abstract_url": "https://arxiv.org/abs/2612.38750v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38750",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38750v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Jean-Guillaume de Damas",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "From least squares to single-pass SVD: low-rank approximation with sketch-orthonormal bases",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

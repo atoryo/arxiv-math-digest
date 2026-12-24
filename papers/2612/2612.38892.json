@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.38892",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a first-order method for large-scale linear programming based on a proximal predictor--corrector iteration. Our rule for choosing the relaxation parameter at each iteration allows values close to two without a line search, even when the proximal mapping of the primal objective is nonaffine. With fixed step sizes, we prove that the iterates converge and that the primal--dual gap of a weighted average is $O(1/k)$ over any bounded set of primal and dual variables. For LP, the distance from the iterates to the solution set converges linearly to zero, while the distance from the weighted average is at most $O(1/k)$ times the initial distance for starting points in a fixed bounded set. A scalar example shows how oscillations can cancel in the average even when over-relaxation slows convergence of the last iterate. When no saddle point exists, we use the iterates to construct an approximate certificate of primal or dual infeasibility whose distance to the set of certificates of that type is $O(1/k)$ after normalization. At restarts, we adjust the step sizes separately for each coordinate. The solver uses two sparse matrix--vector multiplications per inner iteration. We compare PAPC-LP with HPR-LP on 59 benchmark linear programs with a stopping tolerance of $10^{-8}$ and a time limit of 1000 seconds. Under their respective stopping criteria, PAPC-LP solves 43 instances and the CPU implementation of HPR-LP solves 31. On the 31 instances solved by both methods, the geometric mean of the ratios of HPR-LP time to PAPC-LP time is 2.73.",
+        "abstract_url": "https://arxiv.org/abs/2612.38892v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38892",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38892v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Kudria Sergei, Luo Jason, Luo Xiaodong",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "PAPC-LP: A predictor--corrector method for large-scale linear programming",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.38561",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In finite-sum multiobjective optimization, using a common batch size tends to result in redundant sampling for low-variance objectives when component gradient variances differ substantially across objectives. To address this issue, we propose a per-objective adaptive stochastic multigradient algorithm (PASMG). We allocate the error tolerance among the objectives in proportion to the standard deviations of their component gradients, formulate a per-objective variance reduction condition, and use it to determine the batch size separately for each objective. We prove that, in the smooth nonconvex setting, if at least one objective function is bounded below and this condition holds at every iteration, then PASMG with a suitable constant step size achieves an $O(1/K)$ convergence rate for both the average expected squared norm of the full-gradient direction $d_k^\\star$ and the average mean squared error in the direction, where $K$ is the number of iterations. In practice, we use the sample variances and the current search direction to adjust the batch size for each objective. Compared with the adaptive sampling stochastic multigradient algorithm that uses a common batch size, our algorithm obtains solution sets of comparable quality using fewer samples on average in numerical experiments and achieves better overall predictive performance using fewer sample gradient evaluations in multi-task learning experiments.",
+        "abstract_url": "https://arxiv.org/abs/2612.38561v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38561",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38561v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Linxi Yang",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A per-objective adaptive sampling algorithm for finite-sum multiobjective optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.38299",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Accurate and efficient simulation of heat conduction in hierarchically composite structures remains a considerable challenge: traditional deep neural network solvers suffer from prohibitive computational cost and the frequency principle for highly oscillatory multi-scale fields. This paper proposes a high-order three-scale physics-informed randomized neural network (HOTS-PIRaNN) framework for such problems. It combines the advantages of high-order three-scale modeling and randomized neural networks: optimization-free, mesh-free, high accuracy, high efficiency, and space-time integration. HOTS-PIRaNN decomposes the three-scale problem into a macroscopic homogenized problem with equivalent coefficients and low- and high-order auxiliary cell problems at the mesoscopic and microscopic scales, thereby overcoming the full-scale complexity when handling multiple scales. New physical constraints based on the macro-meso-micro representation of hierarchical composites are constructed as physical losses. Differential-form space-time PIRaNN and integral-form PIRaNN solve the macroscopic problem and the high-contrast mesoscopic and microscopic cell problems, respectively. The learned macroscopic temperature and cell functions are assembled into a high-order three-scale neural network solution. Under suitable regularity and scale-separation assumptions, an explicit error estimate is preliminarily derived. Numerical experiments compare HOTS-PIRaNN with the finite element method and multi-scale methods for hierarchical composites, demonstrating better accuracy and efficiency and potential for large-scale heat conduction simulation of complex composite materials.",
+        "abstract_url": "https://arxiv.org/abs/2612.38299v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38299",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38299v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Hao Dong, Hang Yang, Jiale Linghu, Fei Wang, Yufeng Nie, Junzhi Cui",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimization-free high-order three-scale randomized neural network method for dynamic heat conduction simulation of hierarchically composite structures",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

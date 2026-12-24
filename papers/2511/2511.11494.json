@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2511.11494",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quantum computing offers the potential to solve computational mechanics problems with polylogarithmic complexity $\\mathcal{O}(\\log^c N)$. We present a quantum spectral method for non-periodic boundary value problems with arbitrary Dirichlet boundary conditions. Our method extends the recently proposed approach by Liu et al. (2024), in which periodic problems are discretised using truncated Fourier series. In such methods, the discretisation of boundary value problems with constant coefficients leads to a set of algebraic equations in Fourier space. We implement the associated diagonal solution operator by first approximating it with a polynomial and then quantum encoding it. The mapping between the physical and Fourier spaces is accomplished using the quantum Fourier transform (QFT). To impose zero Dirichlet boundary conditions, we double the domain size and reflect all physical fields antisymmetrically. Pre- and post-multiplying the QFT by this reflection defines the quantum sine transform (QST). For non-zero Dirichlet boundary conditions, we decompose the solution into a boundary-conforming and a homogeneous part. The homogeneous part is determined by solving a problem with a suitably modified forcing vector. We illustrate the proposed approach with a Poisson-Dirichlet problem and demonstrate its generality by applying it to a fractional stochastic PDE for modelling spatial random fields. We discuss the implementation of the quantum circuits and provide numerical evidence confirming polylogarithmic complexity. A Qiskit implementation of all circuits is available on GitHub.",
+        "abstract_url": "https://arxiv.org/abs/2511.11494v4",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace",
+        "arxiv_id": "2511.11494",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "quant-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2511.11494v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Eky Febrianto, Yiren Wang, Burigede Liu, Michael Ortiz, Fehmi Cirak",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A quantum spectral method for non-periodic boundary value problems",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

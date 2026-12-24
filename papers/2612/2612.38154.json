@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.38154",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the problems of density evaluation and learning to sample from a mixture of $k$ Gaussian components in $d$ dimensions with unknown means and covariances, without any separation assumptions on the underlying mixture components. We give an algorithm that learns a density evaluator from i.i.d. samples drawn from the true Gaussian mixture model (GMM) with minimum weight $\\lambda_{\\min}$ within accuracy $\\varepsilon$ in total variation distance using \\[ d^{\\mathrm{poly}(1/\\lambda_{\\min})\\log(1/\\varepsilon)} \\] runtime. Prior density estimation algorithms, that do not make strong assumptions on the components (like spherical covariances), have either exponential dependence on $d$ or have doubly exponential dependence on the number of components $k$ (even for constant accuracy).\n  Our approach combines two ingredients: First, we show that, given a list of Gaussian distributions that contains $k$ elements that coarsely estimate the true components, then for any $i \\in [k]$, there is a low-degree polynomial that approximates the square-root of the density ratio between the true $i$-th component and its coarse estimate. Given this structural result, our algorithm then transforms the search for the coefficients of these polynomials into a positive semi-definite (PSD) optimization program that can be efficiently solved by maximizing a log-likelihood objective via gradient descent.\n  Finally, our estimated density is efficiently samplable, yielding a sampler to the unknown mixture. This gives a faster algorithm for learning to sample general GMMs, improving on prior work of Chen, Kontonis, and Shah. Our framework hence provides a unifying approach for the problems of density evaluation and learning to sample.",
+        "abstract_url": "https://arxiv.org/abs/2612.38154v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.38154",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.DS",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38154v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Sitan Chen, Alkis Kalavasis",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning Gaussian Mixture Models using PSD Density Fitting",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

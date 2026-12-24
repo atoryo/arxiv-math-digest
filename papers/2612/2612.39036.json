@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.39036",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We report multiple locally optimal solutions of the AC optimal power flow problem in eight instances of PGLib-OPF v23.07, the standard benchmark library, used without modification. On seven instances a second solution costs 0.56% to 30.2% more than the library's reported solution and differs from it by 1.9 to 17.2 GW of redispatch. On two instances we give a point slightly cheaper than the one that matches the reported objective. One instance, case1888_rte, derives from data of the French transmission network; of the instances with a large gap it is the closest to a real network. All 27 published points are feasible and stationary for PowerModels.jl's ACPPowerModel OPF, to Ipopt's tolerance and with no bound relaxation. The second-order necessary condition for a local minimum holds to rounding at 25 of them and is inconclusive at two. We publish every point with scripts that check it against the unmodified library data, at https://github.com/frederikgeth/pglib-opf-local-optima. We leave the question of how such points are found to later work, and invite others to find more.",
+        "abstract_url": "https://arxiv.org/abs/2612.39036v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.39036",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39036v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Frederik Geth, Fran\\c{c}ois Pacaud, Sleiman Mhanna",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multiple local optima in eight unmodified PGLib-OPF benchmark cases",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

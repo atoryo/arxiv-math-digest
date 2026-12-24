@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.37944",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "AISBridge reconstructs missing positions in Automatic Identification System (AIS) records by combining historical vessel tracks with a stochastic free-motion model. Without neural network training or a GPU, AISBridge achieves accuracy comparable to state-of-the-art generative models. Endpoint positions and velocities determine the posterior probability of each historical passage and of free motion. AISBridge uses these probabilities to average positions at each missing time. Newly observed AIS tracks can inform later reconstructions without model retraining. We reconstructed 46,290 gaps in 15,430 test windows from cargo vessels and tankers in Danish waters. We compared our errors with published results for AISFlow, a conditional flow matching model with 17.36 million parameters trained for 200 epochs. For AISBridge, we estimated two free-motion parameters from the tracks of 300 vessels. Both methods reduced mean absolute coordinate error by about 85\\% relative to linear interpolation on their respective test sets for gaps of six, eight, and ten hours. AISBridge achieved lower normalized mean absolute error at six and ten hours and lower normalized root mean square error at all three durations.",
+        "abstract_url": "https://arxiv.org/abs/2612.37944v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.37944",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "eess.SP",
+          "stat.AP",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.37944v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Maksym Zhenirovskyy, Ion Matei, Hon Yung Wong",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "AISBridge: Vessel Trajectory Imputation Using Stochastic Bridges",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

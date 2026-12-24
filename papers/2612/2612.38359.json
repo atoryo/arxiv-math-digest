@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.38359",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Benders decomposition is widely used to solve large-scale mixed-integer programming problems, and its efficiency can be influenced by the strength of the generated cuts. We consider problems in which all master decision variables are binary. Ordinary Benders cuts are valid throughout a continuous relaxation of the master feasible set. However, validity is required only at feasible integer points, and we show that the redundant validity at fractional points can restrict cut slopes and weaken the lower bounds at other binary points. To mitigate this issue, we impose a Hamming disjunction on the continuous copies of the binary master variables in the subproblem, restricting the copies either to the feasible binary points in a neighborhood of the current master solution or to a continuous residual region. Relaxing the validity requirement at the fractional points excluded by this disjunction can enlarge the set of admissible cut slopes, allowing Benders cuts that are tight at the current master solution to provide stronger bounds elsewhere. We derive a cut-generation linear program that directly selects the coefficients of a Benders cut valid on the Hamming disjunction. Computational experiments confirm the effectiveness of the proposed framework, demonstrating superior overall computational performance compared with existing cut-generation methods on the large-scale problems.",
+        "abstract_url": "https://arxiv.org/abs/2612.38359v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38359",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38359v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Kaiwen Fang, Geunyeong Byeon, Hanbin Yang",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Integral-Valid Cuts for Benders Decomposition via Hamming Disjunctions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

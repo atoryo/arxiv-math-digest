@@ -2,7 +2,7 @@
   "arxiv_id": "2612.35382",
   "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-23T04:32:58.414883+00:00",
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -42,6 +42,47 @@
         "title": "Sampling and Counting Equilibria of Nonlinear Dynamical Systems with a Jacobian-Corrected Residual Ensemble",
         "updated_at": null,
         "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Nonlinear systems can have too many equilibria to enumerate, including unstable states that forward simulations rarely approach. We give points more weight when the vector field is small, then multiply that weight by the absolute Jacobian determinant to correct for the local volume near each root. This correction gives isolated regular roots equal limiting mass. A Kac--Rice identity relates the integral of the corrected weight to the expected root count under Gaussian displacement. Parallel tempering exchanges states between temperatures. To estimate the integral, we use stepping stones based on ratios between successive temperatures. The Metropolis-adjusted kinetic Langevin updates use a smooth residual force to propose moves and the corrected energy to decide whether to accept them. In the longest 20-dimensional chain test, the 95\\% interval covered the certified total of 3.49 billion roots. Yet the sampler recorded no stable draws, although the exact conditional stability law predicts about 720. In higher dimensions the total estimate itself drifted with sampling budget. For all 12 pairs of 25-oscillator Kuramoto networks, degree-preserving rewiring increased the estimated phase-locked count at both noise scales. In the 12-species ecological control, the estimated count of a rare turnover-sensitive class was about 45\\% below the independent census point estimates at 33,000 sweeps per run.",
+        "abstract_url": "https://arxiv.org/abs/2612.35382v2",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.35382",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "stat.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35382v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "James Chok",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sampling and Counting Equilibria of Nonlinear Dynamical Systems with a Jacobian-Corrected Residual Ensemble",
+        "updated_at": null,
+        "version": 2
       },
       "metadata_status": "pending",
       "summary_status": "pending"

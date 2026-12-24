@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.38724",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "deltaBEM is a fully discrete boundary element method for integral equations on smooth closed curves in the plane. The trial spaces consist of piecewise constant functions for Dirichlet-type unknowns and Dirac deltas for Neumann-type ones, on a uniform grid. Equations posed in Dirichlet terms are tested with Dirac deltas, and those posed in Neumann terms with piecewise constants, in both cases on companion meshes shifted by one sixth of the mesh size and weighted by a mixing parameter $a\\in(1/2,1]$. The deltas act purely by point evaluation, while a simple look-around quadrature formula reduces every remaining integral -- both on the trial and on the test side -- to a short linear combination of nodal values. Thus the method requires only point evaluations of the kernels, and four matrices serve all the standard boundary integral formulations of the Helmholtz equation. We give the first complete analysis of the third-order method (originally introduced by Dom\\'inguez, Lu and Sayas in 2014, and later extended to elasticity): uniform stability in a scale of periodic Sobolev spaces, third-order convergence for the densities, their nodal values and the potentials, and asymptotic error expansions that justify Richardson extrapolation. These expansions also show that the order is sharp: the leading term in $h^3$ is explicit and does not vanish in general, so the method is of order three, and not higher. The analysis is carried out for generic classes of periodic pseudodifferential operators, covering direct, indirect and combined formulations for Dirichlet, Neumann and Robin problems at once.",
+        "abstract_url": "https://arxiv.org/abs/2612.38724v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38724",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38724v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "V. Dom\\'inguez, F. J. Sayas",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A theory of deltaBEM for the Helmholtz Calder\\'on calculus on smooth domains in $\\mathbb{R}^2$: stability and convergence",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

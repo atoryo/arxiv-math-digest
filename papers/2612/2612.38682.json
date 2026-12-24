@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2612.38682",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study regret lower bounds for best-of-both-worlds bandits under a self-bounding constraint. For $K$ arms and $T$ rounds, the constraint requires regret to be at least the gap parameter $\\Delta$ times the expected number of selections of arms other than a fixed arm $i^*$ minus the corruption level $C$. When losses may depend on past actions, we prove a minimax lower bound of order $\\sqrt{CS\\log(T\\Delta/C)}$ over all policies for an intermediate range of $C$, where $S=(K-1)/\\Delta$. Our bound matches the leading term of the upper bound of \\citet{Masoudian2021} for Tsallis-INF up to a constant factor and improves on the $\\sqrt{CK/\\Delta}$ term in the lower bound of \\citet{Ito2021onoptimal} by a factor of order $\\sqrt{\\log(T\\Delta/C)}$. When losses are determined before the first round, the term depending on $C$ in the minimax regret is of order $\\sqrt{CS}$ for fixed $K$ and $\\Delta$. For arm-dependent gap parameters, our lower bound for adaptive losses holds with $S=\\sum_{i\\ne i^*}1/\\Delta_i$ and the harmonic mean of the positive gap parameters in place of $\\Delta$ in the logarithm. We also obtain lower bounds of order $\\sqrt{dCS\\log(T\\Delta/C)}$ for bandits with $d$ contexts and $(C^2\\Delta^{-2}\\log(T\\Delta/C))^{1/3}$ for a partial monitoring game.",
+        "abstract_url": "https://arxiv.org/abs/2612.38682v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.38682",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "econ.EM",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38682v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Masahiro Kato, Kei Nakagawa",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Regret Lower Bounds for Best-of-Both-Worlds Bandits under Self-Bounding Constraints",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

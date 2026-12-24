@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.39212",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop cut finite element discretizations of the time-harmonic Maxwell equations for electromagnetic cavity problems and investigate the influence of boundary-condition treatment on eigenvalue approximations. Three formulations are considered: the wave formulation, the mixed Kikuchi formulation, and a three-field formulation based on finite element exterior calculus. For each formulation, we construct an unfitted discretization using ghost-penalty stabilization. For the three-field formulation, we introduce mixed ghost-penalty stabilization terms that preserve the underlying discrete divergence structure on unfitted meshes.\n  We compare the formulations using source and eigenvalue problems on fitted and unfitted meshes. For the source problems, all three formulations exhibit the expected convergence behaviour. In contrast to the wave and Kikuchi formulations, the three-field formulation provides an H(div)-conforming approximation of the magnetic flux density, whose divergence constraint is satisfied globally rather than only elementwise. In the eigenvalue experiments, we find that the accuracy of the unfitted discretizations depends strongly on how the boundary conditions are imposed. When a boundary condition is natural, the computed eigenvalues reproduce the expected spectral clusters, and the corresponding eigenspaces are accurately approximated. In contrast, weakly imposing an essential boundary condition on the cut boundary leads to additional discrete eigenvalues and inaccurate approximations of the corresponding eigenspaces. The two boundary conditions considered have complementary roles in the formulations: a condition that is essential in the wave and Kikuchi formulations is natural in the three-field formulation, or vice versa. Consequently, for either boundary condition, one can choose a formulation in which the condition is natural.",
+        "abstract_url": "https://arxiv.org/abs/2612.39212v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.39212",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39212v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Sebastian Myrb\\\"ack, Erik Nilsson, Sara Zahedi",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Cut finite element methods for Maxwell's equations and the role of boundary condition treatment",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

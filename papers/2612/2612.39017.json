@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.39017",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When the system matrix changes at every time step, as in multiphase flow simulations, Algebraic Multigrid (AMG) setup, rather than the solve, dominates the runtime. Aggressive coarsening reduces reconstruction costs by producing a lighter hierarchy, but its longer interpolation distances degrade accuracy. We present a robust, GPU-friendly aggressive coarsening framework for classical AMG, implemented in the Chronos library. Our main contribution is the Labelled Modified Independent Set (LMIS), which extends Parallel Modified Independent Set (PMIS) coarsening with labels and a distance-2 test. LMIS provably terminates and bounds the distance between fine and coarse points, with a single depth-1 halo exchange per round and no sparse matrix-matrix multiplications. We pair it with Chronos' energy-minimising long-range interpolation, which provides accurate yet sparse prolongations computed through algebraic operations that map efficiently onto GPUs. Numerical experiments on multiphase flow and biomedical problems show that a single aggressive level shortens setup time by up to 47% and makes the overall solution up to 1.7x faster, with up to 1.7x lower peak GPU memory usage and iterations that are practically independent of the density ratio and mesh size.",
+        "abstract_url": "https://arxiv.org/abs/2612.39017v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.39017",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.DC",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39017v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "\\`Adel Alsalti-Baldellou, Carlo Janna",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "GPU-friendly aggressive coarsening for classical algebraic multigrid",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

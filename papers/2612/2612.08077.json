@@ -2,7 +2,7 @@
   "arxiv_id": "2612.08077",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Confidence intervals for the tail index of a heavy-tailed distribution are computed from the $K$ largest observations and lose coverage when the second-order bias is not negligible. Intervals that are uniformly valid over nonparametric second-order classes need a bound on that bias. We study the case in which the leading second-order term is a power with unknown exponent in a known range and unknown coefficient, and only a higher-order remainder is nonparametric; the exponent is then a weakly identified nuisance parameter. Inverting a test that profiles the exponent over its range gives a confidence set whose asymptotic coverage is at least nominal uniformly over the class, whether the standardised bias is negligible or diverges more slowly than $K^{1/4}$, and whose length is of order $K^{-1/2}$ in probability. Projecting out $p$ terms of the expansion raises that rate to $K^{p/(2p+2)}$. The cost of robustness is explicit: in the local experiment, every procedure that is valid when $p$ power terms of unknown exponent are allowed has, at the Pareto law, expected length at least a fixed multiple of a product given by the M\\\"untz distance formula, which grows without bound in $p$. Simulations and Danish fire insurance losses illustrate the results.",
+        "abstract_url": "https://arxiv.org/abs/2612.08077v2",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.08077",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08077v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Ziyi Zhou",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Honest confidence sets for the tail index under second-order bias of unknown exponent",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

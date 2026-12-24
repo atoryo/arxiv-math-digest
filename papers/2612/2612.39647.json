@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.39647",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Upwind summation-by-parts operators combined with flux vector splitting yield high-order finite difference methods with built-in dissipation. On curved meshes, the formulation of Ranocha et al. [J. Comput. Phys. 520 (2025) 113471, DOI: 10.1016/j.jcp.2024.113471] evaluates the flux vector splitting with the contravariant vectors of the mapping, whose length is proportional to the element size. We show that this scales the dissipation incorrectly. As a consequence, the scheme depends on the unit of length, loses one order of the truncation error under element refinement in two space dimensions, requires time steps proportional to the square of the grid spacing, and does not reduce to the Cartesian scheme. Moreover, it preserves free streams only under conditions on the splitting, the operator, and the mesh, and we correct the corresponding theorem. We compare correctly scaled alternatives that only use the upwind operators, including two variants that preserve free streams for every splitting and every mesh. Numerical experiments for the compressible Euler equations illustrate the accuracy, time step restrictions, robustness, and cost of the variants.",
+        "abstract_url": "https://arxiv.org/abs/2612.39647v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.39647",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39647v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Joshua Lampert, Andrew R. Winters, Hendrik Ranocha",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Scaling and free-stream preservation of upwind summation-by-parts methods on curved meshes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

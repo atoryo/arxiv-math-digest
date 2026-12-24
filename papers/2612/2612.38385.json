@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.38385",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study deterministic decentralized optimization of a smooth geodesically convex aggregate objective over a general class of isometrically embedded Riemannian manifolds under local geometric regularity. The central challenge is that exact decentralized methods rely heavily on linear operations at both the algorithmic and analytical levels, whereas manifolds do not admit a common global linear structure. We introduce Hybrid Riemannian Gradient Tracking (H-RGT), which stores and communicates first-order tracking variables in the ambient Euclidean space while preserving intrinsic consensus and manifold-valued decision updates. This architecture avoids vector transport in the tracking recursion, ambient averaging and nearest-point projection of the primal variables, and any requirement that the local objectives admit ambient extensions. In the analysis, we use ambient smoothness and develop a unified objective--network Lyapunov framework that does not rely on a tractable centralized trajectory. With fixed step sizes, H-RGT converges linearly to exact optimality and consensus under aggregate strong geodesic convexity and achieves an $\\mathcal{O}(1/t)$ bound on the last-iterate objective gap of each agent under aggregate geodesic convexity. In both regimes, geodesic convexity is required only of the aggregate objective, while individual local objectives may be geodesically nonconvex.",
+        "abstract_url": "https://arxiv.org/abs/2612.38385v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "new",
+        "arxiv_id": "2612.38385",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38385v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Emre Sahinoglu, Zhanyuan Cai, Shahin Shahrampour",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Hybrid Riemannian Gradient Tracking for Decentralized Geodesically Convex Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

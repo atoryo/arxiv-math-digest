@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.38951",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In identity testing, one observes samples from an unknown distribution $p$ on $[k]$ and must decide, with error probability at most $\\delta$, whether $p$ equals a known reference $q$ or is more than $\\varepsilon$ away from it in total variation. We determine the sample complexity $n^*(q,\\varepsilon,\\delta)$ up to universal constant factors, for every $q$, every $\\varepsilon$ and every $\\delta\\le1/3$. For constant $\\delta$ this was an open problem of Canonne (COLT 2024), which several recent manuscripts solve. For small $\\delta$ a formula was known only for uniform references, for the worst case over $q$, and for one heavy atom with a flat tail. For $\\varepsilon<1/2$ the answer is explicit: the hiding capacity, a maximum of $k$ elementary expressions, measures how much total variation can be hidden from $n$ samples. It follows that the constant-confidence curve $\\varepsilon'\\mapsto n^*(q,\\varepsilon',1/3)$ determines $n^*$ up to constants at every confidence level. A single formula covers all distances: up to constants, the best way to fool a test is to replace $q$ by a fixed distribution (tilt), at a price given by the Bhattacharyya coefficient, and then to move mass at random among similar atoms (hide), at a price given by collisions. When $\\varepsilon$ equals the total mass of all atoms but the heaviest, $n^*$ can grow like $\\log^\\theta(1/\\delta)$, over an arbitrarily long range of $\\delta$, for every $\\theta\\in(3/5,1)$. For Zipf's law we obtain $n^*$ in closed form. The tester adds up one piecewise linear function of each count and comes from a minimax argument; the lower bound combines random groups, signed pairs and a small deterministic shift. For constant $\\delta$ we also give a direct proof with explicit constants.",
+        "abstract_url": "https://arxiv.org/abs/2612.38951v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.38951",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.CC",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38951v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Xiaochuan Zhang",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

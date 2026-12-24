@@ -2,7 +2,7 @@
   "arxiv_id": "2612.21290",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-24T04:34:32.709153+00:00",
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -53,6 +53,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We establish the first strong convergence rates for numerical schemes for stochastic differential equations (SDEs) driven by multiplicative fractional noise with singular drift. The drift is only H\\\"older continuous: $b\\in C^\\alpha$ with $\\alpha\\in(1-\\frac{1}{2H},1)$, $H\\in(\\frac{1}{2},\\infty)\\backslash\\mathbb N$, which aligns with the condition from \\cite{DG} for the strong well-posedness of the SDEs. In this setting the known results for regular coefficients and for additive noise do not indicate which rates to expect. For the Euler scheme we obtain the rate $n^{-\\min(2H-1,1)}$: it does not depend on $\\alpha$ and matches the optimal rate known for regular coefficients, so the singular drift costs nothing. For the Milstein scheme we obtain the rate $n^{-\\min(\\frac{1}{2}+\\alpha H,1)}$. A posteriori, this is the rate known for additive noise (there up to an arbitrarily small loss), where the noise is not discretized; it was not clear beforehand that the multiplicative noise would cost nothing.",
+        "abstract_url": "https://arxiv.org/abs/2612.21290v2",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.21290",
+        "authors": null,
+        "categories": [
+          "math.PR",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.21290v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Ke Song, Chengcheng Ling, Haiyi Wang, Sheng Wang",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Singular Drifts and Multiplicative Fractional Noise: Euler and Milstein schemes",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

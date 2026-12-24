@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.37971",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A learner estimates a mean vector's direction from a noisy observation and a source direction of unknown accuracy. Which helps more, knowing the mean's length or its angle to the source? We score estimates by their expected cosine with the true direction. Our benchmark is the best score a learner given both numbers can guarantee. Minimax regret is the smallest worst-case shortfall from this benchmark. Under isotropic Gaussian noise, a normalized James-Stein rule uses neither number yet matches the minimax regret rate for known length at every signal strength. Equal rates can hide large local gains. To compare the gains near the same mean, consider its component perpendicular to the source. When the squared length of this component can be estimated with vanishing relative error, knowing the angle is at least as valuable locally as knowing the length. The angle alone removes at least eight ninths of the leading local minimax regret incurred with neither number known. This bound is sharp. The hardest neighborhood depends on which number is known. Consider all $d$-dimensional means with squared length at least $\\kappa$ in noise units, where $\\sqrt d\\ll\\kappa\\ll d$. At this threshold the sample estimates length with vanishing relative error but estimates direction poorly. Knowing the length exactly still halves leading regret near the angle that is hardest when neither number is known. The peak then shifts to $90^\\circ$, so leading worst-case regret falls by $8.1\\%$. Knowing the angle reduces it by $89.1\\%$.",
+        "abstract_url": "https://arxiv.org/abs/2612.37971v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.37971",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.37971v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Anuar Aimoldin, Ayana Mussabayeva, Yankai Chen, Xue Liu",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Source Alignment or Signal Strength? The Value of Side Information in Direction Estimation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

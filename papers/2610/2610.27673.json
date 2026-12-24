@@ -2,7 +2,7 @@
   "arxiv_id": "2610.27673",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "schema_version": 1,
   "versions": {
     "2": {
@@ -48,6 +48,48 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study Glauber dynamics for the Ising model and, more generally, the $q$-state Potts model on random $d$-regular graphs with $n$ vertices at low temperatures $\\beta=C/d$, where $C$ is a sufficiently large constant. In this regime, bottlenecks separating the ordered phases make global mixing exponentially slow in $n$. For each fixed $q\\ge2$, we prove that any initial configuration in which one color exceeds every competing color by at least $\\epsilon_{C,d}n$ vertices leads to relaxation within the corresponding phase on the optimal $O(\\log n)$ time scale for continuous-time dynamics. In addition, the required bias $\\epsilon_{C,d}$ can be chosen so that $\\epsilon_{C,d} \\to 0$ as $C,d\\to \\infty$. More precisely, for all sufficiently large $d$ we may take $\\epsilon_{C,d}\\lesssim_q\\min\\{C/d,1/\\sqrt d\\}$.\n  The previous bound for the general Potts setting required $\\beta \\gtrsim (\\log d)/d$ \\cite{GSS25+}. A key difficulty is that, even for the $q=2$ Ising case, we are working in a low-temperature model with strong local correlations. For fixed large $C$ and sufficiently large $d$, the minus spins typically contain a giant component even in the plus phase. Thus, one must carefully control the propagation of negative information in spacetime. We address this by developing a new bootstrap approach to proving subcriticality of disagreement clusters under the grand coupling.",
+        "abstract_url": "https://arxiv.org/abs/2610.27673v3",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.27673",
+        "authors": null,
+        "categories": [
+          "math.PR",
+          "cs.DS",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.27673v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Zhangsong Li, Allan Sly",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Improved rapid phase ordering for Ising and Potts dynamics on random regular graphs",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

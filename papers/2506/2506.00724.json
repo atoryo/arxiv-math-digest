@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2506.00724",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In recent years, machine learning techniques have emerged as popular alternatives for accurate and efficient prediction across science and engineering. One such technique is Neural Ordinary Differential Equations (NODEs), which approximate system dynamics using a neural network trained on system states obtained by integrating the network from initial conditions. This training approach, known as single-shooting, often suffers from poor convergence due to a highly nonconvex loss landscape with many local minima, requires complex hyperparameter tuning, and can become numerically unstable when parameters deviate from their optimal values. In this work, we propose a multiple-shooting training approach (MS-NODE) that divides the trajectory into smaller intervals trained independently, with equality constraints enforcing continuity. We also introduce a method to incorporate general nonlinear equality constraints within first-order optimization, producing search directions that satisfy these constraints up to a first-order Taylor expansion. We demonstrate the effectiveness of this approach on several oscillatory and highly nonlinear benchmark systems where similar methods fail to capture the dynamics accurately. Moreover, multiple shooting with our optimization procedure yields a smoother loss landscape geometry, explaining the faster and more reliable convergence observed across all benchmarks. This enables training of a wide range of dynamical models previously considered difficult to learn.",
+        "abstract_url": "https://arxiv.org/abs/2506.00724v2",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2506.00724",
+        "authors": [
+          "Siddharth Prabhu",
+          "Srinivas Rangarajan",
+          "Mayuresh Kothare"
+        ],
+        "categories": [
+          "cs.LG",
+          "math.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2506.00724v2",
+        "primary_category": "cs.LG",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Siddharth Prabhu, Srinivas Rangarajan, Mayuresh Kothare",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-05-31T21:51:33Z",
+        "title": "Multiple Shooting Neural Ordinary Differential Equations for Improved Learning of Dynamical Systems",
+        "updated_at": "2026-12-23T17:34:58Z",
+        "version": 2
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.38040",
+  "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-24T06:30:53.589304+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-24T00:00:00-05:00",
+          "item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Maximum-likelihood estimators of intrinsic dimension based on distances to near neighbours, introduced by Cabrera (1993) for a ball of fixed radius and by Levina and Bickel (2004) for a fixed number of neighbours, are widely used but tend to underestimate the dimension when it is moderate or large. We study this bias for the fixed-radius estimator. For a smooth density $f$ on a flat $d$-dimensional support we show that, as the sample size grows, the estimator at a point $P$ with radius $\\epsilon$ converges to $d+\\beta(P)\\,\\epsilon^2+O(\\epsilon^4)$, where $\\beta(P)=d\\,\\Delta f(P)/\\{(d+2)^2 f(P)\\}$ and $\\Delta$ is the Laplacian. The coefficient $\\beta$ averages to zero over the whole distribution, but weighting the points by their number of neighbours makes the average negative for every smooth density, and so does leaving out the sparsest points of a Gaussian sample. On a curved support the expansion keeps its form, and $\\beta$ gains a term from the second fundamental form that does not average to zero. Since the leading term is a multiple of $\\epsilon^2$ and there are no odd powers, it can be removed by computing the averaged estimate at several radii and extrapolating a least-squares line in $\\epsilon^2$ to $\\epsilon=0$. The resulting estimator reduces the asymptotic bias from order $\\epsilon^2$ to order $\\epsilon^4$ and is invariant to the scale of the data. In simulations on ten settings it has the smallest average relative error among thirteen maximum-likelihood estimators and is among the five best in every setting, although it is less effective when the support has a boundary. An example with images of handwritten digits from the MNIST database illustrates the method on real data.",
+        "abstract_url": "https://arxiv.org/abs/2612.38040v1",
+        "announcement_date": "2026-12-24",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.38040",
+        "authors": null,
+        "categories": [
+          "stat.CO",
+          "math.ST",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-24T06:30:53.589304+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38040v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-24T06:30:53.628931+00:00",
+        "rss_creator": "Ankur Dutta, Rituparna Dey, Davit Sargsyan, Javier Cabrera",
+        "rss_item_pub_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Bias-Corrected Maximum-Likelihood Estimation of Intrinsic Dimension",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
