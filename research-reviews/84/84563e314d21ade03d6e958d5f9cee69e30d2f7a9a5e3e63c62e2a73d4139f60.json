@@ -1,7 +1,123 @@
 {
+  "arxiv_id": "2612.38104",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "84563e314d21ade03d6e958d5f9cee69e30d2f7a9a5e3e63c62e2a73d4139f60",
+  "comparison_key": "8b4fb59f1261d93f56db33e0ba30ee0b51955fb6839a5e99bfa607ccfaea9455",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:04:03.726095+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "d6740f64c7415e2a9533f85b9bbe4b6f955dc6fb19dd41c4e0ab8c7ba67bf01e",
+  "issues": [],
+  "key": "2612.38104v1",
+  "legacy_input_hash": "e45e374638d5362c58b203137201fa073d0368949629409354149134190999a7",
+  "legacy_key": "d8906eebf257585087f4f5d17c176609ba3ff96e94d4092874905239e6db5b2f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38104",
+    "categories": [
+      "cs.CC",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Infinitely many Williams numbers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "25623c89212944c1a67b0e399be5f885",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38104",
+    "evidence_spans": [
+      {
+        "end": 209,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that for some absolute $c>0$ and every sufficiently large $T$, at least $T^c$ squarefree composites $n\\le T$ have an odd number of prime factors and satisfy $p^2-1\\mid n-p$ for every prime $p\\mid n$. "
+      },
+      {
+        "end": 372,
+        "id": 3,
+        "start": 271,
+        "text": "This answers a question of H.~C. Williams and gives infinitely many Carmichael numbers of order two. "
+      },
+      {
+        "end": 560,
+        "id": 4,
+        "start": 372,
+        "text": "We can require all these integers to pass the strong and enhanced Baillie--PSW tests and to refute Agrawal's conjecture simultaneously for any fixed finite set of primes $r\\equiv1\\pmod4$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "ウィリアムズ数やカーマイケル数の構築に関する組合せ論的数論の論文であり、代数幾何学やコホモロジー理論等の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
