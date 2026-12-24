@@ -1,7 +1,136 @@
 {
+  "arxiv_id": "2612.26816",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3348cf09526849f1adc78f65f1c72c3c9c623e93d97bc4a87985c8b996b339ab",
+  "comparison_key": "42a0ede8fe93bef5003a207b198f0c18b3ae0549d8328f1652d9f99d2e986bcb",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:11:20.589369+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "e39407a00d98e0f1b01d64947201fa400bc1423639d2945774a718bd3f9480f2",
+  "issues": [],
+  "key": "2612.26816v1",
+  "legacy_input_hash": "bea48fb536e8cd2f6d9f40d2efd866a439fe04fd9f2a05905b0e6c7401132c6f",
+  "legacy_key": "36a209f6f0af13a9d682fb04362389469a8973bc944aeafe429562fa2e3ba9c3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26816",
+    "categories": [
+      "math.AG",
+      "math.AT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Trace coordinates at Infinity and the geometric $P=W$ conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "814071e8e96b4885b8e736c30fc54d54",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.26816",
+    "evidence_spans": [
+      {
+        "end": 117,
+        "id": 1,
+        "start": 0,
+        "text": "Let $X$ be a compact Riemann surface of genus $g\\geq 2$ and let $G$ be either $\\SL_n(\\C)$ or $\\GL_n(\\C)$, $n\\geq 2$. "
+      },
+      {
+        "end": 227,
+        "id": 2,
+        "start": 117,
+        "text": "We prove the geometric $P=W$ conjecture for the character variety $M_{\\mathrm B}^d(X,G)$ in every degree $d$. "
+      },
+      {
+        "end": 467,
+        "id": 3,
+        "start": 227,
+        "text": "Near any prescribed smooth cyclic direction, traces in the standard representation form holomorphic coordinates at infinity, and their growth over an arbitrarily small ball of directions determines the homotopy class of the comparison map. "
+      }
+    ],
+    "inference": "Hitchinファイバーや指標多様体の研究手法は非可換ホッジ理論や代数幾何学全般に通じる。",
+    "rationale": "コンパクトリーマン上の指標多様体における幾何学的P=W予想の証明を行っている。代数幾何学的な対象を扱うが、p進コホモロジーやモチーフ等の登録関心群とは直接の接点が薄いためRは低得点。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

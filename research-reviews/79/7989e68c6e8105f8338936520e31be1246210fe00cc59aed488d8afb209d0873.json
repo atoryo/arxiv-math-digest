@@ -1,7 +1,130 @@
 {
+  "arxiv_id": "2612.26799",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "7989e68c6e8105f8338936520e31be1246210fe00cc59aed488d8afb209d0873",
+  "comparison_key": "a7ed07c5cd5cb240dae944b2f4c8e901a8d104bf98c31dd5fec2c591503f65a5",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:11:20.589369+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "65a560770fab4e7e864216a42fc9c597b7da940e08d020dd88fa6ffbd54eeb7f",
+  "issues": [],
+  "key": "2612.26799v1",
+  "legacy_input_hash": "92eeeeb6a4561b09d1b1ad34dc4ff5fdea69b998b9591abb15e612e484594df5",
+  "legacy_key": "b7f92cdadba10675e9ca712cb7f4dd5501aa7ca47e00fbffe74b355a0421512d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26799",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Lattice points on short arcs and divisors in short intervals",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "814071e8e96b4885b8e736c30fc54d54",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.26799",
+    "evidence_spans": [
+      {
+        "end": 226,
+        "id": 1,
+        "start": 0,
+        "text": "Using a joint radical inequality, we show that for any $\\varepsilon>0$ the number of lattice points on an arc of length $R^{1-\\varepsilon}$ of the circle $u^2+v^2=R^2$ is bounded by a constant depending only on $\\varepsilon$. "
+      },
+      {
+        "end": 280,
+        "id": 2,
+        "start": 226,
+        "text": "This proves a conjecture of Cilleruelo and Granville. "
+      },
+      {
+        "end": 564,
+        "id": 4,
+        "start": 367,
+        "text": "We also show that for any $\\varepsilon>0$ the number of divisors of a positive integer $m$ lying in the interval $[x,x+xm^{-\\varepsilon}]$ is bounded by a constant depending only on $\\varepsilon$. "
+      },
+      {
+        "end": 613,
+        "id": 5,
+        "start": 564,
+        "text": "The latter result implies a conjecture of Ruzsa. "
+      }
+    ],
+    "inference": null,
+    "rationale": "円上の格子点数や約数の個数に関するCilleruelo-Granville予想およびRuzsa予想の解決を扱っており、登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
