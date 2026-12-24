@@ -1,0 +1,116 @@
+{
+  "arxiv_id": "2612.38742",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "afbef8b7cfe87d0f3f9fd5666b5298f06fbdc1c411bd29fcb0553370247c855c",
+  "comparison_key": "0a6a26d23cc00cb54bb658454d424c42cc614778ef79134eb83ad6929e9db884",
+  "data_commit": "c083580edc4811de024deb8ef240a5480e476f2d",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:55:29.011389+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "ad32615b77556fabee15ab01e1ea5395e4170e9085afd6eeac62b63a1cca66b0",
+  "issues": [],
+  "key": "2612.38742v1",
+  "legacy_input_hash": "baba702344bfccf6856ea1c96378989507813ad534e56f58e12c52a4d3342085",
+  "legacy_key": "5d8a5109cf8dd46e27cf3e46853ca1dbe4698a81f1f966ee05ddc39d6ad8cc38",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38742",
+    "categories": [
+      "math.AG",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:55:18.347645+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Symplectic reduction and antisymplectic involution",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "6d1cd340c6fc43a9a74dc412aac90759",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.38742",
+    "evidence_spans": [
+      {
+        "end": 453,
+        "id": 1,
+        "start": 0,
+        "text": "Lagrangian geometry of a given real symplectic manifold $(M, \\omega)$, admitting the Hamiltonian action of a group $G$ with the moment map $\\mu_G$, is related to the Lagrangian geometry of the reduced symplectic manifold $(M_{red}, \\omega_{red})$ in a rather simple way: for any Lagrangian submanifold $S_0 \\subset M_{red}$ one has the corresponding Lagrangian submanifold $S \\subset M$, topologically equivalent to a principle $G$ - bundle over $S_0$. "
+      },
+      {
+        "end": 1223,
+        "id": 5,
+        "start": 1075,
+        "text": "Applications presented below concern the study of the complex Grassmannian ${\\rm Gr}(r, n)$: we present new series of Lagrangian submanifolds there."
+      }
+    ],
+    "inference": null,
+    "rationale": "シンプレクティック幾何学およびラグランジュ多様体の構成を扱っており、代数幾何学や数論の対象とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
