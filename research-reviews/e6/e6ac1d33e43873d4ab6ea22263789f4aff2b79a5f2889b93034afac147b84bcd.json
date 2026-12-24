@@ -1,7 +1,137 @@
 {
+  "arxiv_id": "2612.26741",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e6ac1d33e43873d4ab6ea22263789f4aff2b79a5f2889b93034afac147b84bcd",
+  "comparison_key": "41a487777cd56a5e01464d01cb1ad2ec17e29fe3194a876c5d3f8d814f304915",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:11:05.840427+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "b4d53bab2af37c69c297f80c38e15044ac9493043cb892c955d3fa9caa27ae08",
+  "issues": [],
+  "key": "2612.26741v1",
+  "legacy_input_hash": "b168c3ad91259bc6ad2ef0c240ce45f3cc92ad09042ebe5b3314d40ac36d4fe5",
+  "legacy_key": "8057eb31a5fee28dc60cb47c7b941f874b4d5c55eca8f65703502a09ac51a00d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26741",
+    "categories": [
+      "math.AG",
+      "math.AT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Homotopy realization of hyperplane arrangements in stability manifolds of projective varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "980dca74f4f643ad87b5f77a3e9ac3dd",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.26741",
+    "evidence_spans": [
+      {
+        "end": 232,
+        "id": 1,
+        "start": 0,
+        "text": "For every finite essential central hyperplane arrangement, we realize the universal abelian cover of its complement as a retract of a connected component of a linear section of the stability manifold of a smooth projective variety. "
+      },
+      {
+        "end": 448,
+        "id": 3,
+        "start": 323,
+        "text": "In either case the projective variety can be chosen in every dimension $d \\ge 3$ and Kodaira dimension $3 \\le \\kappa \\le d$. "
+      },
+      {
+        "end": 610,
+        "id": 4,
+        "start": 448,
+        "text": "In particular, we obtain smooth projective varieties whose stability manifolds have connected components with nontrivial homotopy groups in every positive degree."
+      }
+    ],
+    "inference": "安定性多様体や射影多様体の位相的・ホモトピックな性質の構成を通じて、将来的に代数幾何学的な不変量や変形理論への間接的な寄与が期待される可能性がある。",
+    "rationale": "超平面配置の補集合の普遍アーベル被覆を射影多様体の安定性多様体の線形切断のレトラクトとして実現する成果であり、代数幾何学の枠内であるがp進コホモロジーやモチーフ等の直接的な関心対象とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

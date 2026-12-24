@@ -1,0 +1,120 @@
+{
+  "arxiv_id": "2612.26449",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "a0ccbe53a26fa55139604fa435124449af2ac8c8a87dfdee1195736daf8ed207",
+  "comparison_key": "1084316741187b94fa4d7c35c6aeb2479f13dacda962aaa750db885a6623e547",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:11:05.840427+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "5d1c5100fa9ea84b747394ad10d88632356af08114c0fb0f21665224e7eaa496",
+  "issues": [],
+  "key": "2612.26449v1",
+  "legacy_input_hash": "f03274588fcffd203b3deab07a6e98222a059b87184af5103ae79b197fbdbca7",
+  "legacy_key": "a4d7f40c4c531eb3161d6c7bc1a4c3fde44f345fcd3e3c0c22602265c8363f8a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26449",
+    "categories": [
+      "cs.LO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "A Lean Proof of the Brocard-Ramanujan Conjecture",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "980dca74f4f643ad87b5f77a3e9ac3dd",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.26449",
+    "evidence_spans": [
+      {
+        "end": 209,
+        "id": 1,
+        "start": 0,
+        "text": "We give an unconditional, machine-checked proof in Lean 4 resolving the Brocard-Ramanujan problem (Erd\\H{o}s problem #398): for $n\\in\\mathbb{N}$, the integer $n!+1$ is a square if and only if $n\\in\\{4,5,7\\}$. "
+      },
+      {
+        "end": 849,
+        "id": 5,
+        "start": 745,
+        "text": "The complete classification depends only on Lean's three standard axioms, with no additional hypotheses."
+      }
+    ],
+    "inference": null,
+    "rationale": "ブロカード・ラマヌジャン問題（n!+1が平方数となるのはn=4,5,7のときのみ）のLean 4による機械検証された完全な解決を扱っており、登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
