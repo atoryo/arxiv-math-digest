@@ -1,0 +1,131 @@
+{
+  "arxiv_id": "2612.26397",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "072b90923367b3914d9daf928f09cec77b222846045490d07900f8e15213f0bb",
+  "comparison_key": "fd3786ffa51b75081d500a3f0ee729a9bedefecb587372629f6cc8f09955482c",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:10:36.532928+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "48783da3fe3f4d954587ff75b92f323a39dbe5b880330d94e07f8a87bd522a67",
+  "issues": [],
+  "key": "2612.26397v1",
+  "legacy_input_hash": "0f9dbbe66d06987c6860ef4a99b927bd488264594fd2edb35b999b4d8668e86a",
+  "legacy_key": "92eefd3759ace235b7efd8c32d6ef2917a760daad562460d2959122b24ed3865",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26397",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On the maximal unramified pro-2-extension over the cyclotomic $\\mathbb{Z}_{2}$-extension of imaginary cyclic quartic fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "1695a10fa99c486f8df044c75799d077",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.26397",
+    "evidence_spans": [
+      {
+        "end": 207,
+        "id": 1,
+        "start": 0,
+        "text": "For the cyclotomic $\\mathbb{Z}_{2}$-extension $k_{\\infty}$ of an imaginary cyclic quartic field $k$, we consider the Galois Group $G(k_{\\infty})$ of the maximal unramified pro-2-extension over $k_{\\infty}$. "
+      },
+      {
+        "end": 427,
+        "id": 2,
+        "start": 207,
+        "text": "In this paper, we obtain a complete classification of imaginary cyclic quartic fields such that $G(k_{\\infty})$ is abelian or metacyclic pro-2-group, and determine the structure of $G(k_{\\infty})$ in each of these cases."
+      }
+    ],
+    "inference": "代数的数論における単数群やクラス数、岩澤理論的な文脈に関連するが、直接的な主関心との強い交点は限定的である。",
+    "rationale": "虚巡回四次体の円分Z_2拡大上の最大不分岐pro-2拡大のガロア群の分類と構造決定を行っている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "ガロア群の構造決定に用いられた具体的な主イデアル定理や円単位の寄与"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

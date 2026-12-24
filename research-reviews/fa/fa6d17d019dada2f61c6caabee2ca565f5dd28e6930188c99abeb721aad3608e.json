@@ -1,7 +1,155 @@
 {
+  "arxiv_id": "2612.26371",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "fa6d17d019dada2f61c6caabee2ca565f5dd28e6930188c99abeb721aad3608e",
+  "comparison_key": "bff88f23ee61992f31367f63d1118fc5a22dc87fdf185e425ed1b93e21cc2419",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:10:36.532928+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "f177aa4faea8a58e7e3a3bccf539eed6ff9f87ccd4d4f501ea76945ba37a74c5",
+  "issues": [],
+  "key": "2612.26371v1",
+  "legacy_input_hash": "9cfc0a2760aecdc58c0fde20494d415186857b43762212629b812ba83d470050",
+  "legacy_key": "255cb4a597e97ca7a4f7fda90da40fb65cef9e5c9d5650e205ae22adeb2e02ac",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.26371",
+    "categories": [
+      "math.AG",
+      "math.AT",
+      "math.KT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.KT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Categorical motivic integration",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "1695a10fa99c486f8df044c75799d077",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        4,
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.26371",
+    "evidence_spans": [
+      {
+        "end": 156,
+        "id": 1,
+        "start": 0,
+        "text": "We categorify classical motivic integration on arc spaces and prove a change of variables formula for proper birational morphisms between smooth varieties. "
+      },
+      {
+        "end": 624,
+        "id": 4,
+        "start": 451,
+        "text": "We deduce a derived motivic integral with values in the $K$-theory spectrum of varieties, localized at the class of the affine line and completed with respect to dimension. "
+      },
+      {
+        "end": 731,
+        "id": 5,
+        "start": 624,
+        "text": "The derived change of variables formula holds over every perfect field independently of these assumptions. "
+      },
+      {
+        "end": 800,
+        "id": 6,
+        "start": 731,
+        "text": "It gives a homotopy of integration maps compatible with composition. "
+      }
+    ],
+    "inference": "モティーフの枠組みやK理論との接続があるため、モティーフや代数的K理論の発展に寄与する可能性がある。",
+    "rationale": "圏論的モティーフ積分を定式化し、滑らかな多様体間の固有双有理射に対する変数変換公式を証明している。K理論的・導来的なモティーフ積分の構成とその性質が明確に述べられている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "motives",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic K-theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "正ール系や特異点解消の仮定がどの程度弱められるかによって応用範囲が変わる。",
+    "unknowns": [
+      "正標数における特異点解消への依存性の詳細",
+      "K理論スペクトラムの局所化・完備化の構造"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
