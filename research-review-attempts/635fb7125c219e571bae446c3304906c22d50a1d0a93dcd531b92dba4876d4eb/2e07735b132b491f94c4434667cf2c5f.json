@@ -1,0 +1,136 @@
+{
+  "arxiv_id": "2612.38760",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "635fb7125c219e571bae446c3304906c22d50a1d0a93dcd531b92dba4876d4eb",
+  "comparison_key": "d4c4c80031547b61a507e86181e1b77fb66c0dd7fbabb5aab43e931b8c07ceff",
+  "data_commit": "c083580edc4811de024deb8ef240a5480e476f2d",
+  "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:55:45.592492+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "fc8d11bc5cdb04e1c8d9a5b9a491eff35cb040732f0e3444ea31c95bdaa08e18",
+  "issues": [],
+  "key": "2612.38760v1",
+  "legacy_input_hash": "7ece50e3f1821069737b5415e0975e1a0397cef3fcdfe6acc1e260017132d88a",
+  "legacy_key": "c8c35e2db51a7e9901f6e45eff79228a5c61c173624d9564b485e7435629414d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38760",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T23:55:18.347645+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "On the summatory function of $d(\\mathbf{a};n^k)$ and rings of invariants of cyclic groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2e07735b132b491f94c4434667cf2c5f",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.38760",
+    "evidence_spans": [
+      {
+        "end": 192,
+        "id": 1,
+        "start": 0,
+        "text": "We study the number of ordered representations $n^k=n_1^{a_1}\\cdots n_r^{a_r}$ and the summatory function $S_{\\mathbf{a},k}(x)$ of the associated arithmetic function $\\tau_{\\mathbf{a},k}(n)$. "
+      },
+      {
+        "end": 558,
+        "id": 3,
+        "start": 286,
+        "text": "We observe that the local Euler factor of $\\tau_{\\mathbf{a},k}$ coincides with the Hilbert series of the invariant ring of a diagonal action of the cyclic group $\\mu_k$; the grading of this ring is determined by the exponents $a_i$, not only by their residues modulo $k$. "
+      },
+      {
+        "end": 772,
+        "id": 4,
+        "start": 558,
+        "text": "We obtain an explicit polynomial $N_{\\mathbf{a},k}(u)$ whose cyclotomicity decides whether the Dirichlet series is a finite product of integer powers of $\\zeta(js)$ or has the line $\\Re s=0$ as a natural boundary. "
+      },
+      {
+        "end": 1047,
+        "id": 5,
+        "start": 772,
+        "text": "We show that the complete intersection property of the invariant ring is sufficient for such a factorization, while the Gorenstein property is necessary; the latter is expressed as a divisibility condition involving the exponents and their greatest common divisors with $k$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "数論的関数と環の不変式論に関する論文であり、代数的数論や代数幾何学の一般的な用語・文脈は含まれるものの、登録された具体的なコホモロジー理論やモチーフ等の研究対象との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
