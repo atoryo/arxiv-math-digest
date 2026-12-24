@@ -1,7 +1,122 @@
 {
+  "arxiv_id": "2612.27136",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "9f936a8d0a2eb8e161e47f036027c09129f455b68376796b4b7a7e6e2e582b69",
+  "comparison_key": "77f9e834d800755c0072def16a0c43ce29d7dd2097fc5796d1b5a2decac4903f",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:13:07.025247+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "acbe5507e2e6fcaca51493695abcb20b2059b61203cd5db8b47ac39fedec7dd9",
+  "issues": [],
+  "key": "2612.27136v1",
+  "legacy_input_hash": "c8e0f66eb9af9257dbfcc503864a4edf6b0134bdcbef7db1b4d33d0423038a10",
+  "legacy_key": "81062acfcd15497c2e20dfc484de95facb060869d0bf1b0a85f35886a13e8379",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27136",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "An unconditional $5/12$ saving for Fourier coefficients of Siegel cusp forms of degree two",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "627de0dabdfc45beaed3937d3b74ba8f",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.27136",
+    "evidence_spans": [
+      {
+        "end": 312,
+        "id": 2,
+        "start": 86,
+        "text": "For every positive definite half-integral matrix $T$ of order two, we prove that $a_F(T) \\ll_{F,\\varepsilon} \\mu(T)^{1/6} (\\det T)^{(k-1)/2+\\varepsilon}$, where $\\mu(T)$ is the minimum of the associated binary quadratic form. "
+      },
+      {
+        "end": 430,
+        "id": 3,
+        "start": 312,
+        "text": "This improves Kohnen's 1992 uniform determinant saving from $13/36$ to $5/12$ for arbitrary content and discriminant. "
+      },
+      {
+        "end": 652,
+        "id": 4,
+        "start": 430,
+        "text": "To obtain this saving, we establish the estimate $\\lVert \\phi_m \\rVert^2 \\ll_F m^{k-2/3} \\sigma_0(m)^3$ for the Petersson norm of the $m$th Fourier-Jacobi coefficient, where $\\sigma_0(m)$ is the number of divisors of $m$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "シーゲル cusp form のフーリエ係数およびフーリエ・ヤコビ係数に関する解析的数論の成果であり、登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

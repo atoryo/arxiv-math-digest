@@ -1,7 +1,115 @@
 {
+  "arxiv_id": "2612.27163",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "381569a24c7223b34fcab3c908072eeab240b7b4981f14228576a8c24e09be98",
+  "comparison_key": "4e0acc7abe62e63ea209a7c4c2dc703c3317290de9b693cf357f861806ce5620",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
   "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:13:07.025247+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "de8cd1e11d7a6c07d7af748ba33fb57536f54a74bbe110643092bdc1eefd9f6c",
+  "issues": [],
+  "key": "2612.27163v1",
+  "legacy_input_hash": "0a3802216b6d43b4d811c069ecbee4d9d6a2847d2e9f36c0d1a9da0f7a624e6c",
+  "legacy_key": "21df701693179763dee3f83588ab0b0121a03b286a993fde45c3aa48f3e6c111",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.27163",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Sums of three and four squarefull numbers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "627de0dabdfc45beaed3937d3b74ba8f",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.27163",
+    "evidence_spans": [
+      {
+        "end": 223,
+        "id": 1,
+        "start": 0,
+        "text": "We show that the number of primitive squarefull solutions $(x,y,z)$ to the equation $x+y+z=0$ with $|x|,|y|,|z| \\le B$ is asymptotic to $c_3B^{1/2}$ as $B \\to \\infty$, proving a conjecture of Browning and Van Valckenborgh. "
+      },
+      {
+        "end": 310,
+        "id": 2,
+        "start": 223,
+        "text": "We obtain a similar result for sums of four squarefull numbers with non-square product."
+      }
+    ],
+    "inference": null,
+    "rationale": "squarefull な整数の和の方程式の解の数に関する解析的数論の成果であり、登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
