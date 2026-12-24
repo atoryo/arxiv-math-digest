@@ -1,0 +1,109 @@
+{
+  "arxiv_id": "2612.25659",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "de960d34707ec143c84668d62b2cd46b32bf0b7f6d33a861edf81c3d196f9cf0",
+  "comparison_key": "dc96e1c70b0d1d25feedecae12afd97d62512d338ea14fed54ba20cc3fae4392",
+  "data_commit": "602eb6699d20d7b82570996ceb0bbafe413dc70a",
+  "day": "2026-12-23",
+  "digest_date": "2026-12-18",
+  "evaluated_at": "2026-12-24T03:13:37.619695+00:00",
+  "first_candidate_date": "2026-12-18",
+  "input_hash": "54ef52fe60daf93c8b3be8f3f8fbc45ac4822c860b1beed8679fa6d2d7dc78b1",
+  "issues": [],
+  "key": "2612.25659v1",
+  "legacy_input_hash": "795ad36f91c6342c724026315d6f71751aef1dd1a26a737adc3f0c3dbf3548f9",
+  "legacy_key": "2a3a4322e6cb5605cd381eb9228941fa3376b45e3768210d0a33769ff950a614",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.25659",
+    "categories": [
+      "cs.CR",
+      "math.NT"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-24T03:09:54.115371+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "HPPK KEM and the Lattice Reconstitution Attack",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2ad1eb866ffc4331a62e7706369e0d9a",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.25659",
+    "evidence_spans": [
+      {
+        "end": 535,
+        "id": 3,
+        "start": 338,
+        "text": "Our classical cryptanalytic algorithm, called the Lattice Reconstitution Attack (LRA), has low-degree polylogarithmic complexity on input parameters and theoretical success probability above 0.86. "
+      }
+    ],
+    "inference": null,
+    "rationale": "格子を用いた暗号解析アルゴリズムに関する情報セキュリティの論文であり、数論分野とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
