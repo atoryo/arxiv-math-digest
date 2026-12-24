@@ -43,8 +43,176 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "be9cf8b5aa2747c698e86ded9c0861ee",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.38008",
+          "assumptions": "$p$ は奇素数であること。",
+          "background": null,
+          "concepts": [
+            "p進ホッジ理論的多重ゼータ値",
+            "Fontaineのp進周期環",
+            "グロタンディークの周期予想",
+            "混合テイトモチーフ",
+            "Kubota-Leopoldt p進L関数",
+            "タイヒミュラー指標",
+            "正則素数"
+          ],
+          "conclusions": "$p$進ホッジ理論的グロタンディークの周期予想は、すべての奇数 $n \\geq 3$ に対して $L_p(n, \\omega^{1-n}) \\neq 0$ が成り立つことと同値であり、特にすべての奇数正則素数 $p$ に対して成り立つ。",
+          "japanese_title": "p進ホッジ理論的多重ゼータ値",
+          "main_results": "p進ホッジ理論的多重ゼータ値の構成、ガロア作用・フロベニウス作用の記述、および混合テイトモチーフに対するグロタンディークの周期予想とKubota-Leopoldt p進L関数の非零性との同値性の証明。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "title",
+                "latex": "$p$",
+                "offset": 0
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 17
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 35
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 106
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{B}_{\\mathrm{cris}}^+$",
+                "offset": 127
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 375
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{Z}$",
+                "offset": 472
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$L_p(n, \\omega^{1-n}) \\neq 0$",
+                "offset": 506
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$n \\geq 3$",
+                "offset": 558
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$L_p$",
+                "offset": 576
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 611
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "$L$",
+                "offset": 620
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$\\omega$",
+                "offset": 637
+              },
+              "[[MATH_TOKEN_1_014]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 739
+              }
+            },
+            "unknowns": {
+              "added": {
+                "methods": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_001]]"
+            ]
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "$p$ は奇素数"
+              ],
+              "conclusion": "Fontaineの $p$ 進周期環 $\\mathbb{B}_{\\mathrm{cris}}^+$ 内に多重ゼータ値の $p$ 進ホッジ理論的アナログを構成した。これらはカノニカルな射影のもとでFurushoの値に還元され、そのガロア作用およびフロベニウス作用はそれぞれWojtkowiakとDeligneの値を用いて記述できる。",
+              "evidence": "We construct $p$-adic Hodge-theoretic analogs of multiple zeta values in Fontaine's $p$-adic period ring $\\mathbb{B}_{\\mathrm{cris}}^+$. These values reduce to Furusho's values under a canonical projection, and their Galois and Frobenius actions can be described in terms of the values of Wojtkowiak and Deligne, respectively.",
+              "evidence_span": [
+                22,
+                348
+              ],
+              "methods": [],
+              "name": "多重ゼータ値のp進ホッジ理論的アナログの構成",
+              "object": "Fontaineの $p$ 進周期環 $\\mathbb{B}_{\\mathrm{cris}}^+$ 内の多重ゼータ値の $p$ 進ホッジ理論的アナログ",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$p$ は奇素数"
+              ],
+              "conclusion": "$\\mathbb{Z}$ 上の混合テイトモチーフに対するグロタンディークの周期予想の $p$ 進ホッジ理論的版本は、すべての奇数整数 $n \\geq 3$ に対して $L_p(n, \\omega^{1-n}) \\neq 0$ が成り立つことと必要十分である（ここで $L_p$ はKubota--Leopoldt $p$進 $L$関数、$\\omega$ はタイヒミュラー指標）。特に、この予想はすべての奇数正則素数 $p$ に対して成り立つ。",
+              "evidence": "We further prove that the $p$-adic Hodge-theoretic version of Grothendieck's period conjecture for mixed Tate motives over $\\mathbb{Z}$ holds if and only if $L_p(n, \\omega^{1-n}) \\neq 0$ for every odd integer $n \\geq 3$, where $L_p$ denotes the Kubota--Leopoldt $p$-adic $L$-function and $\\omega$ the Teichm\\\"uller character. In particular, the conjecture holds for every odd regular prime $p$.",
+              "evidence_span": [
+                349,
+                743
+              ],
+              "methods": [],
+              "name": "グロタンディークの周期予想の同値性と正則素数に対する成立",
+              "object": "$\\mathbb{Z}$ 上の混合テイトモチーフに対するグロタンディークの周期予想の $p$ 進ホッジ理論的バージョン",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "p進ホッジ理論的多重ゼータ値、グロタンディークの周期予想",
+          "summary": "本論文では、奇素数 $p$ に対し、Fontaineの $p$ 進周期環 $\\mathbb{B}_{\\mathrm{cris}}^+$ 内に多重ゼータ値の $p$ 進ホッジ理論的アナログを構成し、それらのガロア作用とフロベニウス作用を記述した。さらに、$\\mathbb{Z}$ 上の混合テイトモチーフに対するグロタンディークの周期予想の $p$ 進ホッジ理論的バージョンが、すべての奇数 $n \\geq 3$ における Kubota--Leopoldt $p$ 進 $L$ 関数の非零性と同値であることを証明し、特にすべての奇数正則素数に対してその予想が成り立つことを示した。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "81d34aa91bee602f20425c0ce6cf4da18140fe5e7c9e7b35fb4a329d56ed1002",
+        "generated_at": "2026-12-24T23:06:34.274210+00:00",
+        "input_contract_hash": "7c12c4d2f25b3146c9e5fe5878e6bd58869af2396b443dd8aa0bd4739a0800d8",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "be9cf8b5aa2747c698e86ded9c0861ee",
+        "request_tokens": {
+          "candidates_token_count": 1464,
+          "prompt_token_count": 1053,
+          "thoughts_token_count": null,
+          "total_token_count": 2517
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
