@@ -1,7 +1,88 @@
 {
+  "arxiv_id": "2612.39422",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "e0d5e8eed5617b39e392d87d6715ce14462882734d7218808460d8f024de9d70",
+  "comparison_key": "89abd0e48b98f7a189dc6cefeb62fc1418426fb61d5aa7880b4ff82c817b8459",
+  "data_commit": "d2610488d2d3fb722867826d72648efae6aa78d2",
   "day": "2026-12-24",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-24T23:03:11.771809+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "cc17740ad4f1aea2e0ffe571f0e8775c0663212252b93975260d7148158f10fa",
+  "issues": [
+    {
+      "characters": 169,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.39422v1",
+  "legacy_input_hash": "f9c2b3bf801fd5f78992f4e0bd0f95a20aa62ab5a87a246ed980ba7ec9532e86",
+  "legacy_key": "151432912f93170aaa729c326ed547c44c992d1525c1aee95e91b16e2e2e319d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39422",
+    "categories": [
+      "hep-th",
+      "math.QA"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-24T23:01:14.020312+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Topological duality defect indices and modular units",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "ee2f3c3bf8664db2ad514e60e1931faa",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
