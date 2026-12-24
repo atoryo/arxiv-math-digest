@@ -43,8 +43,84 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "984ffec875e249bdbf3fe7b41b7f859b",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.38038",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "平坦コホモロジー",
+            "固有射",
+            "群スキーム",
+            "ドゥルドネ理論",
+            "アルティン・マズール形式群"
+          ],
+          "conclusions": null,
+          "japanese_title": "平坦コホモロジーの構造",
+          "main_results": "有限平坦可換群スキーム係数を持つ滑らかな固有射の平坦コホモロジーの構造解析、関連する伴群スキーム、およびアルティン・マズール形式群の議論。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "コホモロジーの単効および乗法部分を捉える高さ1の群スキームに関連する特定の伴群スキーム、および平坦コホモロジー群のドゥルドネ理論が存在する。",
+              "evidence": "We analyze the structure of the flat cohomology of a smooth proper morphism with coefficients in a finite flat commutative group scheme. We discuss certain companion group schemes associated to height 1 group schemes, which capture the unipotent and multiplicative parts of cohomology, and the Dieudonn\\'e theory of flat cohomology groups. We also discuss Artin-Mazur formal groups.",
+              "evidence_span": [
+                0,
+                382
+              ],
+              "methods": [],
+              "name": "平坦コホモロジーの構造解析",
+              "object": "有限平坦可換群スキーム係数を持つ滑らかな固有射の平坦コホモロジー",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "滑らかな固有射の平坦コホモロジー",
+          "summary": "本論文では、有限平坦可換群スキーム係数を持つ滑らかな固有射の平坦コホモロジーの構造を解析している。高さ1の群スキームに関連する伴群スキームや、平坦コホモロジー群のドゥルドネ理論、さらにアルティン・マズール形式群についての議論が行われている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "65d827daa996158eb2f3f0c956ea84e8995485b6ca87edec02a7aea68ae0069d",
+        "generated_at": "2026-12-24T23:06:47.729889+00:00",
+        "input_contract_hash": "460dcfc228fe786924bc15ebc2635b9dc158b1769ef9132cce10e20124b5f091",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "984ffec875e249bdbf3fe7b41b7f859b",
+        "request_tokens": {
+          "candidates_token_count": 548,
+          "prompt_token_count": 582,
+          "thoughts_token_count": null,
+          "total_token_count": 1130
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
