@@ -1,0 +1,149 @@
+{
+  "arxiv_id": "2612.40125",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8dcc4782f9497e0ca2844caa365670a2984ea63e3fbc05251ed236b66491b132",
+  "comparison_key": "359d16e03892d89ab8ef0b040a0f5cb330f563d37e40821a3d00e7d45e0d3940",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:56:47.352526+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "6ccdc6fd773c1c31634afdf22522549ed1d215cfe258c44d7412bd24c4acea26",
+  "issues": [],
+  "key": "2612.40125v1",
+  "legacy_input_hash": "c69f0c6ab801c8508723563f8a9dc6555dc35ec471ba3d4bfa90652c69df61f8",
+  "legacy_key": "3a2693be40bd1871172386a97df5da8892834b632675deff504e7facfcb455e6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40125",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Agentic $q$-Series and Modular Forms",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "85647117860b4f74b78fab113c9789c1",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.40125",
+    "evidence_spans": [
+      {
+        "end": 126,
+        "id": 1,
+        "start": 0,
+        "text": "We demonstrate just how easily AI agents find, verify, and prove both known and new results for $q$-series and modular forms. "
+      },
+      {
+        "end": 311,
+        "id": 2,
+        "start": 126,
+        "text": "This covers modular equations, partition congruences, dissections of generating functions, Nahm sums, tails of colored Jones polynomials, truncated theta series, and the circle method. "
+      }
+    ],
+    "inference": null,
+    "rationale": "モジュラー形式に関するAIエージェントの検証結果について述べているが、代数整数論や保型形式の深い数学的研究成果というより実験的側面に焦点を当てている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
