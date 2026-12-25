@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.40241",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "501dab9324a99be224522c91a5bba53264cb8f1066e6075bb0e93b20147f49e2",
+  "comparison_key": "7541d6ff6bf3ad6f89fef28e126286eee7ee921fa05fb5fa45e93bc4e95c13fa",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T23:00:19.664661+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "3a5eb6bcbb5d0ffdb4c55dd57ae721a5c653955df413c48a6451959cdc91c8e2",
+  "issues": [],
+  "key": "2612.40241v1",
+  "legacy_input_hash": "68981f34b1a228e63a4c9aa417ad3e4302e8d80f74666d2bf64b85a99aea1921",
+  "legacy_key": "77dce62f1f85334c8df2a035029fc7a9f14fc03ec4e22326c3659a3243cf4208",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40241",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Nonlinear exponential twists of M\\\"obius convolutions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "744f789654ae44229e5514b8bc239141",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.40241",
+    "evidence_spans": [
+      {
+        "end": 239,
+        "id": 2,
+        "start": 76,
+        "text": "For fixed $k\\geq1$ and $0<\\theta<1$, we estimate \\[\n  S_{k,\\theta}(X,\\alpha)=\\sum_{n\\leq X}\\mu_k(n)e(\\alpha n^\\theta), \\] where, as usual, $e(t):=\\exp(2\\pi i t)$. "
+      },
+      {
+        "end": 604,
+        "id": 3,
+        "start": 239,
+        "text": "Writing $T=|\\alpha|X^\\theta$, we prove uniformly for real $\\alpha\\ne0$ that, for $X\\geq2$ and every $\\varepsilon>0$, \\[\n  S_{k,\\theta}(X,\\alpha)\\ll_{k,\\theta,\\varepsilon} X^\\varepsilon\n  \\left(X^{5/6}+XT^{-1/2}\n  +\\min\\{(XT)^{1/2},X^{3/4}T^{1/6}\\}\\right). \\] The main inputs are a Vaughan identity due to Cao and Zhai and classical bilinear exponent-pair estimates."
+      }
+    ],
+    "inference": null,
+    "rationale": "メビウス関数のディリクレ畳み込みに関する非線形指数和の評価を行っており、解析的整数論の範囲に属するが、代数的数論や算術幾何学の主要な関心対象とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "特になし",
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

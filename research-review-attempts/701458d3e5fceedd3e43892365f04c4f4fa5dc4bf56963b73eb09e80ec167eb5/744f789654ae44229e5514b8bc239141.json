@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.40220",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "701458d3e5fceedd3e43892365f04c4f4fa5dc4bf56963b73eb09e80ec167eb5",
+  "comparison_key": "4cece8ddc12146e1aaea62a29cc5969f9676883584441a2e0e91ad03667399e6",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T23:00:19.664661+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "286c54e56f416090275b0891030a78b11cfcd93e4ce19a1a6fff8571290de089",
+  "issues": [],
+  "key": "2612.40220v1",
+  "legacy_input_hash": "468cd2c7b23558224fb15e0697e63c2f71f488c4a756ef47c40318ea5684266b",
+  "legacy_key": "e67da0aa7a73547886f9e4c0672c8f53bf69ee9436c4bce2895839bf3127079c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40220",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Stability of the normal bundle of a general canonical curve",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "744f789654ae44229e5514b8bc239141",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.40220",
+    "evidence_spans": [
+      {
+        "end": 121,
+        "id": 1,
+        "start": 0,
+        "text": "Let $C$ be a general canonical curve of genus $g \\geq 7$ over an algebraically closed field of arbitrary characteristic. "
+      },
+      {
+        "end": 271,
+        "id": 2,
+        "start": 121,
+        "text": "Building on the work of Coskun, Larson and Vogt, we prove that the normal bundle of $C$ is stable, settling a conjecture of Aprodu, Farkas and Ortega."
+      }
+    ],
+    "inference": null,
+    "rationale": "一般の標準曲線の法束の安定性に関する予想を解決しており、代数幾何学における特定の問題に対する結果であるが、登録関心であるp進コホモロジーやモティーフ等との直接的な接点は示されていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "特になし",
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
