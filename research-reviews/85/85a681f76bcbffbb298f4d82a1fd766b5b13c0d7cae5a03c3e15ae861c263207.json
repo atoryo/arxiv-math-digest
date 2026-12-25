@@ -1,7 +1,141 @@
 {
+  "arxiv_id": "2612.40945",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "85a681f76bcbffbb298f4d82a1fd766b5b13c0d7cae5a03c3e15ae861c263207",
+  "comparison_key": "2034b078a86fce0f2138409be43a405984b455b53c535fe7e1ae597932e03d18",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
   "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:57:15.273798+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "195979a9545f97a71efadeeaec9ee10225cf647f6c196385b79cc412afe8a37e",
+  "issues": [],
+  "key": "2612.40945v1",
+  "legacy_input_hash": "bd7f1130426eef5ba7ca3b56049542a7cf128ee6b90ee0b39a9efb0d327d4e90",
+  "legacy_key": "8b8ae7fbe88e243c55945bf5f6e2c9bff3581da4028d1e3495324ae718562be9",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40945",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli space"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "A Torelli theorem for the moduli space of framed Higgs bundles",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "3208acff7f724a739456034ffabd0ebf",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.40945",
+    "evidence_spans": [
+      {
+        "end": 286,
+        "id": 2,
+        "start": 127,
+        "text": "We prove that, in any degree, the moduli space of stable $K_X(D)$-twisted Higgs bundles of rank $r\\geq2$ framed along $D$ determines $r$ and the pair $(X,D)$. "
+      },
+      {
+        "end": 417,
+        "id": 3,
+        "start": 286,
+        "text": "We describe the affinisation in terms of the Hitchin map, the framed residues and the group of principal divisors supported on $D$."
+      }
+    ],
+    "inference": null,
+    "rationale": "複素代数曲線上の枠付きヒッグス束のモジュライ空間に関するトレッリ型定理を証明しているが、登録関心であるp進コホモロジーやモチーフ等とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

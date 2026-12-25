@@ -1,7 +1,151 @@
 {
+  "arxiv_id": "2612.41322",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "4108503b8c9bcd5ab4b189914f439951432194893fa7b0580efd22bb70bc9c4d",
+  "comparison_key": "041b81d4bd3d28f57c308f01978ae12fbc4ddd262e75d6c1792a9c0fcc9b384b",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
   "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:57:15.273798+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "16cfad8aeadf94e10520659015792c9537ace3a435bf9adff8f01fbb89161683",
+  "issues": [],
+  "key": "2612.41322v1",
+  "legacy_input_hash": "beebb04b17b1c295df9f55c9b18f4f215ea609ca4f5013526d17eae3884e2b24",
+  "legacy_key": "49c7e8a9ae0dd99d3f473d8e419752e8a53dafa9973272f311ff8c943a31fb93",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41322",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Power-integral matrices over number fields II: divisibility of fundamental Lucas sequences, the characterization of matricial-dimension two semigroups, and a negative answer to the field-independence problem",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "3208acff7f724a739456034ffabd0ebf",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.41322",
+    "evidence_spans": [
+      {
+        "end": 182,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that an additive subsemigroup of the nonnegative integers containing zero has matricial dimension two over some number field if and only if it does over every number field. "
+      },
+      {
+        "end": 323,
+        "id": 2,
+        "start": 182,
+        "text": "A new divisibility theorem for Lucas sequences yields a complete characterization of such semigroups and an efficient recognition algorithm. "
+      },
+      {
+        "end": 643,
+        "id": 4,
+        "start": 444,
+        "text": "For every number field other than the rationals, we exhibit a numerical semigroup of matricial dimension three over that field and four over the rationals; the dimension three is the least possible. "
+      }
+    ],
+    "inference": null,
+    "rationale": "数体上の行列的次元やリュカ数列の整除性に関する結果であり、代数的整数論の用語や数体は含まれるものの、登録関心の主要なテーマとは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
