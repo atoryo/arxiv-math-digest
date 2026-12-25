@@ -1,7 +1,135 @@
 {
+  "arxiv_id": "2612.40904",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "b51a41b1dcc12d333b7e0d72107a8d6fc54a40b9fbed10d7c2118273c180d1f8",
+  "comparison_key": "f9b185276a415bedb9d597897bebc25208115619f725d233f12a8f42479039d2",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
   "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:58:11.067538+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "fe99ab311058708ebf7346d1836c630b3f83de53f89d823863e3cea05e01262c",
+  "issues": [],
+  "key": "2612.40904v1",
+  "legacy_input_hash": "5b98562532ae7bd73823e7a2356fe68c513647e3c38f5215b9420c3b3ae0d499",
+  "legacy_key": "61d4ad4757d6addfbb86f604482d449b40443bf2a5ebb2f908d359b01bf0b246",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40904",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Simultaneous inhomogeneous approximation with moving targets",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "646ca783cdc143c0a328c83ed5cd197f",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.40904",
+    "evidence_spans": [
+      {
+        "end": 393,
+        "id": 2,
+        "start": 161,
+        "text": "We study the system\n  \\[\n  0<|\\alpha_j qu+\\beta_j-p_j|<H(u)^{-\\varepsilon}\\,|q|^{-d/r-\\varepsilon}\\qquad(1\\le j\\le r)\n  \\]\n  in $(u,q,p_1,\\dots,p_r)\\in\\Gamma\\times\\Z^{r+1}$, where $d=[\\Q(u):\\Q]$ and $H$ is the absolute Weil height. "
+      },
+      {
+        "end": 674,
+        "id": 4,
+        "start": 465,
+        "text": "We show by explicit examples that for every $r\\ge 2$ the system may have infinitely many solutions, even when $1,\\alpha_1,\\dots,\\alpha_r$ and $1,\\beta_1,\\dots,\\beta_r$ are both linearly independent over $\\Q$. "
+      },
+      {
+        "end": 962,
+        "id": 5,
+        "start": 674,
+        "text": "We prove finiteness when $1,\\beta_1,\\dots,\\beta_r$ are linearly independent over an explicit number field, and, for $r=1$, as soon as $\\beta_1\\notin\\Q$, which removes the condition $|\\alpha_1qu|>1$ from Kumar's theorem; for $\\Gamma\\subset\\Q^\\times$ we determine the obstructions exactly. "
+      }
+    ],
+    "inference": null,
+    "rationale": "ディオファントス近似や超越数論に関する結果であり、代数的整数論の枠内であるが、直接的な登録関心との接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

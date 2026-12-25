@@ -1,0 +1,128 @@
+{
+  "arxiv_id": "2612.40718",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "af827f6970d570b0d3728636b0022e34c642fe1dbbfc4bdf0cc2d2264bfdb182",
+  "comparison_key": "79c89e68220b0894891dd3f18f2d53cfff0fb5b5819c9e4243f64b94f5b5021c",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:58:11.067538+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "0143c3c2966c2cf54baf43cd23a15e4ceb63246f6dcfe8058d7a29bbd99a8cc0",
+  "issues": [],
+  "key": "2612.40718v1",
+  "legacy_input_hash": "5e78ed4395b87f7266203fdb5e604892b90587a3f6a9ca2a0b082626f799cd1b",
+  "legacy_key": "03d7192d5073b27eb1027fabacb7448fce57c2d368723760dd6c3554403154ad",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40718",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "The Blanc-Furter topological obstruction for the groups of birational transformations of ruled varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "646ca783cdc143c0a328c83ed5cd197f",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.40718",
+    "evidence_spans": [
+      {
+        "end": 187,
+        "id": 1,
+        "start": 0,
+        "text": "Using a topological obstruction, Blanc-Furter proved that over an algebraically closed field and for n\\geq 2, the Cremona groups Bir(P^n) are not homeomorphic to ind-algebraic varieties. "
+      },
+      {
+        "end": 274,
+        "id": 2,
+        "start": 187,
+        "text": "We extend their results to the groups of birational transformations of ruled varieties."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数幾何学における有理型・位相的障害についての研究であるが、p進コホモロジーやモティーフなどの登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
