@@ -45,8 +45,97 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "3d9f3dc0ec4c4ab6853ae0bbb81d3f23",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.27393",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "半アーベル多様体 (semi-abelian variety)",
+            "除算閉包 (division hull)",
+            "有限生成部分群 (finitely generated subgroup)",
+            "高さと次数 (height and degree)",
+            "Siegelの定理 (Siegel's theorem)"
+          ],
+          "conclusions": null,
+          "japanese_title": "半アーベル多様体におけるMordell--Lang予想の有効性について",
+          "main_results": "半アーベル多様体の有限生成部分群の除算閉包と曲線の交わりにおける点の高さと次数に対する有効な上界 (effective upper bounds) の導出",
+          "methods": "ディオファントス近似 (diophantine approximation) や対数における線型形式 (linear forms in logarithms) を用いない手法",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "点の高さと次数に対して、部分群の階数 (rank) とその生成元の高さに明示的に依存する有効な上界が得られる。",
+              "evidence": "We provide effective upper bounds for the height and degree of points lying in the intersection of a curve with the division hull of a finitely generated subgroup of a semi-abelian variety. The dependence on the rank of the subgroup and on the heights of its generators is explicit.",
+              "evidence_span": [
+                0,
+                282
+              ],
+              "methods": [],
+              "name": "高さと次数に対する有効な上界",
+              "object": "半アーベル多様体の有限生成部分群の除算閉包と曲線の交わりにおける点",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "Siegel の定理のいくつかの有効な場合が導かれる。",
+              "evidence": "This implies some effective cases of Siegel's theorem for affine curves with at least two points at infinity.",
+              "evidence_span": [
+                283,
+                392
+              ],
+              "methods": [],
+              "name": "シーゲルの定理の有効な場合",
+              "object": "無限遠点に少なくとも2つの点を持つアフィン曲線 (affine curves with at least two points at infinity)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "半アーベル多様体 (semi-abelian variety) 内の曲線と有限生成部分群の除算閉包 (division hull) の交わりにおける点の高さ (height) と次数 (degree)",
+          "summary": "本論文では、半アーベル多様体における有限生成部分群の除算閉包と曲線の交わりに含まれる点について、高さと次数に関する有効な上界を与え、部分群の階数や生成元の高さに対する明示的な依存性を明らかにしている。これにより、無限遠点に少なくとも2つ点を持つアフィン曲線に対する Siegel の定理のいくつかの有効な事例が導かれる。なお、証明にはディオファントス近似や対数における線型形式は用いられていない。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "bd6fd5b5ca4f5755d7bd6895c8026f7951b73ce653947b6aa5bd58f740d016bc",
+        "generated_at": "2026-12-25T03:10:14.121268+00:00",
+        "input_contract_hash": "36b459b3bb059df29880d8710d7a7e8165e8a789f7d1115e0f22a7a50c27f3b3",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "3d9f3dc0ec4c4ab6853ae0bbb81d3f23",
+        "request_tokens": {
+          "candidates_token_count": 747,
+          "prompt_token_count": 606,
+          "thoughts_token_count": null,
+          "total_token_count": 1353
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
