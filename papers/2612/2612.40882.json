@@ -43,27 +43,163 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 2,
-      "summary_failure": "damaged_math_token",
+      "summary_failure": null,
       "summary_request": "601e3df51e25444b88ea760178465f95",
       "summary_result": {
-        "content": null,
-        "content_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-        "generated_at": null,
+        "content": {
+          "arxiv_id": "2612.40882",
+          "assumptions": "滑らかな射影多様体間の同型に拡張しない、滑らかな連結部分多様体のブローアップによって両側で解消されるクレパント双有理写像であること。",
+          "background": null,
+          "concepts": [
+            "単純K同値 (simple K-equivalence)",
+            "クレパント双有理写像 (crepant birational map)",
+            "屋根 (roofs)",
+            "有理チョウ・モティーフ (rational Chow motives)",
+            "$DK$ 予想 (DK conjecture)",
+            "カラビ・ヤウ対 (Calabi-Yau pairs)"
+          ],
+          "conclusions": "金光のリストの網羅性、例外因子のエタール局所的自明性、有理チョウ・モティーフの保存、15次元以下での $DK$ 予想の成立、および新しいカラビ・ヤウ対の存在が示された。",
+          "japanese_title": "屋根の型による単純K同値の分類",
+          "main_results": "金光の屋根のリストが網羅的であることを証明し、単純 $K$ 同値の例外因子がエタール局所的に自明な屋根の族であることを示しそのファイバーを分類し、有理チョウ・モティーフを保存することを示し、次元が15以下の単純 $K$ 同値に対して $DK$ 予想を確立し、さらに3次元より大きいすべての次元において非双有理的で導来同値かつ $\\mathbb{L}$ 同値なカラビ・ヤウ対の新しい例を構成した。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 9
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 332
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 450
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$DK$",
+                "offset": 516
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 543
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{L}$",
+                "offset": 668
+              }
+            },
+            "unknowns": {
+              "added": {
+                "methods": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "金光の屋根のリストが網羅的であるか、また単純 $K$ 同値の性質や分類、そして新しいカラビ・ヤウ対の構成が可能か。",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "金光の屋根のリストが網羅的である。",
+              "evidence": "We prove that Kanemitsu's list of roofs is exhaustive.",
+              "evidence_span": [
+                210,
+                264
+              ],
+              "methods": [],
+              "name": "屋根のリストの網羅性",
+              "object": "金光の屋根のリスト",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "単純 $K$ 同値の例外因子がエタール局所的に自明な屋根の族であり、可能なファイバーが分類される。",
+              "evidence": "As a consequence, we show that the exceptional divisor of a simple $K$-equivalence is an \\'etale locally trivial family of roofs, and classify the possible fibers.",
+              "evidence_span": [
+                265,
+                428
+              ],
+              "methods": [],
+              "name": "例外因子の構造とファイバーの分類",
+              "object": "単純 $K$ 同値の例外 divisor",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "次元が15以下であること"
+              ],
+              "conclusion": "単純 $K$ 同値は有理チョウ・モティーフを保存し、次元が15以下の単純 $K$ 同値に対して $DK$ 予想が成り立つ。",
+              "evidence": "We prove that simple $K$-equivalences preserve rational Chow motives and establish the $DK$ conjecture for simple $K$-equivalences in dimension at most fifteen.",
+              "evidence_span": [
+                429,
+                589
+              ],
+              "methods": [],
+              "name": "モティーフの保存と $DK$ 予想",
+              "object": "有理チョウ・モティーフおよび $DK$ 予想",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "次元が3より大きいこと"
+              ],
+              "conclusion": "非双有理的、導来同値、かつ $\\mathbb{L}$ 同値なカラビ・ヤウ対がすべての3次元より大きい次元で新たに構成される。",
+              "evidence": "Moreover, we construct new examples of non-birational, derived-equivalent and $\\mathbb{L}$-equivalent Calabi-Yau pairs in every dimension greater than three.",
+              "evidence_span": [
+                590,
+                747
+              ],
+              "methods": [],
+              "name": "新しいカラビ・ヤウ対の構成",
+              "object": "カラビ・ヤウ対",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "単純 $K$ 同値 (simple $K$-equivalence)",
+          "summary": "本論文では、滑らかな射影多様体間のクレパント双有理写像である単純 $K$ 同値について研究を行っている。金光による屋根のリストが網羅的であることを証明し、その結果として単純 $K$ 同値の例外因子がエタール局所的に自明な屋根の族であることを示しファイバーを分類している。さらに、単純 $K$ 同値が有理チョウ・モティーフを保存することを証明し、15次元以下の単純 $K$ 同値に対して $DK$ 予想を確立している。加えて、3次元より大きいすべての次元において、非双有理的で導来同値かつ $\\mathbb{L}$ 同値なカラビ・ヤウ対の新しい例を構成している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "4e867c368e423a54d06908a4ee57b2594fef84091a7bb0fd626732880d34f4c7",
+        "generated_at": "2026-12-25T23:53:27.871329+00:00",
         "input_contract_hash": "dd5d0bf3083bbf30ed33424b052c73016f1bc6ae5e3350ffafd6f2560bfd5987",
         "input_scope": "abstract",
         "model": "gemini-3.5-flash-lite",
         "prompt_version": "abstract-ja-7",
-        "request_id": "e8e1c928c6134483b16e62a8d117a959",
+        "request_id": "601e3df51e25444b88ea760178465f95",
         "request_tokens": {
-          "candidates_token_count": 1394,
+          "candidates_token_count": 1495,
           "prompt_token_count": 820,
           "thoughts_token_count": null,
-          "total_token_count": 2214
+          "total_token_count": 2315
         },
         "summary_schema_version": 2,
         "tokens_shared": false
       },
-      "summary_status": "reserved"
+      "summary_status": "complete"
     }
   }
 }
