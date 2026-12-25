@@ -1,0 +1,99 @@
+{
+  "arxiv_id": "2612.40983",
+  "attempts": 1,
+  "attributed": true,
+  "cache_key": "2dbf26b35f3f871b35014f5d228ad41b86288c056451ea23ff1330080edbe440",
+  "comparison_key": "2592fc379b5190a507ae195c601fa2a3d5b32186af1a37d2580954fa8f676cca",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:56:04.718078+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "fbd29b8c8fe4e46e9f8dec446d2749d060c597af8718e74f19153a4af6ff7906",
+  "issues": [
+    {
+      "characters": 186,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.40983v1",
+  "legacy_input_hash": "42e48f242471305d1cda7983ec07f8f4dbe7a59f67205e613acd8ecc006d4b63",
+  "legacy_key": "28cb4398aea5836fcfabe95fb76dc4ece279dc7a51756b896fd7bbe48a761cf8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40983",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "title",
+        "points": 100,
+        "terms": [
+          "motives"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motives"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 100
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "Tate-stable equivalence of motives",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d07f586911484190b6cc0eaeb5d32deb",
+  "result": null,
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
