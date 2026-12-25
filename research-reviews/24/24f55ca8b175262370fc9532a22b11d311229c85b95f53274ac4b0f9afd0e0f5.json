@@ -1,7 +1,90 @@
 {
+  "arxiv_id": "2612.41236",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "24f55ca8b175262370fc9532a22b11d311229c85b95f53274ac4b0f9afd0e0f5",
+  "comparison_key": "9566c8aa77ec6b07357b7d1fe599ed4aa2c23ba4e66646e2ec9a66f22ab09f4e",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
   "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:58:38.570684+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "ead505a643cd21314f6e3505d42631b3514f42580f4d1e4e26f98ec80402d9d3",
+  "issues": [
+    {
+      "characters": 264,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.41236v1",
+  "legacy_input_hash": "0334b0ac82febb8ca23c72213b7a576c7647949dfb5a6c15a2beb994a0689a86",
+  "legacy_key": "7eeee18fadce88fd49c1c6f6360e9e6db23ea5b84081bebb95e6264afdb451d2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41236",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 59,
+    "title": "Categorical Torelli theorems for phantom categories on surfaces of general type",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "be13690007874e6dbc2507ddae60ec6f",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

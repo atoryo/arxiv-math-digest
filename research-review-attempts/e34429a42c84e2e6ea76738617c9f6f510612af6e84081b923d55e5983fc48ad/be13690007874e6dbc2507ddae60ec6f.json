@@ -1,0 +1,88 @@
+{
+  "arxiv_id": "2612.41442",
+  "attempts": 1,
+  "attributed": true,
+  "cache_key": "e34429a42c84e2e6ea76738617c9f6f510612af6e84081b923d55e5983fc48ad",
+  "comparison_key": "fbb246a396a26820ebabff9ccd5a3d0dab4466fe808b5db55ab7b4b47f94164a",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:58:38.570684+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "f7ffb27dd4bb98ddb54d93f1e46c35c37bfaaa63765528e8dfb939c93892db7d",
+  "issues": [
+    {
+      "characters": 119,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.41442v1",
+  "legacy_input_hash": "0598350ba3370e8abb24bbf1d19464cd0f9500742fbd1e644f6338fed787e252",
+  "legacy_key": "a152209e3c6cf7d0aba5101b70bb4d5d4ae10940d9dabfe0aebf305b6e9a5088",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41442",
+    "categories": [
+      "math.GT",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Anti-symplectic involutions, traceless $SU(2)$ character varieties of punctured surfaces, and instanton homology of webs",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "be13690007874e6dbc2507ddae60ec6f",
+  "result": null,
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
