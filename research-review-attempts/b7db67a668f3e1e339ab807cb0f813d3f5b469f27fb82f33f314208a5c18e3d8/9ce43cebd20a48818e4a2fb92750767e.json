@@ -1,0 +1,142 @@
+{
+  "arxiv_id": "2612.40070",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "b7db67a668f3e1e339ab807cb0f813d3f5b469f27fb82f33f314208a5c18e3d8",
+  "comparison_key": "9764cd25e9c4f914c7655371c0fa79e36e28bae9046d8eb28bbe7ff022d7d148",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T23:00:04.741132+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "9db1277055359bd747f2e73d6ab9911e7d83f0d27448eb3d9a3afa2a6459dc97",
+  "issues": [],
+  "key": "2612.40070v1",
+  "legacy_input_hash": "d3b7d84d3f35ef23c969faefa38b6925c162e8b59012bc6d2f037bdc407bb073",
+  "legacy_key": "639a8f7a538fea02044cbc14fd717626db52c95bb96ceafb3225767223a5dbeb",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40070",
+    "categories": [
+      "math.DS",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Finite Markov partitions and conformal graph-directed Markov systems for complex continued fractions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "9ce43cebd20a48818e4a2fb92750767e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        6,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.40070",
+    "evidence_spans": [
+      {
+        "end": 58,
+        "id": 1,
+        "start": 0,
+        "text": "Let $K=\\mathbb{Q}(i\\sqrt d)$, where $d>0$ is square-free. "
+      },
+      {
+        "end": 307,
+        "id": 2,
+        "start": 58,
+        "text": "For $d\\ne15$, we construct finite Markov partitions and finitely primitive conformal graph-directed Markov systems for complex continued fraction algorithms associated with fundamental domains satisfying certain arithmetic and geometric conditions. "
+      },
+      {
+        "end": 706,
+        "id": 6,
+        "start": 614,
+        "text": "The Hausdorff dimension of $S$ is the unique zero of the pressure of the associated system. "
+      },
+      {
+        "end": 781,
+        "id": 7,
+        "start": 706,
+        "text": "We have $\\dim_H S=2$ if $K$ is norm-Euclidean and $1<\\dim_H S<2$ otherwise."
+      }
+    ],
+    "inference": "虚二次体の定義域やアルゴリズムの構成が代数体に関わるため、副次的な関連性を持つ。",
+    "rationale": "虚二次体上の複素連分数アルゴリズム、マルコフ分割、ハウスドルフ次元の評価を扱っており、代数的数論の用語や枠組みの一部が背景として登場するが、主題は力学系理論である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
