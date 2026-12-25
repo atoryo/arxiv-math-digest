@@ -1,7 +1,93 @@
 {
+  "arxiv_id": "2612.41411",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "76c21d729c763ca4249b517d8641e24033c1fd63aadae35fdc88e3ed6481fa7f",
+  "comparison_key": "f9f07c54cc3e5221f305fb2a808b28352e0dcc3d1d9e1e3631bccaf0be09a0c6",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
   "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:58:52.325326+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "8c6083d5e6251af95836b09dcff872c273b5118dee59655f22015eafc0261e57",
+  "issues": [
+    {
+      "characters": 237,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.41411v1",
+  "legacy_input_hash": "8346cec1e0b9598c0183831f74ea6c189f11a3e00ffb376a149c51e9449a20ae",
+  "legacy_key": "25376a572dbfc8f4a86d0eafbc4562df9489ca7fb1c2582579fc37a465912c03",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41411",
+    "categories": [
+      "cond-mat.str-el",
+      "cs.IT",
+      "hep-th",
+      "math-ph",
+      "math.IT",
+      "math.MP",
+      "quant-ph"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "category theory"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 51,
+    "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "8df4af3720e243e9a5b2bcaced733f59",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
