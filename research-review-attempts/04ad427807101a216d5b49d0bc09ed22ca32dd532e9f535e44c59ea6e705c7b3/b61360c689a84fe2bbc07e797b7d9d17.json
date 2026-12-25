@@ -1,0 +1,154 @@
+{
+  "arxiv_id": "2612.39903",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "04ad427807101a216d5b49d0bc09ed22ca32dd532e9f535e44c59ea6e705c7b3",
+  "comparison_key": "fe649db818a79bc34fd5392d42df1d2c10823276f259a510d98b88852151ba0d",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:59:21.207614+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "0d868d8d3c83a77e01ceb155efc18d5d8cf9f1d75a4866c269f01239cd8d2843",
+  "issues": [],
+  "key": "2612.39903v1",
+  "legacy_input_hash": "f2de7d2a579517c1c00f5698cc9936331cc5a3d268914b69c4330af03685c9c5",
+  "legacy_key": "ba47edfc2d10f0c19b9c2a3ded4b7a73b1fa75f9a2dbaa595991fef1ce89ef1e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39903",
+    "categories": [
+      "math.AG",
+      "math.DG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Heights and energies of nef line bundles. I. Arithmetic measures and Monge-Amp\\`ere equations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "b61360c689a84fe2bbc07e797b7d9d17",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.39903",
+    "evidence_spans": [
+      {
+        "end": 97,
+        "id": 1,
+        "start": 0,
+        "text": "We study the height functional of a nef line bundle and the associated Monge--Amp\\`ere equation. "
+      },
+      {
+        "end": 254,
+        "id": 2,
+        "start": 97,
+        "text": "We characterize arithmetic measures by heights of sections and prove that the functional is bounded below at almost every embedding in an arithmetic family. "
+      },
+      {
+        "end": 375,
+        "id": 3,
+        "start": 254,
+        "text": "For ample line bundles we prove that the existence of a H\\\"older continuous solution is independent of the polarization. "
+      },
+      {
+        "end": 642,
+        "id": 4,
+        "start": 375,
+        "text": "For a nef and big line bundle with a continuous semipositive metric, we prove under local hypotheses that the equation has a solution of finite energy if and only if the measure has finite Monge--Amp\\`ere dual energy, and we characterize these measures by domination."
+      }
+    ],
+    "inference": "算術幾何学の枠組みにおける高度な解析的手法であり、アーベル多様体や数論的スキーム周辺の道具として間接的な関連が期待される。",
+    "rationale": "算術幾何学やモジュライ・高さに関する研究であり、ネフ線束の高さ汎関数とモンジュ・アンペール方程式を扱っている。算術多様体やメトリックに関する結果を含むが、p進コホモロジーやモティーフそのものへの直接的言及はない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "数論的ダイナミクスや特定のエタール・p進コホモロジーへの応用が示されれば関連度が上がる。",
+    "unknowns": [
+      "具体的な算術スキームへの応用の有無",
+      "p進的係数やコホモロジー理論との接続"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
