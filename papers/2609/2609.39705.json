@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2609.39705",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quantum error correction relies on repeated rounds of syndrome extraction to detect errors while preserving logical information. Since longer rounds leave more time for physical errors to accumulate, a natural question is how shallow a syndrome extraction circuit can be. We approach this question by quantifying the entanglement required for the measurement itself. For any bipartition of the data qubits, we determine the minimum number of Bell pairs the two sides must share to perform exact syndrome extraction using local operations and classical communication. This intrinsic cost, which is independent of the choice of stabilizer generators, can be computed efficiently from any binary symplectic check matrix. On a device without pre-shared entanglement, the circuit must generate the required entanglement layer by layer, at a rate limited by the connectivity across each cut. This observation yields depth lower bounds for any stabilizer code on any connectivity graph, even for adaptive circuits. On nearest-neighbor square grids, we complement these bounds by constructing adaptive circuits for all quantum low-density parity-check codes. For asymptotically good families, we thereby establish that the minimum depth over all placements of $n$ data qubits on $N\\geq n$ grid sites is $\\Theta(\\max\\{1,n/\\sqrt N\\})$. In particular, quadratically many sites are necessary and sufficient for constant-depth syndrome extraction in these families. More generally, our bounds allow hardware layouts to be ruled out for a target depth before any circuit is designed.",
+        "abstract_url": "https://arxiv.org/abs/2609.39705v3",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.39705",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.39705v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Chia-Tung Chu, Liang Jiang",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Intrinsic Cost of Quantum Syndrome Extraction",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

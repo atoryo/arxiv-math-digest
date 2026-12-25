@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2610.36350",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Several dairy retailers share a refrigerated cold-chain network, each allocating products across heat-sensitivity subgroups to maximize quadratic-fractional efficiency (DEA style). This formulation measures spoilage risk per unit of logistics cost, separating technical from scale efficiency. The single-agent problem is a non-convex fractional QCQP, while the multi-retailer game forms a generalized Nash equilibrium problem (GNEP) with a shared risk-budget constraint, which is generally NP-hard.\n  Governed by the Arrhenius spoilage law, the thermal-risk covariance inherits a rank-one-plus-diagonal structure that unlocks hidden convexity. The authors propose the HSDI (Hidden SOCP Dinkelbach Iteration) algorithm via a joint Cholesky-spectral transform.\n  Key contributions include:\n  1. Establishing simultaneous diagonalization of without requiring matrix commutativity.\n  2. Deriving an explicit sufficient condition for exact second-order cone programming (SOCP) relaxation, alongside a closed-form suboptimality bound for inexact regimes.\n  3. Proving global convergence: the outer Dinkelbach loop converges Q-superlinearly (exact) or R-linearly (inexact), and the coupled variational-equilibrium (VE) iteration converges R-linearly under strong monotonicity, achieving an overall complexity while ensuring Lipschitz stability of the primal-dual pair.\n  Calibrated on Vietnam and US dairy markets, HSDI matches the objective value of multi-start non-linear baselines without random restarts, yielding global optima under exactness. HSDI exhibits an empirical scaling exponent of 0.93 (versus 1.30 for SLSQP), offering a certified polynomial-time framework and a stable shadow price for prioritizing cold-chain investments.",
+        "abstract_url": "https://arxiv.org/abs/2610.36350v2",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.36350",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.36350v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Thinh Nguyen Hoang Pham, Boris Mordukhovich, Son Hoang Truong, Ngoc Anh Tran, Quyen Phuong Le",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Hidden Convexity in Multi-Retailer Cold-Chain Allocation: A Cholesky-Spectral Second-Order Cone Programming Approach",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.40849",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Artificial intelligence data centers are expanding rapidly,\n  and their load fluctuations can stress grid infrastructure.\n  A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, load predictors are often trained\n  independently of control, and lower prediction error does not\n  necessarily reduce operating cost. To combine the two processes,\n  we propose closed-loop decision-focused learning (DFL) for\n  MPC of HESS. A predictor is trained to minimize realized\n  operating costs, accounting for how predictions affect executed control actions and, through state evolution, subsequent dispatch decisions.\n  We replace the mixed-integer dispatch problem with a convex\n  quadratic program (CQP) obtained by relaxing charge--discharge\n  constraints and adding an auxiliary energy upper bound.\n  Under sufficient cost-weight conditions, the CQP has a unique\n  optimal point which satisfies charge--discharge complementarity.\n  We derive a conservative mapping of this dispatch policy for\n  backward propagation through the closed loop and a computable\n  bound on the CQP's optimal-value gap to the original formulation.\n  Simulations using held-out GPU power traces from MIT Supercloud\n  show that DFL achieves a significant reduction in the mean realized dispatch\n  cost relative to a predictor trained with mean squared error.",
+        "abstract_url": "https://arxiv.org/abs/2612.40849v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "new",
+        "arxiv_id": "2612.40849",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40849v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Qichao Cao, Lidong Guo, Zongnan Jiang, Changqing Wang, Bo Zeng",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "arxiv_id": "2612.30245",
   "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-22T04:31:40.921351+00:00",
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -48,6 +48,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study moment closure schemes for approximating probability laws and Fourier moments of stochastic differential equations on the $d$-dimensional torus $\\mathbb{T}^d$. Building on recursive polynomial chaos, we formulate a multidimensional moment-based closure, $\\mathbb{T}^d$-mRPC, that reconstructs exterior moments via orthogonal projections onto lower-degree trigonometric polynomials in the inner product induced by stored moments. In any dimension, this gives an explicit, grid-free, non-iterative closure via local Toeplitz Gram matrices, acting index-wise as a local maximum-determinant completion. Under regularity and small-oscillation conditions, we develop a convergence framework for explicit Euler moment closures. We formulate static decay and local stability conditions ensuring that any closure remains well defined on any finite time horizon, preserves strict positive definiteness of the multilevel Toeplitz moment matrices, and converges with explicit algebraic rates in $\\ell^1$. The extended moments correspond to strictly positive densities converging in $L^\\infty$ and the $1$-Wasserstein metric. Besides mRPC, the zero, Shannon maximum entropy, and Burg maximum entropy closures satisfy these conditions. For $\\mathbb{T}^d$-mRPC, we verify them without a priori stability assumptions by establishing uniform off-diagonal decay of inverse Gram matrices via iterated commutators. We further prove one-dimensional exactness and unbiased stationary recovery on Bernstein--Szeg\\H{o} densities, show that $\\mathbb{T}^d$-mRPC avoids higher-dimensional existence obstructions of the global Burg closure, and extend the scheme to anisotropic and sparse index sets. Numerical experiments in one, three, and four dimensions illustrate the theory and compare mRPC with the zero, Shannon, and Burg closures.",
+        "abstract_url": "https://arxiv.org/abs/2612.30245v2",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.30245",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30245v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Guillaume Bal, Shengbo Ma, Su Zhang, Zhiwen Zhang",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Convergence Analysis of a Recursive Polynomial Chaos Moment Closure for Stochastic Differential Equations on the Torus",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

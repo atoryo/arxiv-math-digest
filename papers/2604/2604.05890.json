@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2604.05890",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Bayesian inference in high-dimensional discrete-input additive noise models is a fundamental challenge in communication systems, as the support of the required joint a posteriori probability (APP) mass function grows exponentially with the number of unknown variables. In this work, we propose a tensor-train (TT) framework for tractable, near-optimal Bayesian inference in discrete-input additive noise models. The central insight is that the joint log-APP mass function admits an exact low-rank representation in the TT format, enabling compact storage and efficient computations. To recover symbol-wise APP marginals, we develop a practical inference procedure that approximates the exponential of the log-posterior using a TT-cross algorithm initialized with a truncated Taylor-series. To demonstrate the generality of the approach, we derive explicit low-rank TT constructions for two canonical communication problems: the linear observation model under additive white Gaussian noise (AWGN), applied to multiple-input multiple-output (MIMO) detection, and soft-decision decoding of binary linear block error correcting codes over the binary-input AWGN channel. Numerical results show near-optimal error-rate performance across a wide range of signal-to-noise ratios while requiring only modest TT ranks. These results highlight the potential of tensor-network methods for efficient Bayesian inference in communication systems.",
+        "abstract_url": "https://arxiv.org/abs/2604.05890v2",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace",
+        "arxiv_id": "2604.05890",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2604.05890v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Luca Schmid, Dominik Sulz, Shrinivas Chimmalgi, Laurent Schmalen",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Tensor-Train Framework for Bayesian Inference in High-Dimensional Systems: Applications to MIMO Detection and Channel Decoding",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

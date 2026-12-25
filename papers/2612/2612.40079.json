@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.40079",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Computing kinodynamically feasible motion plans and repairing them on-the-fly as the environment changes is a challenging, yet relevant problem in robot navigation. We propose an online sampling-based motion replanning algorithm using finite-time invariant sets, commonly referred to as `funnels'. We combine concepts from dynamical systems analysis, sampling-based planning, and graph-search methods to create a single framework that enables long-horizon feedback motion planning with online replanning for robots with nonlinear dynamics in dynamic workspaces. A volumetric roadmap of funnel-edges is built in the configuration space using sampling-based methods and the optimal sequencing of funnel-edges (funnel-path) from robot configuration to a desired goal region is determined by computing the shortest-path subgraph (tree) in the constructed funnel roadmap. Formally certifying the stability of closed-loop trajectories using invariant set theory and Lyapunov sublevel sets ensures invariance of the set-based funnel-paths, hence providing collision-free safety guarantees. Though not required, our method uses a pre-computed library of motion primitives to speedup online computation of feedback motion plans that are volumetric in nature. We introduce a novel directed-graph data structure to represent the funnel roadmap and its inter-sequenceability, helping us leverage graph-based incremental search to quickly rewire kinodynamically feasible and controllable motion plans on-the-fly in response to changes in the environment. We validate our approach in simulation on a unicycle, cart-pole, and a quadrotor system in a variety of scenarios within a maze, road, and a random forest environment. Using Monte Carlo trials, we evaluate the performance in terms of algorithm success, traversed trajectory length, and runtime.",
+        "abstract_url": "https://arxiv.org/abs/2612.40079v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.40079",
+        "authors": null,
+        "categories": [
+          "cs.RO",
+          "cs.SY",
+          "eess.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40079v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Mohamed Khalid M Jaffar, Yi-Hsuan Chen, Michael Otte",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

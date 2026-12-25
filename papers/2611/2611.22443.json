@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.22443",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this article we consider the filtering of partially observed diffusions when the observations, made at discrete times, are noiseless. Each observation then confines the hidden state to a manifold defined by the data, whose type, for instance a sphere or an affine subspace, may change from one observation time to the next. In practice, the filter is approximated by particle filters, which require the diffusion to be discretized in time. Multilevel Monte Carlo reduces the cost of this discretization only if the particle approximations at consecutive discretization levels stay close, which standard particle filters do not ensure. We develop a new particle filter based on light Schr\\\"odinger bridges, which works between changing manifolds and can be coupled across discretization levels. A key insight is that the previous state enters the light Schr\\\"odinger bridge only through a few features, so that the bridge only has to be fitted on the new manifold, regardless of the type of the previous one. We bound the bias of this particle filter and the gap between its approximations at consecutive levels, and show numerically, on spheres and on manifolds that change type, that this gap is much smaller than with standard multilevel particle filters, and that, with the cost of the fits included, a hybrid estimator that uses it at the fine levels reduces the cost at small tolerances.",
+        "abstract_url": "https://arxiv.org/abs/2611.22443v2",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.22443",
+        "authors": null,
+        "categories": [
+          "stat.CO",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.22443v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Jason Beh, Pierre Del Moral, Ajay Jasra",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multilevel Filtering on Manifolds with Light Schr\\\"odinger Bridges",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

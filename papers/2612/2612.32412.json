@@ -2,7 +2,7 @@
   "arxiv_id": "2612.32412",
   "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-24T04:34:32.709153+00:00",
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -87,6 +87,46 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In the total acquisition game on a graph $G$, every vertex initially carries one token, and the whole stack of a vertex may be moved onto an adjacent non-empty vertex whose stack is at least as high. The total acquisition number $a_t(G)$ is the minimum number of non-empty vertices at the end. We study this game on the triangular, square, hexagonal and king grids. The largest stack that can be built has $M=8$, $16$, $32$ and $66$ tokens respectively; a uniform \"crown budget\" explains why $M=2^\\Delta$ for maximum degree $\\Delta\\le 4$ and why $M$ is far below $2^\\Delta$ beyond. The set of vertices a final stack comes from turns the game into a tiling problem. On the king grid we prove that the boundary of a large board costs nothing: $a_t(K_{a,b})=\\lceil ab/66\\rceil$ for all $a,b\\ge 132$, and the same holds on king tori. On the triangular grid $T_n$ we list the 19 constructible footprints, prove by hand $a_t(T_n)\\ge\\lceil(n^2+n+18)/8\\rceil$ for $n\\ge 12$, and obtain the value up to one stack: $\\lceil(n^2+n+28)/8\\rceil\\le a_t(T_n)\\le\\lceil(n^2+n+36)/8\\rceil$ for all $n\\ge 30$, the right-hand side being exact when $n\\equiv 3,4 \\pmod 8$ and $n\\ge 91$; this corrects a conjecture of the previous version. For the hexagon $H_n$ of side $n$ we prove $a_t(H_n)=\\lceil(3n^2-3n+1)/32\\rceil$ for every $n\\ne 5$, and $a_t(H_5)=3$. On the square grid we give tiling-and-recursion proofs for all rectangles. On tori, the volume bound is attained on all square and hexagonal tori of width at least $4$ and on all triangular tori; tori of width $3$ have densities $1/15$ (square) and $1/21$ (hexagonal and king). Every statement is marked according to whether it is proved by hand, certified by a short computer-verifiable certificate, or obtained by exhaustive computation.",
+        "abstract_url": "https://arxiv.org/abs/2612.32412v3",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.32412",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "cs.DM"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.32412v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Herv\\'e Hocquard",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "How many stacks? Total acquisition on four planar lattices",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

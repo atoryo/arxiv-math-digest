@@ -2,7 +2,7 @@
   "arxiv_id": "2612.35802",
   "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-24T04:34:32.709153+00:00",
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -44,6 +44,45 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The anti-Ramsey number $\\operatorname{AR}(n,H)$ is the maximum number of colors in an edge-coloring of $K_n$ containing no rainbow copy of $H$. The anti-Ramsey numbers of paths have been completely determined. In this paper, we determine $\\operatorname{AR}(n,H)$ for every disjoint union $H$ of at least two even-order paths and every $n\\ge |V(H)|$. For fixed $n$, the value depends only on the order of $H$ and whether $H$ has an isolated edge.\n  Let $|V(H)|=2m$. Put $K_m=\\binom{2m-3}{2}+1$, $C_m=\\binom{2m-2}{2}+1$, and $L_m(n)=(m-2)n-\\binom{m-1}{2}+1$. If $H$ has a component isomorphic to $P_2$, then $\\operatorname{AR}(n,H)=\\operatorname{AR}(n,mP_2)$. Otherwise, $\\operatorname{AR}(n,H)=\\max\\{C_m,L_m(n)\\}$.\n  For $m\\ge 3$, the matching value $\\operatorname{AR}(n,mP_2)$ is $\\max\\{K_m+1,L_m(2m)\\}$ when $n=2m$ and $\\max\\{K_m,L_m(n)\\}$ when $n>2m$. For $m=2$, it is $3$ at $n=4$ and $1$ for $n\\ge 5$. Theorem 1.1, including the explicit matching value, is formally verified in Lean 4.",
+        "abstract_url": "https://arxiv.org/abs/2612.35802v2",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.35802",
+        "authors": null,
+        "categories": [
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.35802v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Duo-Lei Wang",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Anti-Ramsey Numbers of Linear Forests with Even-Order Paths",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

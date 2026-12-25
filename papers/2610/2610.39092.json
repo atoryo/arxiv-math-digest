@@ -2,7 +2,7 @@
   "arxiv_id": "2610.39092",
   "first_seen_at": "2026-12-14T07:13:03.747778+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-15T03:50:31.790167+00:00",
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
   "schema_version": 1,
   "versions": {
     "3": {
@@ -46,6 +46,47 @@
         "version": 3
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the numerical solution of problems reduced to the Borsuk--Ulam theorem, including mass partitions and fixed-point problems encoded by a constructive reduction of Brouwer's theorem. On a sphere the reduction supplies an explicit model with one known antipodal zero pair. The resulting equations admit Newton, continuation, or hybrid solvers. We show that arbitrarily small random rotations regularize an odd one-pair model homotopy with probability one when the model and target have disjoint regular zero sets. Polar models preserve unit initial condition number under these rotations, and every regular spherical solution remains reachable from an open set of starts. Quantitative neighborhood and step bounds relate computation to accuracy, conditioning, and branch geometry. For finite point sets, an explicit smoothing threshold permits exact discrete reconstruction. Applications include signed moments and orthogonal partitions on nonspherical configuration spaces. Coupled numerical tests show that model homotopies reach solutions from many starts where the tested direct methods fail. On ten fresh targets the polar model improves observed reliability with the same tracker; an independent interval comparison measures complete enumeration cost. In the orthogonal-partition tests a Newton-first hybrid retains all 272 successful starts with about half the evaluations of pure continuation.",
+        "abstract_url": "https://arxiv.org/abs/2610.39092v4",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.39092",
+        "authors": null,
+        "categories": [
+          "math.CO",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.39092v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Oleg R. Musin",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Finding solutions with the Borsuk-Ulam theorem",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

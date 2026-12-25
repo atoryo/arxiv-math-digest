@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.40350",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Shifting the origins of the short transforms in a two-pass number-theoretic transform (NTT) changes which central twiddle factors coincide. We derive the exact minimum number of distinct factors for every power-of-two rectangular split of cyclic and negacyclic NTTs. The bound allows arbitrary port partitions and link permutations if each first-pass kernel has a column of $\\pm 1$ entries and each second-pass kernel has such a row. Signed powers of five attain the bound even with free negation. For negacyclic NTTs, optimizing the split reduces the minimum from $\\Theta(\\sqrt{N}\\log N)$ on a square to $\\Theta(\\sqrt{N\\log N})$. For cyclic NTTs, every choice of origins covers all ordinary short-stage roots up to sign. On the fixed cyclic radix-two graph, our construction minimizes nontrivial multiplications under the original short-stage storage budget. At this count it also minimizes the all-stage dictionary shared by both directions. At $2^{24}$ points, the square cyclic dictionary shrinks from 2,009,954 distinct factors under centered indexing to 30,696 ($65.5\\times$). A 128-lane FPGA core saves 72.2% of the LUTs used as distributed RAM at unchanged latency. In a 65,536-point two-path pipeline, the central table shrinks from 32,768 to 1,392 entries ($23.54\\times$). Including endpoint buffers and addressing, block memory falls from 192 to 137 BRAM36 equivalents (28.6%) at two coefficients per cycle and 100 MHz.",
+        "abstract_url": "https://arxiv.org/abs/2612.40350v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.40350",
+        "authors": null,
+        "categories": [
+          "cs.AR",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40350v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Yunjie Li, Jianfei Wang, Chen Yang",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimum Central Twiddle Dictionaries for Vector and Streaming NTTs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

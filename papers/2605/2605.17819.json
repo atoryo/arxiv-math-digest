@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2605.17819",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the continuous-time dynamics of primal-dual algorithms for linearly constrained convex optimization problems and provide a quantitative convergence analysis using Lyapunov functions. Accelerated rates for such problems usually require a smooth or strongly convex objective, excluding many nonsmooth models such as sparse and low-rank models. We analyze a second-order primal-dual ordinary differential inclusion (ODI) for problems whose objective is proper, lower semicontinuous, and convex, but not necessarily differentiable. Assuming only a flatness condition on the Lagrangian, which every convex objective satisfies and which covers flat problems, whose objective grows more slowly than any quadratic near the solutions, we show that, once the trajectory stays near a saddle point, the Lagrangian gap decays at the accelerated rate O(1/t^2) for suitable parameters, that flatter problems admit a wider range of the acceleration parameters, and give explicit rates otherwise; when an error bound also holds and the primal solution is unique, the same rate holds in an additional range. We then derive an accelerated primal-dual algorithm by a fully implicit discretization of the ODI, with the new dual variable computed by an inner solver. A discrete Lyapunov analysis shows that the Lagrangian gap decays as O(1/k^2) once the iterates enter a neighborhood of a saddle point. In both settings, the constraint violation and the objective error also decay at this rate for suitable parameters. Numerically, acceleration pays off on flat problems, which satisfy no error bound, whereas implicit methods without acceleration are faster on problems that are not flat.",
+        "abstract_url": "https://arxiv.org/abs/2605.17819v5",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace",
+        "arxiv_id": "2605.17819",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2605.17819v5",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Chise Ishii, Yasushi Narushima",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An ODE-Based Implicit Accelerated Primal-Dual Method for Nonsmooth Convex Optimization with Linear Equality Constraints",
+        "updated_at": null,
+        "version": 5
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

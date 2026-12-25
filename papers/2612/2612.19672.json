@@ -2,7 +2,7 @@
   "arxiv_id": "2612.19672",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This article presents a new virtual element method for Darcy flow in fractured porous media -- fractures being represented as thin high-permeability strips endowed with the transmissibilities of the lower-dimensional fracture model -- by enhancing the virtual element space with a flux space that preserves mass conservation locally on each polygonal element. The scheme is based on a constrained flux optimization: local mass conservation enters as the constraint, and the flux error is minimized in a permeability-weighted topology, which makes the minimized functional a discrete complementary energy and proves crucial for the empirical robustness of the scheme at the permeability contrast $10^6$ of the field-scale benchmark. The scheme approximates both the pressure and the flux on arbitrary polygonal meshes. Optimal-order convergence of the pressure and the flux in the energy norm is proved on triangular and fracture-aligned cut control volumes, and the same orders are observed numerically on genuinely polygonal meshes; the optimal $L^2$ order of the pressure observed in the smooth experiments is reduced to an estimate of the Lagrange multiplier, which remains an open problem. Twelve numerical experiments -- including a patch test, fracture-aligned cut-mesh tests, genuinely polygonal meshes, a head-to-head comparison with the lowest-order Raviart-Thomas mixed finite element method, fracture networks with non-concurrent junctions, an exploratory three-dimensional test, and the field-scale fractured-outcrop Benchmark 4 of Flemisch et al. -- confirm the convergence theory where reference problems are available, demonstrate exact local mass conservation at the algebraic level, and provide empirical evidence of robustness on high-contrast fractured geometries.",
+        "abstract_url": "https://arxiv.org/abs/2612.19672v2",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.19672",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.19672v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Yanping Chen, Yujie Liu, Jianwei Zhou",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Conservative Flux Optimization Virtual Element Method for Darcy Flow in Fractured Porous Media",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

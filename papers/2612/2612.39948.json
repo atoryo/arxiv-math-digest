@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.39948",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Parcel lockers can reduce last-mile delivery costs, but their effectiveness depends on managing limited, reusable compartment capacity under stochastic demand and uncertain pickup behavior. We study a dynamic parcel-locker capacity-management problem where a delivery company decides which requests to accept, where and when to place accepted parcels, and whether to relocate placed parcels between compatible compartments within the same locker. Requests differ by service class, parcel size, and customer preference profile (first-choice and backup lockers), with hard delivery deadlines. We formulate this as an infinite-horizon discounted Markov decision process with stochastic pickups. For scalability, we develop a dynamic bid-price policy (DBP) derived from a finite-horizon deterministic fluid relaxation, whose dual values guide admission, placement, and relocation decisions. We also develop an approximate linear programming (ALP) approach, using its approximate optimal policy (AOP) as a benchmark and its adjusted coefficients to build an AOP-inspired heuristic (H-AOP). In a small base instance, DBP outperforms AOP, H-AOP, myopic optimization, and rule-based heuristics, achieving profit within 5.2% of an upper bound. To improve interpretability, we distill DBP into shallow decision-tree rules trained on one million simulated days; these agree with DBP on 98%, 93%, and 99% of admission, relocation, and placement decisions, respectively, achieving statistically indistinguishable profit at base demand. Sensitivity analyses highlight backup-locker flexibility as the main profit driver. Finally, on a realistic urban network modeled after NYC LockerNYC (GoLocker) data where ALP is intractable, DBP scales effectively and earns the highest average profit.",
+        "abstract_url": "https://arxiv.org/abs/2612.39948v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "new",
+        "arxiv_id": "2612.39948",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39948v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Shahryar Moradi, Antoine Saur\\'e, Jonathan Patrick",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Dynamic Bid Pricing Approach for Parcel Admission and Capacity Management in Smart Locker Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

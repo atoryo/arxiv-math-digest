@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.40366",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study an online routing problem in which requests in a metric space are drawn independently from known distributions. Each time a request arrives, the algorithm must irrevocably accept or reject it, where a rejection incurs a location-dependent penalty. After all requests arrive, the algorithm plans a route serving the accepted requests. The goal of the algorithm is to minimize the length of its route plus the penalties of rejected requests. We benchmark against a prophet that sees all requests in advance, and thus returns an optimal offline prize-collecting traveling salesman (PC-TSP) solution. Given a single sample from each request distribution, we obtain a competitive ratio of $2+\\sqrt2 \\approx 3.414$. We then show how to convert any deterministic polynomial-time $\\rho$-approximation for offline PC-TSP into a polynomial-time single-sample online algorithm with competitive ratio $\\alpha(\\rho)+\\varepsilon$ for every fixed $\\varepsilon>0$, where $\\alpha$ is a function of $\\rho$ with $\\alpha(1) = 2+\\sqrt2$. Applying the best known offline bound, $\\rho\\approx1.556$, gives $\\alpha(\\rho)\\approx4.064$. Finally, we prove a lower bound of roughly $1.390$ on the competitive factor of every online algorithm, even with full distributional information.",
+        "abstract_url": "https://arxiv.org/abs/2612.40366v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.40366",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.DM",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40366v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Calum MacRury, Tsugunobu Miyake, Alejandro Toriello",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Single Sample Prophet Inequalities for the Prize-Collecting Traveling Salesman",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

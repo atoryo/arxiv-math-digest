@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.40342",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present an intrusive formulation of the Dynamic Stochastic Finite Element Method (DSFEM) that propagates uncertainty from multiple independent random variables in material properties and loading through time-domain finite element systems. A fixed generalized polynomial chaos (gPC) basis loses accuracy in dynamic problems, because the solution's dependence on the inputs grows more complex over time. To capture this increasing complexity, we update the basis regularly on the fly with the Karhunen-Lo\\`eve modes of the displacement-velocity field, which optimally represent the solution at the time of the update. We represent the basis over a multidimensional grid in compact form via tensor trains, which preserve the mapping between the input random variables and the finite element solutions. In postprocessing, we evaluate this mapping at any input sample and efficiently reconstruct the time series of the solution at every degree of freedom. We illustrate the method on a three-dimensional soil volume with spatially varying material properties under seismic loading of random frequency content. In this example, a fixed degree-four gPC loses accuracy, whereas the DSFEM stays accurate throughout the time integration with a basis nearly three times smaller. The DSFEM also reproduces the 99th percentile of the peak displacement across the surface with a median error below 2% and reaches the tails at a cost up to two orders of magnitude lower than Monte Carlo sampling. The method therefore makes reliability and risk analysis practical for large-scale time-domain simulations, wherever thousands of Monte Carlo runs are unaffordable.",
+        "abstract_url": "https://arxiv.org/abs/2612.40342v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.40342",
+        "authors": null,
+        "categories": [
+          "cs.CE",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40342v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Maxime Lacour, Guillaume Bal, Camilo I. Pinilla-Ramos, Norman A. Abrahamson",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

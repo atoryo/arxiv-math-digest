@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.40072",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Preconditioned stochastic variance-reduced gradient methods are fast algorithms for penalized-likelihood reconstruction in positron emission tomography (PET), but their preconditioners and step sizes are chosen by hand and need not be optimal. We instead learn iteration-dependent preconditioners from data. Training them using unrolling requires backpropagation through all iterations. Its memory grows with the number of iterations, which makes training over hundreds of iterations infeasible for three-dimensional PET. Greedy learning-to-optimize avoids this by learning the parameters one iteration at a time, with memory independent of the number of iterations, but has so far been limited to deterministic methods on smooth problems. We extend it to stochastic methods with convex constraints, such as nonnegativity. A Fenchel--Young loss makes the training problem of each iteration convex, and we prove that the training iterates converge linearly to the minimizers of the training problems, up to the accuracy of the reference solutions. We train on data simulated with the geometry of the Positrigo NeuroLF brain scanner and test on six phantom data sets from the PET Rapid Image Reconstruction Challenges (PETRIC1 and PETRIC2). To reach the same accuracy, the thresholds of the challenges, the learned method needs 2 to 5 times fewer epochs, and about 2 to 3.5 times less time, than the winner of PETRIC2.",
+        "abstract_url": "https://arxiv.org/abs/2612.40072v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.40072",
+        "authors": null,
+        "categories": [
+          "eess.IV",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40072v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Patrick Fahy, Mohammad Golbabaee, \\v{Z}eljko Kereta, Matthias J. Ehrhardt",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Greedy Learning to Optimize for PET Reconstruction",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

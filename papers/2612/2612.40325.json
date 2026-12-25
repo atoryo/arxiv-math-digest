@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.40325",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this paper, we propose a projection filter on the manifold of Gaussian mixtures where, in addition to the weights, the means and covariances of the components are also treated as free parameters. To obtain the projection filter ODE, we use the direct $L^2$ metric of Armstrong and Brigo (2016). This allows the projected Fokker-Planck equation to be reduced to evaluations of Gaussian expectations of certain functions, which are exact for the class of SDEs with polynomial drift and diffusion. Unlike many Gaussian-sum filter methods which either lack component weight updates or address the weight update via an optimization procedure, the direct $L^2$ projection gives a locally optimal joint propagation of weights, means, and covariances. We show how to implement the projected Fokker-Planck ODE by parametrizing each component as one Cholesky matrix, following Hosseini and Sra (2015), and then writing the projected Fokker-Planck equations using the log-Cholesky chart of Lin (2019). We then evaluate the effectiveness of the proposed approach on the stochastic Lorenz system and on atmospheric re-entry dynamics, where we compare the Fokker-Planck projection against existing Gaussian-mixture methods, including the adaptive splitting and combining ones. We then complete the numerical evaluation by applying the projection method to the continuous-discrete filtering problem of the re-entry dynamics, where, with a fixed number of eight components, it attains the smallest median sliced Wasserstein distance and cross-entropy at every update among the compared Gaussian-mixture filters, at a higher computational cost.",
+        "abstract_url": "https://arxiv.org/abs/2612.40325v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "new",
+        "arxiv_id": "2612.40325",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.SY",
+          "eess.SY",
+          "stat.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40325v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Muhammad F. Emzir",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Projection Filtering on Gaussian-Mixture Manifolds: Closed-Form Direct-$L^2$ Geometry in the Log-Cholesky Chart",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

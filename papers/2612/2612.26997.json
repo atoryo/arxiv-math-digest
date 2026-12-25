@@ -2,7 +2,7 @@
   "arxiv_id": "2612.26997",
   "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-18T04:27:54.433222+00:00",
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,48 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Recovering the generating dictionary from unlabeled mixtures is a central problem in blind source separation and sparse signal recovery. When dictionary atoms are nearly coincident or identical, finite-sample recovery can become severely ill-conditioned, raising the question of whether this difficulty reflects an algorithmic limitation or an intrinsic statistical barrier of the observation model.\n  We address this question for blind dictionary calibration under a Bernoulli--Gaussian source model with a fixed, known number $m$ of sources, an unknown shared activation probability, and an unknown Gaussian noise covariance. Over compact parameter classes with column gains bounded away from zero, we construct a finite collection of cosine features whose population means yield a uniform inverse stability bound with exponent $1/m$ for dictionary recovery up to column signs and permutations, without imposing further geometric constraints. When the admissible noise covariance class contains a positive definite matrix, both the minimax expected dictionary estimation error and the minimax expected diameter of honest confidence regions---the latter at any fixed confidence level exceeding $1/2$---scale as $N^{-1/(2m)}$, where $N$ is the number of independent observations. Our analysis and numerical experiments show how high-order moment cancellation sharply limits the statistical resolution of dictionaries with closely spaced atoms.\n  This sharp minimax rate implies that achieving a worst-case expected calibration error of at most $\\tau$ requires a sample size of order $\\tau^{-2m}$. It provides a benchmark for calibration data requirements and shows that faster uniform rates require additional structural assumptions or a change in the observation model.",
+        "abstract_url": "https://arxiv.org/abs/2612.26997v2",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.26997",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26997v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Guan-Ju Peng",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Separation-Dependent Inverse Stability and Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

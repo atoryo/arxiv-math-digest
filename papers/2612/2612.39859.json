@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.39859",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Evolution strategies (ES) are among the most effective zeroth-order methods in practice. Yet their design largely relies on heuristic arguments, and theoretical results remain scattered across the literature. Here, we take a unifying stochastic optimization perspective, placing ES within the broader framework of continuous optimization. Specifically, we view ES as \\emph{adaptive smoothing}: the minimization of $f$ is lifted to the minimization of its expectation under an elliptical location-scale search distribution, whose location and scale are both optimized, and an entropic regularization makes the lifted problem well posed. We first establish structural properties of the lifted objective: existence and localization of minimizers, inheritance of Lipschitz continuity, smoothness and convexity from $f$, and an inequality converting any accuracy on the lifted objective into an accuracy on $f$. We then derive explicit second moment and variance bounds for score-function gradient estimates (finite differences, mirrored sampling and leave-one-out baselines) for Lipschitz and smooth functions, without convexity. These bounds show that the noise grows with the distance to the solution, violating the bounded variance assumption typically used to obtain convergence guarantees, but still satisfying a Blum-Gladyshev condition. Plugging them into projected stochastic gradient descent yields explicit convergence rates and oracle complexities for covariance-adapting ES in the convex setting.",
+        "abstract_url": "https://arxiv.org/abs/2612.39859v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "new",
+        "arxiv_id": "2612.39859",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.39859v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Hippolyte Labarri\\`ere, Cesare Molinari, Lorenzo Rosasco, Silvia Villa",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Stochastic Optimization Perspective on Evolution Strategies",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

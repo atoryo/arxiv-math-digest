@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.40346",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "University campus microgrids and data centers with dispatchable generation require scheduling of local generators and battery storage under uncertain operating conditions. Predict-and-optimize-based controllers for this task can be expensive to deploy due to forecasting requirements and repeatedly solved optimization problems. This study examines online convex learning (OCL), a lightweight feedback-based approach that does not require forecasts and supports frequent updates as a competitive alternative. The model is benchmarked against forecaster-based, persistence-based, and perfect-information rolling-horizon mixed-integer quadratic programming (MIQP) controllers for squared grid-exchange minimization as a proxy for self-consumption maximization. Campus demand and photovoltaic (PV) data are examined alongside synthetic AI data center loads representing inference and training workloads, with sub-hourly load fluctuations derived from residential energy and GPU power measurements. Experiments vary base power generation, battery sizing, within-hour variability, forecast accuracy, and update frequency. The results show that OCL matches or outperforms forecaster-based MIQP on campus demand once base generation capacity reaches median net demand and on AI inference demand over most of the tested range, and performs on par with it on AI training demand. In these ranges, alternating periods of surplus and deficit create opportunities for battery actions to substantially reduce grid exchanges, and more frequent feedback improves OCL's response to short-term fluctuations. OCL's superior performance in experiments without storage indicates that the advantage of the perfect-information benchmark stems mainly from scheduling the battery with hindsight.",
+        "abstract_url": "https://arxiv.org/abs/2612.40346v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "new",
+        "arxiv_id": "2612.40346",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40346v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Fuat Can Beylunioglu, Mostafa Farrokhabadi, Samira Ebrahimi Kahou",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Case for Forecast-Free Energy Management in Campus and AI Data Center Microgrids Using Online Convex Learning",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

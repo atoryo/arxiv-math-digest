@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.40386",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Atom loss is a common error source in neutral-atom computing. With delayed loss detection, a missing atom is flagged only at readout, leaving the time of loss unknown. Since an atom can be lost at most once, its candidate loss times are mutually exclusive (loss exclusivity). Recent work has shown that exploiting loss exclusivity improves error correction but comes at the cost of efficiency. Specifically, the Envelope-MLE algorithm of Liu et al. (arXiv:2603.04156) can achieve asymptotically optimal loss distance by enforcing loss exclusivity exactly, but requires mixed-integer linear programming, which is NP-hard. By approximating loss exclusivity, Liu et al.'s minimum-weight perfect matching algorithm, Envelope-Matching, improves efficiency at the cost of decoding accuracy. This paper introduces Belief-Matching with Pauli Envelopes (BMPE) to bridge the accuracy-efficiency gap. The algorithm incorporates loss exclusivity into belief propagation and uses the posterior beliefs to weight the matching graph. We attach one exclusivity factor to each flagged atom, derive efficient update rules for it, and show that belief propagation with these updates recovers the exact posterior marginals on acyclic factor graphs. Compared to Envelope-Matching, BMPE lowers the per-round logical error rate, with reductions reaching $18.7\\times$ on rotated surface-code memory and $78.1\\times$ on repeated transversal-CNOT circuits under pure loss at $d=13$. At code distance $d=5$, BMPE comes within a factor of two of the Envelope-MLE algorithm in logical error rate while running roughly 100 times faster. Single-core decoding averages less than $0.41$ ms per syndrome round on memory circuits up to $d=11$ and less than $0.79$ ms on transversal CNOTs up to $d=9$, meeting the per-round throughput required for real-time decoding on neutral-atom hardware.",
+        "abstract_url": "https://arxiv.org/abs/2612.40386v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.40386",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40386v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Pengyu Liu, Steve Yueran Cao, Yunong Shi, Umut A. Acar",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Belief-Matching with Pauli Envelopes for Atom-Loss Decoding on Surface Codes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

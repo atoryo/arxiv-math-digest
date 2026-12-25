@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.41165",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Trace repair allows each helper node in a scalar linear code to transmit fewer bits than its stored symbol holds. We ask whether bit-level ($\\mathbb{F}_2$-linear) repair can strictly beat subfield-level ($\\mathbb{F}_q$-linear) repair, and settle this exactly for an infinite MDS family. Let $q = 2^s$ ($s \\ge 3$) and consider the $[q+2, q-1]$ non-GRS MDS code over $\\mathbb{F}_{q^2}$ whose parity-check columns form a Baer $\\mathbb{F}_q$-subline on a conic plus one off-conic point. Every $\\mathbb{F}_2$-linear scheme repairing the off-conic node from the $q+1$ subline helpers downloads at least $P_1^*(s) = (2s-1)2^{s-1} + s$ bits, attained by an explicit trace-adjoint map; optimal $\\mathbb{F}_q$-linear repair needs $s \\cdot 2^s$ bits, so bits save exactly $2^{s-1} - s$ bits.\n  Excluding two helpers leaves a $1$-bit Grassmann counting slack on the remaining $q-1$ helpers, which we close analytically for all $s \\ge 3$ to $B_{\\mathrm{unt}}^*(s) = (2s-1)2^{s-1} - s$ via a rigidity lemma placing near-extremal kernels in one regulus of the hyperbolic quadric $Q^+(3,q)$; by contrast, $B_{\\mathrm{unt}}^*(s) - 1$ remains feasible for a bivariate mixed-alphabet Delsarte LP (verified for $s \\in \\{3,4,5,6\\}$). Applying this to $3$-site maximally recoverable (MR) grid codes $T_{3\\times(2^s+1)}(1,1,2)/\\mathbb{F}_{2^{2s}}$ (MR for subfield multipliers iff $s \\ge 2$ is even) gives the exact per-shard $4$-cycle optimum $(2s-1)2^{s-1} + 3s$ bits, versus $6s$ bits under rack-aware site aggregation. We also prove closed-form anchor lower bounds for shortened Reed--Solomon codes ($35, 42, 56$ bits on $\\mathrm{RS}(14,10),(16,12),(20,16)/\\mathbb{F}_{256}$; $147, 315$ bits on $(32,28),(64,60)/\\mathbb{F}_{65536}$) and Baer-subline bounds ($84$ to $110$ bits) for $T_{3\\times 12}(0,1,2)/\\mathbb{F}_{256}$ MR-LRCs.",
+        "abstract_url": "https://arxiv.org/abs/2612.41165v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "new",
+        "arxiv_id": "2612.41165",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.CO",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41165v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "James Kurz",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Exact Bit-Level Trace-Repair Bandwidth on a Baer Subline, with Applications to Maximally Recoverable Grid Codes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

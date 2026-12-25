@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.40332",
+  "first_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-25T05:35:18.370378+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-25T00:00:00-05:00",
+          "item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop explicit polynomial propagators for large semidiscrete diffusion-dominated systems with a symmetric negative semidefinite linear term. Classical Chebyshev-stabilized methods construct an integration polynomial for a complete spectral interval. We improve the construction by adding the information obtained from a short, reusable Lanczos probe. The associated Gaussian quadrature and Christoffel--Darboux kernel define an order-constrained polynomial approximation of exponential adapted to a vector-weighted spectral measure of the operator. We add a safety penalty and prove monotonicity of the accuracy--damping tradeoff and an order-preserving uniform bound on the whole interval. We then develop a practical algorithm that selects the degree and the damping separately, which costs one matrix--vector product per degree with no inner products computation. For a numerical time integrator, we prove a global error bound in terms of the computed one-step error indicator and derive polynomial approximations of the phi-functions for semi-linear problems as well. At equal degree and equal interval contractivity, the error is one to eight orders of magnitude smaller than that of an interval-based projection when the spectrum is clustered, has gaps or outliers, or carries rapidly decaying weights, however, there is no gain for broadly distributed weights. For linear two-dimensional diffusion problems the proposed method is cheaper than RKC2 and ROCK2 at higher accuracy. For a semilinear test problem the resulting second-order exponential scheme is stable, but competitive with RKC2 and ROCK2 only for weak nonlinearity and moderate accuracy.",
+        "abstract_url": "https://arxiv.org/abs/2612.40332v1",
+        "announcement_date": "2026-12-25",
+        "announcement_type": "new",
+        "arxiv_id": "2612.40332",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-25T05:35:18.370378+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.40332v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-25T05:35:18.405362+00:00",
+        "rss_creator": "Xingjie Li, Stephen J. Thomas",
+        "rss_item_pub_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Christoffel--Darboux Stabilized Polynomial Integrators",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
