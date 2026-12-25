@@ -1,7 +1,142 @@
 {
+  "arxiv_id": "2612.41047",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "5e2466f853ee2d87910ba3a58c5838c2190963136122fbed411a217fe137c02f",
+  "comparison_key": "e03cba5a639d20c6ae9f735a1335504d4f468f298675055a90743438382e92c4",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
   "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:56:18.938670+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "3422847c6cbc55cd3ff52c7c95635ba3b8419851ad92da40764deff25395decd",
+  "issues": [],
+  "key": "2612.41047v1",
+  "legacy_input_hash": "ef1564d765c2481da1fe8953976ba11e50f5f4ae9668a6546c24be4866baf8bd",
+  "legacy_key": "3a23f109a08591e5e82edce18d2e38488239cf61c898e8d05cae38d4f30db424",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41047",
+    "categories": [
+      "math.AT",
+      "math.GR",
+      "math.KT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motives"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.KT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 89,
+    "title": "Motivic Dirac and dual Dirac maps for groups acting on trees",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "bca7870a887745eda92cba352ef2d856",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.41047",
+    "evidence_spans": [
+      {
+        "end": 225,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that categorical assembly for the family of finite subgroups is strongly split injective for the fundamental group of a connected graph of groups if and only if it is strongly split injective for every vertex group. "
+      },
+      {
+        "end": 413,
+        "id": 2,
+        "start": 225,
+        "text": "To this end, for a discrete group acting without inversions on a tree, we construct Dirac and dual Dirac maps in equivariant localizing motives for the family of subgroups fixing a vertex."
+      }
+    ],
+    "inference": "局所化モティーフの枠組みを用いているためモティーフ理論との接点がある。",
+    "rationale": "木に作用する群に対する equivariant localizing motives における Dirac および dual Dirac 写像の構成と、圏論的アセンブリ写像の分裂性を証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "motives",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
