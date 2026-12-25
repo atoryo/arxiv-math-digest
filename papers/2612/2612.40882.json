@@ -43,8 +43,27 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": "damaged_math_token",
       "summary_request": "e8e1c928c6134483b16e62a8d117a959",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": null,
+        "content_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "generated_at": null,
+        "input_contract_hash": "dd5d0bf3083bbf30ed33424b052c73016f1bc6ae5e3350ffafd6f2560bfd5987",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "e8e1c928c6134483b16e62a8d117a959",
+        "request_tokens": {
+          "candidates_token_count": 1394,
+          "prompt_token_count": 820,
+          "thoughts_token_count": null,
+          "total_token_count": 2214
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "failed"
     }
   }
 }
