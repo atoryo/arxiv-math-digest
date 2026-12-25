@@ -1,0 +1,157 @@
+{
+  "arxiv_id": "2612.41353",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "04f3a715d86978d201523a62ca519b62df941f5eaedf4a387d6ea620c8c630f3",
+  "comparison_key": "d5eaa7f17b64cc185716b4e5d257171f1c544a8641db416418a07d08a0cec7ee",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:58:25.059605+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "053bc3861c41a92257907a90e0b7b8644bc3232e9e7a203895b8642bbf9c3c52",
+  "issues": [],
+  "key": "2612.41353v1",
+  "legacy_input_hash": "2cac6f3cdbe8214b8685c5f5bace64da5f3da80ba9c480373f558b5ea4905ac2",
+  "legacy_key": "5157f4371bdeed7669b34567d226752b55bc6d7c06fce6f99295faa041642fab",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41353",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "On Numerically Flat Bundles on GIT Quotients",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "68020cd798b04fec849cbff2bbf9019e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.41353",
+    "evidence_spans": [
+      {
+        "end": 302,
+        "id": 2,
+        "start": 42,
+        "text": "Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty. "
+      },
+      {
+        "end": 560,
+        "id": 3,
+        "start": 302,
+        "text": "In arbitrary characteristic, we construct a fully faithful exact tensor functor from the category of numerically flat vector bundles on $X/\\!\\!/{G}$ to that on $X$, and show that the induced homomorphism of $S$--fundamental group-schemes is faithfully flat. "
+      },
+      {
+        "end": 729,
+        "id": 4,
+        "start": 560,
+        "text": "When $\\rm{Char}(k) = 0$, we show that this functor is an equivalence of categories, and hence the $S$--fundamental group-schemes of $X$ and $X/\\!\\!/{G}$ are isomorphic. "
+      },
+      {
+        "end": 913,
+        "id": 5,
+        "start": 729,
+        "text": "As an application, we determine the $S$--fundamental group-schemes of the moduli spaces of semistable principal $G$--bundles on a smooth complex projective curve of genus at least $2$."
+      }
+    ],
+    "inference": "代数幾何学におけるベクトル束やモジュライ空間に関する結果であり、代数幾何学のトピックと直接関連する。",
+    "rationale": "代数多様体上のGIT商における数値的に平坦なベクトル束の圏と基本群スキームの関係を研究し、標数0での圏の同値などを証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "詳細な基本群スキームの性質やモジュライ空間への具体的応用"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

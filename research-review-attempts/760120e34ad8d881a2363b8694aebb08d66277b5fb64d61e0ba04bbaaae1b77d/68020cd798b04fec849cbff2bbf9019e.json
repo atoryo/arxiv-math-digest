@@ -1,0 +1,147 @@
+{
+  "arxiv_id": "2612.39976",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "760120e34ad8d881a2363b8694aebb08d66277b5fb64d61e0ba04bbaaae1b77d",
+  "comparison_key": "9d52239556a74f9a15b93dd27a23940bc8cc83337780f7d998c2414e1e0595be",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:58:25.059605+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "7d6878d273f9400f7996c0e399302beace6871f207a4034f8d9d9a3694b2e487",
+  "issues": [],
+  "key": "2612.39976v1",
+  "legacy_input_hash": "b87350981b6a2313d580d2fefc7144995461e9b7dc2e4f2f3313ee2cac7689a5",
+  "legacy_key": "f0abbab9cf11f3a9a66fc1345695d33afa5d1e0b4a37bc955af4e01dd233012f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39976",
+    "categories": [
+      "math-ph",
+      "math.AT",
+      "math.CT",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "title",
+        "points": 60,
+        "terms": [
+          "category theory"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 60
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 64,
+    "title": "Higher Dagger Category Theory I: Limits and Colimits of Dagger $(\\infty,n)$-categories",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "68020cd798b04fec849cbff2bbf9019e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.39976",
+    "evidence_spans": [
+      {
+        "end": 142,
+        "id": 1,
+        "start": 0,
+        "text": "We develop the theory of dagger $(\\infty,n)$-categories as univalent flagged $n$-Hermitian structures for any choice of coordinate reversals. "
+      },
+      {
+        "end": 389,
+        "id": 3,
+        "start": 248,
+        "text": "We prove that these two functors commute and that their composite exhibits the category of dagger $(\\infty,n)$-categories as a localization. "
+      },
+      {
+        "end": 447,
+        "id": 4,
+        "start": 389,
+        "text": "We prove presentability and describe limits and colimits. "
+      }
+    ],
+    "inference": "高次圏論の基礎理論であり、算術幾何学やコホモロジー理論への直接的な接続は示されていない。",
+    "rationale": "dagger (infinity, n)-カテゴリの極限と余極限、局所化などの圏論的構造を扱っており、登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "dagger構造が高次代数的構造やモチーフ理論へ与える影響"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
