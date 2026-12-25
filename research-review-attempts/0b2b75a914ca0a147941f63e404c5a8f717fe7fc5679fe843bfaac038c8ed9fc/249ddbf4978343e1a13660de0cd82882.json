@@ -1,0 +1,116 @@
+{
+  "arxiv_id": "2612.39774",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0b2b75a914ca0a147941f63e404c5a8f717fe7fc5679fe843bfaac038c8ed9fc",
+  "comparison_key": "36b902fca9ca6c8b0fadf60864c47ae67cff3a1729bcf652fecd329098557680",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:59:06.386355+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "1cc336184061806ebbd5046ac06f6deb5326a8e23bcc3125079b7a845897b7fb",
+  "issues": [],
+  "key": "2612.39774v1",
+  "legacy_input_hash": "a5a4d212e1fd0beb47ec629509a654b99c9ab3c2fb24387d3893b520d07c3c9a",
+  "legacy_key": "5a55bfa39f2c6a4be4fa3abbfeaeb74e18751cd2ad8db1739ced5b148579d530",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39774",
+    "categories": [
+      "math.DS",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Intervals in the Lagrange and Markov Spectra",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "249ddbf4978343e1a13660de0cd82882",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.39774",
+    "evidence_spans": [
+      {
+        "end": 109,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that the Lagrange spectrum $L$ and the Markov spectrum $M$ have nonempty interior below Hall's ray. "
+      },
+      {
+        "end": 203,
+        "id": 2,
+        "start": 109,
+        "text": "More precisely, we show that $[4.51104888,4.52]\\cup[4.52173315,4.52762938]\\subseteq L\\cap M$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "ラグランジュスペクトルとマルコフスペクトルの内部の存在に関する結果であり、代数的整数論の周辺分野である力学系・数論の話題であるが、登録された数論・幾何学の主要な関心とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
