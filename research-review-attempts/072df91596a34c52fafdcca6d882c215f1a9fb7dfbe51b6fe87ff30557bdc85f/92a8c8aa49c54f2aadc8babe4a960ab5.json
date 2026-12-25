@@ -1,0 +1,163 @@
+{
+  "arxiv_id": "2612.41199",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "072df91596a34c52fafdcca6d882c215f1a9fb7dfbe51b6fe87ff30557bdc85f",
+  "comparison_key": "7c8bd5f4fe49b06678ad89f2de4fc18ddc02e01c584d20b437cd8de18a441f1a",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:56:33.586542+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "4661061cec4773ff2274d5d4312f10bec46044fb13fa06b3bff0d1889582758f",
+  "issues": [],
+  "key": "2612.41199v1",
+  "legacy_input_hash": "f2aad3e8bb4de231606a5d01939a19c54721a2c4a78664443d6c33d7d8643e6e",
+  "legacy_key": "6b8a44b6599d20e8b659d21a1d2e0809e7248b4e44e741237498020ee556fbd7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41199",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Periods and central $L$-derivatives for unitary groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "92a8c8aa49c54f2aadc8babe4a960ab5",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.41199",
+    "evidence_spans": [
+      {
+        "end": 290,
+        "id": 1,
+        "start": 0,
+        "text": "We show that the central first derivatives of the completed standard $L$-functions of a class of cuspidal automorphic representations of quasi-split unitary groups over totally real fields, with arbitrary finite ramification, are quotients of periods in the sense of Kontsevich and Zagier. "
+      },
+      {
+        "end": 466,
+        "id": 2,
+        "start": 290,
+        "text": "Moreover, the denominators are given explicitly in terms of the real period matrices of the middle-degree cohomology of certain unitary Shimura varieties and powers of $2\\pi$. "
+      },
+      {
+        "end": 538,
+        "id": 3,
+        "start": 466,
+        "text": "Our proof builds on the work of Li and Liu on arithmetic theta lifting. "
+      }
+    ],
+    "inference": "シムラ多様体のコホモロジーや特殊値予想に関連する深い数論的結果を含んでいる。",
+    "rationale": "ユニタリ群の標準L関数の中心微分が周期の商として表されることを示し、分母をユニタリ・シムラ多様体のコホモロジーの周期行列で記述している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "main"
+      },
+      {
+        "interest": "motivic L-functions",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "モチーフの観点からの定式化がどれほど直接的かは本文詳細に依存する。",
+    "unknowns": [
+      "周期のコンチェヴィッチ＝ザギエ的な意味づけの厳密な定義"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
