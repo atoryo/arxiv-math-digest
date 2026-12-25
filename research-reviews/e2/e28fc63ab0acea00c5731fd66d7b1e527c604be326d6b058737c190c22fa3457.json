@@ -1,7 +1,144 @@
 {
+  "arxiv_id": "2612.40389",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e28fc63ab0acea00c5731fd66d7b1e527c604be326d6b058737c190c22fa3457",
+  "comparison_key": "e0cde35842be454460256ad16bb3fad9df648b2b660b42a1fbf7147b855fd4ff",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
   "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:57:29.323057+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "6c30763755a0ffd02ffbdaa6666735819d8a3024bd285e8367e1a7187cb63513",
+  "issues": [],
+  "key": "2612.40389v1",
+  "legacy_input_hash": "f42eee1ffee47da2414895b45ca5f9a96df586318ba3b81a3b49aaeaadf80421",
+  "legacy_key": "675a1e8170960c9845dc29af241040b30df4aa0cffad86b59e860155c936b450",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40389",
+    "categories": [
+      "cs.IT",
+      "math.IT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "algebraic geometry"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Explicit One-Point Algebraic Geometry Codes Achieving List Decoding Capacity",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "10d58c130e3f4777977f691dd5b0c32d",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.40389",
+    "evidence_spans": [
+      {
+        "end": 314,
+        "id": 2,
+        "start": 174,
+        "text": "In this paper, we explicitly construct one-point algebraic geometry codes achieving list decoding capacity over alphabets of constant size. "
+      },
+      {
+        "end": 739,
+        "id": 4,
+        "start": 453,
+        "text": "Over this field, for every sufficiently large integer $n$ and every integer $1\\leq k<(1-\\varepsilon)n$, we construct an AG code of length $n$ and dimension $k$ that can be list decoded from a fraction $1-k/n-\\varepsilon$ of errors with list size at most $\\floor{2(1-k/n)/\\varepsilon}$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "符号理論および代数幾何符号（AG codes）の構成に関する論文であり、数論的代数幾何学や純粋代数幾何学の主要な対象とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
