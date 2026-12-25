@@ -1,7 +1,93 @@
 {
+  "arxiv_id": "2612.40229",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "87a003f5781a02ca18012f5f58f28220bbe1bc6f6c4cd63e6122858d94b7e503",
+  "comparison_key": "974ce63e6808272bd13eb51693fe44513b649f147ce8b6462263d3eff06871a2",
+  "data_commit": "35d6391a1867c0864d8a9b6d11804b18657d998c",
   "day": "2026-12-25",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2026-12-25T22:57:43.565432+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "b0ed73c229c0b1b829772bfb48377d60881dfc3ab75480a64f3d121d574de459",
+  "issues": [
+    {
+      "characters": 128,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.40229v1",
+  "legacy_input_hash": "682ad628f87a28bb3455b9b330adde1a67bd823aab180efcb1094fb180806c1d",
+  "legacy_key": "8d1b79c317c9b01fb878aa305addb75cdc92de7dd482a2423a7238c175383904",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40229",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-25T22:55:56.428830+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Separating Galois orbits of dessins d'enfants",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "e8150352a24243138a3319c7946d30f8",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
