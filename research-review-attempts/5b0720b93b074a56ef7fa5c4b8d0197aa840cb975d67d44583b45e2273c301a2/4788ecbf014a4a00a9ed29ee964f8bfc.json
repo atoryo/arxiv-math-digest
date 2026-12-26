@@ -1,0 +1,144 @@
+{
+  "arxiv_id": "2612.30692",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "5b0720b93b074a56ef7fa5c4b8d0197aa840cb975d67d44583b45e2273c301a2",
+  "comparison_key": "389902c33cda7dc71f28cd84f83823519e9c30fc88604731b1261c3430b1ce5c",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:08:04.729016+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "e6d5ca8614b7e7f384b48304e72cf0b17b23c01ed492fc5654f2f4dd81a63201",
+  "issues": [],
+  "key": "2612.30692v1",
+  "legacy_input_hash": "96fe4f5ca6e7699001b906c408f6bfadbdcec01faf1dce85190b27f7bc6a67e6",
+  "legacy_key": "346fb115410f5c1937fa581245d9feb89fc8e136d1eeba8e76f04e759091123d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30692",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Equivariant vector bundles with and without moduli",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "4788ecbf014a4a00a9ed29ee964f8bfc",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.30692",
+    "evidence_spans": [
+      {
+        "end": 163,
+        "id": 1,
+        "start": 0,
+        "text": "We classify equivariant vector bundles on $\\mathbf{P}^n$ of rank at most $\\binom{n}{3}$, and show that up to twists by line bundles, there are only finitely many. "
+      },
+      {
+        "end": 273,
+        "id": 2,
+        "start": 163,
+        "text": "We also construct several families of non-isomorphic indecomposable equivariant bundles of rank $r_n=O(n^4)$. "
+      },
+      {
+        "end": 398,
+        "id": 3,
+        "start": 273,
+        "text": "Our study relies on the standard description of equivariant bundles as representations of an infinite quiver with relations. "
+      },
+      {
+        "end": 559,
+        "id": 4,
+        "start": 398,
+        "text": "We use the theory of quiver representations to construct a large number of either locally rigid equivariant bundles, or families of arbitrarily large complexity."
+      }
+    ],
+    "inference": " quiver表現論を用いたベクトル束の構成は代数幾何学の一般的な手法に属する。",
+    "rationale": "代数多様体（射影空間）上の同変ベクトル束の分類と構成を行っており、代数幾何学の範囲に含まれるが、p進コホモロジーやモチーフなどの直接の主題とは遠い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
