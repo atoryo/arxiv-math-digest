@@ -46,8 +46,111 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "9f06ac4859874c8e93222794721dbbca",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.31141",
+          "assumptions": "虚二次体の非円分 $\\mathbb Z_p$-拡大であり、$p$ 上の一方の素数が分岐し、他方が不分岐であること。",
+          "background": null,
+          "concepts": [
+            "Tate-Shafarevich groups",
+            "elliptic curve",
+            "non-cyclotomic $\\mathbb Z_p$-extension",
+            "imaginary quadratic field",
+            "ordinary and supersingular reduction",
+            "signed Selmer groups",
+            "Coleman maps",
+            "Iwasawa invariants",
+            "Mordell-Weil contribution"
+          ],
+          "conclusions": "有限層の増大が符号付き／グリーンバーグ岩澤不変量およびモデル・ヴェイユの寄与を用いて表現されること。",
+          "japanese_title": "分裂素数 $\\mathbb{Z}_p$-拡大におけるテイト・シャファレヴィッチ群の増大",
+          "main_results": "通常型および超特異還元の両方の事例を扱い、超特異設定では分岐素数における符号付きセルマー群とコールマン写像、および不分岐素数における通常型スタイルの制御を研究し、余ねじれ、混合、非余ねじれの各設定における増大公式を得た。有限層の増大は、符号付き／グリーンバーグ岩澤不変量とモデル・ヴェイユの寄与によって表現される。",
+          "methods": "通常型および超特異還元の事例の考察、超特異設定における符号付きセルマー群とコールマン写像の適用、不分岐素数での通常型スタイル制御の利用。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "title",
+                "latex": "$\\mathbb{Z}_p$",
+                "offset": 52
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 27
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb Z_p$",
+                "offset": 107
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 188
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "虚二次体の非円分 $\\mathbb Z_p$-拡大（$p$ 上の一方の素数が分岐し他方が不分岐であるもの）における、楕円曲線の $p$-局所テイト・シャファレヴィッチ群の増大を研究すること。",
+          "results": [
+            {
+              "assumptions": [
+                "超特異還元設定であること",
+                "虚二次体の非円分 $\\mathbb Z_p$-拡大であり、$p$ 上の一方の素数が分岐し他方が不分岐であること"
+              ],
+              "conclusion": "余ねじれ、混合、非余ねじれの各設定において増大公式が得られ、有限層の増大が符号付き／グリーンバーグ岩澤不変量とモデル・ヴェイユの寄与によって表現される。",
+              "evidence": "In the supersingular setting, we study signed Selmer groups and Coleman maps at the ramified prime with ordinary-style control at the unramified prime, obtaining growth formulas in the cotorsion, mixed, and non-cotorsion settings. Our results express the finite-layer growth in terms of signed/Grennberg Iwasawa invariants, together with the Mordell--Weil contribution.",
+              "evidence_span": [
+                295,
+                664
+              ],
+              "methods": [
+                "分岐素数における符号付きセルマー群とコールマン写像の研究",
+                "不分岐素数における通常型スタイルの制御の適用"
+              ],
+              "name": "超特異設定における増大公式",
+              "object": "超特異還元の事例における楕円曲線の $p$-局所テイト・シャファレヴィッチ群",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "虚二次体の非円分 $\\mathbb Z_p$-拡大上の楕円曲線の $p$-局所テイト・シャファレヴィッチ群の増大",
+          "summary": "本論文では、$p$ 上の一方の素数が分岐し他方が不分岐である虚二次体の非円分 $\\mathbb Z_p$-拡大上の楕円曲線における $p$-局所テイト・シャファレヴィッチ群の増大を研究している。通常型および超特異還元的還元の双方を扱い、超特異設定では分岐素数における符号付きセルマー群とコールマン写像、不分岐素数における通常型スタイルの制御を用いて、余ねじれ、混合、非余ねじれの各設定で増大公式を導出している。結果として、有限層の増大が符号付き／グリーンバーグ岩澤不変量およびモデル・ヴェイユの寄与によって表されることを示している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "c17c6c462ef152dcd4a80339d5abe23caf1e576b7d4d137e785d9aa6a2bcbde2",
+        "generated_at": "2026-12-26T03:09:37.560881+00:00",
+        "input_contract_hash": "fe1981acb5618dea58dd11ca01429b3985680beed03cc8203c9d406ab8daf340",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "9f06ac4859874c8e93222794721dbbca",
+        "request_tokens": {
+          "candidates_token_count": 1138,
+          "prompt_token_count": 769,
+          "thoughts_token_count": null,
+          "total_token_count": 1907
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
