@@ -1,0 +1,131 @@
+{
+  "arxiv_id": "2612.29782",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "589dc16acf8708f5b8cfd3e972c15bbc004bae4b53d92253bc83e9da46730bba",
+  "comparison_key": "a9c40508b8d22c42dff5d8c27c31ce446c9455009a9732cea9d51152ad9b2bff",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:05:22.807426+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "31f2a5f10b39279b86df000cb9a188a0808ed12cc29baafef6a8109e85ecfa46",
+  "issues": [],
+  "key": "2612.29782v1",
+  "legacy_input_hash": "189ee90bccc7bdd01cf5e72dbc91b43c8d2f3421aa6debf7dc57828b7462a84e",
+  "legacy_key": "6c612e0e1d8b44dd26eddb1b964f22074e891124df4678e94f0d44691cebeef4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29782",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Exceptional families and finiteness for modular Nahm sums of rank three",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "82cfa62f92644ca2a526a2cefc2167ac",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.29782",
+    "evidence_spans": [
+      {
+        "end": 212,
+        "id": 1,
+        "start": 0,
+        "text": "For equal-step Nahm sums of rank three with a rational symmetric positive definite matrix, we give a terminating algorithm producing a finite set that contains every modular triple outside two explicit families. "
+      },
+      {
+        "end": 696,
+        "id": 4,
+        "start": 523,
+        "text": "Up to permutation, exactly eleven positive solutions of Nahm's equations occur for infinitely many distinct modular matrices: four rational, five quadratic and two quartic. "
+      }
+    ],
+    "inference": "ランク3のNahm和とモジュラー性に関する研究は、将来的に関連するL関数や特殊値の文脈に応用される可能性が推測される。",
+    "rationale": "モジュラーなNahm和や量子不変量・q級数に関連する数論的・組合せ論的結果であり、代数的数論との遠い背景の接点はあるが主要な関心対象とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

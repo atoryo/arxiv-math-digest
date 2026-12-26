@@ -1,0 +1,118 @@
+{
+  "arxiv_id": "2612.29732",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "1d10c7ab6ca349f8462ecd040880dae10e121c92ca049f225a0244344079d0aa",
+  "comparison_key": "c5c60041eb0d80d940e5d186664cfd7b494c6a7da6d2c29020a8101d4a1194c5",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:05:22.807426+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "f3c613930f8de24974d1aa55b1f1a2ab12ad955718856970acf3a80c0e420aaa",
+  "issues": [],
+  "key": "2612.29732v1",
+  "legacy_input_hash": "2ae19f8884bbbc314185707b1038c969830aaa590d8e7ce9ec7d1f184a828525",
+  "legacy_key": "5276c12a93b9ebb2dff8da82fd50098e6f089fa4a941d58607ff3e239b40eaf8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29732",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Improved upper bounds on $\\mathcal{H}(6)$ and $\\mathcal{H}(7)$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "82cfa62f92644ca2a526a2cefc2167ac",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.29732",
+    "evidence_spans": [
+      {
+        "end": 234,
+        "id": 1,
+        "start": 0,
+        "text": "We extend the argument of Reichstein and Scavia using the obliteration bounds on special points of intersections by the author, proving that $\\mathrm{RD}(n) \\leq n - 6$ for $n \\geq 16$ and $\\mathrm{RD}(n) \\leq n - 7$ for $n \\geq 22$. "
+      },
+      {
+        "end": 506,
+        "id": 2,
+        "start": 234,
+        "text": "We also note that Reichstein--Scavia's bound removes the genericity hypothesis in the author's invariant-theoretic conjecture for the Rudvalis group and establishes $\\mathrm{RD}(\\mathrm{RU}) \\leq 25$ unconditionally, and name other improvements implicit in the literature."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数幾何学・不変式論におけるessential dimension等の話題であり、p進コホモロジーやモチーフ等の関心分野との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
