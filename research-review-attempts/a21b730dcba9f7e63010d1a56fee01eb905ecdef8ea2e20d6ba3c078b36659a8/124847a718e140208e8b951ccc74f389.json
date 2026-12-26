@@ -1,0 +1,129 @@
+{
+  "arxiv_id": "2612.29865",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "a21b730dcba9f7e63010d1a56fee01eb905ecdef8ea2e20d6ba3c078b36659a8",
+  "comparison_key": "fdf1ca414b225be383911dc08e3981075f13313754cb70fd7cd29b7998d490da",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:05:52.454044+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "f8cc223f0117e12471777b96d2354cdc9315c9cbbc4fc30449387af5b517a271",
+  "issues": [],
+  "key": "2612.29865v1",
+  "legacy_input_hash": "a61c9124be9b2c7a5e0903bb5d39262144d25b91c8da617abf1844e6465cc913",
+  "legacy_key": "45b15fcb259c4719290105672a89ffdcc294dc9f7a895ae7ccbbb027dbba8ac4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29865",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Arithmetic sums and a zero-density estimate",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "124847a718e140208e8b951ccc74f389",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.29865",
+    "evidence_spans": [
+      {
+        "end": 84,
+        "id": 1,
+        "start": 0,
+        "text": "We revisit Ingham's zero-density estimate for the Riemann zeta-function $\\zeta(s)$. "
+      },
+      {
+        "end": 372,
+        "id": 3,
+        "start": 170,
+        "text": "We refine this estimate, and other aspects of the argument, to give an improved explicit bound on $N(\\sigma, T)$, the number of zeroes $\\rho$ of $\\zeta(s)$ with $\\beta\\geq \\sigma$ and $0< \\gamma\\leq T$."
+      }
+    ],
+    "inference": "解析的数論的手法が用いられているが、代数幾何学やp進的な理論との直接的な接続は推論できない。",
+    "rationale": "リーマンゼータ関数の零点密度評価に関する論文であり、登録関心である代数的整数論や解析的整数論の一部に属するものの、p進コホモロジーやモチーブなどの主要な関心とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "素数分布やL関数の特殊値等への波及効果"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

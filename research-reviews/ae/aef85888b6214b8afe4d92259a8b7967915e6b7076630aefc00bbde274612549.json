@@ -1,7 +1,150 @@
 {
+  "arxiv_id": "2612.29849",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "aef85888b6214b8afe4d92259a8b7967915e6b7076630aefc00bbde274612549",
+  "comparison_key": "81c99fca70013f1df0a964b70437629d976e80e050723633c008ccfe1409fb1b",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
   "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:05:52.454044+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "27468e68a953a2a0a37b6bf0038252e4f2afaf37b3275d4083679185d3cef60e",
+  "issues": [],
+  "key": "2612.29849v1",
+  "legacy_input_hash": "ac74f8c642db20ef51b4bae08991a1bd5ce29ab0293a81a4bfeb6242747050df",
+  "legacy_key": "4b0ddd3d2782b65ccb65b752b7f5fdd7120240b9c85b082f7fca3ecac2d8e087",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29849",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Differential forms on $F$-singularities",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "124847a718e140208e8b951ccc74f389",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.29849",
+    "evidence_spans": [
+      {
+        "end": 197,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we establish optimal logarithmic extension theorems, valid uniformly in positive characteristic, for $F$-pure, strongly $F$-regular, $F$-injective, and $F$-rational singularities.\n  "
+      },
+      {
+        "end": 515,
+        "id": 2,
+        "start": 197,
+        "text": "Using Cartier contractions and purely inseparable covers, we descend the surjectivity of the top-degree reflexive Cartier operator to lower degrees, establishing logarithmic extension for $(d-1)$-forms on $d$-dimensional $F$-pure pairs and for one-forms on $F$-rational varieties that are $F$-pure in codimension two. "
+      },
+      {
+        "end": 822,
+        "id": 4,
+        "start": 600,
+        "text": "We construct counterexamples in arbitrary positive characteristic and determine the precise ranges of degrees in which logarithmic extension holds uniformly in positive characteristic for these classes of singularities.\n  "
+      },
+      {
+        "end": 1245,
+        "id": 5,
+        "start": 822,
+        "text": "As applications, we establish Akizuki--Nakano vanishing for reflexive differential forms on globally $F$-split threefolds under suitable assumptions, deduce the unobstructedness and liftability to the ring of Witt vectors of globally $F$-split Fano threefolds with only isolated complete intersection singularities, and prove that $F$-pure pairs with locally free logarithmic tangent sheaves are locally Frobenius liftable."
+      }
+    ],
+    "inference": "Witt環への持ち上げに関する言及があることから、p進的係数や局所Frobenius持ち上げ周辺の結果がp進ホッジ理論やp進コホモロジーの文脈と共通の基盤を持つ可能性がある。",
+    "rationale": "正konen数体や代数多様体の特異点における対数微分の拡張定理や消滅定理、Witt環への持ち上げについて証明している。p進ホッジ理論や代数幾何学的な手法が背景や応用に関わるが、主結果自体はF特異点に関するものである。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      },
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "p進コホモロジーやp進Hodge理論の技術的道具としての具体的な応用範囲が明示されれば評価が変動する。",
+    "unknowns": [
+      "Witt環への持ち上げの証明がどの程度p進コホモロジー理論に直接寄与するか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
