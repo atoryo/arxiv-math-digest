@@ -1,0 +1,154 @@
+{
+  "arxiv_id": "2612.31141",
+  "attempts": 2,
+  "attributed": false,
+  "cache_key": "2580659388265c981b045781c011042a9b516bedf6fd45672e6f2e46fc9db6db",
+  "comparison_key": "db6a4aac11467ca83405c86d742737a79ed54631b11cd5d32fa18a146cca0ba9",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:04:11.625789+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "08c92e7bcfcd1517be568a1ac9de5c67112dc5edfc9e0b3f1c90477ae0c14347",
+  "issues": [],
+  "key": "2612.31141v1",
+  "legacy_input_hash": "4276500d4f83cab212906cb193b6391138ba48b60171e64d71c3815abe3ef205",
+  "legacy_key": "f699420ec2f33ea02671c4c651339f5833755316c1b04afadf286354134aa7df",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31141",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Growth of the Tate shafarevich group in split prime $\\mathbb{Z}_p$-extensions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "9aaa549214a34fb5a28e9b31852608d4",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.31141",
+    "evidence_spans": [
+      {
+        "end": 233,
+        "id": 1,
+        "start": 0,
+        "text": "We study the growth of the $p$-primary Tate--Shafarevich groups of an elliptic curve over a non-cyclotomic $\\mathbb Z_p$-extension of an imaginary quadratic field in which one prime above $p$ is ramified and the other is unramified. "
+      },
+      {
+        "end": 526,
+        "id": 3,
+        "start": 295,
+        "text": "In the supersingular setting, we study signed Selmer groups and Coleman maps at the ramified prime with ordinary-style control at the unramified prime, obtaining growth formulas in the cotorsion, mixed, and non-cotorsion settings. "
+      },
+      {
+        "end": 664,
+        "id": 4,
+        "start": 526,
+        "text": "Our results express the finite-layer growth in terms of signed/Grennberg Iwasawa invariants, together with the Mordell--Weil contribution."
+      }
+    ],
+    "inference": "符号付きSelmer群やColeman写像の解析は、p進Hodge理論やp進コホモロジーの算術的応用と深く結びついている。",
+    "rationale": "虚二次体の分岐p進Zp拡大における楕円曲線のTate-Shafarevich群の成長と符号付きSelmer群、Coleman写像を詳細に研究しており、算術幾何学および関連する岩澤理論に直接関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "retry_state": "retry",
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
