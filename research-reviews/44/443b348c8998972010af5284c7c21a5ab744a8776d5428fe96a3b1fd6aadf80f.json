@@ -1,7 +1,159 @@
 {
+  "arxiv_id": "2612.29574",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "443b348c8998972010af5284c7c21a5ab744a8776d5428fe96a3b1fd6aadf80f",
+  "comparison_key": "386f7a10557584211eb896235be644fa97080c9362d1ea2e702a8cc410203268",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
   "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:04:39.573722+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "27f7336186820c947671d6c3e0577b93c7d35e23d00ea5ce42722e9edd7dd3c4",
+  "issues": [],
+  "key": "2612.29574v1",
+  "legacy_input_hash": "5b009c0cd444906aa08b5c4c8574e53496d1a258ddfea49a9a63c9333b635512",
+  "legacy_key": "1dabd6a9080b2b019ef6daac041f489765b89b5006b5a4e41d48db4ae81d204b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29574",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Predicting the rational numbers in Beilinson's conjecture for elliptic curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "054cb48230ba479093e2f0f0d88a3f44",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.29574",
+    "evidence_spans": [
+      {
+        "end": 197,
+        "id": 1,
+        "start": 0,
+        "text": "Beilinson's conjecture predicts that the regulator of an element of $K_2$ of an elliptic curve $E$ over $\\mathbb{Q}$ is a rational multiple of $L'(E,0)$, but it does not say which rational number. "
+      },
+      {
+        "end": 281,
+        "id": 2,
+        "start": 197,
+        "text": "Boyd's conjecture $m(k+x+1/x+y+1/y)=r_k\\,L'(E_k,0)$ is the best known special case. "
+      },
+      {
+        "end": 511,
+        "id": 3,
+        "start": 281,
+        "text": "We observe that $r_k$ modulo a prime $p$ is a ratio of two finite sums: a truncation of the series for the Mahler measure, which is a coefficient of a Frobenius difference of the polynomial, and a sum of modular symbols of $E_k$. "
+      },
+      {
+        "end": 650,
+        "id": 4,
+        "start": 511,
+        "text": "This holds in all 2787 cases we tested, at ordinary and at supersingular primes, and it gives a prediction for $r_k$ by finite arithmetic. "
+      },
+      {
+        "end": 839,
+        "id": 5,
+        "start": 650,
+        "text": "The same congruence describes the rational numbers attached to elliptic dilogarithms of torsion points of order 3 to 7, including 32 of the 36 relations in the tables of Bloch and Grayson. "
+      }
+    ],
+    "inference": "フロベニウス作用素やモジュラー記号、Mahler測度の切り捨て和を通じたp進的性質の記述が含まれており、p進コホモロジーや数論的L関数の挙動解析への寄与が期待される。",
+    "rationale": "Beilinson予想の特殊値およびMahler測度に関する具体的な合同式を扱っており、特殊値予想や算術幾何学に直接関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "special value conjectures",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "motivic L-functions",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
