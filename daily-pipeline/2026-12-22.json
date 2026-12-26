@@ -1135,14 +1135,237 @@
       ]
     },
     {
+      "counts": {
+        "already_sent": 4,
+        "failed": 0,
+        "selected": 7,
+        "summary_complete": 4,
+        "summary_failed": 0
+      },
+      "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
       "day": "2026-12-22",
+      "delivery": {
+        "sent": 4
+      },
+      "delivery_pending": 3,
+      "evaluation_requests": 20,
+      "exit_code": 0,
+      "failures": 6,
+      "notice": "sent",
+      "notice_preview": "数学ダイジェスト運用状況　2026-12-22（JST）\n選出 7 件・要約完了 4 件・配信済み 4 件\n二次評価が未完了\n観測に欠測・遅延あり\n要約が未完了\n直近の準備時　二次評価の安全停止、未解消の一時障害あり",
+      "observation": {
+        "closed": true,
+        "metadata": {
+          "attempted": 852,
+          "failure_count": 0,
+          "succeeded": 852
+        },
+        "successful_observations": 22,
+        "warnings": [
+          "observation_gap",
+          "scheduled_observation_interval_over_90m"
+        ]
+      },
+      "observed": 772,
+      "outcome": "partial",
+      "outstanding": [
+        "2612.30172v1",
+        "2612.30685v1",
+        "2612.31087v1"
+      ],
       "phase": "recover",
+      "planned_evaluation_requests": 36,
+      "primary_changed": [],
+      "primary_passed": 18,
+      "recovery_work": {
+        "review": 31,
+        "unsupported_undelimited_latex": 3,
+        "validation_failed": 6
+      },
+      "retryable": true,
+      "reused_evaluations": 14,
+      "review_outstanding": {
+        "2612.29458v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.29484v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.29494v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.29757v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.29790v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.29994v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30047v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30151v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30204v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30209v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30259v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.30264v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.30280v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30323v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.30438v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30450v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30487v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30629v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30727v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30971v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30994v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.30998v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31066v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31091v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31174v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31187v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31211v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31212v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31215v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31220v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31224v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31261v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31271v1": {
+          "reason": "non_japanese_summary",
+          "status": "failed"
+        },
+        "2612.31285v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31302v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31342v1": {
+          "reason": null,
+          "status": "unevaluated"
+        },
+        "2612.31348v1": {
+          "reason": null,
+          "status": "unevaluated"
+        }
+      },
+      "review_status": {
+        "evaluated": 50,
+        "failed": 6,
+        "unevaluated": 31
+      },
+      "review_stop": "completed_with_failures",
+      "route_carryover": [],
       "run_id": "5b9ff0f605624fef8e8a58285d4eb92d",
-      "signals": [],
+      "screened": 527,
+      "selection_holds": {},
+      "selections": [
+        "c04e5f15e3f4463354c3915c93a17d6b1d5569c668a874ad99725d589feac61c"
+      ],
+      "shared_budget": {
+        "available_for_review": 331,
+        "pacific_day": "2026-12-25",
+        "remaining": 351,
+        "reservations": 49,
+        "summary_headroom": 20
+      },
+      "signals": [
+        "evaluation_incomplete",
+        "observation_gap",
+        "summary_incomplete"
+      ],
       "started": "2026-12-26T03:03:09.465484+00:00",
-      "status": "started",
-      "summary_requests": 0,
-      "summary_stops": [],
+      "status": "finished",
+      "summary_requests": 4,
+      "summary_stops": [
+        "max_papers",
+        "max_papers"
+      ],
       "window": [
         "2026-12-21T09:00:00+09:00",
         "2026-12-22T09:00:00+09:00"
