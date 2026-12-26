@@ -1,7 +1,138 @@
 {
+  "arxiv_id": "2612.30201",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "8324e6f2bba98cea2dac675894b49e785c5794c5046ed10df0ac954a43944f59",
+  "comparison_key": "385267a9e435be399cb45684cfe1a9f1a244464212f95b689a90db451fc5f9a1",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
   "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:06:50.498009+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "3e7bc16a269953c1d8010ab8b9691bf007936cb36fc4aeaaacdf4a279d0ee49d",
+  "issues": [],
+  "key": "2612.30201v1",
+  "legacy_input_hash": "867f2b203a840ac717d206776b7bcde7d7fdc4c2070378f2596549b90c21ac28",
+  "legacy_key": "e554bac8423bb02b7cd12f56907390796b3db49d429e66862f30fa4154e277aa",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30201",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "The $p$-adic valuations of Stirling numbers of the first kind",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "dc214d249c82481da5d13a9ad3f717dc",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        4,
+        7,
+        8
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.30201",
+    "evidence_spans": [
+      {
+        "end": 95,
+        "id": 1,
+        "start": 0,
+        "text": "Let $s(n,k)$ denote the unsigned Stirling number of the first kind and let $p\\ge5$ be a prime. "
+      },
+      {
+        "end": 377,
+        "id": 4,
+        "start": 250,
+        "text": "We prove that if $v_p(B_d/d)<m$, then $v_p(s(ap^n,ap^m-k))=\\frac{a(p^n-p^m)}{p-1}-(n-m)(ap^m-k)+m+(k-d)(m+v_p(k))+v_p(B_d/d)$. "
+      },
+      {
+        "end": 630,
+        "id": 7,
+        "start": 538,
+        "text": "Thus for regular primes we prove the three conjectures of Hong and Qiu in the above ranges. "
+      },
+      {
+        "end": 752,
+        "id": 8,
+        "start": 630,
+        "text": "For $p=37$, we give counterexamples to their conjectured relation between $v_p(s(ap^n,ap^m-k))$ and $v_p(s(ap^n,ap^n-k))$."
+      }
+    ],
+    "inference": null,
+    "rationale": "スターリング数のp進付値やベルヌーイ数に関する数論の論文であり、p進コホモロジーやモチーフ等の登録関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
