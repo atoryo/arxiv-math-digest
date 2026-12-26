@@ -1,7 +1,116 @@
 {
+  "arxiv_id": "2612.29800",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "af0ec5622cf9dd3655ffc334f4610330bdc946fd888abd93bf934d9448dcd93c",
+  "comparison_key": "32f26e416308d88d0178ebb5f406188876f460938fc39a9cc76d8d27541a30db",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
   "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:05:37.319691+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "3eba6afe196c367fb14816ab93b2ba9c27a6364386fc1447e53a864160cf2812",
+  "issues": [],
+  "key": "2612.29800v1",
+  "legacy_input_hash": "f0de7432adb1296e1d19c5644c72cc56fe0abad41382fc33dff61a8e2d93e8d2",
+  "legacy_key": "160b3105ca60c9235287d968ddf32e7101b6fe9ddf23ece17d085790c7c3b91e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29800",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Finding all solutions to $a^x+b^y = c^z$ for small values of $a$ and $b$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5b0699f723ba4fcfb35c269b69fbf17e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.29800",
+    "evidence_spans": [
+      {
+        "end": 134,
+        "id": 1,
+        "start": 0,
+        "text": "We find all solutions $(x,y,z,c)$ in positive integers to $a^x + b^y = c^z$ for each coprime pair $\\{ a,b\\}$ with $2 \\le a, b \\le 20$."
+      }
+    ],
+    "inference": null,
+    "rationale": "指数のディオファントス方程式の具体例の完全解法を扱っており、登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
