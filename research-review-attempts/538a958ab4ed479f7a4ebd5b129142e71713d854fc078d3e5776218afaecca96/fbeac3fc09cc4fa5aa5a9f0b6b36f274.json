@@ -1,0 +1,139 @@
+{
+  "arxiv_id": "2612.30385",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "538a958ab4ed479f7a4ebd5b129142e71713d854fc078d3e5776218afaecca96",
+  "comparison_key": "79c9758b91696cad0223b5621dc896b389006d1ba19a83349345072157774b0a",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:07:21.480668+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "409987665c202a1820a60d7d0f3d9dabd403e946194caf3d57c64ed55f7baa1e",
+  "issues": [],
+  "key": "2612.30385v1",
+  "legacy_input_hash": "694673dab688817b65fdc053e08741d90539849ab22a0014e2bf4cf2ced48fa7",
+  "legacy_key": "bf6187a064a8b48de3a4da246889436671bdc5d1d4196fd4a178185db5b85743",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30385",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Pseudorandomness of algebraic binary sequences",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "fbeac3fc09cc4fa5aa5a9f0b6b36f274",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.30385",
+    "evidence_spans": [
+      {
+        "end": 449,
+        "id": 1,
+        "start": 0,
+        "text": "We survey some pseudorandomness properties of not ultimately periodic binary sequences that are identified with one of three types of algebraic elements: non-rational formal power series that are algebraic over ${\\mathbb F}_2(x)$, irrational $2$-adic integers that are algebraic over ${\\mathbb Q}$ (embedded into ${\\mathbb Q}_2$), and irrational real numbers in the unit interval that are algebraic over ${\\mathbb Q}$ (embedded into ${\\mathbb R}$). "
+      },
+      {
+        "end": 678,
+        "id": 3,
+        "start": 536,
+        "text": "Being algebraic yields lower bounds for the $N$th linear complexity in the first setting and for the $N$th $2$-adic complexity in the second. "
+      },
+      {
+        "end": 1251,
+        "id": 6,
+        "start": 1000,
+        "text": "We place the three complexity measures in a common framework of rational approximation, compare elementary Liouville-type bounds with Roth-type results, and discuss subword complexity, the intersections of the three classes, and several open problems."
+      }
+    ],
+    "inference": "有理数体上の代数的数やp進整数に関する複雑度やディオファントス近似の議論は代数的数論の周辺分野であるが、コホモロジー理論や幾何学的モチーフとの接続は明示されていない。",
+    "rationale": "代数的数や形式的冪級数から得られる2進数列の擬似ランダム性、線形複雑度、およびディオファントス近似に関するサーベイ論文であり、数論的な代数要素は扱われているものの、主要な興味であるp進コホモロジーやモチーフ理論とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "p進整数における複雑度評価やディオファントス近似がp進Hodge理論などの手法とどのように結びつくかの記述があれば関連性が高まる。",
+    "unknowns": [
+      "2進整数上の複雑度評価にp進解析的手法が本質的に使われているか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
