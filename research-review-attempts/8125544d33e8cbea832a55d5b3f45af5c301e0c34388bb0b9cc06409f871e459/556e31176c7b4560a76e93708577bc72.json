@@ -1,0 +1,142 @@
+{
+  "arxiv_id": "2612.30581",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "8125544d33e8cbea832a55d5b3f45af5c301e0c34388bb0b9cc06409f871e459",
+  "comparison_key": "8d42ebd0576ea8f78601cae02de703bbe7a477e5031fe88615daaf0d213ae631",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:07:49.326735+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "1a7c888d646b77a1fe1fab0b0581e3733e3265d4025a09bec0eee08e734698b7",
+  "issues": [],
+  "key": "2612.30581v1",
+  "legacy_input_hash": "ef1dae8e91b722176b2c95be03ac23dc7fdb834c74b98c9ac522b6a0d2d21b12",
+  "legacy_key": "815b374600f6ee30136804fd577608da46de19f3d7087bf0cc6ed943fbbe2501",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30581",
+    "categories": [
+      "math-ph",
+      "math.MP",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "On the vanishing of incomplete quadratic Gauss sums with a rational linear term",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "556e31176c7b4560a76e93708577bc72",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.30581",
+    "evidence_spans": [
+      {
+        "end": 198,
+        "id": 1,
+        "start": 0,
+        "text": "We study when the incomplete quadratic Gauss sum $\\sum_{k\\in I}e\\big((ak^2\\pm\\Lambda k)/q\\big)$ vanishes, where $(a,q)=1$, $I$ is a bounded interval and $\\Lambda=u/v \\in \\mathbb{Q}$ with $(u,v)=1$. "
+      },
+      {
+        "end": 738,
+        "id": 2,
+        "start": 198,
+        "text": "For $\\Lambda \\in \\mathbb{Z}$, that is, for the classical sums $\\sum_{k=M+1}^{M+N}e\\big((ak^2+bk)/q\\big)$, we prove that they never vanish when $q$ is odd, nor when $q\\equiv 2\\pmod 4$ and $b$ is odd, nor when $4\\mid q$ and $b$ is even, whereas in the remaining cases ($4\\mid q$ with $b$ odd, and $q\\equiv2\\pmod4$ with $b$ even and $q/b$ not odd) cancellation in pairs produces vanishing sums over intervals of length $q/b$; moreover, when $q\\equiv2\\pmod4$, $q/2$ is squarefree and $b$ is even, sums with an odd number of terms never vanish. "
+      },
+      {
+        "end": 941,
+        "id": 3,
+        "start": 738,
+        "text": "By means of a relative version, in operator form, of the theorem of R\\'edei, de Bruijn and Schoenberg, we prove a lemma that removes from the quadratic part of the phase every prime of $q$ dividing $v$. "
+      },
+      {
+        "end": 1193,
+        "id": 4,
+        "start": 941,
+        "text": "With it we show that, if the part $w$ of $q$ coprime with $v$ is squarefree and we are not in the case $v=2$ with $q$ odd, the sum vanishes if and only if $vq$ divides the number $L$ of integers of $I$ (or $vq/2$ divides $L$ in an explicit even case). "
+      }
+    ],
+    "inference": null,
+    "rationale": "不完全二次ガウス和の消滅条件を研究する論文であり、登録関心に直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
