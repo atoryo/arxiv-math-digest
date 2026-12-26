@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.30811",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "1c1534e1776f1aa1fea03fedda9f7be7def63a73282fb81a57b5ae282d003cc2",
+  "comparison_key": "940a8c2a71b700d2dec4e335b7813132bb9e78ccefe7a861879b64da34bf6dbc",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
   "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:08:20.022717+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "c070874d3e0aa44e6ffea18aec0f1ac1a6e2276d57c411a765d3bfa2f7f6e540",
+  "issues": [],
+  "key": "2612.30811v1",
+  "legacy_input_hash": "3192104465201ef855fd83e66c5ee19b8d35688fc6a3475dcd594f4832d763d7",
+  "legacy_key": "d05b65a83b8c578cb3ffee5dea5a555c299ebb68370e1dc8004da3b24d33f88a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30811",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Irreducibility of generalised Laguerre polynomials with half-integer parameters over large intervals",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "740cc82c304546e9a54fd1e0c674a9dd",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.30811",
+    "evidence_spans": [
+      {
+        "end": 296,
+        "id": 1,
+        "start": 0,
+        "text": "We investigate the irreducibility of the generalised Laguerre polynomials $$L_n^{(\\alpha)}(x) = \\frac{1}{n!}\\sum_{j=0}^{n} \\binom{n}{j}(n+\\alpha)(n+\\alpha-1)\\cdots(j+\\alpha+1)(-x)^j$$ over $\\mathbb Q$ for half-integer parameters $\\alpha = u + \\frac{1}{2}$, where \\(u\\) is a non-negative integer. "
+      },
+      {
+        "end": 521,
+        "id": 2,
+        "start": 296,
+        "text": "Extending previous results that established irreducibility for $0 \\leq u \\leq 45$, we prove that $L_n^{(u+\\frac{1}{2})}(x)$ is irreducible for every positive integer $n$ and every integer $u$ in the range $45 < u \\leq 1000$. "
+      },
+      {
+        "end": 722,
+        "id": 3,
+        "start": 521,
+        "text": "Our approach combines Newton polygon techniques with estimates for the greatest prime factors of products of consecutive terms in an arithmetic progression to eliminate factors of degree at least two. "
+      },
+      {
+        "end": 1080,
+        "id": 5,
+        "start": 830,
+        "text": "Using an upper bound for the largest zero, together with restrictions on the prime divisors and congruence conditions satisfied by any potential integer zero of a suitable normalised polynomial, we substantially restrict the possible linear factors. "
+      },
+      {
+        "end": 1206,
+        "id": 6,
+        "start": 1080,
+        "text": "We then reduce the remaining cases to finitely many exponential Diophantine equations, which are treated using Thue equations."
+      }
+    ],
+    "inference": null,
+    "rationale": "一般化されたラゲール多項式の既約性に関する組合せ論的・代数的整数論的研究であり、登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "ラゲール多項式の既約性とp進コホモロジーやモチーフ理論との具体的な接続の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
