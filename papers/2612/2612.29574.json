@@ -45,8 +45,129 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "924b35ce17d1420a979553a5f010378e",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.29574",
+          "assumptions": null,
+          "background": "Beilinson's conjecture predicts that the regulator of an element of $K_2$ of an elliptic curve $E$ over $\\mathbb{Q}$ is a rational multiple of $L'(E,0)$, but it does not say which rational number. Boyd's conjecture $m(k+x+1/x+y+1/y)=r_k\\,L'(E_k,0)$ is the best known special case.",
+          "concepts": [
+            "Beilinson's conjecture",
+            "Boyd's conjecture",
+            "Mahler measure",
+            "modular symbols",
+            "elliptic dilogarithms"
+          ],
+          "conclusions": "The observed congruences provide a finite arithmetic prediction for $r_k$, though they remain conjectural.",
+          "japanese_title": "楕円曲線のベイリンソン予想における有理数の予測",
+          "main_results": "$r_k$ modulo a prime $p$ can be expressed as a ratio of two finite sums involving a truncation of the Mahler measure series and a sum of modular symbols of $E_k$, supported by numerical experiments.",
+          "methods": "Numerical experiments and modular symbols analysis",
+          "prior_work": "Boyd's conjecture $m(k+x+1/x+y+1/y)=r_k\\,L'(E_k,0)$, Bloch and Grayson's tables",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$K_2$",
+                "offset": 68
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$E$",
+                "offset": 95
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{Q}$",
+                "offset": 104
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$L'(E,0)$",
+                "offset": 143
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$m(k+x+1/x+y+1/y)=r_k\\,L'(E_k,0)$",
+                "offset": 215
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$r_k$",
+                "offset": 297
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 318
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$E_k$",
+                "offset": 504
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$r_k$",
+                "offset": 622
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 1
+              },
+              "model_count": 1
+            },
+            "unused_in_summary": []
+          },
+          "question": "ベイリンソン予想における有理数倍の係数（有理数）を特定すること",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "$r_k$ modulo a prime $p$ is a ratio of two finite sums: a truncation of the series for the Mahler measure, which is a coefficient of a Frobenius difference of the polynomial, and a sum of modular symbols of $E_k$.",
+              "evidence": "We observe that $r_k$ modulo a prime $p$ is a ratio of two finite sums: a truncation of the series for the Mahler measure, which is a coefficient of a Frobenius difference of the polynomial, and a sum of modular symbols of $E_k$.",
+              "evidence_span": [
+                281,
+                510
+              ],
+              "methods": [
+                "numerical testing in 2787 cases"
+              ],
+              "name": "Congruence for $r_k$",
+              "object": "$r_k$ modulo a prime $p$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "Offers a method via finite arithmetic to predict the rational numbers in Beilinson's conjecture for elliptic curves at both ordinary and supersingular primes.",
+          "subject": "楕円曲線の $K_2$ の元のレギュレーター",
+          "summary": "本論文では、有理数体上の楕円曲線の $K_2$ の元のレギュレーターに関するベイリンソン予想において現れる有理数を有限算術によって予測する合同式についての観察を述べている。$r_k$ を素数 $p$ で割った余りが、マラー測度の級数の打ち切りと $E_k$ のモジュラー記号の和の比として表されることを、通常素数および超特異素数を含む多数の実験例から観測し、その予測を与える。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Exact theoretical proof of the conjectural congruences",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "c9277ae987cc4c9f40287c0e115b931dda1925648599cef2c3be13da8b76464f",
+        "generated_at": "2026-12-26T03:09:22.899481+00:00",
+        "input_contract_hash": "2eb9189562349a6aa701bbabe4e6ce2365ba4599a2d1e167d03ea96000b64c5f",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "924b35ce17d1420a979553a5f010378e",
+        "request_tokens": {
+          "candidates_token_count": 926,
+          "prompt_token_count": 987,
+          "thoughts_token_count": null,
+          "total_token_count": 1913
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
