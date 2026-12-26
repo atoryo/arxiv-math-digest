@@ -1,7 +1,126 @@
 {
+  "arxiv_id": "2612.30486",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "936a3f59e9241a518cf9c74be745351a900aeb08c2fa7dc8aaf62760c24f4bf3",
+  "comparison_key": "f120e4db1a393f9c03967d7a265e62ab6c31309262706ed687690bad68e51750",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
   "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:07:36.005581+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "c6e097821ac4bc47cdaf19384aa4833a882f2fac6102d90ce453f815725fb9ff",
+  "issues": [],
+  "key": "2612.30486v1",
+  "legacy_input_hash": "e745a2a5ca6cb76647838ee54e8f3379de9e89f471fd1af2c1d3584f0fe831cc",
+  "legacy_key": "dba5756b85c31d1dfdbccb2e0414bff5f89b0c7a889200f6cdfbcbf1b0b818bc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30486",
+    "categories": [
+      "math.AC",
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Left continuity of Hodge ideals for weighted homogeneous isolated singularities",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "cba4b51c6bdd47f0add1f51c41887a74",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.30486",
+    "evidence_spans": [
+      {
+        "end": 392,
+        "id": 2,
+        "start": 128,
+        "text": "For any integer $p\\ge 0$ and rational number $0<\\alpha\\le 1$, we prove that the Hodge ideal $I_{p+1}(\\alpha D)$ agrees at the origin with ${\\widetilde V}^{p+1+\\alpha}\\mathcal O$ if and only if ${\\widetilde V}^{p+\\alpha}\\mathcal O$ is a power of the maximal ideal. "
+      },
+      {
+        "end": 488,
+        "id": 3,
+        "start": 392,
+        "text": "This proves Conjecture~E of our earlier paper on the Hodge filtration of $\\mathbb{Q}$-divisors. "
+      },
+      {
+        "end": 824,
+        "id": 5,
+        "start": 609,
+        "text": "In this case the ideal at level $p$ is a power ${\\mathfrak m}^a$ of the maximal ideal, and the ideal at level $p-j$ is ${\\mathfrak m}^{\\max\\{a-j(d-1),0\\}}$ for $0\\leq j\\leq p$, where $d$ is the multiplicity of $D$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "複素多様体上の特異点論やHodgeイデアルに関する論文であり、代数幾何学の周辺話題を扱うが、登録関心に直結するモチーフ、p進コホモロジー、プリズムコホモロジー等との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

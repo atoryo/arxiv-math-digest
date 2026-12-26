@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.30569",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "95fea678f388e270433dc9fbfb005a4b1f4699e3458128be7e0df6d8832f05ed",
+  "comparison_key": "d63eae6f0d8934116c08ac273176d44bf21bdea4d2b95476c925cae09d4c50e8",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
+  "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:07:36.005581+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "3da3971bd5d80ccef01f27f99daf62c7f702a7e330416f0d9de18bf145a877b6",
+  "issues": [],
+  "key": "2612.30569v1",
+  "legacy_input_hash": "7ae541600ad723f8218a152a760f426067e159057a93b1e60fcf3bca2c723e15",
+  "legacy_key": "d14598831813d6e6a45be2036adeec8914de6a264f51a9f0c04702a527b82744",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.30569",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Truncated summation formulae and lattice points for Dirichlet convolutions of sums of squares and divisor functions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "cba4b51c6bdd47f0add1f51c41887a74",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.30569",
+    "evidence_spans": [
+      {
+        "end": 346,
+        "id": 1,
+        "start": 0,
+        "text": "We study the lattice point problem associated with Dirichlet convolutions of the functions $r_{k}(n)$, the number of representations of $n$ as a sum of $k$ squares, and the divisor function $d(n)$; for instance, $\\sum_{n\\le x}(r_{2}\\ast r_{3})(n)$ counts the integer points satisfying $(x_{1}^{2}+x_{2}^{2})(y_{1}^{2}+y_{2}^{2}+y_{3}^{2})\\le x$. "
+      },
+      {
+        "end": 432,
+        "id": 2,
+        "start": 346,
+        "text": "First, we prove a general truncated summation formula of Voronoi type for these sums. "
+      },
+      {
+        "end": 966,
+        "id": 4,
+        "start": 748,
+        "text": "Second, combining mean values on the critical line with the Dirichlet hyperbola method and Jarn\\'ik's mean square estimates, we obtain asymptotic formulae whose error term is smaller than every non-constant main term. "
+      }
+    ],
+    "inference": null,
+    "rationale": "数論的組合せ論・格子点問題およびディリクレ畳み込みの和に関する解析的数論の論文であり、代数的数論やL関数等の登録関心との直接のつながりはない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
