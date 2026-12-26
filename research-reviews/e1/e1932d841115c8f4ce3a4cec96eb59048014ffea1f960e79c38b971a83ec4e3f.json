@@ -1,7 +1,157 @@
 {
+  "arxiv_id": "2612.29718",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e1932d841115c8f4ce3a4cec96eb59048014ffea1f960e79c38b971a83ec4e3f",
+  "comparison_key": "ed6d9fe106e4449dbca750920b7f55f4836d82966d5d57acfeb7b7254a7f292c",
+  "data_commit": "505f984dc7681ac582e78627ff4d278f26d3ddfb",
   "day": "2026-12-25",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-26T03:05:08.293092+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "a7ca3fc5ee800c00db3c6e21ef84e12d3040949fdaa23d5888cc08e5de99dcc3",
+  "issues": [],
+  "key": "2612.29718v1",
+  "legacy_input_hash": "e1f66fb8eb30ed03eee778dfbbd9168f92d800ea788d72791a7b0e82d3494580",
+  "legacy_key": "efb7823a29ef6aa322860d701147ded7c79950c399ef93d9fb2f5d5b2ee2eded",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.29718",
+    "categories": [
+      "math.AG",
+      "math.AT",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-26T03:04:03.528214+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "From Local $\\mathbb F_1$-Points to Fontaine Coefficients",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "832bcdaa2dcf426ebab8e9a9dca9943e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.29718",
+    "evidence_spans": [
+      {
+        "end": 204,
+        "id": 1,
+        "start": 0,
+        "text": "We establish a compatibility between the perfectoid-valued local points of the combinatorial $\\mathbb F_1$-structure on $\\operatorname{Spec}\\mathbb Z$ and Fontaine coefficients in absolute cyclic theory. "
+      },
+      {
+        "end": 566,
+        "id": 3,
+        "start": 342,
+        "text": "Under the standard perfectoid comparison for negative topological cyclic homology, these maps send a single explicit element to the distinguished Witt vectors defining the marked untilts in the earlier point correspondence. "
+      },
+      {
+        "end": 791,
+        "id": 4,
+        "start": 566,
+        "text": "The Fontaine ring, its specialization map, and its Frobenius are supplied by the established perfectoid calculation; graded multiplication gives a generator-independent description of the specialization ideal and its powers. "
+      },
+      {
+        "end": 963,
+        "id": 5,
+        "start": 791,
+        "text": "Applying the classical Fargues--Fontaine construction then makes the point correspondence compatible with the scheme, its affine complements and its completed local rings. "
+      }
+    ],
+    "inference": "パーフェクトイド空間やフォンテーヌの周期環の構成を介して、p進コホモロジーやp進ホッジ理論の枠組みと強く接続する。",
+    "rationale": "パーフェクトイド局所点とフォンテーヌ係数、巡回理論、ファルグ・フォンテーヌ構成を結ぶ明示的な比較定理を与えており、p進ホッジ理論やプリズマティックコホモロジー周辺のテーマと密接に関連している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "F1上の幾何学とp進ホッジ理論の間の具体的な応用範囲についての詳細が本文でどのように展開されるかによる",
+    "unknowns": [
+      "F1上の構造とフォンテーヌ係数の対応の精密な圏論的定式化"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
