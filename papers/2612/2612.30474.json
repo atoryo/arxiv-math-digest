@@ -47,8 +47,178 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "115b4359ab0b428baddbb5a647fce956",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.30474",
+          "assumptions": "$K$ は離散付値体であり、その剰余体 $k$ は標数 $p$ をもつ。$\\C:y^n=f(x)$ は $K$上の超楕円曲線であり $p \\nmid n$ を満たす。また $n$ 乗の単位根の群 $\\mubb_n$ が $K$ に属する。",
+          "background": null,
+          "concepts": [
+            "超楕円曲線",
+            "ド・ラームコホモロジー",
+            "$\\ell$ 進テイト加群",
+            "慣性群",
+            "クラスター絵",
+            "導手公式",
+            "Deligne--Mostow (Lauricella) ファミリー"
+          ],
+          "conclusions": "$K$ の慣性群の $\\ell$ 進テイト加群 $\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$ 上への作用が $f$ の根のクラスター絵の用語で明示的に記述され、導手公式が導かれる。",
+          "japanese_title": "超楕円曲線のガロア表現 II",
+          "main_results": "$K$ の慣性群の $\\ell$ 進テイト加群 $\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$ 上での作用を $f$ の根のクラスター絵を用いて明示的に記述し、導手公式を得た。また、Deligne--Mostow (Lauricella) ファミリーの境界におけるアルゴン的慣性（tame inertia）の作用を計算した。",
+          "methods": "クラスター絵を用いた解析、ド・ラームコホモロジーの $\\chi$ 同型成分への分解",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$k$",
+                "offset": 56
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 78
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\C:y^n=f(x)$",
+                "offset": 91
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 135
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$p \\nmid n$",
+                "offset": 144
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\mubb_n$",
+                "offset": 170
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$n$",
+                "offset": 183
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 216
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$\\chi$",
+                "offset": 263
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$\\HH^{1}_\\chi(\\C,K)$",
+                "offset": 292
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "$\\chi$",
+                "offset": 320
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$\\mubb_n$",
+                "offset": 351
+              },
+              "[[MATH_TOKEN_1_014]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 456
+              },
+              "[[MATH_TOKEN_1_015]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 467
+              },
+              "[[MATH_TOKEN_1_016]]": {
+                "field": "abstract",
+                "latex": "$\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$",
+                "offset": 491
+              },
+              "[[MATH_TOKEN_1_017]]": {
+                "field": "abstract",
+                "latex": "$f$",
+                "offset": 596
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_011]]",
+              "[[MATH_TOKEN_1_012]]",
+              "[[MATH_TOKEN_1_013]]"
+            ]
+          },
+          "question": "$K$ の慣性群が $\\ell$ 進テイト加群 $\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$ に及ぼす作用を記述すること",
+          "results": [
+            {
+              "assumptions": [
+                "$K$ は離散付値体であり、その剰余体 $k$ は標数 $p$ をもつ",
+                "$\\C:y^n=f(x)$ は $K$上の超楕円曲線であり $p \\nmid n$ を満たす",
+                "$\\mubb_n$ は $K$ に属する"
+              ],
+              "conclusion": "$K$ の慣性群の $\\ell$ 進テイト加群 $\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$ 上での作用を $f$ の根のクラスター絵の用語で明示的に記述し、導手公式を与える。",
+              "evidence": "In the present article we give an explicit description for the action of the inertia group of $K$ on the $\\ell$-adic Tate module $\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$ in terms of the cluster picture of the roots of $f$. This gives a nice conductor formula.",
+              "evidence_span": [
+                362,
+                637
+              ],
+              "methods": [
+                "クラスター絵を用いた解析"
+              ],
+              "name": "慣性群の作用の明示的記述と導手公式",
+              "object": "$K$ の $\\ell$ 進テイト加群 $\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "Deligne--Mostow (Lauricella) ファミリーの境界におけるタメ慣性（tame inertia）の作用の計算に応用される。",
+          "subject": "離散付値体上の超楕円曲線とガロア表現",
+          "summary": "本論文では、離散付値体上の超楕円曲線に対するガロア表現について考察している。標数に関する仮定および単位根に関する仮定のもとで、$K$の慣性群が$\\ell$進テイト加群$\\HH^{1}_{\\text{\\'et},\\chi}(\\C_{\\overline{K}},\\QQ_\\ell)$に与える作用を$f$の根のクラスター絵を用いて明示的に記述し、導手公式を得た。さらに、この結果の応用としてDeligne--Mostow (Lauricella) ファミリーの境界におけるタメ慣性の作用を計算している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "cb7d8089215fd684f394fe1d004042bbd2534dd5f8ff20a9888e31e00bfa0941",
+        "generated_at": "2026-12-26T03:03:57.282470+00:00",
+        "input_contract_hash": "9e0a1c6d27fef3dbe46fa52d2f3fa2ddef3a215193a945bf891e20407f624440",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "115b4359ab0b428baddbb5a647fce956",
+        "request_tokens": {
+          "candidates_token_count": 1269,
+          "prompt_token_count": 1150,
+          "thoughts_token_count": null,
+          "total_token_count": 2419
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
