@@ -48,8 +48,103 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "d113c4eea60144bb85076fc00f0a5ef8",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.29718",
+          "assumptions": null,
+          "background": "L. Hesselholt によって説明されたフォンテーヌの周期環の巡回的記述",
+          "concepts": [
+            "完備体値局所点",
+            "組合せ的 $\\mathbb F_1$-構造",
+            "絶対巡回理論",
+            "フォンテーヌ係数",
+            "位相的巡回ホモロジー",
+            "フォンテーヌ環",
+            "ファルグ＝フォンテーヌ構成"
+          ],
+          "conclusions": "点対応がスキーム、そのアフィン補空間、およびその完備局所環と整合的になることの証明",
+          "japanese_title": "局所 $\\mathbb F_1$-点からフォンテーヌ係数へ",
+          "main_results": "$\\operatorname{Spec}\\mathbb Z$ 上の組合せ的 $\\mathbb F_1$-構造の完備体値局所点と絶対巡回理論におけるフォンテーヌ係数との間の整合性を確立した。",
+          "methods": "スペクトル的および巡回的構成、負の位相的巡回ホモロジーに対する標準的な完備体比較、次数付き乗法による専門化イデアルとそのべきの生成元に依存しない記述、古典的なファルグ＝フォンテーヌ構成の適用",
+          "prior_work": "L. Hesselholt によるフォンテーヌの周期環の巡回的記述に基づく",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "title",
+                "latex": "$\\mathbb F_1$",
+                "offset": 11
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb F_1$",
+                "offset": 93
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\operatorname{Spec}\\mathbb Z$",
+                "offset": 120
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "組合せ的 $\\mathbb F_1$-構造の完備体値局所点と絶対巡回理論におけるフォンテーヌ係数とがどのように整合するか",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "対応する写像が単一の明示的元を、先の点対応において印付きアンティルトを定義する区別されたウィットベクトルへ送ること、および古典的なファルグ＝フォンテーヌ構成の適用により点対応がスキーム、そのアフィン補空間、その完備局所環と整合的になること",
+              "evidence": "We establish a compatibility between the perfectoid-valued local points of the combinatorial $\\mathbb F_1$-structure on $\\operatorname{Spec}\\mathbb Z$ and Fontaine coefficients in absolute cyclic theory.",
+              "evidence_span": [
+                0,
+                203
+              ],
+              "methods": [
+                "スペクトル的および巡回的構成",
+                "負の位相的巡回ホモロジーに対する標準的な完備体比較",
+                "次数付き乗法による専門化イデアルの記述",
+                "ファルグ＝フォンテーヌ構成の適用"
+              ],
+              "name": "完備体値局所点とフォンテーヌ係数との整合性",
+              "object": "$\\operatorname{Spec}\\mathbb Z$ 上の組合せ的 $\\mathbb F_1$-構造の完備体値局所点と絶対巡回理論におけるフォンテーヌ係数",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "組合せ的局所点との明示的な比較の提供",
+          "subject": "$\\operatorname{Spec}\\mathbb Z$ 上の組合せ的 $\\mathbb F_1$-構造の完備体値局所点と絶対巡回理論におけるフォンテーヌ係数との間の整合性",
+          "summary": "本論文では、$\\operatorname{Spec}\\mathbb Z$ 上の組合せ的 $\\mathbb F_1$-構造の完備体値局所点と絶対巡回理論におけるフォンテーヌ係数との間の整合性を確立している。スペクトル的および巡回的構成を用いて局所点文字を巡回係数の写像へ変換し、負の位相的巡回ホモロジーに対する標準的な完備体比較のもとで、それらが特定の元を区別されたウィットベクトルへ送ることを示している。さらに、フォンテーヌ環や専門化イデアルの記述を経て古典的なファルグ＝フォンテーヌ構成を適用することにより、点対応がスキーム自身やそのアフィン補空間、完備局所環と整合的になることを示している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "1276bf291839b93844e43758554a72cac6ddc6877617809a2f7c3c82f4e313f2",
+        "generated_at": "2026-12-26T03:09:52.163809+00:00",
+        "input_contract_hash": "4c84f6e5a2e3a0924ba484d849f03b21698cc6e1771903a34a00a08f2a1ffb63",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "d113c4eea60144bb85076fc00f0a5ef8",
+        "request_tokens": {
+          "candidates_token_count": 1025,
+          "prompt_token_count": 792,
+          "thoughts_token_count": null,
+          "total_token_count": 1817
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     },
     "2": {
       "announcements": [
