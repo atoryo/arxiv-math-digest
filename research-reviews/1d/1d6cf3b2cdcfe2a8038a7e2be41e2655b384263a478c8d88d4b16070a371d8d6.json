@@ -1,7 +1,84 @@
 {
+  "arxiv_id": "2612.31656",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "1d6cf3b2cdcfe2a8038a7e2be41e2655b384263a478c8d88d4b16070a371d8d6",
+  "comparison_key": "d522e284e8b7f269261c305d6b4b8bfad9f03c6242a11e848fc4bdf134a267fe",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
   "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:10:34.598565+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "1577418d4779f60d67509d26060f743269fda64b1e0eef74cff37d902b13a9ec",
+  "issues": [
+    {
+      "code": "generation_not_stop",
+      "path": []
+    }
+  ],
+  "key": "2612.31656v1",
+  "legacy_input_hash": "2d2aa99f4b3e2a348b13dc924d101d46f37abf779b127e4d3526964a151bc519",
+  "legacy_key": "f76788764f8afa49de5de024572fc8df9737ab553c19a4fac5a11429befd1c13",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31656",
+    "categories": [
+      "math.NT",
+      "math.QA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Surjectivity of the p-adic character map for the Heisenberg vertex operator algebra",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "generation_not_stop",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "9d05291a255f4aa3bd729a5a5a63f4d0",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
