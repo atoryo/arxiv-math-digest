@@ -1,0 +1,163 @@
+{
+  "arxiv_id": "2612.32683",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "479ab1e6041f1ba1d45120944e8dadf0e3ba50c559f4c15eb001192f8cd257fc",
+  "comparison_key": "4843450c30b1e5b0f844683cbc40bd9ada8f16a3aa5f6d2311b995769e15fa99",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:11:22.700408+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "b7f230d2d8d96a80a49c6210a7ab434a310c5e150d0c16497ef5b9fe740d3f98",
+  "issues": [],
+  "key": "2612.32683v1",
+  "legacy_input_hash": "6de859e27853f2528598df15097af2ef004f2af259c5f8c42a26d71a10993136",
+  "legacy_key": "cadb19bce5cf2c5a2c9dd5a746bc772561d1cc7ef653439b96df234cdb114fff",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.32683",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular form"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "On the Modularity of Eulerian Series",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d0ee77d6ab544ca3a30a231c1f57dd74",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        6,
+        8,
+        9
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        6,
+        9
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.32683",
+    "evidence_spans": [
+      {
+        "end": 333,
+        "id": 2,
+        "start": 187,
+        "text": "Up to powers of $q$, the first is the Fourier expansion of a weight $-1/2$ modular form, and the other two form a vector-valued modular function. "
+      },
+      {
+        "end": 732,
+        "id": 6,
+        "start": 574,
+        "text": "We solve both problems by adapting, via combinatorics, a method that Bringmann and the author applied to the mock theta functions arising from Dyson's ranks. "
+      },
+      {
+        "end": 860,
+        "id": 7,
+        "start": 732,
+        "text": "In place of a contour integral, we use the symmetry of the determinant of a discrete Laplacian on a finite rectangular lattice. "
+      },
+      {
+        "end": 957,
+        "id": 8,
+        "start": 860,
+        "text": "Interchanging the two lattice directions realizes the modular substitution $\\tau\\mapsto-1/\\tau$. "
+      },
+      {
+        "end": 1067,
+        "id": 9,
+        "start": 957,
+        "text": "Averaging over the boundary conditions leads to a direct proof of the modularity of the Durfee square series. "
+      }
+    ],
+    "inference": "モジュラ形式の変換則の組合せ論的・離散ラプラシアン的解釈は数論的背景を持つが、直接的なp進コホモロジーや動機との接点は薄い。",
+    "rationale": "オイラー級数および分割のDurfee正方形やRogers-Ramanujan級数のモジュラ性を直接証明し、有限格子上の離散ラプラシアンの行列式を用いる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

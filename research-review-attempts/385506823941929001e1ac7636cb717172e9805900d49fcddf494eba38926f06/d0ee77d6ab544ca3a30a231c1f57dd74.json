@@ -1,0 +1,164 @@
+{
+  "arxiv_id": "2612.32612",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "385506823941929001e1ac7636cb717172e9805900d49fcddf494eba38926f06",
+  "comparison_key": "8d36fd53a58f5e39ede4626eb3680e8175aabb2e96c8e89d4f1c568a836a055c",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:11:22.700408+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "b916acbffced598553cf19d6e2d2ef91a2a8c7c1deebf57bd822e0717213aa32",
+  "issues": [],
+  "key": "2612.32612v1",
+  "legacy_input_hash": "01391193f19102c05cf239601c2205f3e963e74efa2144ee72552dedfeb68252",
+  "legacy_key": "c898fd474b36ce164a68df6d41dd2b5d5856ec63ba593639a67df165c554bd47",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.32612",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular form"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Moments of Ramanujan's Elliptic Functions and Supercongruences I",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d0ee77d6ab544ca3a30a231c1f57dd74",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4,
+        7
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.32612",
+    "evidence_spans": [
+      {
+        "end": 217,
+        "id": 1,
+        "start": 0,
+        "text": "We study elliptic moments associated with Ramanujan's signature-three elliptic function and their connections with hypergeometric series and critical values of the weight-four CM modular form $g(\\tau)=\\eta(3\\tau)^8$. "
+      },
+      {
+        "end": 383,
+        "id": 2,
+        "start": 217,
+        "text": "Using Fourier--Legendre expansions, we obtain two very-well-poised hypergeometric representations of these critical values, of types ${}_7F_6(1)$ and ${}_5F_4(1)$.\n  "
+      },
+      {
+        "end": 592,
+        "id": 4,
+        "start": 450,
+        "text": "We prove that, for every prime $p\\geq7$, $p^2V_p\\equiv pS_p\\equiv a_p(g)\\pmod{p^3}$, where $a_p(g)$ is the $p$-th Fourier coefficient of $g$. "
+      },
+      {
+        "end": 740,
+        "id": 5,
+        "start": 592,
+        "text": "The proof uses a common terminating Dougall deformation of the two truncations and Lagrange interpolation of their denominator-cleared polynomials. "
+      },
+      {
+        "end": 982,
+        "id": 7,
+        "start": 835,
+        "text": "At split primes, symmetric $p$-adic gamma quotients identify the normalized truncations with the unit root of the Hecke polynomial modulo $p^3$.\n  "
+      }
+    ],
+    "inference": "超合同式とHecke多項式のp進的な関係は、結晶コホモロジーやp進Hodge理論の計算例や特殊値の文脈と共通する構造を持つ。",
+    "rationale": "楕円関数のモーメントや超幾何級数の超合同式を扱い、モジュラー形式のフーリエ係数やp進ガンマ商、Hecke多項式とのつながりを示す。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
