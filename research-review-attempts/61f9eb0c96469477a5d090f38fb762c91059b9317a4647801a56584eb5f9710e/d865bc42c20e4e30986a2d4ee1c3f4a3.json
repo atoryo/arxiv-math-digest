@@ -1,0 +1,144 @@
+{
+  "arxiv_id": "2612.33425",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "61f9eb0c96469477a5d090f38fb762c91059b9317a4647801a56584eb5f9710e",
+  "comparison_key": "680a135c506f879944529b0cc25c69d90c79bb746dc46a94ccfd7b7d3d4dccb4",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:09:13.276366+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "1429600b820402f933d50f25bda926c8afc885265309ed6306122c9c58cdb0fb",
+  "issues": [],
+  "key": "2612.33425v1",
+  "legacy_input_hash": "5825caedb3705c1db11bba30df8fed1c889263d7aecf5789e311e4de95eff9e6",
+  "legacy_key": "fb2dd5422d7b4e95c28be3d78c8b228b0a38e37cffe6e7eb3e63c06df1f918b9",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33425",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "comparison theorem",
+            "cohomology"
+          ]
+        ],
+        "field": "cohomological comparison theorems",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "cohomological comparison theorems"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Vanishing near the virtual cohomological dimension of $\\mathrm{Sp}_{2n}(\\mathbb Z)$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d865bc42c20e4e30986a2d4ee1c3f4a3",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.33425",
+    "evidence_spans": [
+      {
+        "end": 198,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that \\[\n  H^{n^2-i}(\\mathrm{Sp}_{2n}(\\mathbb Z);\\mathbb Q)=0,\\qquad n\\ge1,\\quad 0\\le i<n. \\] This answers a question of Br\\\"uck, Santos Rego and Sroka for the integral symplectic groups.\n  "
+      },
+      {
+        "end": 343,
+        "id": 2,
+        "start": 198,
+        "text": "Franke's comparison theorem reduces the assertion to proving that each cuspidal support contributes to cohomology only in degrees $q\\le n(n-1)$. "
+      }
+    ],
+    "inference": "Frankeの比較定理を用いた群コホモロジーの計算であり、保型表現論の技法が用いられている。",
+    "rationale": "シンプレクティック群の有理コホモロジーの消滅に関する結果であり、代数的整数論や保型形式の背景を持つが、p進コホモロジーやモティーフとの直接の接点は薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
