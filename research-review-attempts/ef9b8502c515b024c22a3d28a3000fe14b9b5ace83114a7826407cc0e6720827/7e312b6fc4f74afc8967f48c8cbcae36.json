@@ -1,0 +1,143 @@
+{
+  "arxiv_id": "2612.33506",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ef9b8502c515b024c22a3d28a3000fe14b9b5ace83114a7826407cc0e6720827",
+  "comparison_key": "cc40404ba022710a00fc69cf72d64be4d256d985d09acf9f76395f8ec31a5b5a",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:10:01.589481+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "c5db5358050db30a2bc363fa81fdaed06f8d77c611d587d2f961d00192a77a77",
+  "issues": [],
+  "key": "2612.33506v1",
+  "legacy_input_hash": "5ef693599dcce1e2f9f815bac36f0251fa4531410acbe70af0517e869b9b7873",
+  "legacy_key": "7d077001de12b32b4c8b6755c4fe167adff287aa54eb74570c93b856754ae89d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33506",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Birational automorphisms of del Pezzo surfaces without points",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "7e312b6fc4f74afc8967f48c8cbcae36",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.33506",
+    "evidence_spans": [
+      {
+        "end": 143,
+        "id": 1,
+        "start": 0,
+        "text": "We study birational automorphism groups of del Pezzo surfaces without points over the field of definition, and estimate their Jordan constants."
+      }
+    ],
+    "inference": null,
+    "rationale": "del Pezzo表面の有理点を持たない場合における双有理自己同型群とジョルダン定数を研究する論文。代数幾何学のトピックとして関心と重なるが、p進コホモロジーやモティーフなどの主要な関心とは直接交わらない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

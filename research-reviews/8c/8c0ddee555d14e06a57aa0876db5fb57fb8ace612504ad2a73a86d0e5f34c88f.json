@@ -1,7 +1,171 @@
 {
+  "arxiv_id": "2612.34903",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "8c0ddee555d14e06a57aa0876db5fb57fb8ace612504ad2a73a86d0e5f34c88f",
+  "comparison_key": "48978e4c5a8a77f625acfb93b41f3f8c1730bf16ced234c02d3437626abc7f1d",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
   "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:10:01.589481+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "d187c02952d1161111ca1ba015ddd9331acdc97b08365332b514bed038d3c70f",
+  "issues": [],
+  "key": "2612.34903v1",
+  "legacy_input_hash": "9e1f13938a14c593005c025d37291b7b49082ffff054fa84e4eb78c4f637ebb2",
+  "legacy_key": "6fdcde445790752d1338df1318442ce2fa73a9688c234c41433c0120f70aaa23",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.34903",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "quadratic fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Quadratic fields and new points on curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7e312b6fc4f74afc8967f48c8cbcae36",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4,
+        6
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.34903",
+    "evidence_spans": [
+      {
+        "end": 226,
+        "id": 2,
+        "start": 107,
+        "text": "We prove that $C(L)=C(K)$ for $100\\%$ of quadratic extensions $L/K$, ordered by the norm of the relative discriminant. "
+      },
+      {
+        "end": 318,
+        "id": 3,
+        "start": 226,
+        "text": "Up to norm $X$ the proportion of exceptions is $O((\\log X)^{-\\delta})$ for some $\\delta>0$. "
+      },
+      {
+        "end": 407,
+        "id": 4,
+        "start": 318,
+        "text": "This proves the quadratic case of Khawaja and Siksek's conjecture for projective curves. "
+      },
+      {
+        "end": 721,
+        "id": 6,
+        "start": 546,
+        "text": "We combine quadratic residue conditions at ramified primes with the geometry of the symmetric square, using sixteen translates of a theta divisor on the Jacobian in genus two."
+      }
+    ],
+    "inference": "ヤコビ多様体のシータ因子を用いた幾何学的手法が、曲線上の有理点や二次拡大での挙動の解析に寄与している。",
+    "rationale": "代数体の上の代数曲線の有理点に関するKhawaja-Siksek予想の二次拡大における証明を与えており、数論幾何学および代数的数論の中核的な結果を得ている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
