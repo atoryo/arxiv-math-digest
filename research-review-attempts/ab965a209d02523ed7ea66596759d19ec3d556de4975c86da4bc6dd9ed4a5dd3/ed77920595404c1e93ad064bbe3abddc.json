@@ -1,0 +1,142 @@
+{
+  "arxiv_id": "2612.33663",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ab965a209d02523ed7ea66596759d19ec3d556de4975c86da4bc6dd9ed4a5dd3",
+  "comparison_key": "8fc1d088fd0fbe7b3f733c62a575e47356b6d40237a9dc603de21685c91d13d9",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:11:56.384108+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "35a6bb8b7fcf3f3c35cd967ade98b1bd6aad3215a3434cbebc5e048d87a9d085",
+  "issues": [],
+  "key": "2612.33663v1",
+  "legacy_input_hash": "6810351538229d0a9fd2a1e13b69a8f4ce15aa51ef43ce0f820de0d018e86bb5",
+  "legacy_key": "b2b00fb643aaa31974457e4cec2fb41c3da9139b0383421c43b8dd682650d464",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33663",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Units in the Group Ring $RC_3$ for Imaginary Quadratic $R$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ed77920595404c1e93ad064bbe3abddc",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.33663",
+    "evidence_spans": [
+      {
+        "end": 103,
+        "id": 1,
+        "start": 0,
+        "text": "We describe the units in $RC_3$ where $R$ is the ring of integers of quadratic imaginary number field. "
+      },
+      {
+        "end": 187,
+        "id": 2,
+        "start": 103,
+        "text": "Moreover, we compute the units of the norm-reduced group ring and its Swan subgroup."
+      }
+    ],
+    "inference": null,
+    "rationale": "虚二次体の整数環上の群環の単数とSwan部分群の計算に関する論文であり、代数的整数論に少し接点があるが、p進コホモロジーやモチーフなどの関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "具体的な計算手法や群環の構造決定の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

@@ -1,0 +1,173 @@
+{
+  "arxiv_id": "2612.33963",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "391a2b1d1d779027ac18dd94355dd09371b01a8a3f474b8bb6e6b28f010641de",
+  "comparison_key": "91cc9999d8ad0c0fa3cc137d053727bbc89ef4005bc2759d5a4873acdc8f8fb2",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:11:56.384108+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "c39be6638eca80600bc0169ec136ffdc188438c9f5ec5b0fc034013b0523524b",
+  "issues": [],
+  "key": "2612.33963v1",
+  "legacy_input_hash": "e22c5180d80dfbde2e7eb324c50790269adc0be43e4f4fc0c70a672466c10590",
+  "legacy_key": "5f48377747b8ec1e42f2c12b0c05f5980f8064a5aa2f9aee9ecbde8c481fba00",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33963",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Heights in algebraic extensions of bounded root discriminant",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ed77920595404c1e93ad064bbe3abddc",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5,
+        8
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.33963",
+    "evidence_spans": [
+      {
+        "end": 212,
+        "id": 1,
+        "start": 0,
+        "text": "For a number field $K$ let $D_K=\\log|\\disc K|/[K:\\Q]$ be its logarithmic root discriminant, and say that an algebraic extension $\\cF/\\Q$ has bounded root discriminant if $D_K$ is bounded on its finite subfields. "
+      },
+      {
+        "end": 513,
+        "id": 2,
+        "start": 212,
+        "text": "Using the absolute spectral height theorem of OpenAI as the only external input, we prove that such an extension satisfies a relative Bogomolov property: for every $R\\ge1$ there is an explicit $c(\\cF,R)>0$ with $h(x)\\ge c(\\cF,R)$ for all $x\\in\\Qbar^\\times$ of infinite order with $[\\cF(x):\\cF]\\le R$. "
+      },
+      {
+        "end": 704,
+        "id": 4,
+        "start": 574,
+        "text": "Consequently $\\log M(x)\\ge c(\\cF,R)\\deg x$ on this class, a form of Lehmer's conjecture much stronger than the conjecture itself. "
+      },
+      {
+        "end": 911,
+        "id": 5,
+        "start": 704,
+        "text": "In particular the maximal extension $K_S^t$ of $\\Q$ unramified outside a finite set $S$ of primes and tamely ramified at $S$ satisfies $h(x)>0.107894/\\prod_{p\\in S}p$, which answers a question of Ellenberg. "
+      },
+      {
+        "end": 1582,
+        "id": 8,
+        "start": 1205,
+        "text": "On the positive side, for the compositum $\\mathcal H$ of the normal closures of a family of number fields whose truncated differents are uniformly small, we prove the near-linear bound $\\log M(x)\\ge (n/r)\\exp(-(\\log n)^{6/7}(\\log\\log n)^{2/3})$, where $n$ is the least degree of a power of $x$ and $r=[\\mathcal H(x):\\mathcal H]$, and a uniform height gap for Galois generators."
+      }
+    ],
+    "inference": "絶対スペクトル高さ定理を用いた高さの下限評価は、代数体の数論的性質やガロア表現・類体論的状況の理解に寄与する可能性がある。",
+    "rationale": "有界根 discriminant を持つ代数拡大に対する相対的 Bogomolov 特性と Lehmer 予想に関連する強い結果を証明し、代数的整数論およびディオファントス幾何（算術幾何）に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "OpenAIの絶対スペクトル高さ定理の具体的な主張と本論文での応用箇所"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
