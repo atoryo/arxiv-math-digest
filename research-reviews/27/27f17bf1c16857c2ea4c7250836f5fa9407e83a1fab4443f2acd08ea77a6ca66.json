@@ -1,7 +1,181 @@
 {
+  "arxiv_id": "2612.34549",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "27f17bf1c16857c2ea4c7250836f5fa9407e83a1fab4443f2acd08ea77a6ca66",
+  "comparison_key": "53e1bba1870bc909d9650653590fefa7e2860b7247c18b52318041ce807fab2b",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
   "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:12:12.434744+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "3e9efbc794ba30dcbc43028ac304c907b9f3500db37a8884a626f2f310d634eb",
+  "issues": [],
+  "key": "2612.34549v1",
+  "legacy_input_hash": "6b8d3aec29fad1e2d03581f1411be6e576e7e407db3540a0d24961c6cd0ec73c",
+  "legacy_key": "db98853ac1c5e0058e57010ba5a31997c91d04f15d59b7a04f609e35bb5356ed",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.34549",
+    "categories": [
+      "math.AC",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "class group",
+            "number field"
+          ],
+          [
+            "class groups",
+            "number fields"
+          ]
+        ],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "A Sum Formula for Higher Fitting Ideals and Its Arithmetic Applications",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "edd6849409394f5690fa0479b17145c9",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        7
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3,
+        7
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        4,
+        7
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.34549",
+    "evidence_spans": [
+      {
+        "end": 85,
+        "id": 1,
+        "start": 0,
+        "text": "We prove a sum formula for higher Fitting ideals over a commutative Noetherian ring. "
+      },
+      {
+        "end": 257,
+        "id": 2,
+        "start": 85,
+        "text": "Under suitable hypotheses on a family of surjections with cyclic kernels, an equality of initial Fitting ideals implies the corresponding equality at every higher index.\n  "
+      },
+      {
+        "end": 452,
+        "id": 3,
+        "start": 257,
+        "text": "For abelian CM-extensions of totally real number fields, we apply this result over the Iwasawa algebra and deduce the algebraic higher Coates--Sinnott conjecture by Tate twisting and co-descent. "
+      },
+      {
+        "end": 647,
+        "id": 4,
+        "start": 452,
+        "text": "For a fixed odd prime $p$ and under the usual $\\mu=0$ hypothesis, one finite set of auxiliary primes suffices for all layers of the cyclotomic tower, all twists $n\\geq2$ and all Fitting indices. "
+      },
+      {
+        "end": 1186,
+        "id": 7,
+        "start": 984,
+        "text": "For an abelian CM-extension $K/F$ of a totally real number field, we also express the higher Fitting ideals of the minus part of the $p$-primary class group of $K$ as sums of those of ray class groups. "
+      }
+    ],
+    "inference": "岩泉代数や加群のフィッティングイデアルの操作が、円分体のアーベル拡大における類群やセレモニー加群の構造解析、ひいては岩沢主予想周辺の技法と直結する。",
+    "rationale": "岩泉理論におけるフィッティングイデアルの和公式を証明し、コーツ・シノット予想等の特殊値・数論的予想の解決に応用している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
