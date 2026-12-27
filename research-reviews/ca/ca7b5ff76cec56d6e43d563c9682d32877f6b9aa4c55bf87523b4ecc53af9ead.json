@@ -1,7 +1,136 @@
 {
+  "arxiv_id": "2612.32774",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "ca7b5ff76cec56d6e43d563c9682d32877f6b9aa4c55bf87523b4ecc53af9ead",
+  "comparison_key": "083d25f4c78394b0062d8ed8485ecf7e52778c835a875f3b7a8f1e0d8c3bf5a2",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
   "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:11:39.866785+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "51b94d9bac2ad880ab2fb50509262255ab9345335a8d6dde20459369f7d90187",
+  "issues": [],
+  "key": "2612.32774v1",
+  "legacy_input_hash": "d7e611dd129ae6a1c6b57982a72c4dc4cbe86723d8d56fdbfeff6e3eda606f1c",
+  "legacy_key": "e4951d1a21b356bb6b5646f4baf2527d299d98e784da572f26935a25523c6d2f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.32774",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Hankel ranks of algebraic digits and multiplicative approximation at prescribed rank",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "ec00a6e47fb64485b207f1e4eed43c2a",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.32774",
+    "evidence_spans": [
+      {
+        "end": 1176,
+        "id": 1,
+        "start": 0,
+        "text": "Let $A$ be an $s\\times r$ matrix of real algebraic numbers in $[0,1)$ and $D_\\nu$ its matrix of $\\nu$th digits in an integer base $b\\ge2$. We bound the rank of the block Hankel matrix $(D_{u+a+1})_{0\\le u < m,\\,0\\le a < h}$ from below by a minimum over rational subspaces, with error $o(h+m)$ uniform in $b$. Under a compatibility condition on the linear constraints satisfied by the digits, this bound determines the leading terms of the rank and of the recurrence order in each direction.\n  We determine the least multiplicative Diophantine exponent at rank $k$ over a prescribed number field $K\\subset\\mathbb{R}$. If $[K:\\mathbb{Q}]>\\max(r,s)$, every matrix attaining the minimum in both orientations maximizes the arithmetic lower bound, which then equals $\\min\\{rh,sm,k(h+m)\\}$. The Hankel rank can be much larger. For each fixed base $b$, all sufficiently large $n$ and every $K$ of degree greater than $n$, we construct such a minimizer of size $n\\times n$ and rank $k=\\lfloor\\sqrt n\\rfloor$. On square truncations the arithmetic bound is $2kN$, whereas the Hankel rank is $\\gg_b nN$ for all sufficiently large $N$. The factor of order $\\sqrt n$ is sharp in this range."
+      }
+    ],
+    "inference": "数論的性質や代数的数の近似を扱っている点において、代数的数論との間接的な背景の共有がある。",
+    "rationale": "代数的数のディオファントス近似およびハンケル階数に関する結果であり、数論的テーマを扱うが、p進コホモロジーやモティーフなどの登録関心との直接的な接点は希薄である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "p進的な手法やL関数等への具体的な応用が示されれば関連性が高まる可能性がある。",
+    "unknowns": [
+      "証明でp進法やモティーフ的視点が使われているか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
