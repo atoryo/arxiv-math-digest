@@ -49,8 +49,104 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "2e643613190d459a81a2a40fda7a8df9",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.31656",
+          "assumptions": "p は素数であること。極大オーダーの存在に関する結果では、標数 0 の体上の weight one space が L(1) で消滅する CFT 型の単純かつ有限に強生成された頂点作用素代数、およびその分数体を剰余体とする任意のデデキント整域を仮定している。",
+          "background": "p 進ハイゼンベルク頂点作用素代数の正規化された指標写像が Serre の p 進保型形式の環 (Serre's ring of p-adic modular forms) に値を取ることが知られている。",
+          "concepts": [
+            "p 進頂点作用素代数 (p-adic vertex operator algebra)",
+            "p 進保型形式 (p-adic modular forms)",
+            "オーダー (orders)",
+            "自己双対オーダー (self-dual orders)",
+            "極大オーダー (maximal orders)"
+          ],
+          "conclusions": "奇素数 p に対して指標写像は整数的に全射であり、p=2 では像の欠損が整数構造に依存する。また、特定の自己双対オーダーに対して任意の素数で整数的主張が成り立つ。",
+          "japanese_title": "ハイゼンベルク頂点作用素代数に対する p 進指標写像の全射性",
+          "main_results": "奇素数 p に対して指標写像が整数的に全射であることを証明し、p=2 の場合には整然とした主張が成り立たないことを示してその像を正確に決定した。また、特定の自己双対オーダーに対してすべての素数で整数的な主張が成り立つことを示し、任意の CFT 型の単純かつ有限に強生成された頂点作用素代数における極大オーダーの存在を示した。",
+          "methods": "p 進保型形式の環を用いた解析、オーダーおよび頂点代数の積に関して閉じられた次数付き格子（graded lattices closed under all products of the vertex algebra）の考察、Zhu の次数付けを拡張する p 進単数の連続作用の固有ベクトル解析。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "prior_work": 1
+              },
+              "model_count": 1
+            },
+            "unused_in_summary": []
+          },
+          "question": "p 進ハイゼンベルク頂点作用素代数の正規化された指標写像の全射性およびその整数論的構造を決定すること。",
+          "results": [
+            {
+              "assumptions": [
+                "p は奇素数である"
+              ],
+              "conclusion": "指標写像は整数的に全射である。",
+              "evidence": "We prove that it is surjective for every odd prime p, and integrally so.",
+              "evidence_span": [
+                132,
+                204
+              ],
+              "methods": [
+                "p 進単数の連続作用に関する固有ベクトルの構成"
+              ],
+              "name": "奇素数における全射性",
+              "object": "正規化された指標写像 (normalized character map)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "p = 2 である"
+              ],
+              "conclusion": "整数的な主張は成り立たず、その像は正確に決定され、その欠損は整数構造に依存する。",
+              "evidence": "At p=2 the integral statement fails, and we determine the image exactly. Its defect depends on the integral structure.",
+              "evidence_span": [
+                205,
+                323
+              ],
+              "methods": [
+                "整数構造とオーダーの解析"
+              ],
+              "name": "p=2 における像の決定",
+              "object": "p=2 における指標写像の像",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "p 進頂点作用素代数の指標理論と p 進保型形式との関係を深く解明し、整数構造における全射性と欠損のメカニズムを明らかにした。",
+          "subject": "p 進ハイゼンベルク頂点作用素代数の正規化された指標写像 (normalized character map of the p-adic Heisenberg vertex operator algebra)",
+          "summary": "本論文では、p 進ハイゼンベルク頂点作用素代数の正規化された指標写像の全射性を研究している。奇素数 p に対してこの指標写像が整数的に全射であることを証明し、p=2 の場合には整数的な主張が成り立たずその像とその欠損が整数構造に依存して定まることを明らかにしている。さらに、特定の自己双対オーダーに対して任意の素数で整数的主張が成立することを示し、CFT 型の頂点作用素代数における極大オーダーの存在を証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "すべての自己双対オーダーに対して整数的主張が成り立つかどうかという問い",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "c9dab6f5f37aefcdeed0aacaf003ef270685d63e3670000e6a77228167f8d050",
+        "generated_at": "2026-12-27T03:08:07.988333+00:00",
+        "input_contract_hash": "4ba150a40b38f8fc179bb733ebc19fe331123b97bddf8569970f9079ffc279c4",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "2e643613190d459a81a2a40fda7a8df9",
+        "request_tokens": {
+          "candidates_token_count": 1081,
+          "prompt_token_count": 740,
+          "thoughts_token_count": null,
+          "total_token_count": 1821
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     },
     "2": {
       "announcements": [
