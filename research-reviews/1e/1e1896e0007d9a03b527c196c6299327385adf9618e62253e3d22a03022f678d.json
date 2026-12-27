@@ -1,7 +1,155 @@
 {
+  "arxiv_id": "2612.31660",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "1e1896e0007d9a03b527c196c6299327385adf9618e62253e3d22a03022f678d",
+  "comparison_key": "6e2c2749091b2db81b932ccfdc2a452ba0ed1e83858ea4f55ae31e89af51fdcd",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
   "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:10:50.792654+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "426cda7fbf1083fc9cb91667d17a85055b75f8e763dbc7bc44e0eb86c3405f34",
+  "issues": [],
+  "key": "2612.31660v1",
+  "legacy_input_hash": "0e839aa06c791521d36e620c8c79740e923ff50ea0177e68b5c5094cb5e1e155",
+  "legacy_key": "44337af09d0e87699f7d978ca76d2e1c5734248b6da245fcdaa3a33eead353be",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31660",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "abelian surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Visible 3-torsion in the Tate-Shafarevich group of a genus 2 Jacobian",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "c229d0c8ec774bd3984dc1bcc1141cff",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.31660",
+    "evidence_spans": [
+      {
+        "end": 202,
+        "id": 1,
+        "start": 0,
+        "text": "We give a practical method, based on Mazur's notion of visibility, and the invariant theory of trivectors, to compute non-trivial 3-torsion elements in the Tate-Shafarevich group of a genus 2 Jacobian. "
+      },
+      {
+        "end": 329,
+        "id": 2,
+        "start": 202,
+        "text": "We represent these elements as explicit torsors embedded in ${\\mathbb P}^8$ that are counterexamples to the Hasse principle.\n  "
+      },
+      {
+        "end": 704,
+        "id": 4,
+        "start": 487,
+        "text": "We give algorithms for computing the invariants, covariants and contravariants of a trivector, for putting trivectors into suitable normal forms, and for computing the group law on the corresponding abelian surfaces. "
+      }
+    ],
+    "inference": "アーベル多様体のTate-Shafarevich群やHasse原理の反例に関する研究であり、L関数や算術幾何学の深い部分と直結する。",
+    "rationale": "種2のヤコビ多様体のTate-Shafarevich群における可視的3捩れ元を計算する実用的手法とアルゴリズムを与えている。アーベル多様体や算術幾何学の中心的な対象に関する具体的な結果と計算手法が明確に述べられている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
