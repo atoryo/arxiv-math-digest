@@ -133,12 +133,66 @@
       ]
     },
     {
+      "counts": {
+        "already_sent": 0,
+        "failed": 0,
+        "selected": 0,
+        "summary_complete": 0,
+        "summary_failed": 0
+      },
+      "data_commit": "d3b6548a4777d3689ee98350a7124b0a531ef770",
       "day": "2026-12-27",
+      "delivery": {},
+      "delivery_pending": 0,
+      "evaluation_requests": 0,
+      "exit_code": 0,
+      "failures": 0,
+      "notice": "sent",
+      "notice_preview": "数学ダイジェスト運用状況　2026-12-27（JST）\n選出 0 件・要約完了 0 件・配信済み 0 件\n観測に欠測・遅延あり\n観測後のメタデータ補完・一覧照合が未完了",
+      "observation": {
+        "closed": true,
+        "metadata": {
+          "attempted": 868,
+          "failure_count": 100,
+          "incomplete_runs": 2,
+          "succeeded": 768
+        },
+        "successful_observations": 27,
+        "warnings": [
+          "observation_gap"
+        ]
+      },
+      "observed": 0,
+      "outcome": "partial",
+      "outstanding": [],
       "phase": "publish",
+      "planned_evaluation_requests": 0,
+      "primary_changed": [],
+      "primary_passed": 0,
+      "recovery_work": {},
+      "retryable": false,
+      "reused_evaluations": 0,
+      "review_outstanding": {},
+      "review_status": {},
+      "review_stop": "plan",
+      "route_carryover": [],
       "run_id": "c1c3256523ee43279c4e13d0a828a51d",
-      "signals": [],
+      "screened": 0,
+      "selection_holds": {},
+      "selections": [],
+      "shared_budget": {
+        "available_for_review": 380,
+        "pacific_day": "2026-12-26",
+        "remaining": 400,
+        "reservations": 0,
+        "summary_headroom": 20
+      },
+      "signals": [
+        "observation_gap",
+        "observation_incomplete"
+      ],
       "started": "2026-12-27T00:39:02.934634+00:00",
-      "status": "started",
+      "status": "finished",
       "summary_requests": 0,
       "summary_stops": [],
       "window": [
@@ -149,6 +203,8 @@
   ],
   "day": "2026-12-27",
   "prepared": [],
+  "published": true,
+  "retryable": false,
   "schema_version": 1,
   "selection_holds": {},
   "selections": []
