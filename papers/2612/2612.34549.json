@@ -47,8 +47,182 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "85d874ffd7ad43cb87553b4b579b8391",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.34549",
+          "assumptions": "環は可換ネーター環である。巡回核を持つ全射の族に関する適切な仮定、奇素数 $p$ と通常の $\\mu=0$ 仮定、$\\mu_p\\subseteq K$ の場合の分岐仮定を置く。",
+          "background": null,
+          "concepts": [
+            "Fitting ideals",
+            "Coates--Sinnott conjecture",
+            "Iwasawa algebra",
+            "Selmer module",
+            "ray class groups"
+          ],
+          "conclusions": "初期フィッティングイデアルの一致はすべての高次インデックスにおける対応する一致を意味する。また、代数的高次コーツ・シノット予想の導出や、類群の高次フィッティングイデアルを ray class groups の和として表すことに成功した。",
+          "japanese_title": "高次フィッティングイデアルに対する和公式とその数論的応用",
+          "main_results": "可換ネーター環上の高次フィッティングイデアルに対する和公式を証明し、全実代数体のアーベルCM拡大に対する代数的高次コーツ・シノット予想を導出し、大域関数体のアーベル拡大に対する類似の公式および補助素数の評価を得た。",
+          "methods": "岩沢代数上のテイト捻りと降下（co-descent）の適用、 Atsuta と Kataoka の定理の利用。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 474
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$\\mu=0$",
+                "offset": 498
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$n\\geq2$",
+                "offset": 613
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\mu$",
+                "offset": 712
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$n\\geq2$",
+                "offset": 895
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$K/F$",
+                "offset": 1012
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 1117
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 1144
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$\\mu_p\\subseteq K$",
+                "offset": 1189
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "可換ネーター環上での高次フィッティングイデアルに対する和公式の証明および、岩沢代数上でのテイト捻りと降下を用いた代数的高次コーツ・シノット予想の導出、ならびにグローバル関数体の場合や類群の高次フィッティングイデアルの記述。",
+          "results": [
+            {
+              "assumptions": [
+                "巡回核を持つ全射の族に関する適切な仮定"
+              ],
+              "conclusion": "初期フィッティングイデアルの一致は、対応する高次インデックスすべてにおける一致を意味する。",
+              "evidence": "We prove a sum formula for higher Fitting ideals over a commutative Noetherian ring. Under suitable hypotheses on a family of surjections with cyclic kernels, an equality of initial Fitting ideals implies the corresponding equality at every higher index.",
+              "evidence_span": [
+                0,
+                254
+              ],
+              "methods": [],
+              "name": "高次フィッティングイデアルの和公式",
+              "object": "可換ネーター環上の高次フィッティングイデアル",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "固定された奇素数 $p$",
+                "通常の $\\mu=0$ 仮定"
+              ],
+              "conclusion": "円分タワーのすべての層、すべての捻り $n\\geq2$、すべてのフィッティングインデックスに対し、1つの有限個の補助素数が十分である。また $\\mu$ なしでのセルマー加群の類似も証明した。",
+              "evidence": "For abelian CM-extensions of totally real number fields, we apply this result over the Iwasawa algebra and deduce the algebraic higher Coates--Sinnott conjecture by Tate twisting and co-descent. For a fixed odd prime $p$ and under the usual $\\mu=0$ hypothesis, one finite set of auxiliary primes suffices for all layers of the cyclotomic tower, all twists $n\\geq2$ and all Fitting indices. We also prove a Selmer module analogue without the hypothesis on $\\mu$.",
+              "evidence_span": [
+                257,
+                718
+              ],
+              "methods": [
+                "Tate twisting and co-descent"
+              ],
+              "name": "代数的高次コーツ・シノット予想の導出",
+              "object": "全実代数体のアーベルCM拡大に対する岩沢代数上の加群",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "類似の公式を証明し、すべての $n\\geq2$、すべてのフィッティングインデックス、および標的を除くすべての係数素数に対して同時に十分である最小の補助素数の数を決定した。",
+              "evidence": "For finite abelian extensions of global function fields we prove the analogous formula and determine the least number of auxiliary primes that suffice simultaneously for all $n\\geq2$, all Fitting indices and all coefficient primes away from the characteristic.",
+              "evidence_span": [
+                721,
+                981
+              ],
+              "methods": [],
+              "name": "大域関数体における類似公式",
+              "object": "大域関数体の有限アーベル拡大",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$\\mu_p\\subseteq K$ の場合に分岐仮定を課す"
+              ],
+              "conclusion": "$K$ の $p$-primary class group のマイナス部分の高次フィッティングイデアルを ray class groups のそれらの和として表現する。インデックスゼロでは Atsuta と Kataoka の定理を用いて明示的公式を得る。",
+              "evidence": "For an abelian CM-extension $K/F$ of a totally real number field, we also express the higher Fitting ideals of the minus part of the $p$-primary class group of $K$ as sums of those of ray class groups. If $\\mu_p\\subseteq K$, we impose a ramification hypothesis. At index zero we obtain an explicit formula by applying the theorem of Atsuta and Kataoka.",
+              "evidence_span": [
+                984,
+                1336
+              ],
+              "methods": [
+                "applying the theorem of Atsuta and Kataoka"
+              ],
+              "name": "マイナス部分のクラス群の高次フィッティングイデアルの和としての表現",
+              "object": "全実代数体のアーベルCM拡大 $K/F$ の $p$ 冪クラス群のマイナス部分",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "可換ネーター環上の高次フィッティングイデアルと数論的応用",
+          "summary": "可換ネーター環上の高次フィッティングイデアルに対する和公式を証明し、全実代数体のアーベルCM拡大に対して岩沢代数上で代数的高次コーツ・シノット予想を導出し、大域関数体における類似の公式や類群の高次フィッティングイデアルの表示を得ている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "bbccc5252b3c69bd4e57d07f4682deb9be73f369be5b4aea2bd2a87f3a668ad5",
+        "generated_at": "2026-12-27T03:07:34.261606+00:00",
+        "input_contract_hash": "c281cd5cf5732b4ff97006a55937727d70ca741a4681f49799d86d660b804077",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "85d874ffd7ad43cb87553b4b579b8391",
+        "request_tokens": {
+          "candidates_token_count": 1624,
+          "prompt_token_count": 1025,
+          "thoughts_token_count": null,
+          "total_token_count": 2649
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
