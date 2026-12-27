@@ -47,8 +47,91 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "4f5f2662e3cc4e2cbe70cf11278ba380",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.31660",
+          "assumptions": null,
+          "background": "Mazurの可視性の概念や三元ベクトルの不変式論に基づく",
+          "concepts": [
+            "テイト・シャファレヴィッチ群",
+            "種数2のヤコビ多様体",
+            "可視性",
+            "三元ベクトル",
+            "不変式論"
+          ],
+          "conclusions": null,
+          "japanese_title": "種数2のヤコビ多様体のテイト・シャファレヴィッチ群における可視な3ねじれ元",
+          "main_results": "種数2のヤコビ多様体のテイト・シャファレヴィッチ群における非自明な3ねじれ元を計算する実際的な方法を与えた。これらの元をハッセ原理の反例となる ${\\mathbb P}^8$ 内に埋め込まれた明示的なトソルとして表現した。",
+          "methods": "Mazurの可視性の概念、三元ベクトルの不変式論、初等射影幾何学",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "${\\mathbb P}^8$",
+                "offset": 262
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "種数2のヤコビ多様体のテイト・シャファレヴィッチ群における非自明な3ねじれ元を計算する方法を与えること",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "非自明な3ねじれ元を ${\\mathbb P}^8$ 内に埋め込まれたハッセ原理の反例である明示的なトソルとして表現する実際的な方法を与えた。",
+              "evidence": "We give a practical method, based on Mazur's notion of visibility, and the invariant theory of trivectors, to compute non-trivial 3-torsion elements in the Tate-Shafarevich group of a genus 2 Jacobian. We represent these elements as explicit torsors embedded in ${\\mathbb P}^8$ that are counterexamples to the Hasse principle.",
+              "evidence_span": [
+                0,
+                326
+              ],
+              "methods": [
+                "Mazurの可視性の概念",
+                "三元ベクトルの不変式論"
+              ],
+              "name": "3ねじれ元の計算方法",
+              "object": "種数2のヤコビ多様体のテイト・シャファレヴィッチ群における非自明な3ねじれ元",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "種数2のヤコビ多様体のテイト・シャファレヴィッチ群における非自明な3ねじれ元",
+          "summary": "本論文では、Mazurの可視性の概念と三元ベクトルの不変式論に基づき、種数2のヤコビ多様体のテイト・シャファレヴィッチ群における非自明な3ねじれ元を計算する実際的な手法を提案している。これらはハッセ原理の反例となる ${\\mathbb P}^8$ 内に埋め込まれた明示的なトソルとして表現される。また、初等射影幾何学を用いた三元ベクトルの理論の構築、不変式・共変式・反変式の計算アルゴリズム、標準形への変形手法、対応するアーベル曲面上の群律の計算アルゴリズムを与え、三元ベクトルの極小化に関する定理を証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "eeb86428f17f31c648f48a3e715c40580d1c9a590162d2f34fc65a51d162b8c7",
+        "generated_at": "2026-12-27T03:06:43.879842+00:00",
+        "input_contract_hash": "e2adc60a1a56fe7d19608998a79aee8b94ed2c1a783fdd468686f2695ab51814",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "4f5f2662e3cc4e2cbe70cf11278ba380",
+        "request_tokens": {
+          "candidates_token_count": 829,
+          "prompt_token_count": 710,
+          "thoughts_token_count": null,
+          "total_token_count": 1539
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
