@@ -47,8 +47,99 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "b71ce080995a491bbcc02ad549c3c7c7",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.33890",
+          "assumptions": null,
+          "background": "オルロフの予想 (conjecture of Orlov)",
+          "concepts": [
+            "Fourier--Mukai equivalence",
+            "smooth projective varieties",
+            "line bundles",
+            "Mukai vector",
+            "rational Chow motives"
+          ],
+          "conclusions": "この予想は曲面に対して成立し、次元3以上の多様体に対しては成立しない",
+          "japanese_title": "オルロフの予想について",
+          "main_results": "この予想が曲面に対して成り立つことの証明、および次元が3以上のすべての次元に対する反例の構成",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "スムーズ射影多様体間の任意のフーリエ・向井同値について、2つの因子の直線束で核をねじった後、その向井ベクトルの中心成分が有理チョウ・モティーフの同型を誘導するかどうか",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "オルロフの予想が曲面に対して成り立つ",
+              "evidence": "We prove that this conjecture holds for surfaces",
+              "evidence_span": [
+                257,
+                305
+              ],
+              "methods": [],
+              "name": "曲面に対するオルロフの予想の証明",
+              "object": "曲面 (surfaces)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "次元が3以上のすべての次元に対して反例を構成した",
+              "evidence": "and construct a counterexample for every dimension at least three.",
+              "evidence_span": [
+                306,
+                372
+              ],
+              "methods": [],
+              "name": "次元3以上における反例の構成",
+              "object": "次元が3以上の多様体 (every dimension at least three)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "スムーズ射影多様体間のフーリエ・向井同値 (Fourier--Mukai equivalence between smooth projective varieties) と有理チョウ・モティーフ (rational Chow motives)",
+          "summary": "本研究では、スムーズ射影多様体間のフーリエ・向井同値に関するオルロフの予想を取り上げ、この予想が曲面に対して成立することを証明するとともに、次元が3以上のすべての次元に対して反例を構成した。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "72e0862d5e5a7b3072a1a5fdd8e7abbc1acf8614aae013c1285e3590c03d9e73",
+        "generated_at": "2026-12-27T03:07:16.696454+00:00",
+        "input_contract_hash": "4574507520a90fa9754d0571c7cff8106f43111fb9186759103c5b6d97e92c33",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "b71ce080995a491bbcc02ad549c3c7c7",
+        "request_tokens": {
+          "candidates_token_count": 595,
+          "prompt_token_count": 571,
+          "thoughts_token_count": null,
+          "total_token_count": 1166
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
