@@ -45,8 +45,168 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "d5a13e75c6eb44f58e7a4835a060e8f1",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.31454",
+          "assumptions": "グロタンディークのレフシェッツ標準予想 $B$、余階数 $1$ における一般化ホッジ予想、およびヴォエヴォドスキーの冪零予想を仮定する。",
+          "background": null,
+          "concepts": [
+            "Grothendieck's Lefschetz Standard Conjecture",
+            "Generalized Hodge Conjecture",
+            "Voevodsky's Nilpotence Conjecture",
+            "Balancing Conjecture",
+            "Markman's theorem",
+            "CM abelian varieties",
+            "Borcea--Voisin Calabi--Yau threefolds"
+          ],
+          "conclusions": "これらにより、$H^0(X, \\Omega_X^q) = 0$ （$q > w$）による重み $\\le w$ の均衡多様体の均衡予想が導かれる。",
+          "japanese_title": "レフシェッツ標準予想による均衡多様体",
+          "main_results": "グロタンディークのレフシェッツ標準予想、余階数 1 の一般化ホッジ予想、ヴォエヴォドスキーの冪零予想が、補助的積に関するすべての古典的ホッジ予想の仮定を取り除いた上で、q > w なる q に対し $H^0(X, \\Omega_X^q) = 0$ によって重み $\\le w$ の均衡多様体を特徴付ける均衡予想を含意することを示した。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$B$",
+                "offset": 58
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$1$",
+                "offset": 108
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\le w$",
+                "offset": 226
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$H^0(X, \\Omega_X^q) = 0$",
+                "offset": 237
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$q > w$",
+                "offset": 266
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$p_G$",
+                "offset": 594
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$0$",
+                "offset": 696
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$b_3 > 0$",
+                "offset": 819
+              }
+            },
+            "unknowns": {
+              "added": {
+                "methods": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "グロタンディークのレフシェッツ標準予想、余階数 1 における一般化ホッジ予想、およびヴォエヴォドスキーの冪零予想から均衡予想が従うか",
+          "results": [
+            {
+              "assumptions": [
+                "グロタンディークのレフシェッツ標準予想 $B$",
+                "余階数 $1$ における一般化ホッジ予想",
+                "ヴォエヴォドスキーの冪零予想"
+              ],
+              "conclusion": "$H^0(X, \\Omega_X^q) = 0$ （$q > w$）による重み $\\le w$ の均衡多様体の均衡予想が成り立つ。",
+              "evidence": "We show that Grothendieck's Lefschetz Standard Conjecture~$B$, the Generalized Hodge Conjecture in coniveau~$1$, and Voevodsky's Nilpotence Conjecture imply the Balancing Conjecture characterizing balanced varieties of weight $\\le w$ by $H^0(X, \\Omega_X^q) = 0$ for $q > w$, removing all classical Hodge Conjecture hypotheses on auxiliary products.",
+              "evidence_span": [
+                0,
+                348
+              ],
+              "methods": [],
+              "name": "均衡予想の導出",
+              "object": "均衡多様体 (balanced varieties)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": [
+                "補助的積に関するすべての古典的ホッジ予想の仮定"
+              ]
+            },
+            {
+              "assumptions": [
+                "平均化射影作用素 $p_G$ に関する操作"
+              ],
+              "conclusion": "これらすべての有限商に対して均衡予想が確立される。",
+              "evidence": "As applications, we establish the Balancing Conjecture for all finite quotients of complex abelian threefolds (via Markman's theorem) and of stably nondegenerate abelian varieties of Albert type~I or~II, and---working on the averaging projector $p_G$---for all finite quotients of CM abelian varieties in every dimension.",
+              "evidence_span": [
+                349,
+                670
+              ],
+              "methods": [
+                "マークマンの定理 (Markman's theorem) の利用",
+                "平均化射影作用素 $p_G$ の活用"
+              ],
+              "name": "有限商およびCMアーベル多様体への応用",
+              "object": "複素アーベル 3 次元のすべての有限商、アルベルト型 I または II の安定非縮退アーベル多様体の有限商、あらゆる次元の CM アーベル多様体のすべての有限商",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$b_3 > 0$"
+              ],
+              "conclusion": "重み $0$ の均衡が証明される。",
+              "evidence": "Finally, we prove weight-$0$ balancing for an infinite family of resolutions of anti-symplectic Borcea--Voisin Calabi--Yau threefold quotients with $b_3 > 0$.",
+              "evidence_span": [
+                671,
+                829
+              ],
+              "methods": [],
+              "name": "ボルケア・ヴォワザン カラビ・ヤウ多様体の特異点解消",
+              "object": "反シンプレクティックなボルケア・ヴォワザン カラビ・ヤウ 3 次元多様体商の特異点の無限族の解消",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "補助的積に関するすべての古典的ホッジ予想の仮定を取り除いた点に意義がある。",
+          "subject": "多様体の均衡予想 (Balancing Conjecture) とその応用",
+          "summary": "本論文では、レフシェッツ標準予想、余階数 1 の一般化ホッジ予想、およびヴォエヴォドスキーの冪零予想が、補助的積に関する古典的ホッジ予想の仮定なしに、重み付き多様体の均衡予想を導くことを示している。応用として、複素アーベル 3 次元多様体の有限商やアルベルト型アーベル多様体の有限商、CM アーベル多様体の有限商に対して均衡予想を確立し、さらに反シンプレクティックなボルケア・ヴォワザン カラビ・ヤウ 3 次元多様体商の無限族の特異点解消に対して重み 0 の均衡を証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "956d865d335880ebf4382a809a493ce4c03a6c573fcd29dffa5addfc60be5d42",
+        "generated_at": "2026-12-27T03:06:27.844701+00:00",
+        "input_contract_hash": "8102d7fe4879873c9d746b51308ea24f1422c5d5ac38aa0d3569da765cf11e7e",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "d5a13e75c6eb44f58e7a4835a060e8f1",
+        "request_tokens": {
+          "candidates_token_count": 1458,
+          "prompt_token_count": 898,
+          "thoughts_token_count": null,
+          "total_token_count": 2356
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     },
     "2": {
       "announcements": [
