@@ -1,0 +1,181 @@
+{
+  "arxiv_id": "2612.35366",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "f6f19e3e29c7f26510b0e32a1c1fa7c2d0bd665689ec13027bb4f2c40ae4ec38",
+  "comparison_key": "323849bab733d38e135a1f5e7f41e8a17faeca07308e403e10557593280e2815",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:08:57.447697+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "8f925703435e3f0536298d8f2d8effb70e3c32e36f9211220a7d0d5987fad765",
+  "issues": [],
+  "key": "2612.35366v1",
+  "legacy_input_hash": "f2cc9fdb8a73a039ef183b9d032ed1e17aa12a1b8bc028606249ba3984b936dd",
+  "legacy_key": "33ba2ca25ff9d9f44c90656747cf5acad03b6654f078baf3a19ca13c92d8521a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35366",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory",
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "On Tate--Shafarevich groups of one-dimensional families of semi-abelian varieties over global function fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "64494a2ce5174548b9feb43c933a6e3d",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.35366",
+    "evidence_spans": [
+      {
+        "end": 125,
+        "id": 1,
+        "start": 0,
+        "text": "Let $C$ be a smooth geometrically integral curve over a global function field $k$ of characteristic $p>0$, and let $K=k(C)$. "
+      },
+      {
+        "end": 428,
+        "id": 3,
+        "start": 251,
+        "text": "Under suitable hypotheses, we prove their finiteness for constant semi-abelian varieties, extending results of Harari and Szamuely over number fields to global function fields. "
+      },
+      {
+        "end": 568,
+        "id": 4,
+        "start": 428,
+        "text": "In the abelian case, our results include the $p$-primary torsion and extend the prime-to-$p$ finiteness theorem of Sa\\\"{\\i}di and Tamagawa. "
+      },
+      {
+        "end": 715,
+        "id": 5,
+        "start": 568,
+        "text": "Finally, we exhibit a constant smooth connected wound unipotent group with an infinite Tate--Shafarevich group over a supersingular elliptic curve."
+      }
+    ],
+    "inference": "大域関数体におけるテイト・シャファレビッチ群や$p$局所不分岐性などの研究は、エタールコホモロジーやガロア表現の理論と深く結びついている。",
+    "rationale": "グローバル関数体上の半アーベル多様体のテイト・シャファレビッチ群を研究し、有限性定理などを証明している。アーベル多様体や関数体上の算術幾何学に直結する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

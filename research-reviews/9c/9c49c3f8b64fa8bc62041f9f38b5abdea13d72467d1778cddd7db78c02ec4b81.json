@@ -1,7 +1,177 @@
 {
+  "arxiv_id": "2612.35087",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "9c49c3f8b64fa8bc62041f9f38b5abdea13d72467d1778cddd7db78c02ec4b81",
+  "comparison_key": "dbe1ddfc724123ec0130b2389b3731e55cef087191a192b9340416e42db58001",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
   "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:08:57.447697+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "359b13a3594ad191508cacd52dd865edd7e7d47f74e7e6dc2ab31219ca50ffc7",
+  "issues": [],
+  "key": "2612.35087v1",
+  "legacy_input_hash": "ac98f330b046ad1ec8e12aec7ac47038ac0d0512d149c5e301c41a4706e12363",
+  "legacy_key": "2e8c3c7ae3b1eb1ef4a51029d854f3adfd0cb5cde3c7d21d2d033d1b9529a449",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35087",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian variety"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "title",
+        "points": 80,
+        "terms": [
+          "galois representations"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representation"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations",
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "An open image theorem for arboreal Galois representations attached to abelian varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "64494a2ce5174548b9feb43c933a6e3d",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.35087",
+    "evidence_spans": [
+      {
+        "end": 169,
+        "id": 1,
+        "start": 0,
+        "text": "This paper provides a study of the arithmetic dynamics of the multiplication by a prime map on an abelian variety over a finitely generated field $K$ over $\\mathbb{Q}$. "
+      },
+      {
+        "end": 465,
+        "id": 2,
+        "start": 169,
+        "text": "We show that the image of the arboreal Galois representation attached to an abelian variety $A$ over $K$ with a $K$-rational point $b$ is as large as possible, meaning having finite index in the arithmetic iterated monodromy group, if and only if the forward orbit of $b$ is Zariski dense in $A$."
+      }
+    ],
+    "inference": "アーベル多様体のガロア表現の画像や力学系に関する結果であり、代数的整数論や算術幾何学の周辺に寄与する。",
+    "rationale": "アーベル多様体上の算術力学系と、それに関連する木状ガロア表現（arboreal Galois representations）の像の大規模性についての成果を扱っており、算術幾何学やガロア表現に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
