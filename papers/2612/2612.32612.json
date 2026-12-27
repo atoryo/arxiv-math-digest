@@ -45,8 +45,178 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "d6e1837c949b40a58fc0c0263de3cb33",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.32612",
+          "assumptions": null,
+          "background": "ラマヌジャンのシグネチャ3の楕円関数に関連する楕円モーメントは、超幾何級数やウェイト4のCMモジュラー形式の臨界値と接続を持つ。",
+          "concepts": [
+            "elliptic moments",
+            "Ramanujan's signature-three elliptic function",
+            "hypergeometric series",
+            "critical values",
+            "weight-four CM modular form",
+            "Fourier--Legendre expansions",
+            "supercongruences"
+          ],
+          "conclusions": null,
+          "japanese_title": "ラマヌジャンの楕円関数のモーメントと超合同式 I",
+          "main_results": "Fourier--Legendre 展開を用いた超幾何表現の導出と、素数に対する超合同式の証明、および2つの超幾何切断の間の有限な比較による算術的対応関係の解明。",
+          "methods": "Fourier--Legendre expansions、terminating Dougall deformation、Lagrange interpolation",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$g(\\tau)=\\eta(3\\tau)^8$",
+                "offset": 192
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "${}_7F_6(1)$",
+                "offset": 350
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "${}_5F_4(1)$",
+                "offset": 367
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$V_p$",
+                "offset": 387
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$S_p$",
+                "offset": 397
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 428
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$p\\geq7$",
+                "offset": 481
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$p^2V_p\\equiv pS_p\\equiv a_p(g)\\pmod{p^3}$",
+                "offset": 491
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$a_p(g)$",
+                "offset": 541
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 557
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$g$",
+                "offset": 587
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 862
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$p^3$",
+                "offset": 973
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_009]]",
+              "[[MATH_TOKEN_1_010]]",
+              "[[MATH_TOKEN_1_011]]",
+              "[[MATH_TOKEN_1_012]]",
+              "[[MATH_TOKEN_1_013]]"
+            ]
+          },
+          "question": "楕円モーメントと超幾何級数、モジュラー形式の臨界値との間の関係をどのように表現し、その超合同式を証明するか。",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "types ${}_7F_6(1)$ and ${}_5F_4(1)$ の2つの非常によく整えられた超幾何表現 (very-well-poised hypergeometric representations) を得る。",
+              "evidence": "Using Fourier--Legendre expansions, we obtain two very-well-poised hypergeometric representations of these critical values, of types ${}_7F_6(1)$ and ${}_5F_4(1)$.",
+              "evidence_span": [
+                217,
+                380
+              ],
+              "methods": [
+                "Fourier--Legendre expansions"
+              ],
+              "name": "超幾何表現の導出",
+              "object": "critical values of the weight-four CM modular form $g(\\tau)=\\eta(3\\tau)^8$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$p\\geq7$"
+              ],
+              "conclusion": "$p^2V_p\\equiv pS_p\\equiv a_p(g)\\pmod{p^3}$ が成り立つ。",
+              "evidence": "We prove that, for every prime $p\\geq7$, $p^2V_p\\equiv pS_p\\equiv a_p(g)\\pmod{p^3}$, where $a_p(g)$ is the $p$-th Fourier coefficient of $g$.",
+              "evidence_span": [
+                450,
+                591
+              ],
+              "methods": [
+                "a common terminating Dougall deformation of the two truncations",
+                "Lagrange interpolation of their denominator-cleared polynomials"
+              ],
+              "name": "超合同式の証明",
+              "object": "$V_p$ and $S_p$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "2つの超幾何切断の間の有限な比較により、それらに付随する楕円モーメントを結ぶ恒等式の算術的対応が明らかになる。",
+          "subject": "ラマヌジャンのシグネチャ3の楕円関数に関連する楕円モーメント、超気格的級数、ウェイト4のCMモジュラー形式の臨界値",
+          "summary": "本論文では、ラマヌジャンのシグネチャ3の楕円関数に関連する楕円モーメントと、超幾何級数およびウェイト4のCMモジュラー形式 $g(\\tau)=\\eta(3\\tau)^8$ の臨界値との接続を研究している。Fourier--Legendre 展開を用いて、これら臨界値の type ${}_7F_6(1)$ および ${}_5F_4(1)$ の2つの非常によく整えられた超幾何表現を導出する。さらに、対応する $p$ 項の切断 $V_p$ と $S_p$ について、$p\\geq7$ なるすべての素数に対して $p^2V_p\\equiv pS_p\\equiv a_p(g)\\pmod{p^3}$ が成り立つことを証明する。証明には、2つの切断に共通する終端 Dougall 変形 (terminating Dougall deformation) と、分母を払った多項式のラグランジュ補間が用いられる。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "f44123cc843941cc5bd007ad75b5ec7c5ec64140d06eae08eec5eacd9c24489f",
+        "generated_at": "2026-12-27T03:07:00.473015+00:00",
+        "input_contract_hash": "c51fb3298612d867a27c9d36df5211f7d095dcd899b46488f4add6e57dbf0b6e",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "d6e1837c949b40a58fc0c0263de3cb33",
+        "request_tokens": {
+          "candidates_token_count": 1103,
+          "prompt_token_count": 1110,
+          "thoughts_token_count": null,
+          "total_token_count": 2213
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
