@@ -1,0 +1,93 @@
+{
+  "arxiv_id": "2612.34627",
+  "attempts": 1,
+  "attributed": true,
+  "cache_key": "02efd8d314d214670d36055ea5faf5307c26756d008cdf30cf67710c16bd9093",
+  "comparison_key": "a6645aebf7c3fceb945f7755b68b66638f8eee33922f01a5a8270d781d48d581",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:10:17.476830+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "318b38f6496a29f4620a7dccca6b08cd953f785994ea440d5a9a724061f96ae8",
+  "issues": [
+    {
+      "characters": 166,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.34627v1",
+  "legacy_input_hash": "4e619e72d243b16233d050fada234b22e444fc5386bfe1278c8bced9fd9cc164",
+  "legacy_key": "613d3e37553b9ca4f8e71115edb12f3e8c17fa6802d90bc08f2065e7d86b6d79",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.34627",
+    "categories": [
+      "math.AG",
+      "math.AT",
+      "math.CO",
+      "math.DG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Topology of the moduli spaces $M_{\\ell}(S^n)$ and $\\overline{M}_{\\ell}(S^n)$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "5b9b00d8fbd34bf4a99382d9f3877ce9",
+  "result": null,
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
