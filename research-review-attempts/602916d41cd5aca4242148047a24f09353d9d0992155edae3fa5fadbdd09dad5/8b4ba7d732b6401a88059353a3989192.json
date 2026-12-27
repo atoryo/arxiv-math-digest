@@ -1,0 +1,152 @@
+{
+  "arxiv_id": "2612.35394",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "602916d41cd5aca4242148047a24f09353d9d0992155edae3fa5fadbdd09dad5",
+  "comparison_key": "ba247e17b922ae4047edfb934c6f4022502970988b439b02db938fc216640bce",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:13:16.357271+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "9d21580700ba55b47e0291decfc19ef2390d2e4ebdafd93ae66c584feac1c20f",
+  "issues": [],
+  "key": "2612.35394v1",
+  "legacy_input_hash": "fa1a29c6c5ae6aa56d3ea4b39326fcf76ceefe75054f42c07d39c5b3b5a617b7",
+  "legacy_key": "266ea34cbc5ea7ebf2bdf72c848619ca2e2d0aa2e5066c12b3e01711a5af5fd1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35394",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Fourier-Mukai Realizations of Walls on Twisted Surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "8b4ba7d732b6401a88059353a3989192",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.35394",
+    "evidence_spans": [
+      {
+        "end": 300,
+        "id": 2,
+        "start": 190,
+        "text": "We study moduli spaces of Bridgeland semistable objects on an actual $v$-wall in the distinguished component. "
+      },
+      {
+        "end": 554,
+        "id": 3,
+        "start": 300,
+        "text": "At a generic point of the wall, after an arbitrarily small deformation along it, a Fourier--Mukai equivalence followed by a shift identifies the moduli stack of fixed phase, whenever nonempty, with one on the vertical wall of a possibly twisted surface. "
+      },
+      {
+        "end": 784,
+        "id": 5,
+        "start": 643,
+        "text": "The closed points of the good moduli space correspond to Uhlenbeck equivalence classes of slope-semistable twisted sheaves on the partner.\n  "
+      }
+    ],
+    "inference": "フーリエ・向井変換を通じたモジュライ空間の同型対応は、代数多様体の派生圏や幾何学的構造の理解を深める。",
+    "rationale": "曲面上のねじれ層やブリッジランド安定対象のモジュライ空間、フーリエ・向井変換を扱っており、代数幾何学の範囲に含まれる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "ブラウアー類とモティーフ的分解への影響"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
