@@ -459,6 +459,41 @@
     },
     "7631bc871828498798d7b7715a532075": {
       "day": "2026-12-26",
+      "diagnostic": {
+        "finish_reason": "STOP",
+        "issues": [],
+        "outcomes": {
+          "2612.34964v1": {
+            "attributed": false,
+            "issues": [],
+            "reason": null,
+            "regenerated": false,
+            "status": "evaluated"
+          },
+          "2612.35143v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "code": "schema_validation",
+                "path": [
+                  "papers",
+                  1,
+                  "roles",
+                  0,
+                  "interest"
+                ]
+              }
+            ],
+            "reason": "schema_validation",
+            "regenerated": false,
+            "status": "failed"
+          }
+        },
+        "reason": "partial_validation",
+        "request_id": "7631bc871828498798d7b7715a532075",
+        "retry_of": null
+      },
+      "finished_at": "2026-12-27T03:12:44.683476+00:00",
       "ids": [
         "2612.34964v1",
         "2612.35143v1"
@@ -466,10 +501,17 @@
       "manual_from": {},
       "mode": "research_review",
       "model": "gemini-3.5-flash-lite",
+      "reason": "partial_validation",
       "reserved_input": 12740,
       "retry_of": null,
-      "status": "reserved",
-      "timestamp": 1798341160.723979
+      "status": "partial",
+      "timestamp": 1798341160.723979,
+      "tokens": {
+        "candidates_token_count": 775,
+        "prompt_token_count": 2647,
+        "thoughts_token_count": null,
+        "total_token_count": 3422
+      }
     },
     "7e312b6fc4f74afc8967f48c8cbcae36": {
       "day": "2026-12-26",

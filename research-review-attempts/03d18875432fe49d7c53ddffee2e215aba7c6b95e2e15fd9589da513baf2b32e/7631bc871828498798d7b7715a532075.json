@@ -1,0 +1,93 @@
+{
+  "arxiv_id": "2612.35143",
+  "attempts": 1,
+  "attributed": true,
+  "cache_key": "03d18875432fe49d7c53ddffee2e215aba7c6b95e2e15fd9589da513baf2b32e",
+  "comparison_key": "10da4044e2e0ed8a714873dbf93c2f1d5ca99414944e356df321537a15bc8fa5",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:12:44.683476+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "e4614229ef7517a77d0e3a669c231ef3fa06c70387b396fe7252092e810e2fef",
+  "issues": [
+    {
+      "code": "schema_validation",
+      "path": [
+        "papers",
+        1,
+        "roles",
+        0,
+        "interest"
+      ]
+    }
+  ],
+  "key": "2612.35143v1",
+  "legacy_input_hash": "9399a469e73ef70844ef40cb8b268a75e4b1970978b11cc723391d2aa4945cd9",
+  "legacy_key": "89c5c94d6139a7e47def8026cba85be40d44e973f4ca4c4191fd8cda38373b0a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35143",
+    "categories": [
+      "math.AG",
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Les contributions unipotentes dans la formule des traces d'Arthur",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "schema_validation",
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "7631bc871828498798d7b7715a532075",
+  "result": null,
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
