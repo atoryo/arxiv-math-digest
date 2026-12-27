@@ -1,0 +1,153 @@
+{
+  "arxiv_id": "2612.33007",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "86f6450ed124e5c1fbd4205bb41e9409d8f5fd40704853c58d0c911d3ad11714",
+  "comparison_key": "9d9dc81e7642baa436aff6a646d947ea1f29858481a327c909b614ae28332ba0",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
+  "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:09:28.942470+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "a355a6af0fe363500a6cf452f686235b7ec008fae6137daecc420f1f386d43b5",
+  "issues": [],
+  "key": "2612.33007v1",
+  "legacy_input_hash": "520e2bcbdc90534559bf35af29b2386fbd1c164e08e9b0b4c270d834072f6813",
+  "legacy_key": "8270c44e922fcc81dd3e65c159bb320999e0f9a745135ff796617926e0a84d8a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33007",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "A General Lambert-type series for number fields and it's Applications",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "6529524434b74d1dba9cc137075949e5",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.33007",
+    "evidence_spans": [
+      {
+        "end": 211,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we define an analogue Lambert series for a general number field $\\k$, which encompasses several important applications, including the Ramanujan-type transformation formula for $\\zeta_\\k^2(2m+1)$. "
+      },
+      {
+        "end": 413,
+        "id": 2,
+        "start": 211,
+        "text": "Moreover, this study shows how these formulas lead us to closed-form results for several infinite series involving the non-trivial zeros of the Dedekind zeta function for a particular number field $\\k$."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数的整数論における数体のデデキント・ゼータ関数の特殊値や零点に関するランベルト級数論を扱っている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

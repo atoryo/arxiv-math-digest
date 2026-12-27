@@ -1,7 +1,158 @@
 {
+  "arxiv_id": "2612.33992",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "8d53b64a43aff3fdcd30488c29a12f7b0564b6cc3f5967e60366917053bac682",
+  "comparison_key": "f33e793b9d4b87dc9648a173638d43987fa38ee52e1188375d2abc2a4b83faf1",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
   "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:09:28.942470+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "2f783400f226e5e0dd5e1369d1446a1d7b658326f8c6085b0a0433b483f452a2",
+  "issues": [],
+  "key": "2612.33992v1",
+  "legacy_input_hash": "6105c18f525ba9876887372b2e27c935a92fe6b63b9e7e214d5f9ec93eeb1ead",
+  "legacy_key": "c0be4797050e9f422f28181cd1d8a289f6c6b383db899b34a3862e09f49f0cbd",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.33992",
+    "categories": [
+      "cs.CR",
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curves",
+            "rational points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Elligator Prime in Genus Two: Injective Encodings to Hyperelliptic Curves and Their Jacobians",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "6529524434b74d1dba9cc137075949e5",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.33992",
+    "evidence_spans": [
+      {
+        "end": 166,
+        "id": 1,
+        "start": 0,
+        "text": "Injective encodings map field elements to points of a curve so that every point in the image has exactly one preimage, and the preimage can be recovered efficiently. "
+      },
+      {
+        "end": 547,
+        "id": 3,
+        "start": 293,
+        "text": "For hyperelliptic curves of genus two, however, the known injective encodings apply only to special families, which rely on extra symmetries, in most cases force points of order two in the Jacobian, and require congruence conditions on the field size.\n  "
+      },
+      {
+        "end": 1368,
+        "id": 6,
+        "start": 938,
+        "text": "This approach yields (i) an injective encoding into hyperelliptic curves of genus two, with about half of the rational points in the image and an efficient inverse; (ii) an injective encoding onto about one eighth of the elements of the Jacobians of these curves, with an efficient inverse; (iii) a polynomial-time search for the admissible points of a given curve, and a construction of curves together with an admissible point. "
+      },
+      {
+        "end": 1551,
+        "id": 7,
+        "start": 1368,
+        "text": "The construction requires no assumption on rational $2$-torsion in the Jacobian and applies to both odd- and even-degree models, including curves without a rational Weierstrass point."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数曲線のヤコビ多様体や有理点に関する計算幾何・暗号学的構成の論文であり、純粋代数幾何や数論の主要な理論とは接点が薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
