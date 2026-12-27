@@ -47,8 +47,108 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "2aabc7b6633449fd9c828dcde6e56d33",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.33046",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "コヒーレント層",
+            "楕円曲線",
+            "semistable factors",
+            "$q$-difference connections",
+            "boomerangs",
+            "デル・ペッツォ曲面"
+          ],
+          "conclusions": null,
+          "japanese_title": "ブーメラン、楕円曲面およびデル・ペッツォ曲面",
+          "main_results": "固定された数値型を持つブーメランのモジュライ空間が、デル・ペッツォ曲面内の反標準因子としての $C$ の埋め込みの補空間に関連付けられること。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$C$",
+                "offset": 64
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$q$",
+                "offset": 213
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$D^b\\mathrm{Coh}(C)$",
+                "offset": 323
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$C$",
+                "offset": 507
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "固定された数値型"
+              ],
+              "conclusion": "固定された数値型を持つブーメランのモジュライ空間は、デル・ペッツォ曲面における反標準因子としての $C$ の埋め込みの補空間に関連付けられる。",
+              "evidence": "Our main result relates moduli spaces of boomerangs with certain fixed numerical types to complements of embeddings of $C$ as an anti-canonical divisor in a del Pezzo surface.",
+              "evidence_span": [
+                388,
+                563
+              ],
+              "methods": [],
+              "name": "主要結果",
+              "object": "ブーメランのモジュライ空間",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "楕円曲線上のコヒーレント層のモジュライ空間",
+          "summary": "本論文では、昇順の傾きを持つ準安定因子（semistable factors）のフィルトレーションの対を備えた、楕円曲線 $C$ 上のコヒーレント層のモジュライ空間を研究する。これらは $q$ 差分接続に対する一般化されたモノドロミーデータの空間として自然に生じ、また $D^b\\mathrm{Coh}(C)$ 内のゼロ対象のフィルトレーションであって昇順の位相を持つ準安定因子をもつもの（ブーメランと呼ぶ）をパラメータ化する。主要結果として、固定された数値型を持つブーメランのモジュライ空間と、デル・ペッツォ曲面内の反標準因子としての $C$ の埋め込みの補空間との関係を示す。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "de1c59e251014bc970d7381bb00a3bb1eb600de8d991c1974de99b4ef3399393",
+        "generated_at": "2026-12-27T03:08:24.011694+00:00",
+        "input_contract_hash": "05e6db366aeb7d3bca205e06db7dd9eb5d980f44dbc1a80c6a685e1b8d3a03c9",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "2aabc7b6633449fd9c828dcde6e56d33",
+        "request_tokens": {
+          "candidates_token_count": 663,
+          "prompt_token_count": 733,
+          "thoughts_token_count": null,
+          "total_token_count": 1396
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
