@@ -1,7 +1,184 @@
 {
+  "arxiv_id": "2612.32373",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3d39c979d012e961486b1fc54ca7087548a82b5abc64adb0573f8b875f0701f6",
+  "comparison_key": "b2d68a6dd503d69809d7491192b72d5e0ed37b053b84ba31e25284fb22445695",
+  "data_commit": "0b08f0ae850adeca234caef123bbba58615a7e1c",
   "day": "2026-12-26",
+  "digest_date": "2026-12-23",
+  "evaluated_at": "2026-12-27T03:08:41.446877+00:00",
+  "first_candidate_date": "2026-12-23",
+  "input_hash": "60d6d68fad2f2e3e99dee4718d00b5d9a844b2e830a9dc8df0e7288895dddd64",
+  "issues": [],
+  "key": "2612.32373v1",
+  "legacy_input_hash": "4617a6c1df5b56dd4b5d7a18b88dee1e164684bc61a5389c4c12961e2b59a330",
+  "legacy_key": "fb1293073cc212b401da639d4bc50ecb732538422e303bbd53eac1442b28b9a7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.32373",
+    "categories": [
+      "math.GR",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-27T03:08:31.486231+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "The Siegel parahoric isogeny graph of principally polarized superspecial abelian varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "07933087366d4710bf37a48028ff75d7",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        6,
+        7
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        6,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        3,
+        6
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.32373",
+    "evidence_spans": [
+      {
+        "end": 245,
+        "id": 2,
+        "start": 43,
+        "text": "We study the isogeny graph of good extensions of principally polarized superspecial abelian varieties of dimension $n$ over $\\overline{\\mathbb{F}_{p}}$ introduced by Decru and Reijnders at CRYPTO 2026. "
+      },
+      {
+        "end": 412,
+        "id": 3,
+        "start": 245,
+        "text": "We prove that this isogeny graph coincides with a Hecke graph on an arithmetic double quotient of the form $\\Gamma \\backslash \\mathbf{GSp}_{2n}(\\mathbb{Q}_{\\ell})/P$. "
+      },
+      {
+        "end": 514,
+        "id": 4,
+        "start": 412,
+        "text": "We define this graph via a parahoric Hecke correspondence given by the Siegel parahoric subgroup $P$. "
+      },
+      {
+        "end": 660,
+        "id": 5,
+        "start": 514,
+        "text": "We establish a complete identification using elementary Bruhat--Tits theory at $\\ell$, and provide a substantially complete picture of the graph. "
+      },
+      {
+        "end": 745,
+        "id": 6,
+        "start": 660,
+        "text": "In particular, we identify the stationary measure, and prove a spectral gap theorem. "
+      },
+      {
+        "end": 968,
+        "id": 7,
+        "start": 745,
+        "text": "The out-degree of the graph is $d=\\ell^{n(n+1)/2}$ and we prove that every other eigenvalue of the adjacency operator has absolute value at most $\\ell^{n^{2}/2}$, and show that the graph is strongly connected and aperiodic."
+      }
+    ],
+    "inference": "アーベル多様体や算術的部分群、p進的・ℓ進的性質を扱う点で算術幾何学やガロア表現周辺の研究と密接につながる。",
+    "rationale": "アーベル多様体の超特異拡大のアイソジェニーグラフが、算術的ダブル剰余類のHeckeグラフと一致することを証明し、スペクトルギャップ定理を示している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
