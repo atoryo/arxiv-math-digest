@@ -1,7 +1,118 @@
 {
+  "arxiv_id": "2612.31342",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "ba977b701784548183793c7b5f8a6b5cd35211f0f7d443df08f1f714350e331f",
+  "comparison_key": "d715ffeb6a3140c2ed11632a1f4cb03cb70ff6ae6b6437a62f6c45790284f8d4",
+  "data_commit": "a89cdf0d2ade1f773b8d4351f4a939c65c272cd8",
   "day": "2026-12-27",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-28T03:11:07.482393+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "b1c18f0cca84867bbc2c87e3e1ea6199329916f8ac051796f1ffcfd26f4e83de",
+  "issues": [],
+  "key": "2612.31342v1",
+  "legacy_input_hash": "0d76a2beb482d979da357c1070773b16dbe0388ae5aea73b55cbe2b74d882192",
+  "legacy_key": "328e3a505e18fd2eba30685cf1dea8e8dd0ce3103d01f5606730374c2efd31ae",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31342",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-28T03:10:01.376036+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Beyond Cohn-Elkies",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "aeac83f41c9b44a8b020edb08d5f7c9e",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.31342",
+    "evidence_spans": [
+      {
+        "end": 114,
+        "id": 1,
+        "start": 0,
+        "text": "We give an exponential improvement to the Cohn--Elkies upper bound on sphere packing densities in high dimensions."
+      }
+    ],
+    "inference": null,
+    "rationale": "高次元における球充填密度のCohn-Elkies上限に対する指数的改善を与えるものであり、代数的数論や数論のカテゴリに含まれるが、主要な登録関心とは直接の接続を持たない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
