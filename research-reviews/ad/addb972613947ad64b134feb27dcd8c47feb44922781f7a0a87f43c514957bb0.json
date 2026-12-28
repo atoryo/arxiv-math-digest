@@ -1,7 +1,154 @@
 {
+  "arxiv_id": "2612.31187",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "addb972613947ad64b134feb27dcd8c47feb44922781f7a0a87f43c514957bb0",
+  "comparison_key": "98d2ddde0073670508f92d261c3e04d68082cdd4510d711b2e2b7116dd3733d6",
+  "data_commit": "a89cdf0d2ade1f773b8d4351f4a939c65c272cd8",
   "day": "2026-12-27",
+  "digest_date": "2026-12-22",
+  "evaluated_at": "2026-12-28T03:10:28.829775+00:00",
+  "first_candidate_date": "2026-12-22",
+  "input_hash": "378e5e96b077678a63d9173dfa9bb16fefc4ce631517830a64f379aab33eea7f",
+  "issues": [],
+  "key": "2612.31187v1",
+  "legacy_input_hash": "e7e217a28b74fbb72fa6a25a4187cfe11b570f6e2397ba6784289263fce4c4f8",
+  "legacy_key": "a23b80d8e563d191d1bd1204b64af680864b75e67829ae74ec668fddfaa428e1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.31187",
+    "categories": [
+      "hep-th",
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-28T03:10:01.376036+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "Spinor measures and the geometry of odd moduli",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "c085ab29673d4e09bf34ed8d7227ff4e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.31187",
+    "evidence_spans": [
+      {
+        "end": 136,
+        "id": 1,
+        "start": 0,
+        "text": "We study how the geometry of odd moduli governs the structure of the spinor-valued measure on supermoduli spaces with Ramond punctures. "
+      },
+      {
+        "end": 320,
+        "id": 2,
+        "start": 136,
+        "text": "By relating infinitesimal periods to multiplication of sections on spin curves, we determine the charge sectors that occur and their generic orders of vanishing in the odd directions. "
+      },
+      {
+        "end": 557,
+        "id": 4,
+        "start": 396,
+        "text": "A Lagrangian presentation of the derived period complex establishes the Ward identities for arbitrary Ramond counts, including components with empty good locus. "
+      },
+      {
+        "end": 705,
+        "id": 5,
+        "start": 557,
+        "text": "The geometry of the cohomology jump locus is captured by an intrinsic Pfaffian ideal whose tenth power defines the vanishing scheme of the measure. "
+      },
+      {
+        "end": 870,
+        "id": 6,
+        "start": 705,
+        "text": "We obtain refined vanishing estimates and prove that, in the absence of Ramond punctures, the measure vanishes identically for opposite spin parities in every genus."
+      }
+    ],
+    "inference": "スピノル測度やスーパーモジュライ空間の研究において代数曲線の幾何学やコホモロジー理論の一般的な手法が用いられている。",
+    "rationale": "超モジュライ空間上のスピノル値測度、無限小周期、コホモロジー跳躍軌跡などを扱っており、代数幾何学の周辺・道具としての側面を持つが、p進コホモロジーや動機的コホモロジーといった関心領域との明確な主要接点はない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
