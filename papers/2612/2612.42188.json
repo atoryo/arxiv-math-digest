@@ -50,8 +50,103 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "2d5d9316978d4213adf0372de77430db",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.42188",
+          "assumptions": "超特異的準位 (hyperspecial level) を持つシャムラ多様体の整数論的標準モデル、および十分大きな素数。",
+          "background": "シャムラ多様体の標準部分群の理論について。",
+          "concepts": [
+            "標準部分群 (canonical subgroups)",
+            "パーフェクトイド・シャムラ多様体 (perfectoid Shimura varieties)",
+            "群論的ハッセ不変量 (group-theoretic Hasse invariants)",
+            "プリズマティック・ディードネ理論 (prismatic Dieudonn\\'e theory)"
+          ],
+          "conclusions": "無限準位の最小コンパクト化されたシャムラ多様体は、例外型を含めて十分大きな素数に対してすべてパーフェクトイド空間である。",
+          "japanese_title": "標準部分群とパーフェクトイド・シャムラ多様体",
+          "main_results": "超特異的準位を持つシャムラ多様体の整数論的標準モデルに対して、群論的ハッセ不変量の言葉で過収束の半径の評価を与えつつ、一様に機能する標準部分群の理論の群論的アナロジーを構築した。また、これを用いて、例外型を含む十分大きな素数に対して無限準位の最小コンパクト化されたシャムラ多様体がすべてパーフェクトイド空間であることを証明した。",
+          "methods": "プリズマティック・ディードネ理論 (prismatic Dieudonn\\'e theory)",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "無限準位における最小コンパクト化されたシャムラ多様体が十分大きな素数においてパーフェクトイド空間になるかという問題。",
+          "results": [
+            {
+              "assumptions": [
+                "超特異的準位を持つシャムラ多様体の整数論的標準モデルであること"
+              ],
+              "conclusion": "群論的ハッセ不変量の言葉で過収束の半径の評価を持つ、標準部分群の理論の群論的アナロジーが統一的に機能する。",
+              "evidence": "We develop a group-theoretic analogue of the theory of canonical subgroups which works uniformly for integral canonical models of Shimura varieties with hyperspecial level, with bounds on the radius of overconvergence in terms of group-theoretic Hasse invariants. This is achieved using prismatic Dieudonn\\'e theory.",
+              "evidence_span": [
+                0,
+                316
+              ],
+              "methods": [
+                "プリズマティック・ディードネ理論 (prismatic Dieudonn\\'e theory)"
+              ],
+              "name": "標準部分群の群論的アナロジーと過収束の半径の評価",
+              "object": "超特異的準位を持つシャムラ多様体の整数論的標準モデル",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "十分大きな素数であること",
+                "例外型を含むこと"
+              ],
+              "conclusion": "無限準位における最小コンパクト化されたシャムラ多様体はすべてパーフェクトイド空間である。",
+              "evidence": "We apply this to prove that all minimally compactified Shimura varieties at infinite level are perfectoid spaces for sufficiently large primes, including those of exceptional type.",
+              "evidence_span": [
+                317,
+                497
+              ],
+              "methods": [
+                "標準部分群の理論の適用"
+              ],
+              "name": "無限準位における最小コンパクト化されたシャムラ多様体のパーフェクトイド性",
+              "object": "無限準位の最小コンパクト化されたシャムラ多様体",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "代数多様体、数論、シャムラ多様体 (Shimura varieties)",
+          "summary": "本論文では、プリズマティック・ディードネ理論を用いて、超特異的準位を持つシャムラ多様体の整数論的標準モデル上で群論的ハッセ不変量を用いた過収束の半径の評価とともに一様に機能する、標準部分群の理論の群論的アナロジーを構築した。さらにこの成果を応用し、例外型を含む十分大きな素数に対して、無限準位における最小コンパクト化されたシャムラ多様体がすべてパーフェクトイド空間であることを証明した。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "f23d3f7c2e1c45315e8921c9f7d8c1f12b433ce44329490b21e535eddbb6fa01",
+        "generated_at": "2026-12-29T23:55:56.804014+00:00",
+        "input_contract_hash": "706bc224edf3e048b5ec4074b1039ee0cd2a66b9bdbc60c3baa0f916be0a624c",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "2d5d9316978d4213adf0372de77430db",
+        "request_tokens": {
+          "candidates_token_count": 1001,
+          "prompt_token_count": 603,
+          "thoughts_token_count": null,
+          "total_token_count": 1604
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
