@@ -43,8 +43,134 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "6379d68ae243407e8cbd40b40ccb26ab",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.43967",
+          "assumptions": "$p$は奇素数、$T$は数体$F$の絶対既約な剰余表現を持つ$p$進ガロア表現。",
+          "background": "楕円曲線に対するYangyu FanとXin Wanの最近の研究がある。",
+          "concepts": [
+            "Euler system (オイラーシステム)",
+            "cyclotomic Iwasawa algebra (円分岩澤代数)",
+            "Galois representation (ガロア表現)",
+            "weak Leopoldt property (弱いレオポルド性)",
+            "Iwasawa main conjecture (岩澤主予想)",
+            "ordinary modular forms (常普通モジュラー形式)"
+          ],
+          "conclusions": "高さ1素イデアルにおけるオイラーシステム論証が成立し、非零オイラーシステムは弱いレオポルド性を強制する。$p$常普通モジュラー形式に対する円分岩澤主予想が成立する。",
+          "japanese_title": "ビッグイメージ仮定を置かない高階オイラーシステム論証",
+          "main_results": "ビッグイメージ仮定を必要とせず任意の階数のオイラーシステムに適用可能な高さ1素イデアルにおけるオイラーシステム論証を与え、非零オイラーシステムが弱いレオポルド性を強制することを示した。また、応用としてp常普通モジュラー形式に対する円分岩澤主予想を証明した。",
+          "methods": "Yangyu FanとXin Wanの楕円曲線に関する最近の研究に基づく手法。",
+          "prior_work": "Yangyu FanとXin Wanによる楕円曲線に関する最近の研究に基づく。",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$T$",
+                "offset": 32
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 41
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$F$",
+                "offset": 90
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$(\\varpi)$",
+                "offset": 204
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 572
+              }
+            },
+            "unknowns": {
+              "added": {},
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "ビッグイメージ仮定を仮定せず、任意の階数のオイラーシステムに適用できる円分岩澤代数の高さ1素イデアルにおけるオイラーシステム論証を与えること。",
+          "results": [
+            {
+              "assumptions": [
+                "$p$は奇素数",
+                "$T$は数体$F$の$p$進ガロア表現で絶対既約な剰余表現を持つ"
+              ],
+              "conclusion": "円分岩澤代数の高さ1素イデアル$(\\varpi)$におけるオイラーシステム論証が与えられ、任意の階数のオイラーシステムに適用可能であり、非零オイラーシステムは弱いレオポルド性を強制する。",
+              "evidence": "We give an Euler system argument at the height-one prime $(\\varpi)$ of the cyclotomic Iwasawa algebra that needs no big image hypothesis and applies to Euler systems of arbitrary rank, and alongside we show that a nonzero Euler system forces the weak Leopoldt property.",
+              "evidence_span": [
+                147,
+                416
+              ],
+              "methods": [
+                "Yangyu FanとXin Wanの楕円曲線に関する最近の研究に基づく手法"
+              ],
+              "name": "オイラーシステム論証と弱いレオポルド性",
+              "object": "$p$進ガロア表現$T$と円分岩澤代数の高さ1素イデアル$(\\varpi)$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": [
+                "big image hypothesis (ビッグイメージ仮定)"
+              ]
+            },
+            {
+              "assumptions": [
+                "$p$常普通モジュラー形式に関する残余仮定がビッグイメージよりもはるかに弱いこと"
+              ],
+              "conclusion": "$p$常普通モジュラー形式に対する円分岩澤主予想が証明される。",
+              "evidence": "As an application, we prove the cyclotomic Iwasawa main conjecture for $p$-ordinary modular forms under a residual hypothesis much weaker than big image.",
+              "evidence_span": [
+                501,
+                654
+              ],
+              "methods": [
+                "オイラーシステム論証"
+              ],
+              "name": "円分岩澤主予想の証明",
+              "object": "$p$常普通モジュラー形式",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "ビッグイメージ仮定よりもはるかに弱い剰余仮定の下で主予想を証明し、任意の階数のオイラーシステムに適用可能な議論を提供した。",
+          "subject": "代数体上のp進ガロア表現、オイラーシステム、円分岩澤主予想",
+          "summary": "本論文では、奇素数$p$と数体$F$の絶対既約な剰余表現を持つ$p$進ガロア表現$T$に対し、ビッグイメージ仮定を必要とせず任意の階数のオイラーシステムに適用可能な、円分岩澤代数の高さ1素イデアル$(\\varpi)$におけるオイラーシステム論証を与えている。また、非零オイラーシステムが弱いレオポルド性を強制することを示し、その応用として、ビッグイメージよりもはるかに弱い残余仮定の下で$p$常普通モジュラー形式に対する円分岩澤主予想を証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [],
+          "version": 1
+        },
+        "content_hash": "210290c8d87fab03c1b2aaaeddba8f7541055245149b0903f323bb4bf62e8fd8",
+        "generated_at": "2026-12-29T23:56:14.541785+00:00",
+        "input_contract_hash": "06947775d031795932101305d438c97048dcbd11b9e01525df7472561c04a9ab",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "6379d68ae243407e8cbd40b40ccb26ab",
+        "request_tokens": {
+          "candidates_token_count": 1343,
+          "prompt_token_count": 795,
+          "thoughts_token_count": null,
+          "total_token_count": 2138
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
