@@ -43,8 +43,261 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "9e10438a51cc43c2a9c4246c2e33dd07",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.41980",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "vector-valued theta series",
+            "even lattices",
+            "regularized theta lifts",
+            "Hermitian symmetric domain",
+            "Shimura's orthogonal differential operators",
+            "symplectic Maass operators",
+            "harmonic weak Maass forms",
+            "Maass--Poincare series",
+            "hypergeometric functions",
+            "automorphic Green functions",
+            "weakly holomorphic modular forms",
+            "Gegenbauer branching rules",
+            "Stokes' theorem"
+          ],
+          "conclusions": null,
+          "japanese_title": "O(n, 2) に対するテータ級数の微分と正則化テータ持ち上げ",
+          "main_results": "シムラの直交微分作用素とシンプレクティック・マース作用素を用いて、混合ウェイト・テータ微分と非正則ベクトル値テータ級数間の絡み合い恒等式を確立し、$k > 2$ なる調和弱マース形式 $f \\in H_{2-\\kappa, L^{-}}^{+}$ ($l = 1$) およびマース・ポアンカレ級数 $f_{\\beta, m}^{l} \\in \\mathcal{A}_{2l-\\kappa, L^{-}}^{!}$ ($2 \\le l \\le k$) について、超幾何関数を用いた持ち上げの評価、特異 divisor に沿った位数 $l$ の代数特異性の証明、さらに $\\Phi^{k-1, 1}(f, z; a)$ の $E_{z}$ 微分と $\\Phi^{k-2, 0}(f, z; a)$ の $E_{z} D_{\\lambda^{[k-2]}}$ 微分が二乗可積分テータ持ち上げを復元することを示し、ブリュニエの保型グリーン関数 ($k = 2$) の高ウェイト版を与えたこと。また、弱正則保型形式 $f \\in M_{2-\\kappa, L^{-}}^{!}$ に対して、調和多項式空間全体 $\\mathcal{H}^{k-2}(Z_{\\mathbb{C}}^{\\perp})$ 上の原始等方ベクトル $\\mathfrak{z} \\in L$ に沿った $\\Phi^{[k-2]}(f, z; h)$ のカスプ還元公式を確立したこと。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$L$",
+                "offset": 69
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$(n+, 2-)$",
+                "offset": 86
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$n > 2$",
+                "offset": 98
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\mathfrak{Z}_{n}$",
+                "offset": 175
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$E_{z}$",
+                "offset": 245
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\Theta_{L^{-}}^{k-l, l}(\\tau, z; a)$",
+                "offset": 361
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$f \\in H_{2-\\kappa, L^{-}}^{+}$",
+                "offset": 477
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$l = 1$",
+                "offset": 510
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$f_{\\beta, m}^{l} \\in \\mathcal{A}_{2l-\\kappa, L^{-}}^{!}$",
+                "offset": 546
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$2 \\le l \\le k$",
+                "offset": 605
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$k > 2$",
+                "offset": 627
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "${}_{2}F_{1}$",
+                "offset": 689
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$l$",
+                "offset": 753
+              },
+              "[[MATH_TOKEN_1_014]]": {
+                "field": "abstract",
+                "latex": "$E_{z}$",
+                "offset": 799
+              },
+              "[[MATH_TOKEN_1_015]]": {
+                "field": "abstract",
+                "latex": "$\\Phi^{k-1, 1}(f, z; a)$",
+                "offset": 822
+              },
+              "[[MATH_TOKEN_1_016]]": {
+                "field": "abstract",
+                "latex": "$E_{z} D_{\\lambda^{[k-2]}}$",
+                "offset": 851
+              },
+              "[[MATH_TOKEN_1_017]]": {
+                "field": "abstract",
+                "latex": "$\\Phi^{k-2, 0}(f, z; a)$",
+                "offset": 894
+              },
+              "[[MATH_TOKEN_1_018]]": {
+                "field": "abstract",
+                "latex": "$k = 2$",
+                "offset": 1036
+              },
+              "[[MATH_TOKEN_1_019]]": {
+                "field": "abstract",
+                "latex": "$f \\in M_{2-\\kappa, L^{-}}^{!}$",
+                "offset": 1085
+              },
+              "[[MATH_TOKEN_1_020]]": {
+                "field": "abstract",
+                "latex": "$\\Phi^{[k-2]}(f, z; h)$",
+                "offset": 1206
+              },
+              "[[MATH_TOKEN_1_021]]": {
+                "field": "abstract",
+                "latex": "$\\mathfrak{z} \\in L$",
+                "offset": 1265
+              },
+              "[[MATH_TOKEN_1_022]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal{H}^{k-2}(Z_{\\mathbb{C}}^{\\perp})$",
+                "offset": 1328
+              },
+              "[[MATH_TOKEN_1_023]]": {
+                "field": "abstract",
+                "latex": "$R_{2-\\kappa, \\tau}^{(j)} f$",
+                "offset": 1501
+              },
+              "[[MATH_TOKEN_1_024]]": {
+                "field": "abstract",
+                "latex": "$k \\ge 4$",
+                "offset": 1536
+              },
+              "[[MATH_TOKEN_1_025]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 1620
+              },
+              "[[MATH_TOKEN_1_026]]": {
+                "field": "abstract",
+                "latex": "$\\Vert \\mathfrak{z}_{Z} \\Vert^{-1}$",
+                "offset": 1639
+              },
+              "[[MATH_TOKEN_1_027]]": {
+                "field": "abstract",
+                "latex": "$O(\\Vert \\mathfrak{z}_{Z} \\Vert^{k-2})$",
+                "offset": 1768
+              },
+              "[[MATH_TOKEN_1_028]]": {
+                "field": "abstract",
+                "latex": "$\\zeta(k-1)$",
+                "offset": 1826
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_006]]",
+              "[[MATH_TOKEN_1_012]]"
+            ]
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "$k > 2$"
+              ],
+              "conclusion": "混合ウェイト・テータ微分と非正則ベクトル値テータ級数間に絡み合い恒等式が成り立ち、$f \\in H_{2-\\kappa, L^{-}}^{+}$ ($l = 1$) および $f_{\\beta, m}^{l} \\in \\mathcal{A}_{2l-\\kappa, L^{-}}^{!}$ ($2 \\le l \\le k$) の持ち上げを超幾何関数で評価でき、特殊 divisor に沿って位数 $l$ の代数特異性を持ち、$\\Phi^{k-1, 1}(f, z; a)$ の $E_{z}$ 微分と $\\Phi^{k-2, 0}(f, z; a)$ の $E_{z} D_{\\lambda^{[k-2]}}$ 微分によって二乗可積分テータ持ち上げが復元される。",
+              "evidence": "Using Shimura's orthogonal differential operators $E_{z}$ and symplectic Maass operators, we establish intertwining identities between mixed-weight theta derivatives $\\Theta_{L^{-}}^{k-l, l}(\\tau, z; a)$ and non-holomorphic vector-valued theta series. For harmonic weak Maass forms $f \\in H_{2-\\kappa, L^{-}}^{+}$ ($l = 1$) and Maass--Poincare series $f_{\\beta, m}^{l} \\in \\mathcal{A}_{2l-\\kappa, L^{-}}^{!}$ ($2 \\le l \\le k$) with $k > 2$, we evaluate these lifts via hypergeometric functions ${}_{2}F_{1}$, prove they have algebraic singularities of order $l$ along special divisors, and show that the $E_{z}$-derivatives of $\\Phi^{k-1, 1}(f, z; a)$ and $E_{z} D_{\\lambda^{[k-2]}}$-derivatives of $\\Phi^{k-2, 0}(f, z; a)$ recover square-integrable theta lifts, giving a higher-weight counterpart to Bruinier's automorphic Green functions ($k = 2$).",
+              "evidence_span": [
+                195,
+                1045
+              ],
+              "methods": [
+                "Shimura's orthogonal differential operators $E_{z}$",
+                "symplectic Maass operators"
+              ],
+              "name": "絡み合い恒等式と持ち上げの評価・特異性の結果",
+              "object": "ベクトル値テータ級数と正則化テータ持ち上げ",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$k \\ge 4$ is even"
+              ],
+              "conclusion": "原始等方ベクトル $\\mathfrak{z} \\in L$ に沿った $\\Phi^{[k-2]}(f, z; h)$ のカスプ還元公式が成り立ち、Gegenbauer branching rules とストークスの定理を組み合わせて持ち上げを $R_{2-\\kappa, \\tau}^{(j)} f$ の低ウェイト持ち上げの有限結合として表すことができ、さらに $k \\ge 4$ が偶数のとき、プレファクター $\\Vert \\mathfrak{z}_{Z} \\Vert^{-1}$ を持つ部分格子 $K$ に沿った統一された低ランク・スカラー持ち上げが、整数点以外の特殊 divisor を跨いで連続に拡張されるとともに、$O(\\Vert \\mathfrak{z}_{Z} \\Vert^{k-2})$ 定数項と $\\zeta(k-1)$ 寄与が抽出される。",
+              "evidence": "For weakly holomorphic modular forms $f \\in M_{2-\\kappa, L^{-}}^{!}$ (in the kernel of this second-order operator), we establish a cusp reduction formula for $\\Phi^{[k-2]}(f, z; h)$ along a primitive isotropic vector $\\mathfrak{z} \\in L$ on the full space of harmonic polynomials $\\mathcal{H}^{k-2}(Z_{\\mathbb{C}}^{\\perp})$. Combining Gegenbauer branching rules with Stokes' theorem, we express the lift as a finite combination of lower-weight lifts of $R_{2-\\kappa, \\tau}^{(j)} f$. When $k \\ge 4$ is even, we extract a unified lower-rank scalar lift along the sublattice $K$ with prefactor $\\Vert \\mathfrak{z}_{Z} \\Vert^{-1}$, which extends continuously across special divisors away from integral points, alongside the $O(\\Vert \\mathfrak{z}_{Z} \\Vert^{k-2})$ constant-term and $\\zeta(k-1)$ contributions.",
+              "evidence_span": [
+                1048,
+                1853
+              ],
+              "methods": [
+                "Gegenbauer branching rules",
+                "Stokes' theorem"
+              ],
+              "name": "カスプ還元公式とスカラー持ち上げの結果",
+              "object": "弱正則保型形式 $f \\in M_{2-\\kappa, L^{-}}^{!}$",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "署名 $(n+, 2-)$ ($n > 2$) の偶格子 $L$ のベクトル値テータ級数の微分と、エルミート対称領域 $\\mathfrak{Z}_{n}$ へのそれらの正則化テータ持ち上げ",
+          "summary": "本論文では、署名 $(n+, 2-)$ の偶格子 $L$ のベクトル値テータ級数とその正則化テータ持ち上げを研究している。シムラの直交微分作用素とシンプレクティック・マース作用素を用いて混合ウェイト・テータ微分と非正則テータ級数間の絡み合い恒等式を確立し、調和弱マース形式やマース・ポアンカレ級数に対する持ち上げを超幾何関数で評価し代数特異性を証明した。また、微分により二乗可積分テータ持ち上げが復元されブリュニエの保型グリーン的高ウェイト版が得られることを示し、弱正則保型形式に対してはカスプ還元公式を証明して、偶数のウェイトの場合には部分格子に沿った統一された低ランク・スカラー持ち上げを抽出した。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "dab5cf2113db3a6bfed80c3c75d527da71b3c1944352ff7a8bd629646f10fa33",
+        "generated_at": "2026-12-29T23:56:54.716463+00:00",
+        "input_contract_hash": "9151c45fa95c3815cdc5006906d58b667eccd216a09c4277a003c14175e2100e",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "9e10438a51cc43c2a9c4246c2e33dd07",
+        "request_tokens": {
+          "candidates_token_count": 1996,
+          "prompt_token_count": 1739,
+          "thoughts_token_count": null,
+          "total_token_count": 3735
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
