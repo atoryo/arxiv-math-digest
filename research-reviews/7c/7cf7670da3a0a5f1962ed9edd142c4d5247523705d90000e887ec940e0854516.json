@@ -1,7 +1,128 @@
 {
+  "arxiv_id": "2612.44846",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "7cf7670da3a0a5f1962ed9edd142c4d5247523705d90000e887ec940e0854516",
+  "comparison_key": "43c8c75454f5c0ac9624903d2155f5bd2eb91d851ee18fef53ec53b14f7656b7",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:58:35.289532+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "e914599a2ce7ed9b97b478ae25a02991f3fbebac5563cadde152dd01a7711e9c",
+  "issues": [],
+  "key": "2612.44846v1",
+  "legacy_input_hash": "e0017f71cee3e2ca556179bd52d50a770bcbde3ec0cf5e30a69d64ef8566e62c",
+  "legacy_key": "690665afc171d89c86923579a00eec2731209a4529d5ac24c8bb4f94353369f7",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.44846",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Subconvexity for $\\mathrm{GL}_{3}(\\mathbb{A}_{F})$ $L$-Functions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "02367c7bb3044100a7e5dbc2459fa336",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.44846",
+    "evidence_spans": [
+      {
+        "end": 185,
+        "id": 1,
+        "start": 0,
+        "text": "Let $F$ be a number field of degree $d$ and $\\pi$ a unitary cuspidal automorphic representation of $\\mathrm{GL}_{3}(\\mathbb{A}_{F})$ whose conductor is coprime to the different of $F$. "
+      },
+      {
+        "end": 656,
+        "id": 2,
+        "start": 185,
+        "text": "Using integral representations, we prove \\[ L\\left(\\tfrac{1}{2}+iT,\\pi\\otimes\\chi\\right)\\ll\\big(\\mathrm{N}(\\mathfrak{q})(1+|T|)^{d}\\big)^{3/4-1/36+\\varepsilon} \\] uniformly in $T\\in\\mathbb{R}$, for every Hecke character $\\chi$ of finite order whose conductor is a prime ideal $\\mathfrak{q}$ coprime to the conductor of $\\pi$ and to the different, together with a subconvex bound for twists by Hecke characters of conductor $\\mathfrak{q}$ and small archimedean conductor. "
+      }
+    ],
+    "inference": null,
+    "rationale": "数論的L関数のサブコンヴェックス性に関する結果であり、p進コホモロジーやモチーフなどの登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
