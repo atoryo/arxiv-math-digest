@@ -1,0 +1,167 @@
+{
+  "arxiv_id": "2612.43747",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0765d46abe027396c3afc7df5737349d4fd518b3d7334bf53861f93c9d2fb3e9",
+  "comparison_key": "a66e92bfa1102887cf345980b5e1d60988eef3b8d4b0516b9d8e35a083ac4315",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:58:17.876761+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "15825b727c1478d0f4cf3956ae568fe6e667fdb66e825197a0f4791d2ac55ddc",
+  "issues": [],
+  "key": "2612.43747v1",
+  "legacy_input_hash": "9faebd70ada667ad250bb4637f2b9d8d1dbf9d5bea2dcaa1c0cf4c773f3c8236",
+  "legacy_key": "1fde65f94dd37a41388a017c56f6c223ab569b2b3c587017a8624c05fc11cb6c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43747",
+    "categories": [
+      "math.KT",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "quadratic fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.KT",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Real quadratic fields whose tame kernel has order divisible by a given prime",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "ac13db52821f412192d59ca4f236b8f7",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.43747",
+    "evidence_spans": [
+      {
+        "end": 213,
+        "id": 1,
+        "start": 0,
+        "text": "For every prime $p$, we show that there are infinitely many real quadratic fields $F$ such that $p$ divides the order of the tame kernel $K_2(\\mathcal{O}_F)$, where $\\mathcal{O}_F$ is the ring of integers of $F$. "
+      },
+      {
+        "end": 460,
+        "id": 2,
+        "start": 213,
+        "text": "For $p\\ge7$, the fields are $\\mathbb{Q}(\\sqrt{1+4a^p})$ with $a$ in suitable residue classes; the proof uses the $\\lambda^2$-torsion, $\\lambda=1-\\zeta_p$, of the Jacobian of the curve $y^2+y=x^p$ and Keune's description of $K_2(\\mathcal{O}_F)/p$. "
+      },
+      {
+        "end": 692,
+        "id": 3,
+        "start": 460,
+        "text": "We also count such fields: the number with discriminant at most $X$ is $\\gg X^{2/(p+1)}/(\\log X)^2$ for $p\\ge7$ and $\\gg X^{1/2}$ for $p=5$, and for $p=3$ their lower density is at least $1/8$ and their upper density at most $9/16$."
+      }
+    ],
+    "inference": "ケウネの記述やK2群を巡る議論は、代数的K理論とエタールコホモロジーや岩澤理論的な文脈の接続を示す。",
+    "rationale": "実二次体の野生核（K理論）の位数に関する結果であり、代数的整数論および代数的K理論の範疇に属するが、p進コホモロジーやモチーフの直接的な主要対象ではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic K-theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "モーティブコホモロジーやL関数の特殊値との結びつきが明示されれば、より深い関心対象となる。",
+    "unknowns": [
+      "高次K理論への一般化の可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

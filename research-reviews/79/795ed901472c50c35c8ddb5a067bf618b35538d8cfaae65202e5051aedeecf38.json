@@ -1,7 +1,162 @@
 {
+  "arxiv_id": "2612.43144",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "795ed901472c50c35c8ddb5a067bf618b35538d8cfaae65202e5051aedeecf38",
+  "comparison_key": "3ffcabe4205b252fd7b0bbe744da4372e22dcf4fd5702f5c303b7227082ab7b6",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:58:17.876761+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "3e71a0fd41281408b98c107d21bed8c26fff14dff875af51ee0e516eb5a04fbe",
+  "issues": [],
+  "key": "2612.43144v1",
+  "legacy_input_hash": "cfe88dd240a922305c9d13fdc30d8f6a20f3f36e8fc428531e16bae759192b52",
+  "legacy_key": "c910df6a2847547f024bd94e30d6b82588c7a0fc61482edcccafb89c27f41ff1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43144",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "del pezzo surface"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "The P = C Conjecture for Del Pezzo Surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "ac13db52821f412192d59ca4f236b8f7",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.43144",
+    "evidence_spans": [
+      {
+        "end": 137,
+        "id": 1,
+        "start": 0,
+        "text": "Let $H$ and $\\beta$ be ample integral divisor classes on a smooth complex del Pezzo surface, and let $\\chi$ be coprime to $H\\cdot\\beta$. "
+      },
+      {
+        "end": 349,
+        "id": 2,
+        "start": 137,
+        "text": "On the moduli space $M$ of $H$-stable pure one-dimensional sheaves of class $(\\beta,\\chi)$, we prove that the perverse filtration of the Hilbert--Chow morphism coincides with the Chern filtration in all degrees. "
+      },
+      {
+        "end": 600,
+        "id": 3,
+        "start": 349,
+        "text": "The inclusion $C\\subseteq P$ follows from the geometry of length-one quotients, whereas the reverse inclusion relies on a divisibility theorem for Quot schemes on an elliptic curve that places the diagonal of $M$ in Chern degree at most $2p_a(\\beta)$."
+      }
+    ],
+    "inference": "モジュライ空間のペルバースフィルトレーションとチャーンフィルトレーションの一致は、代数幾何学や派生代数幾何学におけるモチーフ的視点と間接的に関連する可能性がある。",
+    "rationale": "デルペッツォ曲上のモジュライ空間におけるP=C予想の証明を与えており、代数幾何学の文脈では重要だが、p進コホモロジーやモチーフとの直接の接続は明示されていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "モチーフ的解釈やp進的な変種についての言及が加われば、より直接的な関連性が生じる可能性がある。",
+    "unknowns": [
+      "P=C予想の他のコホモロジー理論への拡張可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
