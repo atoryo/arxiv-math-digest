@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.43151",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "6f28608b30b0fa821d43d31b9c6952f2bc9fcd0cdf0feca29ebd46b7def590b8",
+  "comparison_key": "58e7c90658c15adf12bc32da23b1c05abc89e57f62f86754141a35cfe3c632f7",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:58:02.694238+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "808b9d1d9bbeef6e68f762f14a71ebcc21e17f83d3b6d722243bc1ee0a40d331",
+  "issues": [],
+  "key": "2612.43151v1",
+  "legacy_input_hash": "38769bf39e57499764184f16d85ebab9fc61e42c767e5111a55b8ae59e3257c3",
+  "legacy_key": "1777ead6270a2fd9ae1dcdde6427dc52636d545c926f7ead5dfad570656d8272",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43151",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "On a theorem of Moroz",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "af327b9951df4fa98336cd66682adc79",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.43151",
+    "evidence_spans": [
+      {
+        "end": 170,
+        "id": 1,
+        "start": 0,
+        "text": "We offer an application of a theorem of Moroz, by establishing growth of summing coefficients up to $x$ of an $L$-function involving coefficients of Hecke $L$-functions. "
+      },
+      {
+        "end": 294,
+        "id": 2,
+        "start": 170,
+        "text": "A similar result is given for the sum up to $x$ of the square coefficients of Hecke $L$-functions with non-genus character. "
+      },
+      {
+        "end": 391,
+        "id": 3,
+        "start": 294,
+        "text": "Applications of these results are given for partition functions related to real quadratic fields."
+      }
+    ],
+    "inference": null,
+    "rationale": "ヘッケL関数の係数を含むL関数の係数の和や、実二次体の分割関数に関する結果であり、p進コホモロジーやモチーフ等の主要関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "モロズの定理の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
