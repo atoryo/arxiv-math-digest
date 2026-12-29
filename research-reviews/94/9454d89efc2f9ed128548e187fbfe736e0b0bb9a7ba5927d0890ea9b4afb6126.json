@@ -1,7 +1,179 @@
 {
+  "arxiv_id": "2612.43914",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "9454d89efc2f9ed128548e187fbfe736e0b0bb9a7ba5927d0890ea9b4afb6126",
+  "comparison_key": "8df06b0245b84eaf1dc79fd1ef4fb16af8da667f335e458acb69a9ff128204c8",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:58:38.465545+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "9179f8eb1997c06bb68d9281c63376ee23e39d27c7a46a690b7016a66b18c737",
+  "issues": [],
+  "key": "2612.43914v1",
+  "legacy_input_hash": "fcad3b5cb94f78442c0c106ed159cc429a3fcfd6763a264e4beeb09e1f1cec6e",
+  "legacy_key": "c65178a810eb960eff1a489accddf412bd1b3448a85d43c528d51142c928d856",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43914",
+    "categories": [
+      "math.NT",
+      "math.PR"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular form"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "On the Expected Number of Real Zeros of Random Modular Forms",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "cdb049ff7d0d46ac977d605f3e519a28",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.43914",
+    "evidence_spans": [
+      {
+        "end": 175,
+        "id": 1,
+        "start": 0,
+        "text": "We study the expected number of distinct zeros of a random modular form of fixed weight on the real locus of the modular curve for the full modular group, excluding the cusp. "
+      },
+      {
+        "end": 309,
+        "id": 2,
+        "start": 175,
+        "text": "We choose independent standard real Gaussian coefficients in a Petersson orthonormal Hecke eigenbasis with real Fourier coefficients. "
+      },
+      {
+        "end": 503,
+        "id": 3,
+        "start": 309,
+        "text": "After separating the forced elliptic zeros, we identify the remaining count with the number of real roots of a polynomial whose coefficient covariance is the inverse of a Petersson Gram matrix. "
+      },
+      {
+        "end": 656,
+        "id": 4,
+        "start": 503,
+        "text": "We derive an integral formula for the mean and show that finitely many Fourier coefficients suffice to bound it above and below with any prescribed gap. "
+      },
+      {
+        "end": 825,
+        "id": 5,
+        "start": 656,
+        "text": "When the space of cusp forms has dimension at least two, the expected counts above height $Y$ on the two vertical geodesics share a leading term of order $e^{-2\\pi Y}$. "
+      },
+      {
+        "end": 999,
+        "id": 7,
+        "start": 871,
+        "text": "We express the leading coefficient through a weighted variance of Hecke eigenvalues and give explicit bounds at finite heights. "
+      }
+    ],
+    "inference": "PeterssonノルムやHecke固有値の分散がモジュラー形式のL関数や算術的性質に寄与する可能性がある。",
+    "rationale": "モジュラー形式のランダム係数に関する実零点の期待値の挙動を解析しており、代数的整数論におけるモジュラー形式周辺の話題に背景として接点があるため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
