@@ -1,7 +1,94 @@
 {
+  "arxiv_id": "2612.42376",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "86d99c3c6f19768bffe8fd8979fb0e3e456af1658af9f1abe616a81dcce11c77",
+  "comparison_key": "c99a80019b99550273ff5c81c83a82f777fd504609045be83e8dedaaf4fcb332",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:59:58.955517+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "4dc74a9d0e0045ae2a3a1cdef2a797234a257fe24d793bd352ec8adf6b3d68bc",
+  "issues": [
+    {
+      "characters": 221,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.42376v1",
+  "legacy_input_hash": "b7672fbfd424ca9846e98e16185d21b2c33127685bf903f565861f0e2db7e175",
+  "legacy_key": "f0875331dd58456d1b75b5910c9d15126072ad4709dfa74497a9c779fc00edd3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.42376",
+    "categories": [
+      "hep-th",
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular form"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Rank-three D4-D2-D0 invariants on the decantic threefold",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7c15e336f0bb404ea51bde5d4c8aec23",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
