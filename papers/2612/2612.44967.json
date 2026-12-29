@@ -57,8 +57,155 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "8b950ad47c2548e7add2015df356e7be",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.44967",
+          "assumptions": "$K$ は標数 $p>0$ の代数閉体であり、$G$ は $K$ 上の半アーベル多様体、$f$ は $G$ からそれ自身への優拡大射（dominant morphism）である。",
+          "background": "標数0における力学系モーデル・ラング予想の原主張は正標数ではもはや成り立たない。",
+          "concepts": [
+            "dynamical Mordell-Lang conjecture",
+            "positive characteristic",
+            "cohomological Lyapunov multipliers",
+            "semi-abelian varieties"
+          ],
+          "conclusions": "$f$ のコホモロジー的リアプノフ乗数のうち高々1つが $p$ の有理数乗であるならば、閉部分集合への軌道の帰還集合は算術進展の有限和である。",
+          "japanese_title": "正標数におけるコホモロジー的リアプノフ乗数と力学系モーデル・ラング問題",
+          "main_results": "コホモロジー的リアプノフ乗数を用いた正標数の DML 予想の幾何学的バージョンを提案し、半アーベル多様体に対してそれを検証した。",
+          "methods": "コホモロジー的リアプノフ乗数の利用、および既知または新機構による反例の収集・構築。",
+          "prior_work": "既存の反例や新機構による反例を収集し、提案する予想と綺麗に一致することを示した。",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$G$",
+                "offset": 293
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$K$",
+                "offset": 358
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$p>0$",
+                "offset": 380
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$f$",
+                "offset": 411
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$G$",
+                "offset": 420
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$f$",
+                "offset": 590
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 617
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 786
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 882
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 1041
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$\\{p^a+p^{p^a}\\mid a\\in\\mathbb{N}\\}$",
+                "offset": 1072
+              }
+            },
+            "unknowns": {
+              "added": {},
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_009]]",
+              "[[MATH_TOKEN_1_010]]",
+              "[[MATH_TOKEN_1_011]]"
+            ]
+          },
+          "question": "正標数における力学系モーデル・ラング予想の適切な幾何学的定式化とその検証。",
+          "results": [
+            {
+              "assumptions": [
+                "$K$ は標数 $p>0$ の代数閉体である",
+                "$G$ は $K$ 上の半アーベル多様体である",
+                "$f$ は $G$ からそれ自身への優拡大射である",
+                "$f$ の高々1つのコホモロジー的リアプノフ乗数が $p$ の有理数乗である"
+              ],
+              "conclusion": "閉部分集合への軌道の帰還集合は算術進展の有限和である。",
+              "evidence": "Let $G$ be a semi-abelian variety over an algebraically closed field $K$ of characteristic $p>0$. For a dominant morphism $f$ from $G$ to itself, we prove that the return sets of orbits into closed subsets are finite unions of arithmetic progressions if at most 1 cohomological Lyapunov multiplier of $f$ is a rational power of $p$.",
+              "evidence_span": [
+                289,
+                621
+              ],
+              "methods": [],
+              "name": "半アーベル多様体に対する帰還集合の finiteness",
+              "object": "半アーベル多様体 $G$ 上の優拡大射 $f$ の軌道の閉部分集合への帰還集合",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "半アーベル多様体に関わる「プリミティブ反例」のすべての乗数は、$p$ の有理数乗である。",
+              "evidence": "Moreover, we prove a result which amounts to saying that all the multipliers of \"primitive counterexamples\" involving semi-abelian varieties are rational powers of $p$.",
+              "evidence_span": [
+                622,
+                790
+              ],
+              "methods": [],
+              "name": "プリミティブ反例の乗数に関する結果",
+              "object": "半アーベル多様体に関連する「プリミティブ反例」のすべての乗数",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "正標数における力学系モーデル・ラング問題の新しい幾何学的アプローチを提供し、半アーベル多様体での成立を示した点。",
+          "subject": "正標数における力学系モーデル・ラング（DML）予想",
+          "summary": "本研究では、標数0における力学系モーデル・ラング予想が正標数で成り立たない問題に対処するため、コホモロジー的リアプノフ乗数を用いた正標数 DML 予想の幾何学的バージョンを提案している。代数閉体上の半アーベル多様体と優拡大射に対し、高々1つのコホモロジー的リアプノフ乗数が標数の有理数乗であるという条件の下で、軌道の閉部分集合への帰還集合が算術進展の有限和になることを証明している。また、プリミティブ反例の乗数が標数の有理数乗になることを示し、既知および新規機構による反例が提案する予想とよく合致することを確認している。",
+          "summary_schema_version": 2,
+          "unknowns": [],
+          "version": 1
+        },
+        "content_hash": "afce71fb46cee3af3a0756e77d4f089f1dbea581a6d5f7edc5186d8b84b5f873",
+        "generated_at": "2026-12-29T23:57:12.540734+00:00",
+        "input_contract_hash": "e9a588dc5972136b6a2855755f76efdaebb154722ee9bec7ade44fdecd6eb89b",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "8b950ad47c2548e7add2015df356e7be",
+        "request_tokens": {
+          "candidates_token_count": 1317,
+          "prompt_token_count": 1036,
+          "thoughts_token_count": null,
+          "total_token_count": 2353
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
