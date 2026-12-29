@@ -1,7 +1,158 @@
 {
+  "arxiv_id": "2612.45167",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "dc797eac1fd9d3776ab052bf6c7e9956df6d36c16104342346574c0e691055c4",
+  "comparison_key": "d0aeec32ba4fe6c13d703b4306348f6fbe6045675581bff57be6b982151279b9",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:59:08.385823+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "65ba39474c160506d2dd860d9de67832039c44afb56a951b9f6fe29e9101f041",
+  "issues": [],
+  "key": "2612.45167v1",
+  "legacy_input_hash": "b253b3220fb05ffd278b0039512f433ab182bfdce9cca6bd4194bba1b2cf1e46",
+  "legacy_key": "b9ce2f68c4ab925da5f4e717b9b069b4dbee7ace24a02807626453d710683291",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45167",
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "math.AG",
+      "math.MP"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "d1a8080f717f4978be9337cb57001a4a",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        10
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        10
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.45167",
+    "evidence_spans": [
+      {
+        "end": 92,
+        "id": 1,
+        "start": 0,
+        "text": "The Riemann hypothesis was proved in November and December 2026 in three Lean developments. "
+      },
+      {
+        "end": 367,
+        "id": 2,
+        "start": 92,
+        "text": "We ask how the techniques of these proofs can be used in physics, with two aims: the design of a second proof by physical arguments, in the style of the earlier attempts or along new lines, and the derivation of results in physics that need not be related to the hypothesis. "
+      },
+      {
+        "end": 694,
+        "id": 4,
+        "start": 424,
+        "text": "As their authors and expositors describe them, the proofs work with auxiliary objects in the manner of Stepanov and Bombieri, and we separate six techniques in them: a one-sided target, Chebyshev's principle, divisibility, amplification, cost control and nondegeneracy. "
+      },
+      {
+        "end": 1623,
+        "id": 10,
+        "start": 1436,
+        "text": "One result uses the new theorems: in the primon gas of a number field, a central zero of order $m_0$ of the zeta function moves the threshold of Alkan's invariant from $2$ to $2 + 8m_0$. "
+      }
+    ],
+    "inference": "数論的ゼータ関数の零点や素数上の可除性などの議論が背景として含まれる。",
+    "rationale": "リーマン予想のLeanによる証明の物理的応用や手法の分析を扱っており、ゼータ関数や数論的テンソル幾何への言及はあるが主要な関心対象とは異なる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
