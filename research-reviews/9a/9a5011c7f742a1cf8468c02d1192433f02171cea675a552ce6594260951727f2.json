@@ -1,7 +1,168 @@
 {
+  "arxiv_id": "2612.44967",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "9a5011c7f742a1cf8468c02d1192433f02171cea675a552ce6594260951727f2",
+  "comparison_key": "c7c86e69c0cc0631fc7eb2b5380887e809ec490b72a47d3dc724c05d908724a9",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:57:58.086118+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "2c0597611a3eb75e0f2c6cdf179f59c051d2600bc3c76256d6a728d7d62b2af7",
+  "issues": [],
+  "key": "2612.44967v1",
+  "legacy_input_hash": "4f2c03b52fb4c93aea89a0ae55120fa72f6fdc0a29b087c34952db4c58fa9024",
+  "legacy_key": "999889b716264116d3423eb25375ae8cd34d32af2079578ee5b467b71ea5af25",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.44967",
+    "categories": [
+      "math.AG",
+      "math.DS",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian variety",
+          "abelian varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Cohomological Lyapunov multipliers and the dynamical Mordell-Lang problem in positive characteristic",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "c99f1c89e258454083bec3e9859dde21",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.44967",
+    "evidence_spans": [
+      {
+        "end": 289,
+        "id": 2,
+        "start": 128,
+        "text": "We propose a geometric version of the positive characteristic DML conjecture using cohomological Lyapunov multipliers, and verify it for semi-abelian varieties. "
+      },
+      {
+        "end": 387,
+        "id": 3,
+        "start": 289,
+        "text": "Let $G$ be a semi-abelian variety over an algebraically closed field $K$ of characteristic $p>0$. "
+      },
+      {
+        "end": 622,
+        "id": 4,
+        "start": 387,
+        "text": "For a dominant morphism $f$ from $G$ to itself, we prove that the return sets of orbits into closed subsets are finite unions of arithmetic progressions if at most 1 cohomological Lyapunov multiplier of $f$ is a rational power of $p$. "
+      },
+      {
+        "end": 793,
+        "id": 5,
+        "start": 622,
+        "text": "Moreover, we prove a result which amounts to saying that all the multipliers of \"primitive counterexamples\" involving semi-abelian varieties are rational powers of $p$.\n  "
+      }
+    ],
+    "inference": "正標数代数幾何学およびアーベル多様体の数論的力学系に関する結果であり、算術幾何学や代数多様体の研究に関連する。",
+    "rationale": "正標数における力学系 Mordell-Lang 予想の幾何学的定式化と半アーベル多様体に対する証明およびコホモロジカル・リアプノフ乗数の利用を扱っているため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "正標数におけるアーベル多様体の詳細な挙動が関連するが、算術幾何学全体への波及効果は限定的かもしれない。",
+    "unknowns": [
+      "コホモロジカル・リアプノフ乗数の詳細な定義",
+      "半アーベル多様体以外の一般の代数多様体への拡張の可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
