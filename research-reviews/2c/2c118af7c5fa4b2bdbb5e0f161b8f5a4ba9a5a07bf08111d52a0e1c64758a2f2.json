@@ -1,7 +1,146 @@
 {
+  "arxiv_id": "2612.44356",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "2c118af7c5fa4b2bdbb5e0f161b8f5a4ba9a5a07bf08111d52a0e1c64758a2f2",
+  "comparison_key": "dfd4df55995ad3fcae722c60bc58db68617698c9ed19c2593cf8d94fd9144077",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:57:35.299608+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "99357f1a79b08d678529de22c42e43cbdaaf599bd2019c2e14cb719ae3a9ce14",
+  "issues": [],
+  "key": "2612.44356v1",
+  "legacy_input_hash": "f0c29b7bbc45622601aa61c62fe020c695462e72642d9d7f43a75b72eca8e943",
+  "legacy_key": "bab41e4a47b2f198797b69a5cd12fd6989f7a2d417b1458a86d4ad916c1d4a69",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.44356",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "title",
+        "points": 80,
+        "terms": [
+          "galois representations"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Lifting mod $p$ Galois representations over global fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "82e68eeb1a4c4dd9a0f8c39fc02562a3",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.44356",
+    "evidence_spans": [
+      {
+        "end": 90,
+        "id": 1,
+        "start": 0,
+        "text": "Let $K$ be a global field with absolute Galois group $G_K$ and let $k$ be a finite field. "
+      },
+      {
+        "end": 256,
+        "id": 2,
+        "start": 90,
+        "text": "We prove that every continuous representation $G_K\\to\\mathrm{GL}_n(k)$ admits a lift to characteristic zero which is unramified outside a finite set of primes of $K$."
+      }
+    ],
+    "inference": "ガロワ表現の変形理論や整数論的側面への応用が期待される。",
+    "rationale": "グローバル体上のガロワ表現の標数零への持ち上げに関する主結果が明確に述べられており、Galois representationsに関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "持ち上げの可積分性や局所的条件の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
