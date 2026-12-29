@@ -1,7 +1,93 @@
 {
+  "arxiv_id": "2612.45174",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "05f9738f8842f5c6c0cf744085d7008ab10385c874413b9e17a6d8b6dd7b3c73",
+  "comparison_key": "20afec9714976ceb469162e498f160ee40ba5dcee1a405bcca458fcfb5267b09",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:59:25.202795+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "cbd301cdf7d86a84b62d7fdeab1f25070b4768c7036e5b1041ebfa7e784cc6ce",
+  "issues": [
+    {
+      "characters": 166,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.45174v1",
+  "legacy_input_hash": "b36cde332f1760e85e0f9a446dae29dfb5ead72bdd55e1fa7aefc1f8cc3d3a1d",
+  "legacy_key": "3683d184d44a9120c1a121d18228144e0c42efbb39fb5024e9bbdbbc79a83c96",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45174",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "On prime-order subgroups of automorphism groups of Severi--Brauer varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "49f9483df9d542808eacd1f8078d63e2",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
