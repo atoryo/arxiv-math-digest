@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.44138",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper explores the Hessian-free optimization enabled by optimal control theory. For smooth strongly convex optimization, we develop a Hessian-free secant implementation of a predictor derived from finite-horizon optimal control, and the predictor combines several gradient predictions from the current local model into one search direction. We replace the inverse of the shifted Hessian required by the predictor with a positive-definite matrix approximation, updated by inverse BFGS from successive displacements and regularized gradient differences. The resulting method uses gradients and matrix-vector products, without Hessian evaluations or shifted linear solves. A separate damping factor scales the final displacement; an adaptive choice tends to \\(1\\) as the gradient vanishes. Under suitable local initialization of both the iterate and the matrix approximation, we prove local linear convergence for a fixed prediction horizon. When the horizon grows without bound and the damping factors remain bounded away from zero and tend to \\(1\\), convergence is locally superlinear. Numerical experiments compare computational performance with classical and reduced-curvature methods and examine the effect of adaptive damping. A separate nonconvex example illustrates the effect of curvature shifting.",
+        "abstract_url": "https://arxiv.org/abs/2612.44138v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44138",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44138v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Qingsheng Li, Yuan-Hua Ni, Huanshui Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal-Control-Enabled Hessian-Free Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

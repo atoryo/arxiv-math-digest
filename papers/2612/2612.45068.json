@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.45068",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Graph Laplacian learning for high-dimensional matrix-variate data is fundamental for discovering complex dependency structures. To capture both row-wise and column-wise dependency structures, the Kronecker-sum (KS) model provides a natural and interpretable framework. While standard $\\ell_1$ regularization is widely assumed to induce sparsity, we establish a counterintuitive theoretical result by proving that the $\\ell_1$ penalty fails to promote sparsity in the KS-structured Laplacian model and, in fact, drives the solution toward dense factor graphs as the regularization parameter increases. Motivated by this limitation, we propose a KS-structured Laplacian model using nonconvex regularization to promote sparsity, and establish exact edge recovery guarantees under the MCP penalty. The primary computational bottleneck of this model lies in the highly nonlinear log-determinant of the KS term. To overcome this, we design an efficient inexact proximal DC algorithm, supported by an alternating direction method of multipliers with computable inexactness certificates and subsequential convergence guarantees to critical points. Extensive numerical experiments on synthetic and real-world datasets show that the proposed model generally outperforms existing $\\ell_1$-based and Gaussian-based approaches in terms of sparsity recovery, estimation accuracy, and interpretability.",
+        "abstract_url": "https://arxiv.org/abs/2612.45068v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45068",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45068v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Meixia Lin, Qian Zhang, Yangjing Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fast Joint Graph Laplacian Learning with Nonconvex Sparsity Control",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

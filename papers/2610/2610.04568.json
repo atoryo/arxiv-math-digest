@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2610.04568",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce a sampling approach for energy-based and score-based generative models that requires no gradient evaluations of the model. Replacing the drift term that would normally contain the score $\\nabla_{\\mathbf{x}} \\log p_\\theta(\\mathbf{x})$ with a high-frequency dithered cosine of the model's value, $\\sqrt{\\alpha\\omega}\\cos(\\omega t + k \\log p_\\theta(\\mathbf{x}))$, produces, in the high-frequency averaging limit, Langevin Markov chain Monte Carlo for energy-based models and the reverse-time SDE of score-based diffusion. We prove that trajectories of the dithered It\\^o SDE converge to those of the target SDE, driven by the same Brownian motion, uniformly on compact time intervals in probability, by an averaging argument that extends bounded extremum seeking (ES) to It\\^o processes, with an explicit $O(1/\\sqrt{\\omega})$ mean-square rate under global bounds. The algorithm does not require derivatives: only forward evaluations are used, one per time step regardless of dimension. The approach extends to non-smooth $C^{1,1}$ energies with discontinuous curvature (without ellipticity requirement) and to Sobolev energies whose Hessians exist only off measure zero sets; for Lipschitz energies with gradient kinks the averaged limit remains well posed; the Krylov-R\\\"ockner integrability class is the boundary of provability. The approach provides a hard a priori bound on the per-step update rate and applies to explicitly time-varying targets on finite horizons. Gradient-free pixel-space sampling is not competitive with well-tuned backpropagation-based samplers at practical evaluation budgets; the regime where the approach offers an advantage is latent-space sampling when the model is a black box and the target drifts in time. We demonstrate latent-space tracking for time-varying images on CelebA-HQ 256x256 from limited 1D projection measurements and latent-space EBM sampling on CIFAR-10.",
+        "abstract_url": "https://arxiv.org/abs/2610.04568v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.04568",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.OC",
+          "stat.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.04568v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Alexander Scheinker",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Gradient-Free Sampling from Generative Models via Stochastic Bounded Extremum Seeking",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.42412",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In the colored bin packing problem, items have a size and a color, and the items of a bin must be arranged so that no two adjacent items share a color; equivalently, no color may hold more than half of the items of a bin, rounded up. We present a branch-and-price algorithm built on the matheuristic of da Silva, Borges and Schouery, which provides the first solution, while column generation adds a safe lower bound and fractional solutions whose roundings lead to better packings. The pricing problem, a colored knapsack problem with item multiplicities, is solved by a labeling algorithm in which a single integer, the number of items still missing to separate the items of the colors already processed, replaces the color counts. Labels with different numbers of items can thus be compared, and identical items are handled together. Branching on the transition arcs of the dynamic program adds no state to the pricing problem. On 1947 instances from the literature, three runs of 300 seconds prove the optimality of 1714 to 1727 instances, and all our runs together solve 1773, including 330 instances of da Silva, Borges and Schouery not solved before, mostly closed by rounding the linear relaxation. On our pricing problems with a capacity below $10^6$, the labeling algorithm is 2.7 and 5.2 times faster in geometric mean than the two dynamic programs of Ciccarelli, Helber and M\\\"uhmer. On the largest instances, the master linear program, not the pricing problem, limits the method.",
+        "abstract_url": "https://arxiv.org/abs/2612.42412v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42412",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42412v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Vincent Boyer, M. Ang\\'elica Salazar-Aguilar",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Branch-and-price for the colored bin packing problem",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

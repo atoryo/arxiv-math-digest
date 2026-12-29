@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.42124",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Low Earth orbit (LEO) communications satellites provide wide-area coverage. In bistatic LEO integrated sensing and communications (ISAC), a ground radar receiver exploits the echoes of the satellites communication signals from aerial targets without dedicated sensing transmissions, but cannot control the communication waveform. In this paper, we put forth Rainbow-FMCW, which enables virtual frequency-modulated continuous-wave (FMCW) sensing at the receiver while simultaneously observing a wide angular sector. The key idea is to turn two wideband beamforming limitations into a sensing mechanism. First, rainbow beamforming exploits the beam-squint effect through true-time-delay elements and phase shifters for simultaneous angular coverage. Second, Rainbow-FMCW uses time-varying rainbow beamforming to sweep the narrow subband observed in each direction along a triangular trajectory, forming a virtual chirp. The virtual chirp induces a delay-dependent temporal phase progression, enabling FMCW range estimation with an unmodified waveform. Our closed-form Fisher information expressions show that the triangular sweep adds range information while preserving angle and velocity information at fixed received energy. In the multi-target extension, Rainbow-FMCW retains range information from slot-to-slot phase changes even when overlapping echoes degrade the ranging performance of static rainbow beamforming. We jointly optimize the number of slots and the sweep bandwidth to minimize the position error bound (PEB) and develop a two-step estimator that separates delay from Doppler. Compared with static rainbow beamforming, Rainbow-FMCW reduces the PEB by 42% or achieves the same PEB with about half the bandwidth, and its position root-mean-square error approaches the PEB and is up to 85% lower at the same transmit power.",
+        "abstract_url": "https://arxiv.org/abs/2612.42124v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42124",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.IR",
+          "cs.SY",
+          "eess.SY",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42124v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Haejung Kim, Wonjae Shin",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Chirp Never Sent: Virtual FMCW Sensing via Rainbow Beamforming for LEO Satellite ISAC",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

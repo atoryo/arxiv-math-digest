@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.42054",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Orthogonal group synchronization aims to recover a collection of orthogonal matrices from noisy measurements of their pairwise relative transformations. This problem arises in a variety of applications, including computer vision, robotics, and cryo-electron microscopy. A common approach is least-squares estimation, which leads to a nonconvex optimization problem. The generalized power method (GPM) has emerged as an effective algorithm for solving this problem. Existing convergence guarantees typically rely on spectral initialization, although numerical experiments suggest that the GPM can also succeed from a random start. In this work, we establish the global convergence of the GPM from random initialization for synchronization over $O(3)$. The $n$ initial matrices are independent Haar draws from $O(3)$, and the initialization is independent of the observations. The noise matrix is $\\sigma_n W$, where $W$ is drawn from the unnormalized Gaussian orthogonal ensemble (GOE). We prove that there exists an absolute constant $C_*>0$ such that, whenever $0\\leq \\sigma_n\\leq \\sqrt{n}\\exp(-C_*\\sqrt{\\log n})$, the following conclusions hold simultaneously with probability $1-O(e^{-2\\sqrt{\\log n}})$ as $n\\to\\infty$. Within $\\lceil\\sqrt{\\log n}\\rceil+2$ iterations, the GPM enters a contraction neighborhood of a globally optimal orbit. Each subsequent iteration reduces the distance to the orbit by at least half, and the iterates converge to a single global minimizer. For $O(3)$ synchronization under GOE noise, this result explains why the GPM can succeed without spectral initialization, answering a question raised in [S.~Ling, \\emph{SIAM J. Optim.}, 32 (2022), pp.~1018--1048].",
+        "abstract_url": "https://arxiv.org/abs/2612.42054v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42054",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42054v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Wenzhao Zhang, Chunfeng Cui",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Global Convergence of the Randomly Initialized Generalized Power Method for O(3) Synchronization under GOE Noise",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

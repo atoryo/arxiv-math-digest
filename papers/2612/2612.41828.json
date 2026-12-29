@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.41828",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a random batch Ewald with prolates (RBEP) method for molecular dynamics (MD) simulations of charged systems. RBEP combines a prolate spheroidal wave function-based decomposition of the Coulomb kernel with random batch importance sampling in Fourier space. The decomposition yields a compactly supported short-range kernel and a smooth long-range kernel with a highly concentrated Fourier representation, while the sampling strategy further reduces the variance of the force estimator. The sampling distribution is chosen to capture the leading low-frequency force contributions in a charge-neutral periodic system. We prove that the force estimator is unbiased, derive bounds on its variance, and analyze the convergence of RBEP-based MD. We also propose a formula that predicts the force variance from the kernel spectrum and the charge fluctuations. RBEP achieves $O(N)$ computational complexity per time step without communication-intensive fast Fourier transforms. Numerical experiments on bulk water and concentrated electrolyte systems show that RBEP reduces the stochastic-force variance by approximately a factor of four relative to the standard random batch Ewald method at the same batch size. RBEP also captures the main structural properties of these systems. Performance tests on systems with more than one million atoms and on up to 2048 CPU cores demonstrate linear scaling with system size and good parallel scalability. These results show that RBEP is a promising approach to accurate and scalable MD simulations of systems with long-range interactions.",
+        "abstract_url": "https://arxiv.org/abs/2612.41828v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.41828",
+        "authors": null,
+        "categories": [
+          "physics.comp-ph",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41828v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Jiuyang Liang, Junyu Lin, Zhenli Xu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Random Batch Ewald with Prolates for Molecular Dynamics Simulations of Charged Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "arxiv_id": "2612.38951",
   "first_seen_at": "2026-12-24T06:30:53.589304+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-25T04:36:18.152565+00:00",
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,48 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In identity testing, one observes samples from an unknown distribution $p$ on $[k]$ and must decide, with error probability at most $\\delta$, whether $p$ equals a known reference $q$ or is more than $\\varepsilon$ away from it in total variation. We determine the sample complexity $n^*(q,\\varepsilon,\\delta)$ up to universal constant factors, for every $q$, every $\\varepsilon$ and every $\\delta\\le1/3$. For constant $\\delta$ this was an open problem of Canonne (COLT 2024), which several recent manuscripts solve; for small $\\delta$, formulas were known only for special references and for the worst case over $q$. We show that an adversary who wants to fool every test needs only two moves. It replaces $q$ by another fixed distribution (tilt); this changes expected counts, and detecting it costs a factor $\\log(1/\\delta)$. Then it changes the masses of the symbols independently at random (hide); this shows only in repeated observations, and detecting it costs a factor $\\sqrt{\\log(1/\\delta)}$. For $\\varepsilon<1/2$ the distances gained by the two moves add up, so the price of confidence depends on the exact distance: $n^*$ can grow like $\\log^\\theta(1/\\delta)$, over an arbitrarily long range of $\\delta$, for every $\\theta\\in(3/5,1)$. For $\\varepsilon<1/2$ an explicit near-linear time test achieves the upper bound, and the lower bound uses one random alternative with independent coordinates. We also treat two different error probabilities, and distances $\\varepsilon\\ge1/2$, where fewer than $\\log(1/\\delta)$ samples can suffice. For constant $\\delta$ we compare our formula with the bounds of Valiant and Valiant, and for $\\varepsilon<1/2$ we give a second, direct proof. In experiments with a version of Zipf's law on a million symbols, for three distances and $\\delta\\ge10^{-10}$, a simplified form of our test needs at most $2.8$ times as many samples as any other test with a Poisson sample size.",
+        "abstract_url": "https://arxiv.org/abs/2612.38951v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.38951",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.CC",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.38951v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Xiaochuan Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2609.00438",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Fourier pricing under the rough Heston model requires solving a fractional Riccati equation at every quadrature point. The number of time steps needed to evaluate the characteristic function accurately depends on the model parameters and the quadrature point. Consequently, a single uniform time discretization can be inefficient. In particular, the standard fractional Adams method can become unstable at quadrature points of large magnitude when the time step is too large. We therefore propose a modified L2 method on a graded mesh and prove convergence of order $3-\\alpha$ for the Riccati solution and the characteristic function at each fixed complex argument, where $\\alpha$ is the order of the fractional derivative. We combine this solver with scaled single-level (SL) and multilevel (ML) Gauss-Laguerre quadrature. ML chooses the number of quadrature points separately for a coarse approximation and for differences between successive refinements. We prove that, under suitable smoothness and decay assumptions, the cost of achieving accuracy $\\varepsilon$ with SL is $O(\\varepsilon^{-\\beta/p}\\log^2(1/\\varepsilon))$ under root-exponential quadrature error estimates and $O(\\varepsilon^{-\\beta/p-2/s})$ under algebraic estimates with smoothness index $s$. With ML, the cost is $O(\\varepsilon^{-\\beta/p})$ in both cases. Here, $p$ is the assumed order of the integrated time discretization error, and one evaluation with $M$ steps costs $O(M^\\beta)$. Based on algebraic estimates, ML reduces the estimated work required to price a two-day SPY call by 48% to 97% relative to SL at the same target accuracy. In 24 tests on at-the-money calls (three parameter sets, two maturities, four tolerances), ML with modified L2 reduces the total CPU time relative to the BL2 Markovian approximation by factors of 3.7 to 215, with a median of 27.2.",
+        "abstract_url": "https://arxiv.org/abs/2609.00438v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.00438",
+        "authors": null,
+        "categories": [
+          "q-fin.CP",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.00438v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Chiheb Ben Hammouda, Abderrahmene Ben Romdhane, Michael Samet, Raul F. Tempone",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fourier Pricing under the Rough Heston Model with a Modified L2 Riccati Solver and Multilevel Gauss-Laguerre Quadrature",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

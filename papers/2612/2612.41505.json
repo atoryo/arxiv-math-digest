@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.41505",
+  "first_seen_at": "2026-12-29T10:59:54.677784+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:54.677784+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.MP",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Ultrasonic waves lose amplitude in a polycrystal because stiffness changes from grain to grain. Simulating this loss, called attenuation, requires a method that does not create energy at grain boundaries. Staggered grids store stress components at different points, so updating one stress can require strain rates from a neighboring grain. The conventional rule for linking these points, or coupling, uses only the local stiffness. Neighboring grains then act on each other through different values, and the energy can grow without limit. We construct two couplings that keep the standard grid and conserve energy with all 21 elastic constants. The triangular coupling splits the stiffness into a triangular matrix and its transpose. The octant coupling sums the elastic energy over eight parts of each cell. We prove that both store positive elastic energy for any grain arrangement and stiffness contrast. In a polycrystal with 21 independent constants, the conventional coupling increased the energy by ten orders of magnitude, while both new couplings conserved a discrete energy to machine precision. The triangular coupling also gives the Schrodinger form used by quantum algorithms. It is more accurate for wave speed, and the octant coupling for attenuation on coarse grids. We compare both with finite elements and scattering theory for aluminum, iron and lithium on 191 million cells. At equal grid spacing, the triangular solver ran on one GPU instead of two, with less than a quarter of the finite element memory and an estimated fourfold speedup.",
+        "abstract_url": "https://arxiv.org/abs/2612.41505v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.41505",
+        "authors": null,
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "math-ph",
+          "math.MP",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.MP",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:54.677784+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41505v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Nathan A. Leo, Ricardo A. Lebensohn, Christopher M. Kube",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Energy-preserving material couplings for elastic waves in polycrystalline media",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

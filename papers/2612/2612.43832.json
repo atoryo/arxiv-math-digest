@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.43832",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We prove first-order strong convergence of a projected randomized splitting method for the defocusing cubic nonlinear Schr\\\"odinger equation on \\(\\mathbb T^3\\) with initial data in \\(H^1(\\mathbb T^3)\\). At each time step, we apply the nonlinear flow between two linear substeps of lengths \\(\\zeta_n h\\) and \\((1-\\zeta_n)h\\), where the \\(\\zeta_n\\) are independent and uniformly distributed on \\([0,1]\\). For the numerical solution \\(U^n\\), we prove the error bound \\[\n  \\Bigl(\n  \\mathbb E\\max_{0\\le nh\\le T}\n  \\|U^n-u(nh)\\|_{L^2(\\mathbb T^3)}^2\n  \\Bigr)^{1/2}\n  \\le C_{T}(h+N^{-1}) \\] under \\(hN\\le1\\), where \\(h\\) is the time step, \\(N\\) is the Fourier cutoff, and the constant is independent of \\(h\\) and \\(N\\).\n  Randomization addresses two difficulties that arise at \\(H^1\\) regularity. Martingale cancellation yields a first-order bound on the accumulated quadrature error using only half-order temporal regularity of the cubic interaction. For nonlinear stability, conditional averaging over the same random splitting time allows us to apply periodic Strichartz estimates without requiring a uniform \\(L^\\infty\\) bound on the numerical solution. A stopping-time argument then combines higher moment estimates with the uniform mass bound to remove the smallness assumption on the error. Numerical experiments demonstrate that the proposed method achieves first-order convergence and outperforms both Lie and Strang splitting in \\(L^2\\) accuracy.",
+        "abstract_url": "https://arxiv.org/abs/2612.43832v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.43832",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43832v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Bing Li, Yanni Wang, Yifei Wu, Fangyan Yao",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "First-order randomized splitting for the cubic nonlinear Schr\\\"odinger equation in \\(H^1(\\mathbb T^3)\\)",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.43516",
+  "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "General hidden Markov models (GHMMs) subsume Markov-switching processes, GARCH, stochastic volatility models, recurrent neural networks and temporal restricted Boltzmann machines. Since the likelihood integrates over latent states, it is not a sum of independent random variables, so standard asymptotics for independent samples or finite-state chains do not carry over. The Akaike information criterion (AIC) was recently analysed in GHMMs through the Markovian iterated function system (MIFS) representation, but a rigorous justification of the Bayesian information criterion (BIC) was missing.\n  Under verifiable regularity conditions built on MIFS theory, we Laplace-approximate the marginal likelihood, derive the BIC penalty $q\\log n$, and establish strong consistency of the BIC selector for nested GHMMs. The two error rates are of different orders. Underfitting decays exponentially, at a rate $I_k$ given by an explicit Chernoff-type exponent, which no consistent penalized-likelihood selector can improve; overfitting decays only polynomially, at rate $n^{-(q_k-q_{k^*})/2}(\\log n)^{(q_k-q_{k^*})/2-1}$, with $q_k$ and $q_{k^*}$ the parameter counts of the candidate and of the smallest correct model. Consequences include a convergence rate for the maximum likelihood estimator, a sharper statement of AIC's inconsistency, and an analysis of local alternatives. A Monte Carlo study on a Markov-switching autoregression confirms both rates: underfitting like $\\exp\\{-nI_k\\}$ and overfitting like $n^{-(q_k-q_{k^*})/2}(\\log n)^{(q_k-q_{k^*})/2-1}$.",
+        "abstract_url": "https://arxiv.org/abs/2612.43516v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.43516",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43516v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Cheng-Der Fuh, Tianxiao Pang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Bayesian Information Criterion for General Hidden Markov Models: Consistency and Optimal Error Exponents",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

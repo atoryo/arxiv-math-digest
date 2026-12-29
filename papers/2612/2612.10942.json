@@ -2,7 +2,7 @@
   "arxiv_id": "2612.10942",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Aggregated relational data record how many of each respondent's contacts belong to each of several query sets. We study exact community recovery in degree-corrected stochastic block models at logarithmic degree when only these counts are observed and the number of communities is known. For fixed numbers of communities and questions, we characterize when an estimator chosen for a specified class of models can recover the community partition up to relabeling with probability tending to one under every model in the class. We prove that this is possible if and only if (i) the projected Chernoff--Hellinger divergence $D_H$ is at least one throughout the class and (ii) the counts allow consistent estimation of the communities' mean response sets up to permutation over the class. When the degree law has interval support, condition (i) alone suffices, with error probability $O((\\log n)^{-1/2})$ uniformly over admissible assignments for each fixed model. For $D_H<1$, no estimator has success probability greater than $O(n^{-(1-D_H)/4}\\log n)$ under a uniform prior on assignments with the given cell counts. We also establish impossibility results for growing numbers of communities or questions.",
+        "abstract_url": "https://arxiv.org/abs/2612.10942v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.10942",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.10942v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Andrew Davison, Owen G. Ward",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Information-Theoretic Lower Bounds for Community Detection from Aggregated Relational Data",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

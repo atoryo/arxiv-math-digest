@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.44646",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Projected online gradient descent (OGD) attains the smallest worst-case static regret among deterministic projected span methods. We prove this result for a known horizon $T$ when the adversary supplies the initial point and a compact convex domain of diameter at most $D$ in any finite dimension. Each loss is $\\mu$-strongly convex ($\\mu\\geq 0$), and each observed subgradient has norm at most $L$. The exact minimax value is the minimum of the usual regret bound over stepsizes $1/(c+\\mu t)$, with $ c\\geq 0$ and $c+\\mu>0$. One box gives the matching lower bound even when the learner uses the domain and the full losses to choose its coefficients. If the adversary observes each play, the lower bound holds for every realization of a randomized projected span method. Among methods that subtract a fixed linear combination of observed gradients from the current iterate before projection, optimality forces the first $T-1$ updates to coincide with OGD. Allowing combinations of past iterates yields other optimal methods for $T\\geq 3$. A single OGD schedule is optimal at every horizon if and only if $ \\mu D/L\\ge\\pi/\\sqrt6 $. Below this threshold, for each fixed $ \\mu>0 $ we give a horizon-independent schedule whose worst-case regret exceeds the minimax value by at most $ O(T^{-2}) $. For $ \\mu=0 $ the minimax value is $DL\\sqrt T$, and we give the exact worst-case regret for every positive constant step.",
+        "abstract_url": "https://arxiv.org/abs/2612.44646v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.44646",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44646v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Erwan Meunier, Julien M. Hendrickx",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.43764",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop and analyze a parametric local discontinuous Galerkin (LDG) method of arbitrary polynomial degree for mean curvature flow of closed surfaces in $\\mathbb{R}^3$. Discontinuous polynomial patches on a fixed polyhedral reference triangulation are coupled across edges by conservative numerical fluxes rescaled to account for unequal reference edge lengths. Under the stated admissibility assumptions, we establish a semidiscrete energy dissipation law and an exact fully discrete energy balance for a modified energy combining the area induced by the auxiliary gradient with a jump penalty on the surface position. The resulting linearly implicit backward Euler scheme requires a single global linear solve per step and is solvable for every positive time step from any admissible previous state. We characterize uniqueness completely and, under the corresponding conditions, reduce the coupled system via element-local curvature elimination to a sparse symmetric positive definite Schur-complement system. We also identify compatible Gaussian quadrature rules that preserve both the energy balance and the reduction. Shrinking-sphere experiments exhibit sampled radial-error convergence rates of approximately $k+1$ for polynomial degrees $k=1,2,3$ under simultaneous space-time refinement, while dumbbell and torus benchmarks compare mesh quality against conforming methods and show that global energy decay can coexist with trace separation and severe local mesh deterioration.",
+        "abstract_url": "https://arxiv.org/abs/2612.43764v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.43764",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43764v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Xiuhui Guo, Wei Jiang, Aozhou Li, Chunmei Su",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Energy-dissipative parametric local discontinuous Galerkin methods for mean curvature flow",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.45123",
+  "first_seen_at": "2026-12-29T11:00:10.167094+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:10.167094+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.PR",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Masked diffusions provide a general scheme for sampling high-dimensional discrete distributions, using an oracle that approximates the conditional distribution of each coordinate given previously sampled coordinates. We apply this approach to the problem of sampling low-temperature configurations of the $q$-state antiferromagnetic Potts model on the sparse random graph $G\\sim \\mathcal{G}(N,\\gamma/N)$. We use a finite-window oracle to approximate the conditional marginals, implemented via $O(1)$ iterations of belief propagation. This results in an algorithm with complexity $O(N)$. We prove that the algorithm succeeds with high probability if $\\gamma\\le q(\\log q -c_1)$, and fails for $\\gamma\\ge q(\\log q +c_2)$, for suitable ($q$-independent) constants $c_1,c_2$.\n  Our proofs make use of general theorems from our companion paper (arXiv:2612.06473). These theorems establish that failure/success of masked diffusions (for a general class of Gibbs measures on random graphs) are asymptotically equivalent to reconstruction/non-reconstruction in an associated tree model, in which a fraction of the vertices is unmasked (`pinned'). This reconstruction phase transition can also be interpreted as divergence of a `point-to-set' correlation length.\n  In particular, we establish that the threshold for masked diffusion is close to, but separated from, the tree `reconstruction/dynamical threshold' $\\gamma_{r}(q)=q(\\log q+\\log\\log q+O(1))$, which is believed to coincide with the threshold for polynomial-time sampling.",
+        "abstract_url": "https://arxiv.org/abs/2612.45123v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45123",
+        "authors": null,
+        "categories": [
+          "math.PR",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.PR",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:10.167094+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45123v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Brice Huang, Rupert Li, Andrea Montanari",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sampling from the antiferromagnetic Potts model via masked diffusions and belief propagation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

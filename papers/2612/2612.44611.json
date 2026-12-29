@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.44611",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The primal-dual weak Galerkin (PDWG) finite element method proposed in [Y.~Liu and J.~Wang, Computers & Mathematics with Applications, 213 (2026), pp.~225--241] approximates div--curl systems with tangential boundary conditions using the primal variable $u$, the weak gradient dual variable $\\lambda$, the weak curl dual variable $q$, and an auxiliary slack variable $s$ that controls the weak divergence of $q$. We show that the slack variable $s$ can be completely eliminated without affecting the approximation of $u$. The resulting simplified scheme (PDWGSimple) has a $5\\times5$ block saddle-point element matrix and, at the lowest order, saves $19\\%$--$21\\%$ of the degrees of freedom and about $20\\%$ of the nonzero entries compared with the original scheme on tetrahedral, hexahedral and polyhedral meshes, while retaining the same accuracy and convergence rates. Eliminating $s$ renders the coefficient matrix singular, and a well-posedness theory for this singular system is developed: the null space is confined to the $(\\lambda,q)$ block, so the $u$-component of any least-squares solution is unique; the right-hand side is orthogonal to the kernel, so the system is consistent; and an exact algebraic characterization of the kernel is given. An a priori error estimate of order $O(h^{\\theta+\\alpha-1})$ is established, coinciding with that of the original scheme but with a shorter proof. The normal-flux constraint on each internal boundary component is enforced by a single scalar Lagrange multiplier. Numerical experiments cover smooth solutions, edge and re-entrant-corner singularities, and domains with nontrivial topology, on all three mesh families; the observed rates agree with the regularity-limited theoretical bounds.",
+        "abstract_url": "https://arxiv.org/abs/2612.44611v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44611",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44611v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Yujie Liu, Junping Wang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A simplified primal-dual weak Galerkin finite element method for div-curl systems with tangential boundary conditions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

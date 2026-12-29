@@ -1,0 +1,56 @@
+{
+  "arxiv_id": "2612.44687",
+  "first_seen_at": "2026-12-29T10:58:58.923749+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.AP",
+          "type": "cross"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "It is challenging to solve high-dimensional partial differential equations (PDEs). Standard deterministic PDE solvers rely on spatial grids and suffer from the curse of dimensionality (COD) in the sense that the number of computational operations grows at least exponentially in the PDE dimension $d\\in\\mathbb N$.\n  Linear Kolmogorov PDEs enjoy Feynman--Kac stochastic representations, through which they can be solved mesh free without the COD by the Monte Carlo (MC) method. The MC method shows that the numerical solution is a \\emph{polynomially tractable} approximation problem: the number of computational operations to achieve accuracy $\\varepsilon>0$ grows at most polynomially $O(d^c\\varepsilon^{-c})$.\n  In the case of semilinear Kolmogorov PDEs with nonlinearities depending not, or only very mildly, on the gradient of the solution, nonlinear MC methods had been proposed and shown to overcome the COD. Such semilinear PDEs with gradient independent nonlinearities exclude important Hamilton--Jacobi--Bellman (HJB) equations associated to stochastic optimal control (SOC) problems. Numerical simulations for deep learning (DL) methods indicate that it is possible to solve such PDEs without the COD but there is no proof that DL methods can avoid the COD and it remains a fundamental open research problem whether high-dimensional gradient dependent semilinear PDEs can be solved in polynomial time.\n  We address this problem by proposing a new class of nonlinear MC schemes, which we refer to as random level Picard (RLP) methods, and by proving that RLP methods can solve semilinear heat PDEs with gradient dependent nonlinearities -- covering classes of HJB equations from SOC -- without the COD. We reveal that the numerical solution is a \\emph{polynomially tractable} approximation problem $O(d^2\\varepsilon^{-7})$. All mathematical results are formalized in {\\sc Lean 4} using {\\sc Mathlib}.",
+        "abstract_url": "https://arxiv.org/abs/2612.44687v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.44687",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.AP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.AP",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:58:58.923749+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44687v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Thomas Beretti, Thang Do, Alberto Fern\\'andez-Hern\\'andez, Arnulf Jentzen, Benno Kuckuck",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Polynomial tractability through nonlinear Monte Carlo: Gradient dependent semilinear heat equations can be solved without the curse of dimensionality",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

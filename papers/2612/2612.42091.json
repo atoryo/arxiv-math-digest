@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.42091",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In Chinese railway marshalling yards, three-hour stage plans specify preliminary locomotive assignments, while detailed movement instructions are typically issued 10-20 minutes before execution. Assignments and service sequences determine repositioning movements, and competition for shared track circuits can force locomotives to wait, delaying later services and making planned duties infeasible. Microscopic yard-routing studies typically take locomotive assignments and service sequences as given. We jointly optimize these decisions with microscopic routes and movement times within a stage plan to minimize total locomotive operating time.\n  We formulate an arc-based mixed-integer program (MIP) on a time-expanded network and an equivalent path-based formulation with complete locomotive schedules as columns, solved by branch-price-and-cut (BPC) with rounded resource cuts. A label-setting pricing algorithm selects and sequences requests while routing and timing movements under route locking and sectional release. Our dominance conditions account for both locks that can constrain later movements and past circuit occupation that can affect reduced costs through rounded resource cuts even after release.\n  On 15 instances from one large marshalling yard, BPC finds feasible schedules for all, whereas the MIP does so for 13. On these 13, the mean time to the first feasible solution is 205 s for BPC versus 3,171 s for the MIP, and BPC matches all nine optimal objective values the MIP certifies. In four comparisons on two instances, the best schedules found with fixed assignments or fixed service priorities have operating times 3.85%-27.87% higher than the best integrated schedules.",
+        "abstract_url": "https://arxiv.org/abs/2612.42091v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42091",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42091v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Peiran Han, Lingyun Meng, Xiaojie Luan, Jianrui Miao, Zhengwen Liao, Ranfei Zheng, Andrea D'Ariano",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Integrated Shunting Task Assignment, Sequencing, and Routing in Railway Marshalling Yards: A Branch-Price-and-Cut Approach",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

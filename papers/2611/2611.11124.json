@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.11124",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We maintain a good set of at most $k$ elements while $n$ elements arrive one at a time. The value of a set is given by a monotone submodular function that the algorithm can only evaluate. The recourse is the number of elements inserted or deleted per arrival. If the recourse is bounded independently of $k$ and $n$, and only arrived elements can be evaluated, no fixed ratio to the optimum above $1/2$ is possible for deterministic algorithms, and none above $2-\\sqrt{2}\\approx0.5858$ for randomized algorithms with polynomially many evaluations. Let $q=1-1/e\\approx0.6321$. We give a deterministic algorithm that may also evaluate sets containing any of the next $\\lceil\\varepsilon k/3\\rceil$ arrivals but selects only arrived elements. For every $0<\\varepsilon<1$, it has ratio $q-\\varepsilon$ at every time, recourse $O(\\varepsilon^{-2})$, and $O(n^2k)$ evaluations in total. This answers a question of Balkanski et al. (2026). No fixed ratio above $q$ is possible with polynomially many evaluations, even when all elements are available at once. With the same lookahead and recourse, a randomized variant makes only $O(n^2\\min\\{k,1/\\varepsilon\\})$ evaluations and attains ratio $q-\\varepsilon$ in expectation at each fixed time. If only the next $L$ arrivals are visible, both algorithms keep their ratios with recourse $O(\\min\\{k,\\varepsilon^{-2}+k/(\\varepsilon(L+1))\\})$. For fixed $\\varepsilon$, this order in $k$ and $L$ is optimal for deterministic algorithms if $q-\\varepsilon>1/2$, and for randomized algorithms with polynomially many evaluations if $q-\\varepsilon>2-\\sqrt{2}$. Both algorithms use a greedy rule that prepares for all visible arrivals at once. The deterministic one also uses a potential function to move between solutions.",
+        "abstract_url": "https://arxiv.org/abs/2611.11124v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.11124",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.11124v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Vaneet Aggarwal",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal Polynomial-Query Approximation for Consistent Submodular Maximization with Short Lookahead",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2507.00260",
+  "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Feature importance attribution is challenging when covariates share predictive signal, as incremental measures can assign little importance to each. We introduce disentangled feature importance (DFI), a geometry-dependent population measure that attributes shared signal to individual covariates. DFI uses entropic optimal transport to couple whitened covariates with independent Gaussian latent coordinates, measures their importance, and transfers it to observed covariates through decoder sensitivities. Theoretically, we establish uniform bounds on decoder sensitivities and attributed scores for strongly log-concave whitened covariates across regularization levels. For Gaussian covariates, the decoder is linear, and DFI extends the classical explained-variance attribution rule to nonlinear regression. With $n$ held-out evaluation observations, the estimators are asymptotically linear conditional on the fitted covariance when the regression error is $o_{\\mathbb{P}}(n^{-1/4})$. Computationally, estimation fits one outcome regression per fold and obtains reduced regressions by integration over the reference law. Simulations show near-nominal coverage of corrected intervals under a linear Gaussian model and faster computation than leave-one-covariate-out, conditional permutation, and Shapley-value methods. An HIV-1 neutralization-sensitivity analysis attributes the largest scores among correlated viral-sequence groups to the antibody binding footprint and to sites and glycosylation features associated with it.",
+        "abstract_url": "https://arxiv.org/abs/2507.00260v4",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2507.00260",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2507.00260v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Jin-Hong Du, Kathryn Roeder, Larry Wasserman",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Disentangled Feature Importance",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.45243",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Achieving Norway's 20 Mt CO2/year offshore storage target by 2035 demands tools for navigating the high-dimensional, non-convex parameter spaces of saline aquifer storage under geological uncertainty. Gradient-based methods become intractable at scale; in the benchmark reported here they need about 1,840 compute hours. This paper presents RACO-DAM, a three-tier hybrid framework coupling: (i) a biased Random Walk (RW) with a Gaussian Process Regression (GPR) proxy for geological scenario sampling; (ii) Ant Colony Optimisation (ACO) for combinatorial well placement; and (iii) Discouraged Arrival Markov (DAM) scheduling for injection rate control. Building on surrogate-based CO2 storage optimisation in Norwegian saline aquifers by Amiri et al. (2024), RACO-DAM replaces their DNN surrogate with a GPR proxy, adds structured stochastic uncertainty sampling and pheromone-guided well placement with regulatory audit provenance, and introduces, to the author's knowledge, the first application of DAM injection scheduling in a CO2 storage context. On a synthetic Johansen Formation analogue, RACO-DAM achieves 37.6 Mt CO2 storage at 41.8 EUR/t levelised cost of storage (LCOS) in 48 compute hours, outperforming manual engineering, gradient-based and genetic algorithm baselines on all four benchmarked metrics. Results are benchmarking indicators, not field-development forecasts.",
+        "abstract_url": "https://arxiv.org/abs/2612.45243v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.45243",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "cs.NE",
+          "math.OC",
+          "physics.geo-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45243v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "John O. \"Femi\" Abe",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

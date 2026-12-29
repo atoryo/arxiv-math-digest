@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.41699",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Existing decoders for twisted generalized Reed--Solomon (TGRS) and generalized Roth--Lempel codes often require minimum-distance or rate conditions to attain the full unique-decoding radius efficiently. We develop deterministic decoding algorithms for a single-twist family of twisted generalized Roth--Lempel (TGRL) codes without these conditions, using $O(n^2)$ field operations. Our two-stage method first performs list decoding on the punctured code and then handles the remaining boundary case through a transformation involving the shortened code. A key algebraic ingredient expresses the relevant syndrome equations in terms of a single unknown parameter, enabling polynomial greatest common divisor computations. For an $[n+2,k]_q$ code in this family and any $0\\le r\\le\\lfloor(n+2-k)/2\\rfloor$, the algorithm either returns a nearest codeword in the Hamming ball of radius $r$ centered at the received word or certifies that this ball contains no codeword. The same approach yields the corresponding guarantee, with the same complexity, for the associated family of $[n,K]_q$ single-twist TGRS codes at any radius $0\\le r\\le\\lfloor(n-K)/2\\rfloor$. For both families, this guarantee holds even when $r$ exceeds the unique-decoding radius $\\tau=\\lfloor(d-1)/2\\rfloor$, where $d$ is the minimum distance of the code. At their maximal radii, both algorithms correct every error of weight at most $\\tau$ without knowing $d$.",
+        "abstract_url": "https://arxiv.org/abs/2612.41699v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.41699",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41699v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Huiyue Lei, Qi Liu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Bounded-Distance Decoding of Twisted Generalized Roth-Lempel Codes",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

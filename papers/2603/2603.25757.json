@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2603.25757",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Threshold estimates for quantum error-correcting codes depend on the decoder, the estimator, and the implementation, but these effects are rarely separated. We compare minimum-weight perfect matching (MWPM), Union-Find (UF), and belief propagation (BP) for the planar surface code at distances 3 to 13, under Pauli noise and under native Gottesman-Kitaev-Preskill (GKP) noise with digitized Gaussian displacements of width $\\sigma$. All decoders receive identical samples, up to $2\\times10^5$ trials per point. The simulator is validated by analytic defect rates, an independent matching library, and the known Pauli threshold. In the GKP model the threshold is $\\sigma_c=0.5275$ [0.5270, 0.5281] for MWPM and 0.5183 [0.5178, 0.5189] for UF. Both follow from the Pauli thresholds through one effective flip probability, which also explains the sensitivity to gate, idle, and loss noise. BP fails to converge and shows no threshold; ordered-statistics post-processing restores one. Crossings of small codes are precise but biased: the distance-3/5 crossing of MWPM lies 0.016 below the threshold, more than the difference between MWPM and UF. The rule for breaking ties between equal-weight matchings changes the logical error rate at distance 3 by up to 12% between two exact implementations and can reverse the order of MWPM and UF. Threaded sampling is equivalent to serial sampling within a margin of 0.0073, but on a loaded workstation it saves time only for larger codes (2.6 times faster on eight threads at distance 9). We recommend reporting paired differences, several distance pairs, tie rules, and equivalence margins.",
+        "abstract_url": "https://arxiv.org/abs/2603.25757v3",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2603.25757",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2603.25757v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Dennis Wayo, Chinonso Onah, Leonardo Goliatt, Sven Groppe",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Decoder, Estimator, and Tie-Breaking Effects on Surface-GKP Code Thresholds",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

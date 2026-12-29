@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2607.13003",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Watermarking is often treated as a binary check, yet provenance demands more than detection: attributing content among $N$ registered users, extracting an $\\ell$-bit payload, and localizing marks after editing. For exact distribution-preserving watermarks with independent per-user keys, closed-world attribution by a registry-holding decoder costs $(1+o(1))\\log N/h$ tokens at any fixed error over stationary-ergodic sources of entropy rate $h > 0$ under exact alignment, and $(1+o(1))\\ell\\log 2/h$ for $\\ell$ bits. Known for jointly designed codes, this rate is attained by pairwise-independent keys via surprisal thresholding, with a finite-sample per-innocent false-positive bound and one-shot bounds for every source; forcing the expected wrong-key count below one instead follows the R\\'enyi-2 collision rate $r_2$ on i.i.d. sources, overcharging by $h/r_2$. Across $n$-token carriers, the secret-information profile $\\nu(t)$ yields $\\Omega(\\ell/\\Delta)$ extraction under Kullback-Leibler (KL) cap $\\Delta$, a detectable-yet-unattributable window, crop uncertainty $|R|w=\\Omega(n)$ for carrier footprint $|R|$ and window $w$, and a shared rate simplex, classifying deployed schemes by footprint and readout. Under registry- and user-independent edits, positive bounds hold only for known or correctly guessed channels, leaving misspecification open. Across four language models, a per-token collision proxy is $1.4$ to $1.6$, while unconverged, downward-biased sequence-level estimates grow larger as deterministic prompts amplify collision overhead. On GPT-2 ($N=2^{16}$), attribution reaches error $0.05$ in $8$ to $10$ tokens versus $16$ at expected count $0.05$, while green-list named-user verification is flat in $N$ and attribution scales with $\\log N$.",
+        "abstract_url": "https://arxiv.org/abs/2607.13003v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2607.13003",
+        "authors": null,
+        "categories": [
+          "cs.CR",
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2607.13003v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Xiaoyu Li, Zheng Gao, Xiaoyan Feng, Jiaojiao Jiang, Yulei Sui, Jiankun Hu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Watermark Forensics for Generative Models: An Information-Theoretic Perspective",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

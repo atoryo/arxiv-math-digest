@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.42617",
+  "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study prediction in high-dimensional Gaussian linear regression when the covariates are measured with additive noise whose per-coordinate variance vanishes as the sample size and covariate dimension grow. Motivated by averaging repeated measurements to improve covariate precision, we ask how fast the measurement error variance must decrease to preserve the error-free learning rate. Specifically, we consider the proportional regime in which the observed feature covariance is of the form $\\Sigma_n=D_n+c_nI_p$, where $c_n\\to0$ as $n,p\\to\\infty$ and the latent covariance $D_n$ has an unrestricted, unknown eigenbasis and exhibits various eigenvalue-decay profiles, including polynomial decay, exponential decay, and finite rank spectra. The latent signal $\\theta$ generating the response satisfies a source condition with smoothness parameter $\\nu\\ge1$, analogous to the smoothness conditions in nonparametric regression and statistical inverse problems. We derive sharp minimax rates for learning the Bayes predictor from noisy covariates that reveal how measurement error impacts the classical learning rates in the error-free setting through the additional cost of learning unknown population eigendirections. We show that a thresholded iterated Tikhonov estimator with sufficiently high qualification is minimax optimal. Beyond minimax optimality, we consider a fixed covariance--signal sequence satisfying a two-sided source condition and study optimal rates over all deterministic spectral shrinkage estimators. For every such instance, the same estimator attains the spectral instance-optimal rate. For latent covariances with polynomially or exponentially decaying spectra, we identify a saturation phenomenon at $\\nu=2$ in both the minimax and spectral instance rates: beyond this threshold, additional signal smoothness no longer improves the measurement error contribution to the optimal learning rate.",
+        "abstract_url": "https://arxiv.org/abs/2612.42617v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42617",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42617v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Hien Dang, Pratik Patil, Alessandro Rinaldo",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "High-Dimensional Prediction with Covariate Measurement Error: Minimax Rates and Spectral Instance Optimality",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

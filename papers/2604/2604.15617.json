@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2604.15617",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Hyperbolic conservation laws govern a wide range of transport-driven dynamics in which shocks, contact discontinuities, and complex wave interactions pose distinct challenges for neural surrogate modeling. While classical numerical methods provide robust and physically admissible solutions, their computational cost restricts applicability in many-query tasks such as parametric studies and design optimization. Existing neural surrogates offer rapid inference but often fail to respect structures of the governing equations, leading to non-physical artifacts, rollout instability, and poor generalization.\n  We present an interpretable, structure-preserving graph neural solver that bridges classical numerical principles with graph neural networks (GNNs). The network is designed as a learned reconstruction-and-flux operator rather than a black-box state updater, thereby preserving key properties of Godunov-type methods such as flux antisymmetry and upwinding. Learned geometric weights allow the solver to operate on point clouds. Inspired by Arbitrary high-order DERivatives (ADER) schemes, we further recast the GNN as a space-time predictor. A single Riemann solve per edge then approximates the time-averaged flux, enabling stable rollouts with large time steps.\n  We evaluate the proposed solver on challenging supersonic flow benchmarks spanning broad parametric variations in geometry, initial and boundary conditions, and flow regimes. The neural solver achieves superior long-horizon rollout stability and accuracy compared with strong surrogate baselines, particularly under distribution shift. It also outperforms lower-order discretizations in accuracy while delivering orders-of-magnitude speedups over high-resolution simulations.",
+        "abstract_url": "https://arxiv.org/abs/2604.15617v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2604.15617",
+        "authors": null,
+        "categories": [
+          "physics.comp-ph",
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2604.15617v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Jiamin Jiang, Shanglin Lv, Jingrun Chen",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Structure-Preserving Graph Neural Solver for Parametric Hyperbolic Conservation Laws",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

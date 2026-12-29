@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.42947",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose and analyse new discontinuous Galerkin (dG) and $C^0$ interior penalty ($C^0$IP) methods of arbitrary polynomial degree $k\\geq 2$ for the biharmonic problem with nonhomogeneous simply-supported boundary conditions. The dG formulation treats the jumps of the normal and tangential derivatives separately with the normal derivative penalised on interior edges only. This leads to quasi-best-approximation in the energy norm up to data oscillation for solutions that are only in $H^2(\\Omega)$. The penalty parameter is selected automatically from local eigenvalue problems that reflect the mesh geometry, which guarantees stability with an explicit, mesh-independent lower bound on the discrete ellipticity constant. A key tool in the analysis is a novel enrichment operator from the space of discontinuous piecewise polynomials into $H^2(\\Omega)\\cap H^1_0(\\Omega)$. This operator plays a central role in controlling the consistency error and may be of independent interest for related dG formulations of fourth-order problems. An {\\textit{a priori}} error estimate in the energy norm, up to data oscillation terms is established without imposing any additional regularity assumptions beyond those dictated by the simply-supported boundary conditions. We further derive a priori error estimates in the energy, piecewise $H^1$, and $L^2$ norms when the solution has extra regularity. In the lowest-order case $k=2$, the orthogonality of the Morley interpolation operator is used to recover the optimal order error estimates in the piecewise $H^1$ norm. Numerical experiments for $k=2,3,4$ confirm the predicted convergence rates and indicate that the methods remain stable well below the theoretical threshold for the single user-chosen parameter.",
+        "abstract_url": "https://arxiv.org/abs/2612.42947v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42947",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42947v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Shivani Mangal, Neela Nataraj",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Discontinuous Galerkin finite element methods for the biharmonic problem with simply-supported boundary conditions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

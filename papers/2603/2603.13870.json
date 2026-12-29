@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2603.13870",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Problem definition: Software teams increasingly use language-model agents that draft pull requests, but a draft merges only after a human maintainer approves it. An optional AI reviewer can filter defective drafts first, but it uses inference capacity, and its false rejections send correct drafts back for another agent run. We ask how much review to use, and for which task classes. Methodology/results: A queueing analysis shows that both answers depend on maintainer staffing. For one class, the optimal review fraction passes through four phases as maintainers are added; in one, an informative reviewer is left partly idle because the rework from its false rejections displaces new work. For many classes, the optimal plan changes only at finitely many staffing breakpoints and in general cannot be produced by ranking classes once. When rejection comments guide the next revision, full review can hurt with scarce maintainers and some review can help with ample ones. Quota Tracking attains the planning bound in the fluid limit, and in a replay of coding-agent drafts and AI reviews of 484 SWE-bench Verified issues, it outperforms simple review rules out of sample. Managerial implications: AI review is a capacity decision as much as an accuracy decision. False acceptance and false rejection load different resources, so how much to review and which classes to review both move with the bottleneck. Operators should estimate both error types and adjust review at the staffing breakpoints.",
+        "abstract_url": "https://arxiv.org/abs/2603.13870v4",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace",
+        "arxiv_id": "2603.13870",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2603.13870v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Ruihan Lin, Jiheng Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "When Should AI Review Precede Human Approval of Agent-Generated Code?",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

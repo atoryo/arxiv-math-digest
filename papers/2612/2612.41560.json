@@ -1,0 +1,57 @@
+{
+  "arxiv_id": "2612.41560",
+  "first_seen_at": "2026-12-29T10:59:20.612648+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.DS",
+          "type": "cross"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present zonotope trees (Z-Trees) for discrete-time nonlinear systems with bounded additive disturbances. The planner grows a tree backward from the target, with each edge associated with a sequence of zonotopes along a synthesized nominal trajectory. These sets certify that, from every state in each zonotope, an admissible control input exists that steers the system into the next zonotope for all admissible disturbances. Instead of computing backward reachable sets through set propagation, we adopt linear conditions, coupled to a bound on the linearization error, which certify that scaled zonotopes are subsets of the actual backward reachable sets. We initialize the sets through forward reachability under affine feedback, refine their generator lengths using sequential quadratic programming, and subsequently optimize the generator lengths and control maps jointly to enlarge the certified backward reachable sets. We establish the soundness of the resulting tree. Numerical examples illustrate the proposed approach using three perturbed systems relevant to autonomous vehicle applications, namely a four-state kinematic bicycle, a six-state planar quadrotor, and a nine-state reduced-order three-dimensional quadrotor.",
+        "abstract_url": "https://arxiv.org/abs/2612.41560v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.41560",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.SY",
+          "math.DS",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.DS",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:20.612648+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41560v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Mohamed Serry, Jun Liu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Zonotope Trees: Robust Motion Planning via Backward Reachability",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

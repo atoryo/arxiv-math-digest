@@ -2,7 +2,7 @@
   "arxiv_id": "2612.28292",
   "first_seen_at": "2026-12-18T06:19:33.101317+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-19T04:20:49.051757+00:00",
+  "last_seen_at": "2026-12-29T10:59:08.221922+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.CO",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A simple $2$-matching is a collection of vertex-disjoint paths and cycles. In 1984, Hartvigsen gave a polynomial-time algorithm for finding a triangle-free $2$-matching of maximum cardinality and conjectured that the weighted problem can also be solved in polynomial time. We prove this conjecture for arbitrary simple graphs. We also find a maximum-weight triangle-free $2$-factor or decide that none exists. For arbitrary real weights both algorithms use a polynomial number of exact additions, subtractions and comparisons with zero. For rational weights they are strongly polynomial.\n  Our main result is a polynomial-size extended formulation for the cone of feasible directions at any given triangle-free $2$-matching. Optimizing over a section of this cone allows us to maximize the gain per edge changed. The main difficulty is that an edge may belong to arbitrarily many triangles. We show that if we forbid an inclusion-minimal family of triangles that preserves the optimum, the edges shared by these triangles form a forest. We use this structure to prove that the formulation gives exactly the desired cone.\n  We verify in Lean that the same system describes the cone over the rationals and the reals. We also verify the reduction from real to integer weights and polynomial time and space bounds for optimization and strong separation on rational inputs.",
+        "abstract_url": "https://arxiv.org/abs/2612.28292v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.28292",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.CO",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:08.221922+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.28292v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Tobias M\\\"omke",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Weighted Triangle-Free 2-Matchings",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.41778",
+  "first_seen_at": "2026-12-29T10:59:08.221922+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:08.221922+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.CO",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Entity resolution systems are graded on precision and recall, and their output is then used to count. We show how much the grades say about the count. For a fixed reported partition with record-weighted B-cubed precision and recall, we derive bounds on the number of true entities that are sharp under replication. They stay sharp when only the largest cluster size and a few size frequencies are disclosed, because one completion of the missing histogram gives both endpoints. A second bound uses the fact that counts on a single file are integers. On public benchmark files, 46 of 128 matching settings with F1 of at least .90 miscount the entities by more than 5%. We turn the bounds into a reporting rule of fourteen numbers. Across all our settings it proves 141 miscounts, against 149 for the full histogram. Newer matchers do not close the gap, and a careful choice of threshold does not either. With thresholds tuned on labeled data, a pretrained embedding and a fine-tuned classifier still miss in 72 of 333 high-scoring outputs, and the rule proves none of them. Slight errors are the hard ones, and they need an audit. A uniform sample of records bounds the count with no assumption about entity size, provided each sampled entity is fully resolved. In simulated samples of entities, adding the scores gave no detectable gain.",
+        "abstract_url": "https://arxiv.org/abs/2612.41778v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.41778",
+        "authors": null,
+        "categories": [
+          "cs.DB",
+          "cs.IR",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.CO",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:08.221922+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41778v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Prashant Chaudhary, Kapil Khandelwal",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sharp Bounds on Entity Counts from B-Cubed Scores",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

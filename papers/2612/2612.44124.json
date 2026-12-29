@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.44124",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For semilinear parabolic problems of the form $\\partial_t u - \\Delta u + \\nabla \\cdot f(u) + g(u) - \\frac{1}{|\\Omega|} \\int_{\\Omega} g(u) =0$, we develop a high-order space-time, nodally bound-preserving and mass-conservative method based on the prediction-correction technique. The method combines backward differentiation formulas of orders one to five in time with a discontinuous Galerkin discretization. At each time step, an implicit-explicit predictor treats the nonlinear terms by extrapolation, and an efficient constrained $L^2$ projection corrects the predicted solution to preserve nodal bounds and total mass.\n  We establish well-posedness and stability in the $L^\\infty(L^2)$-norm and a weighted $L^2(H^1)$-seminorm, with linear dependence on the final time. In the absence of transport, a stability bound in a weighted $L^\\infty(H^1)$-seminorm is established, with a growth factor $\\exp(CT(h^2+\\tau))$ for prediction-correction type methods. Under suitable solution assumptions, for sufficiently small mesh size and time step, we derive error estimates of order $O(h^p+\\tau^k)$ in the standard $L^\\infty(L^2)$-norm and a weighted $L^2(H^1)$-seminorm, without imposing any coupling between mesh size and time step. The key ingredient of our analysis is a weighted reformulation of the numerical scheme, which allows us to apply the optimality condition of the correction step directly.\n  Numerical experiments illustrate the method's accuracy and efficiency on challenging tests involving a general Lipschitz domain, a Flory--Huggins logarithmic free energy and a nonconvex transport flux.",
+        "abstract_url": "https://arxiv.org/abs/2612.44124v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44124",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44124v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Jie Shen, Zuodong Wang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A nodally bound-preserving and mass-conservative high-order method for semilinear parabolic problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.43956",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A quantum computer can prepare a quantum state that holds the solution of a sparse linear system $Ax=b$, in time that grows only with the logarithm of its size. The first method is due to Harrow, Hassidim and Lloyd (HHL). On paper this is an exponential speedup. In practice it needs four things: a matrix that can be loaded cheaply, a small condition number, a use for the quantum state itself, and a win against the best classical method. To test this, we start from all 498 matrices of the Matrix Market collection, give a reason for every exclusion, and keep 294 nonsingular systems. For each one, we measure the cheapest of up to 13 classical solvers and compare it with the modelled cost of a near-optimal quantum solver. The assumptions mostly favour the quantum side. Textbook formulas predict a quantum advantage on 19% to 82% of these matrices. With measured classical costs, the share is 16-17% if one gate costs as much as one classical operation, and 6% if it costs 100. With matrix entries looked up in a table, the quantum solver is estimated to be at least 200 times slower on all 294 matrices, in all 15 scenarios. For growing Poisson problems at fixed accuracy, no practical crossover exists without preconditioning. With a quantum preconditioner, we project a crossover near $10^8$ to $10^{10}$ unknowns, but only when the matrix entries come from a formula, only a few output numbers are needed, and the problem truly needs such a fine grid. All code and data are open.",
+        "abstract_url": "https://arxiv.org/abs/2612.43956v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.43956",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.ET",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43956v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Md Symum Hossain, Md Forhad Rabbi, Kyunghwan Choi",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Quantum versus Classical Solvers for Real Sparse Linear Systems: A Benchmark with Measured Classical Costs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

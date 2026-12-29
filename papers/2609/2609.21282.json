@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2609.21282",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Non-symmetric discrete-time algebraic Riccati equations (NDAREs) arise in the computation of open-loop Nash equilibria in linear-quadratic games. For large-scale problems, the solution is often dense but has low numerical rank, a property exploited by low-rank solvers to obtain a low-rank solution efficiently. The Newton--Hewer iteration is one such approach. It requires a Sylvester solve at each step, which can be carried out using a low-rank alternating direction implicit (ADI) method.\n  This paper proposes a low-rank ADI algorithm for computing the stabilizing solution of general-form NDAREs directly. The proposed algorithm uses two sequences of shifts to construct the left and right factors of the approximation. Each iteration appends a block of columns to each factor, adds a diagonal block to the middle factor, and updates the low-rank factors of the residual. The middle factor is shown to be the doubly stabilizing solution of a reduced NDARE. The ADI shifts determine the poles of both reduced closed-loop matrices. Under additional assumptions, the proposed algorithm admits a projection interpretation based on rational interpolation. This interpretation leads to an automatic shift-generation strategy. Three numerical examples confirm that the proposed algorithm is computationally efficient and that the automatic shift generation yields rapid convergence to accurate solutions.",
+        "abstract_url": "https://arxiv.org/abs/2609.21282v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.21282",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.21282v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Umair Zulfiqar",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "ND-RADI: A Low-Rank ADI Algorithm for Large-Scale General-Form Nonsymmetric Discrete-Time Algebraic Riccati Equations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

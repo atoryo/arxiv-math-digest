@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2609.35665",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Interior-point methods (IPMs) for constrained optimization typically require costly Hessian evaluations and large linear-system solves. The singular behavior of logarithmic barriers near constraint boundaries complicates both warm starting and learning reliable updates. We introduce pdLIP, a learned primal-dual IPM for smooth nonlinear programs built on pdProj, a projected-search IPM with primal and dual shifts. pdLIP uses inexpensive learned iterations to compute approximate primal-dual solutions, which pdProj can further refine when higher accuracy is required. A shared coordinate-wise recurrent network predicts a positive diagonal preconditioner that directly scales the reduced Newton right-hand side to form the primal step, replacing the linear-system solve. The remaining slack and multiplier directions are recovered analytically. The learned iterations avoid Hessian evaluations and use only first-order and coordinate-wise operations amenable to GPU parallelization. Training is self-supervised, with a loss based on a penalty-barrier merit function and the residual of perturbed optimality conditions, requiring neither target directions nor precomputed solutions. Primal and dual shifts mitigate the barrier's sensitivity to perturbations near constraint boundaries. Across four classes of 200-dimensional convex and nonconvex constrained problems, pdLIP warm starts reduce pdProj refinement iterations by 63-67% compared with cold starts at the same Karush-Kuhn-Tucker (KKT) residual tolerance of $10^{-8}$, with negligible warm-start generation cost relative to the subsequent pdProj solve. Improvements persist on box-constrained quadratic programs with 1000 variables and extend to portfolio optimization, support vector machines, and a nonlinear control example.",
+        "abstract_url": "https://arxiv.org/abs/2609.35665v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.35665",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.35665v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Abhinav Madabhushi, Jialin Liu, Minxin Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learned Preconditioning for a Primal-Dual Interior-Point Method",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

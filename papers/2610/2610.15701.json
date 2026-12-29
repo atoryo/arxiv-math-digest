@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2610.15701",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We introduce the problem of permutation burst error correction, motivated by applications in molecular data storage with nanopore sequencing read platforms. A permutation burst of length $k$ is an error that affects a substring of length $k$ of a string of length $n$ by permuting its entries. Permutation burst errors can be corrected using classical burst error-correcting codes, such as Fire and Reed-Solomon codes. Here, we study how to reduce the redundancy of these classical codes by taking into account that the burst error preserves the weight of the substring. In addition, we further restrict our model to handle cyclic permutation bursts only, which are of independent practical and mathematical interest. Our main results include proving/establishing the following: a) for $k=o(\\sqrt{n}),$ the redundancy of any permutation burst error-correcting code is at least $\\log n-k+\\log \\binom{2k-2}{k-2}+o(1).$ This result follows from McDiarmid's concentration bound; b) for $k \\geq 9$ and $k=o\\left(\\sqrt{\\frac{n}{\\log n}}\\right)$, the redundancy of any cyclic permutation burst error-correcting code is at least $\\log n +\\log (k(k-1)-56)-\\log\\,80+o(1).$ c) the asymptotic redundancy upper bounds for the two types of substring errors that are twice the lower bound; d) constructions for both permutation burst and cyclic permutation burst errors that involve Varshamov-Tenengolts type constraints or represent generalizations and extensions of Fire and other codes. In particular, we exhibit polynomially encodable and decodable codes that can correct a cyclic permutation burst of prime length $k$ using $\\log n + k + 49\\log k + O(\\log \\log k)$ redundant bits.",
+        "abstract_url": "https://arxiv.org/abs/2610.15701v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace",
+        "arxiv_id": "2610.15701",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.15701v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Yuan-Pon Chen, Olgica Milenkovic",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Correcting Permutation Burst Errors with Applications to DNA-Based Data Storage",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

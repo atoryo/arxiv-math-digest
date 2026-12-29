@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.44597",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Physics-informed neural networks minimize a residual functional discretized at collocation points, and two-phase training pipelines continue pre-training with a quasi-Newton (QN) phase. Existing pipelines keep the collocation set fixed without choosing it, or redraw it uniformly or by residual-based rules. In this work, we propose the Sobol-leverage design (SLED), a domain-importance adaptation method for the QN phase that builds one collocation set from the pre-trained parameters and keeps it fixed. Its points are scrambled Sobol points transported to a mixture of the uniform density and a normalized Christoffel function of the residual-Jacobian rows, weighted by the reciprocal of the mixture density. On six benchmarks, we compare SLED with eight protocols implemented from the literature, from the same pre-trained parameters. On every benchmark, its median error is within a factor of 1.10 of the lowest median of these protocols, whereas each of them is at least a factor of 26 above it on some benchmark. The most robust published protocol has a median error above that of SLED by factors of 1.3 to 26 on every benchmark. At a redraw, this protocol resets its inverse-Hessian approximation if it is not positive definite. On the two benchmarks where this occurs, the reset raises its error on every seed, by a median paired factor of up to 5.6 compared with keeping the approximation. Constructing the SLED set takes 5-10 s, at most 0.5% of the QN-phase time, and rebuilding it during the phase does not lower its error on any benchmark.",
+        "abstract_url": "https://arxiv.org/abs/2612.44597v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.44597",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44597v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Kevin von Bargen",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

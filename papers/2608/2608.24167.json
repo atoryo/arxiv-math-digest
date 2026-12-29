@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2608.24167",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Whittle index policies offer a scalable method for restless multi-armed bandits, but under partial observability even determining the indifference subsidy at a single belief requires solving an infinite-horizon belief-state problem with no closed-form value function. Liu [11] addresses this difficulty by linearizing the unknown decision boundary (threshold), leading to a linear system and a closed-form approximate Whittle index. The idea is that for states close to the threshold, a mismatch of optimal actions may not cause significant performance loss due to continuity. This motivates the study of threshold approximations based on longer lookahead horizons.\n  In this paper, we extend the linear threshold approximation considered in Liu [11] to greater lookahead depths by a \\emph{$t$-step lookahead threshold policy}. For each subsidy~$m$, the threshold is the zero level set of the $t$-step action-value difference $r_{t,m}$. At $t=1$, the action-value difference $r_{1,m}(b)=bB^\\top-m$ gives calibration root $\\mu_1(\\omega)=\\omega B^\\top$ and recovers the linear threshold policy of Liu [11]; for $t>1$, the threshold becomes subsidy-dependent through the induced first-crossing structure and tracks the exact decision boundary more closely. At every depth, the threshold policy is held fixed during the infinite-horizon policy evaluation. The proposed algorithmic framework does not require indexability as an input and includes a numerical root-stability diagnostic. Under sign-indexability and a regularity condition, we prove that the $t$-step approximate Whittle index converges geometrically to the exact Whittle index, \\[ |\\widehat W_t(\\omega)-W(\\omega)|=O(\\beta^t), \\]where $\\beta\\in(0,1)$ is the discount factor. Numerically, the proposed method exhibits stable ranking and strong policy performance across extensive simulations.",
+        "abstract_url": "https://arxiv.org/abs/2608.24167v4",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2608.24167",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.24167v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Keqin Liu, Qizhen Jia, Jos\\'e Ni\\~no-Mora",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A $t$-Step Boundary Approximation and Policy-Evaluation Index for Partially Observable Restless Bandits",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

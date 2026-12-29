@@ -1,0 +1,57 @@
+{
+  "arxiv_id": "2612.42182",
+  "first_seen_at": "2026-12-29T10:59:02.021782+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.AT",
+          "type": "cross"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Grassmannian representations take data analysis beyond Euclidean space: each data object is encoded as a linear subspace, a point on the Grassmannian, and objects are compared through the geometry of this curved space. When the subspaces are built from spectral invariants of persistent Laplacians, this requires the smallest positive eigenvalue of every Laplacian in a filtration, a large number of sparse eigenvalue problems. We propose QuantumGrassTop, a hybrid framework that delegates these problems to a quantum algorithm and keeps all other steps classical. Quantum eigenvalue algorithms usually target the smallest eigenvalue of a matrix, but for a persistent Laplacian of order zero this is always zero, not the one needed. For these Laplacians, we show that adding a low-rank matrix, at negligible classical cost, makes the required eigenvalue the smallest one, and that each problem separates into blocks given by the connected components. On 16,353 viral genomes, we show that this eigenvalue is an effective feature for classification and determine how accurately it must be computed. In an ideal classical simulation on the same genomes, a quantum algorithm based on singular value transformation reaches this accuracy and leaves the classification essentially unchanged. Its number of queries grows more slowly with the matrix size than the operation counts of the classical solvers. A synthetic example, the detection of a pore in three-dimensional point clouds, uses persistent Laplacians of order one. Under a nominal cost model, the quantum computation is estimated to be cheaper than the classical solvers we tried for most of these clouds. These results indicate where quantum computation could accelerate the construction of Grassmannian representations.",
+        "abstract_url": "https://arxiv.org/abs/2612.42182v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.42182",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.NA",
+          "math.AT",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.AT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:02.021782+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42182v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Xiang Xiang Wang, Hsuan-Cheng Wu, Xiantao Li, Guo-Wei Wei",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Quantum-Accelerated Grassmannian Framework for Data Analysis",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

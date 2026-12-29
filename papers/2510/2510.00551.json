@@ -1,0 +1,57 @@
+{
+  "arxiv_id": "2510.00551",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace-cross"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We investigate stable recovery guarantees for phase retrieval under two realistic and challenging noise models: the Poisson model and the heavy-tailed model. Our analysis covers both nonconvex adaptive Huber (NCVX-AH) and convex adaptive Huber (CVX-AH) estimators. For the Poisson model, we demonstrate that both estimators achieve the error bound $\\mathcal{O}\\left(\\min\\left\\{\\left\\lVert\\pmb{x}\\right\\lVert_2,\\sqrt{\\frac{n}{m}}\\right\\}\\right)$, with $n$ denoting the signal dimension and $m$ the number of sampling vectors. We further derive a matching minimax lower bound, confirming the optimality of this rate and revealing a sharp transition in statistical behavior across different signal-energy regimes. To the best of our knowledge, these are the first optimal recovery guarantees for phase retrieval from Poisson observations. For the heavy-tailed model, assuming that the noise $\\xi$ has a finite $q$-th moment for some $q>1$, both estimators attain the error bound $\\mathcal{O}\\left( \\frac{\\left\\lVert \\xi \\right\\lVert_{L_q}}{\\left\\lVert \\pmb{x} \\right\\lVert_2} \\cdot \\sqrt{\\frac{n}{m}} \\right)$, which exhibits Gaussian-type dependence on the oversampling ratio and is minimax optimal.\n  Our analysis builds on two key ideas: developing multiplier inequalities tailored to different noise structures, and providing a new perspective on Poisson noise across different signal-energy regimes. In particular, Poisson noise exhibits Gaussian-type behavior at high energy, becomes increasingly heavy-tailed as the signal energy decreases, and exhibits rare but pronounced outliers at sufficiently low energy. These insights form the foundation of a unified analytical framework, which we further apply to a range of related problems, including sparse phase retrieval, low-rank positive semidefinite matrix recovery, and random blind deconvolution, demonstrating the broad applicability of our approach.",
+        "abstract_url": "https://arxiv.org/abs/2510.00551v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2510.00551",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.IT",
+          "math.IT",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2510.00551v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Gao Huang, Song Li, Deanna Needell",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stable Phase Retrieval: Optimal Rates in Poisson and Heavy-Tailed Models",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

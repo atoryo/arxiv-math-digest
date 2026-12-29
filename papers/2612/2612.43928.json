@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.43928",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In DNA storage, reads from unordered pools of synthetic strands are commonly modeled as uniform random samples with replacement. We extend sequential random sampling DNA private information retrieval (SRS DNA PIR) from a single uncoded server to $s \\geq 1$ non-colluding servers with replicated coded storage. Each server stores the same $n$ files obtained by encoding $k$ information files with a rank-$k$ generator matrix $G \\in \\mathbb{F}_q^{k \\times n}$. To retrieve a uniformly chosen information file while protecting its identity, the user adaptively decides which server to query and when to stop. The download cost is the expected total number of queries. The privacy leakage is the maximum mutual information between the desired file index and the response sequence of any individual server, including its length, with zero leakage corresponding to perfect privacy.\n  With a single server, perfect privacy requires full recovery. We derive a lower bound on the download cost in terms of privacy leakage for every $G$. For systematic maximum distance separable (MDS) codes and $q$-ary simplex codes, we derive achievable cost--leakage tradeoffs and compute the exact leakage at minimum cost. In the MDS case, the ratio of this leakage to the index entropy $\\log k$ is asymptotically equivalent to the code rate $k/n$ as $k \\to \\infty$. When $k = 2$, we characterize the optimal tradeoff both for a fixed $G$ and over all generator matrices of arbitrary length. With multiple servers, our perfectly private schemes are asymptotically optimal for every fixed $G$ as $s \\to \\infty$. For a download cost of $k + o(1)$, we characterize the asymptotic number of servers required by our MDS construction at all code rates and show that two servers are necessary and sufficient for simplex codes over any fixed finite field.",
+        "abstract_url": "https://arxiv.org/abs/2612.43928v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.43928",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43928v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Chen Wang, Natalia Silberstein, Eitan Yaakobi",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Random Sampling PIR for Coded DNA Storage",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

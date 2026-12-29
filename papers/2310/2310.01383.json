@@ -1,0 +1,56 @@
+{
+  "arxiv_id": "2310.01383",
+  "first_seen_at": "2026-12-29T10:59:54.677784+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:54.677784+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.MP",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose and implement a hybrid metaheuristic optimization algorithm for identifying noncollinear magnetic ground states from first principles. Inputs to this optimization scheme, including local effective magnetic fields from constrained noncollinear density functional theory (DFT), are obtained directly from VASP, and the workflow is implemented in pymatgen and atomate for high-performance computing architectures. The hybrid algorithm, named SpinPSO, extends particle swarm optimization (PSO) to continuous unit spins on $S^2$ by governing individual spin updates with physically motivated atomistic spin dynamics while informing the best-agent dynamics with local magnetic field gradients. Across a representative set of seven benchmark magnetic materials, SpinPSO (using a two-stage PBE to source-free PBE workflow for most systems) reliably identifies low-energy noncollinear magnetic configurations, recovering experimentally resolved spin textures for most systems studied while also exposing systematic tendencies of the source-free exchange-correlation functional in kagome antiferromagnets.",
+        "abstract_url": "https://arxiv.org/abs/2310.01383v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2310.01383",
+        "authors": [
+          "Guy C. Moore",
+          "Matthew K. Horton",
+          "Sinéad M. Griffin",
+          "Kristin A. Persson"
+        ],
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "math-ph",
+          "math.MP",
+          "physics.atom-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.MP",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:54.677784+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2310.01383v2",
+        "primary_category": "cond-mat.mtrl-sci",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Guy C. Moore, Matthew K. Horton, Sin\\'ead M. Griffin, Kristin A. Persson",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2023-10-02T17:43:52Z",
+        "title": "SpinPSO: A computational optimization workflow for identifying noncollinear magnetic ground states from first principles",
+        "updated_at": "2026-12-25T18:56:55Z",
+        "version": 2
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

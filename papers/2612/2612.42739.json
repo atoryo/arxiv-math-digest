@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.42739",
+  "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Multi-source transfer can improve estimation from a small target sample, provided one selects informative sources and limits harmful influence. We develop selective latent graph fusion, which jointly fits task parameters and a latent buffer while selecting which source fusion edges to retain. Whereas direct target-hub fusion allows harmful-source effects to accumulate at the target, routing sources through a data-free latent buffer protects the target via a single edge that bounds displacement from the target-only fit. To further select contributing sources, we introduce a dropout objective that charges a cost for each deleted source edge and constrains the buffer to a neighborhood of the target-only estimate. Compatible sources share the buffer without paying dropout costs, so source agreement guides selection. Under good-source alignment and bad-source separation, every global minimizer recovers the informative sources and returns their pooled fit with the target. A constructed example shows why agreement matters: dropout attains the informative pooling rate, whereas specified target-centered distance screens followed by pooling remain limited by target noise. Synthetic experiments and two real-data studies demonstrate how our method improves target estimation over other competing methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.42739v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.42739",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42739v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Xin Chen, Jason Klusowski, Mladen Kolar, Qiang Sun",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multi-Source Transfer Learning via Selective Latent Graph Fusion",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

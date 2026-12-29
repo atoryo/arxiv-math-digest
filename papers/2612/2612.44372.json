@@ -1,0 +1,56 @@
+{
+  "arxiv_id": "2612.44372",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a proximal Galerkin method for fluid-driven fracture in a poroelastic medium, in which the phase field is subject to two constraints: it must remain in $[0,1]$, and it must be non-increasing in time, the latter expressing the irreversibility of fracture. A latent variable transforms the bound-constrained phase-field problem into a sequence of smooth saddle-point problems whose iterates are feasible by construction and whose limit does not depend on any additional parameter. The method is placed inside a fixed-stress coupling of flow and mechanics, in which the pressure and the displacement enter the phase-field problem through a single crack-driving coefficient. As the fracture is pressurized, this coefficient grows by orders of magnitude and, through the pressure coupling, may change sign, so that the reduced system loses definiteness. The proximal iteration is designed for these two properties: the inner residual is measured in units of the phase-field update, so that its stopping test does not weaken as the proximity parameter grows; the proximity parameter is continued across the fixed-stress iterations; and the latent variable is seeded, and each proximal subproblem started, so that a node held at a bound can leave it. On adaptively refined meshes, the degrees of freedom constrained by hanging nodes are excluded from the latent system. Two examples in two dimensions, a single fracture and joining and branching fractures, compare the method with a primal--dual active-set reference. The two solvers compute the same fractures, but the proximal Galerkin iterates remain in the admissible set at every iteration, also on the adaptively refined meshes, whereas the active-set iterates become admissible only at convergence. The number of proximal iterations is independent of the mesh size and unchanged for a quadratic phase field.",
+        "abstract_url": "https://arxiv.org/abs/2612.44372v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44372",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44372v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Sanghyun Lee, Brendan Keith, Thomas Wick",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Proximal Galerkin for Poroelastic Phase-Field Fracture",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

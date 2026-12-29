@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.42809",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The rapid growth of artificial intelligence (AI) has made data centers (DCs) a major electricity load. By deferring batch workloads and reallocating them across sites, DCs can provide spatiotemporal power flexibility to the grid. This paper studies the problem of characterizing AI DC power flexibility, which is timely yet challenging: there is no consensus on how such flexibility should be quantified, and the complex operational constraints of DCs make the problem computationally demanding. We first develop an optimization model that quantifies the spatiotemporal power flexibility of DCs considering the coupling between spatial workload allocation and temporal workload scheduling. The model yields a power flexibility region within which the grid operator can select an operating point, which guarantees the operational feasibility of the DCs without knowledge of the DCs' internal constraints. To solve the model efficiently, we propose a quantum-enabled solution method that decomposes the model into two levels: an upper-level workload allocation problem, solved using Pauli correlation encoding on a gate-based quantum computer, and a set of lower-level per-DC flexibility maximization problems, whose binding constraints are predicted by a quantum restricted Boltzmann machine implemented on a special-purpose quantum computer. Case studies show that the proposed method reduces computation time by more than 99.7% on large systems compared to classical optimization solvers, with little sacrifice of accuracy. We further validate the method on real quantum hardware, namely the OriginQ Wukong superconducting processor and the QBoson-1000 coherent Ising machine, and obtain results close to those from emulation.",
+        "abstract_url": "https://arxiv.org/abs/2612.42809v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42809",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42809v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Yingshuo Gu, Xi Weng, Yue Chen",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Quantum-Enabled Fast Characterization of Spatiotemporal Flexibility of AI Data Centers",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

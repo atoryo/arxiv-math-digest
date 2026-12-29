@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.45316",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study online reinforcement learning in episodic two-player zero-sum Markov games with linear function approximation, where the transition kernel and the reward function are linear in a known $d$-dimensional feature map. For $K$ episodes of horizon $H$, the best known computationally efficient algorithm has $\\tilde{O}(d^{3/2}H^2\\sqrt{K})$ regret, which is a factor of $\\sqrt{dH}$ larger than the lower bound $\\Omega(d\\sqrt{H^3K})$. In single-agent linear Markov decision processes, this gap has been closed by variance-weighted regression (He et al., 2023; Agarwal et al., 2023), which requires variance weights fixed in each episode to upper-bound the conditional variances of future value-estimation residuals and is commonly realized through monotone value estimates. In Markov games, however, we show that standard equilibrium backups cannot be monotone: tightening the confidence bounds can shift the equilibrium to poorly explored actions and widen the gap between optimistic and pessimistic values, preventing the usual monotonicity argument from certifying earlier variance weights. To overcome this barrier, we propose UE-CCE-LSVI, which computes an *uncertainty envelope* that upper-bounds the value gap in all future episodes. The envelope augments the variance weights so that they continue to bound residual variances across future equilibrium shifts, and is tested at the initial state to trigger full-episode exploration whenever future uncertainty is large. We prove that UE-CCE-LSVI achieves $\\tilde{O}(d\\sqrt{H^3K} + d^6H^5)$ regret, which is minimax optimal up to logarithmic factors when $K$ is sufficiently large.",
+        "abstract_url": "https://arxiv.org/abs/2612.45316v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.45316",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.GT",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45316v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Xuheng Li, Qiwei Di, Qingyue Zhao, Quanquan Gu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.44668",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A mixed-integer model can be correct and still be written in a form that a solver handles slowly. Can a computer infer from the input model alone that the same decisions have a better formulation, and make the change? In this paper we investigate a preprocessing step that replaces a whole block of the model with a different, hopefully better, formulation. Solutions are recovered in the original variables, without solver callbacks. When a suitable structure is present, a change usually left to the modeler can thus be automatic, and the computing time can fall by more than ten times. Our main case study is facility location with separable quadratic allocation costs, possibly with additional constraints. We group the allocations of a customer that the constraints do not distinguish, keep only their total, characterize when this projection weakens the relaxation, and give a sharp bound on the loss in the cost of a group. Projection greatly reduces the computing time of a state-of-the-art general-purpose mixed-integer solver (Gurobi) on the well-known K\\\"orkel-Ghosh instances. The gain is smaller on other families and, in our tests, fades as the side constraints distinguish more groups of allocations per customer. In bin packing, an arc-flow model, within our size limits, solves more runs to optimality than the original assignment model. In conic trim loss with Gurobi, most of the gain comes from exposing the hidden products. The structures we recognize are rare in general-purpose public libraries, and we claim no speedup on general models.",
+        "abstract_url": "https://arxiv.org/abs/2612.44668v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44668",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.MS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44668v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Matteo Fischetti",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Beyond presolve: recognizing and reformulating location, packing and trim loss models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

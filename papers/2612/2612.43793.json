@@ -1,0 +1,58 @@
+{
+  "arxiv_id": "2612.43793",
+  "first_seen_at": "2026-12-29T10:59:54.677784+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:10.167094+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.MP",
+          "type": "cross"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.PR",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For every sufficiently large fixed $k$, we determine the condensation threshold $\\alpha_{\\mathrm{cond}}(k)$ of random $k$-SAT and give a deterministic polynomial-time algorithm for approximately counting solutions at every fixed density below it.\n  We define condensation by the onset of a nonvanishing averaged probability that two independent uniform solutions lie within Hamming distance $n/k^3$. We prove that $\\alpha_{\\mathrm{cond}}(k)$ equals the Bethe threshold $\\alpha_{\\mathrm{B}}(k)$ (where the normalized log count falls below the Bethe prediction) and the crossing $x_\\dagger(k)$ of the tree predictions for the free entropy and the local entropy of a Hamming ball: $\\alpha_{\\mathrm{cond}}(k) = \\alpha_{\\mathrm{B}}(k) = x_\\dagger(k) = 2^k\\log 2 - \\frac{3}{2}\\log 2 + o_k(1)$. The same threshold governs overlap deviations, averaged local weak convergence, and two-point correlations. At density $2^k\\log 2 - \\frac{3}{2}\\log 2 + \\delta$ ($0<\\delta<\\log 2-1/2$, $k$ large), for any $\\eta\\in(0,1)$, $O_{k,\\delta,\\eta}(1)$ Hamming clusters hold at least $1-\\eta$ of the solutions with probability at least $1-\\eta$.\n  For any fixed $0\\le\\alpha<\\alpha_{\\mathrm{cond}}(k)$, on a random $k$-SAT formula with $n$ variables and $\\lfloor\\alpha n\\rfloor$ clauses, our algorithm approximates the solution count within relative error $\\varepsilon\\in(0,1/2]$ in time $(n/\\varepsilon)^{O_{k,\\alpha}(1)}$, simultaneously for all clause prefixes and all $\\varepsilon$ with probability $1-O_{k,\\alpha}(1/n)$. This extends counting past the reconstruction threshold, where no efficient algorithm is known to find even one solution.\n  Both results use a recursion for joint spin moments, combined below $x_\\dagger(k)$ with uniform atypical-overlap pair bounds under small linear variable deletions and sign cancellation, and above $x_\\dagger(k)$ with local convergence to the marked tree.",
+        "abstract_url": "https://arxiv.org/abs/2612.43793v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.43793",
+        "authors": null,
+        "categories": [
+          "math.PR",
+          "cs.DM",
+          "cs.DS",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.MP",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:54.677784+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43793v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Kun He, Zhidan Li, Kuan Yang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Condensation and Counting in Random $k$-SAT",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

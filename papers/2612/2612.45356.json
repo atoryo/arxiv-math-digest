@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.45356",
+  "first_seen_at": "2026-12-29T10:59:08.221922+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:08.221922+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.CO",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We give algorithms for listing graphlets, the connected vertex-induced subgraphs of a host graph $G$ that are isomorphic to a fixed pattern graph $H$ with $k$ vertices. Let $G$ have $n$ vertices, $m$ edges, and arboricity $\\alpha$, and let $t$ be the number of induced copies of $H$. For every connected pattern with three to six vertices except the six-cycle, we show how to list all $t$ copies, each exactly once, in $O(n+\\alpha^{k-2}m+t)$ time. Our algorithms orient the edges of the host graph by repeatedly making a minimum-degree vertex a source and then deleting it, and each copy inherits this orientation. This gives each vertex out-degree at most the degeneracy, which is at most $2\\alpha-1$ when $m>0$. For complete graphlets, searching through subsets of out-neighbors of the unique source reproduces a known bound of Chiba and Nishizeki on listing cliques. Other graphlets may include many vertices of high in-degree that are not out-neighbors of an initial source. We handle them using (1) an \\emph{apex index} of the common earlier neighbors of small vertex sets, to list complete multipartite graphlets; (2) a \\emph{disjointness index} that groups cores by subsets they frequently share, to list graphlets in which every acyclic orientation has a source reaching all but at most one vertex (equivalently, the $(2K_2,3K_1)$-free graphlets), such as the four-vertex path, the paw, and the five-cycle; (3) \\emph{tuple splitting}, which joins two lists of partial copies by grouping the pairs that a frequent blocking vertex rules out, to list graphlets with independence number two; and (4) \\emph{exclusion trees}, to find the additional sources in certain graphlets with more than two sources, two of which reach all non-sources.",
+        "abstract_url": "https://arxiv.org/abs/2612.45356v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.45356",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.CO",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:08.221922+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45356v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "David Eppstein, Michael T. Goodrich, Kourosh Mirsohi",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Listing Graphlets from Degeneracy Orders",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

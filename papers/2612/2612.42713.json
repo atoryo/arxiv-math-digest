@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.42713",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper proposes a method for learning the generating function of optimal control problems within the framework of hybrid physics-informed neural networks (Hybrid PINNs). The generating function is a function of the current state, the target state, and the time-to-go. Once it is obtained, the optimal feedback control can be computed instantly for any target state without retraining. However, since the input dimension is about twice the state dimension, it is difficult to cover the input space with optimal trajectory data alone. Moreover, since the Hamilton-Jacobi equation (HJE) contains no derivative with respect to the target state, the HJE residual alone cannot determine the dependence on the target state. The proposed method therefore integrates supervised learning based on optimal trajectory data with unsupervised learning based on the HJE residual so that each compensates for the other. In comparisons with supervised learning using the same number of optimal trajectories on three examples a linear-quadratic (LQ) problem, a pendulum with air drag, and nonlinear relative motion about a circular orbit, the proposed method reduced the terminal error by factors of 6-17 in the LQ problem and 1.2-1.8 in the two nonlinear examples. After training, each control input is computed in less than 0.1 ms, which is less than 1/4000 of the time required to solve the two point boundary value problem (TPBVP) for each boundary condition.",
+        "abstract_url": "https://arxiv.org/abs/2612.42713v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42713",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42713v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Jiro Takada, Kenji Fujimoto, Ichiro Maruta",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

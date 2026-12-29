@@ -1,0 +1,56 @@
+{
+  "arxiv_id": "2612.42710",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider parametrized linear-quadratic optimal control problems with a penalization of the control energy and of the deviation from a target state at the final time. The optimal control is uniquely determined by the adjoint state at the final time, which solves a parameter-dependent linear system involving the controllability Gramian. Since solving this system for many parameter values is costly, neural networks can be applied to map parametric fields, such as the diffusion coefficient or the initial and target states, directly to the optimal final-time adjoint. In this work, we provide the construction and expressivity analysis for such a convolutional neural network based on U-Nets. For the analysis, we approximate the solution of the linear system by Richardson iterations, each of which requires an application of the Gramian, i.e. the solution of the adjoint equation backward and the state equation forward in time. Unrolling explicit Euler steps of these equations yields a U-Net, whose encoder corresponds to the adjoint and whose decoder corresponds to the state equation. For parabolic problems, the smoothing of the adjoint backward in time allows for increasingly coarser spatial grids, which leads to the multilevel structure of the U-Net. For the heat equation with parametric diffusion coefficient, we realize all operations by convolutional layers and show that an accuracy of $\\varepsilon$ is achieved with $\\mathcal O(\\varepsilon^{-1}\\log^3(1/\\varepsilon))$ network parameters, independently of the dimension of the parameter space.",
+        "abstract_url": "https://arxiv.org/abs/2612.42710v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42710",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42710v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Hendrik Kleikamp, Janina Enrica Sch\\\"utte",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Multilevel-in-time neural networks for parametrized optimal control: construction and analysis",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

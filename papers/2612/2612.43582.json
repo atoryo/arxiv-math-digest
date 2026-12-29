@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.43582",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Extrinsic node computations generate $n$ outputs, each aggregating all but one of $n$ inputs through shared two-input operations. For $n\\ge3$, the minimum latency is $h(n)=\\lceil \\log_2(n-1) \\rceil$ and the unconstrained minimum complexity is $3n-6$. We construct grouped graphs with complexity $4n+O(\\sqrt{n}\\log n)$ within $h(n)+1$ layers, reducing the $\\Theta(n\\log n)$ minimum-latency complexity along $n=2^d+1$ to linear order with one extra layer. Iterated input pairing and reverse output recovery yield $(3+2^{1-k})n+o(n)$ nodes within $h(n)+k$ layers for every fixed integer $k\\ge1$, halving the asymptotic coefficient gap to $3$ with each additional layer. At strict minimum latency, output-branch fusion and two-cycle shared cores give complexity at most $(5+2^{1-s})n+O_s(\\sqrt{n}\\log n)$ for every fixed integer $s\\ge1$ throughout $3\\cdot2^s+1\\le n\\le(\\frac{3}{4}+2^{-s-2})2^{h(n)}$, establishing $C^*(n,h(n))=\\Theta(n)$ in these regimes. The same approach yields four-layer graphs with $42$ and $46$ nodes at $n=13$ and $14$, respectively, strictly improving the existing dynamic-programming construction at minimum latency and showing that its optimality conjecture does not hold in general.",
+        "abstract_url": "https://arxiv.org/abs/2612.43582v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.43582",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.DS",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43582v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Teng Lu, Xuan He, Xiaohu Tang, Xiao Ma",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Complexity-Latency Tradeoffs for Two-Input Extrinsic Computation Structures",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

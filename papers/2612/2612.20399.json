@@ -2,7 +2,7 @@
   "arxiv_id": "2612.20399",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,45 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper investigates the open-loop and closed-loop solvability of mean-field stochastic linear-quadratic (LQ) optimal control problems with random coefficients, allowing random matrix weights both inside and outside the expectations of the state and control. The marginal laws of the state and control alone need not determine the mean-field terms, and the classical mean-centered decomposition approach may fail. We therefore embed these problems in a general stochastic LQ framework with bounded operator coefficients that are local in time but possibly nonlocal in the probability variable. Such nonlocality may preclude direct application of Ito formula to the associated quadratic forms. We thus introduce generalized operator-valued backward equations and a transposition solution theory that distinguishes the value operator, the mixed diffusion response, and the pure diffusion response.\n  On this basis, we develop an operator-theoretic Lyapunov-Riccati framework. Under suitable positivity conditions, we characterize closed-loop solvability through generalized Lyapunov equations and a feedback stationarity condition. Under appropriate diffusion compatibility conditions, we establish a Riccati-type characterization and construct optimal feedback strategies independent of the initial pair. These strategies yield explicit closed-loop representations of open-loop optimal controls. The global well-posedness of the generalized Riccati equation is established by policy iteration under a suitable structural condition. We recover the classical coupled matrix Riccati equations for mean-field LQ problems with deterministic coefficients. For randomly weighted mean-field models, we derive explicit representations of open-loop optimal controls in terms of the optimal state and adjoint processes and characterize closed-loop solvability through a feedback stationarity condition.",
+        "abstract_url": "https://arxiv.org/abs/2612.20399v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.20399",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20399v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Qingmeng Wei, Jiongmin Yong",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Mean-Field Stochastic Linear-Quadratic Control Problems with Random Coefficients: An Operator-Theoretic Lyapunov-Riccati Framework",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

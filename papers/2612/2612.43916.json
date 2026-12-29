@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.43916",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Estimating the parameters of a differential equation model from data is usually a non-convex global optimization problem, on which gradient-based methods converge to a local minimum near their starting point. Particle Swarm Optimization (PSO) parallelizes well on GPUs, but existing GPU implementations require the objective to be hand-written as a CUDA kernel. We present a hybrid of PSO and gradient-based local search in which the objective is ordinary Julia code and the GPU kernels are generated automatically. Because kernel generation composes with automatic differentiation, the best points found by the swarm warm-start a local search, either a projected L-BFGS that runs inside the GPU kernel or, for least-squares objectives, Levenberg--Marquardt. The same code runs on NVIDIA, AMD and Apple GPUs and can call GPU-compatible libraries such as differential equation solvers. On a Neural ODE fit, the local search more than halves the median loss of the swarm alone. On the $86$-parameter BioPreDyn-bench B5 signaling model, the hybrid reaches a cost below the published reference value in every one-hour run, as does adaptive differential evolution, while the swarm alone does not. At equal wall-clock time on the BBOB suite, the hybrid, with a differential-evolution refinement of the swarm, solves $489$ of $510$ problems, against $480$ for adaptive differential evolution, the best baseline. The software is released open source as \\texttt{ParallelParticleSwarms.jl}.",
+        "abstract_url": "https://arxiv.org/abs/2612.43916v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.43916",
+        "authors": null,
+        "categories": [
+          "cs.CE",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43916v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Utkarsh Utkarsh, Aditya Pandey, Alan Edelman, Christopher Rackauckas",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "GPU-Accelerated Differentiable Hybrid Global Optimization for Inverse Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

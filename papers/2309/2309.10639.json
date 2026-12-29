@@ -1,0 +1,62 @@
+{
+  "arxiv_id": "2309.10639",
+  "first_seen_at": "2026-12-29T10:59:54.677784+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "5": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.MP",
+          "type": "replace-cross"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this paper, we explicitly determine local and global minimizers of the $\\mathcal{L}^2$ cost function in underparametrized Deep Learning (DL) networks. Our main goal is to obtain a rigorous mathematical understanding of their geometric structure and properties; we accomplish this by a direct construction, without invoking the gradient descent flow anywhere in this work. We specifically consider $L$ hidden layers, a ReLU ramp activation function, an $\\mathcal{L}^2$ Schatten class (or Hilbert-Schmidt) cost function, input and output spaces $\\mathbb{R}^Q$ with equal dimension $Q\\geq2$, and hidden layers also defined on $\\mathbb{R}^{Q}$; the training inputs are assumed to be sufficiently clustered. For fixed $Q$ and $L$, the parameter count is independent of the training sample size $N$, which may be arbitrarily large; the underparametrized regime is obtained by taking $N$ sufficiently large. We also explain how the zero-loss construction embeds into wider networks. We construct an explicit family of minimizers for the global minimum of the cost function in the case $L\\geq Q$, which we show to be degenerate. Moreover, we prove the existence of degenerate local minima in an open region where all training preactivations are positive, and characterize $2^Q$ partial-collapse patterns. The latter are not, in general, local minima. In the context presented here, the concatenation of hidden layers of the DL network is reinterpreted as the recursive application of a {\\em truncation map} which \"curates\" the training inputs by minimizing their noise to signal ratio. In the work at hand, we introduce the detailed geometric framework and methodology underlying our analysis in \\cite{cheewa-JMLR} where we extend the zero-loss construction to input dimension $M\\geq Q$ and non-increasing widths.",
+        "abstract_url": "https://arxiv.org/abs/2309.10639v5",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2309.10639",
+        "authors": [
+          "Thomas Chen",
+          "Patricia Muñoz Ewald"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "math-ph",
+          "math.MP",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.MP",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:54.677784+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2309.10639v5",
+        "primary_category": "cs.LG",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Thomas Chen, Patricia Mu\\~noz Ewald",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2023-09-19T14:20:55Z",
+        "title": "Geometric structure of Deep Learning networks and construction of global ${\\mathcal L}^2$ minimizers",
+        "updated_at": "2026-12-25T19:30:26Z",
+        "version": 5
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

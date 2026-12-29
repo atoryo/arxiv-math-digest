@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.42949",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Belief propagation with ordered-statistics decoding (BP+OSD) is a strong finite-length decoder for quantum low-density parity-check (qLDPC) codes. Higher-order OSD can improve decoding performance but also incur substantial computational cost, and its marginal benefit varies considerably across decoding trials. This tradeoff has not been studied quantitatively under a unified budgeted evaluation framework. In this paper, we formulate the budgeted OSD escalation problem: after running BP/OSD-0, which syndrome instances should be escalated to OSD-1 when only a prescribed fraction may receive the deeper post-processing? We propose a learning-based solution that trains a machine learning model to estimate the probability that escalation corrects an OSD-0 failure. An escalation score is then defined and combined with a tie-aware, validation-calibrated rule to satisfy the budget requirement. We generate a large labeled dataset across five qLDPC code instances and three Pauli-noise families. Evaluation results support the selective OSD method as a valid extension to the BP+OSD decoder. The trained machine learning models show superior error recovery performance and promising generalizability across noise levels and QEC codes.",
+        "abstract_url": "https://arxiv.org/abs/2612.42949v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42949",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.ET",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42949v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Bryan Pan, Yufeng Xin",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.44683",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A hyperderivative Reed--Solomon code records the first $s$ Taylor coefficients of a polynomial of degree less than $t$ at each of $r$ distinct points over a field of size $q$ and characteristic $p$. In the Niederreiter--Rosenbloom--Tsfasman metric, each column contributes its correct prefix length to the agreement. We give a deterministic algorithm for list decoding these codes up to the Singleton bound in this metric. Write $n=rs$ for the code length and $R=t/n$ for the rate. Fix a positive integer $\\kappa$ and a rational $0<\\varepsilon<1$. If $t\\le\\kappa p$ and $R\\le1-\\varepsilon$, the algorithm returns exactly the messages within distance $\\lfloor(1-R-\\varepsilon)n\\rfloor$ of the received word. The running time is polynomial in $n$ and $\\log q$, uniformly in $s$ and $R$, even when the rate tends to zero. For fixed $s$, the bit complexity is $n^{\\kappa\\exp(O(\\log(2s)/\\varepsilon))}\\operatorname{poly}(\\log q)$. Let $\\ell=\\lceil4/\\varepsilon\\rceil$ and $S=\\lceil4\\ell/\\varepsilon\\rceil$. For $s\\ge S$, the bit complexity improves to $n^{O(\\kappa/\\varepsilon)}\\operatorname{poly}(\\log q)$. In this range of multiplicities, we bound the list size by $O_\\kappa(\\varepsilon^{-(\\kappa+1)})$ at all rates and by $O_{\\kappa,R_0}(\\varepsilon^{-2})$ for $R\\ge R_0>0$. If $s\\ge S$ and $p\\ge t$, the list contains at most $\\ell$ messages. For $s\\ge S$ and $t=(\\kappa-1)p+b$ with $\\kappa\\ge2$ and fixed $1\\le b\\le p$, the list size is $O_{\\kappa,b}(\\varepsilon^{-\\kappa})$. We construct decoding balls containing $\\Theta_\\kappa(\\varepsilon^{-\\kappa})$ messages at rates tending to zero, showing that the exponent $\\kappa$ is sharp.",
+        "abstract_url": "https://arxiv.org/abs/2612.44683v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44683",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44683v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Huiyue Lei, Haojie Gu, Jun Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "List Decoding of Hyperderivative Reed--Solomon Codes up to the Singleton Bound",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

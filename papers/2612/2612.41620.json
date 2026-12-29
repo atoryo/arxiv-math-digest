@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.41620",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this paper, an adaptive neural network based on the method of fundamental solutions (AMFSNet) is proposed for solving three-dimensional linearized and nonlinear Poisson-Boltzmann (PB) interface problems. Specifically, a dual-branch radial basis function network is constructed, in which Laplace and Yukawa fundamental solutions serve as activation functions to represent the solute reaction potential and the homogeneous component of the solvent potential, respectively. To account for the nonlinear ionic response, particular solution basis functions are constructed by convolving Gaussian source functions with the Yukawa kernel, enabling analytical evaluation of the nonlinear PB residual. To balance approximation accuracy and network compactness, a residual-driven adaptive basis enrichment strategy is introduced in conjunction with sparse regularization. Furthermore, a multistage optimization strategy is developed to improve the stability of nonlinear optimization. Starting from the linearized PB solution, damped Picard iteration is combined with an adaptive charge continuation scheme to progressively incorporate the nonlinear ionic response. At full charge, additional fundamental and particular solution basis functions are adaptively introduced according to the interface and solvent equation residuals. All network parameters are then jointly optimized using a block Levenberg-Marquardt algorithm. Numerical experiments on spherical and molecular test cases demonstrate that, compared with existing neural network methods, AMFSNet achieves smaller interface potential jumps and more accurate electrostatic potential distributions and polar solvation free energies, while requiring substantially fewer parameters and less computational time on average. The corresponding executable program is publicly available at https://github.com/lianbobo/AMFSNet.git.",
+        "abstract_url": "https://arxiv.org/abs/2612.41620v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.41620",
+        "authors": null,
+        "categories": [
+          "physics.comp-ph",
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41620v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Bobo Lian, Sheng Gui, Benzhuo Lu, Minxin Chen",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Adaptive Neural Network Using Radial Fundamental Solutions for Molecular Poisson-Boltzmann Interface Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

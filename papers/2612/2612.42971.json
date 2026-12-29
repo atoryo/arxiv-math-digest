@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.42971",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In this paper, we study the computation of Lindahl equilibrium for divisible public goods with funding caps. Kroer and Peters proposed a convex program that computes such an equilibrium. While Lindahl equilibria in the funding-capped setting may generally display multiplicity with non-unique utilities, Kroer and Peters left open the question of whether their convex program defines a refinement that recovers uniqueness of utilities. We answer this question positively: every agent receives the same utility at any optimal solution of the convex program. In fact, we show that the equilibria selected by the convex program have unique, multiplicatively separable price-to-value ratios on funded projects, determined by the dual multipliers of the budget and cap constraints. Moreover, our analysis of the convex program shows how to compute alternative optima via linear programming, which consequently gives a simple sufficient condition for the uniqueness of the optimum. On the algorithmic side, we initiate the study of first-order methods for the capped setting, developing algorithms based on mirror descent, ADMM, and Bregman ADMM. We show that mirror descent generalizes proportional response dynamics to the capped setting, with each iteration reducing to a matrix scaling problem. We establish convergence under inexact projections and local linear convergence for a variant performing a single scaling pass per iteration. To accelerate convergence, we develop a hybrid algorithm that uses mirror descent to identify the binding constraints and subsequently applies Newton's method, which converges locally quadratically under strict complementarity and primal-dual uniqueness. In our experiments, the hybrid algorithm is two to three orders of magnitude faster than MOSEK, while achieving a better Lindahl-equilibrium approximation quality than MOSEK.",
+        "abstract_url": "https://arxiv.org/abs/2612.42971v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.42971",
+        "authors": null,
+        "categories": [
+          "cs.GT",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42971v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Fatih S. Akta\\c{s}, Christian Kroer",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Lindahl Equilibrium with Caps: Theory and Algorithms",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

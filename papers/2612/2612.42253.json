@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.42253",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The semiconductor Boltzmann equation (SBE) provides an accurate kinetic model for electron transport in semiconductor devices. In this paper, we develop a high order asymptotic-preserving scheme for the SBE under diffusive scaling. Based on the micro-macro decomposition, we propose and analyze an IMEX-DG-FD-P scheme combining discontinuous Galerkin (DG) discretization in space, finite difference (FD) discretization in velocity, and globally stiffly accurate implicit-explicit Runge-Kutta time integration. An interface jump penalty term is introduced into the macroscopic equation to enhance stability in the diffusion limit. A formal asymptotic analysis shows that the scheme reduces to an implicit local DG discretization of the drift-diffusion equation as the Knudsen number tends to zero. For efficient implementation, a Schur complement reduction is employed to eliminate the microscopic unknowns, while a Picard iteration handles the nonlinear coupling with the Poisson equation. For a prescribed static electric field, we derive two complementary energy estimates, which are consistent with the corresponding energy estimates at the continuous level. The $\\varepsilon$-uniform analysis yields a mesh-independent time step condition of the form $\\Delta t\\leq C\\sigma_s||{E}||_\\infty^{-2}$ in the diffusive regime. An analysis tailored to the diffusion limit further establishes the condition $\\Delta t\\leq C\\sigma_s||{E_x}||_\\infty^{-1}$, with an energy growth bound involving $\\exp(Ct||{E_x}||_\\infty/\\sigma_s)$. A series of numerical examples are presented to demonstrate the performance of our proposed scheme and verify the energy analysis.",
+        "abstract_url": "https://arxiv.org/abs/2612.42253v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42253",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42253v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Liang Pan, Yi Cai, Tao Xiong",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "High order asymptotic preserving IMEX-DG-FD-P scheme and stability analysis towards electric field for the semiconductor Boltzmann equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

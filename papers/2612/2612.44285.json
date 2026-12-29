@@ -1,0 +1,58 @@
+{
+  "arxiv_id": "2612.44285",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "cross"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the minimax statistical complexity of offline bandit learning with a general reward function class $F \\subset [-1, 1]^{A}$ over $K$ actions under a fixed behavior policy $\\mu \\in \\Delta(A)$. Fixing the exploration distribution to $\\mu$ in the constrained PAC Decision-Estimation Coefficient (DEC) yields a single-radius offline DEC; we show that on every compact convex class it characterizes the $n$-sample minimax risk $R_n(F, \\mu)$ up to a $\\log(eK)$ factor, and prove that this $\\Theta(\\log K)$ separation is worst-case tight. To break this barrier with a more geometric complexity measure, we introduce the decision-entropy modulus $\\text{dem}_n(F, \\mu)$, which calibrates each local $L_2(\\mu)$-ball radius directly against the covering-style decision entropy of its near-optimal action sets. We prove that $\\text{dem}_n$ characterizes the sample complexity of every compact convex offline bandit up to doubly logarithmic $\\log\\log(eK)$ factors, extends naturally to compact metric action spaces, and provides a universal lower bound even without convexity. Moving beyond convexity, we establish a decomposition for finite unions of reward classes into within-piece risk and a cross-piece posterior aggregation complexity with no explicit penalty in the number of pieces, illustrated by an all-sample-size characterization for Gaussian bandits with multiple optimal arms. Finally, for convex classes admitting sharp $S$-scale affine decompositions, a rank-calibrated multiscale upper bound removes the residual $\\log\\log(eK)$ gap at the same sample size $n$, yielding exact minimax rates for arbitrary non-uniform tabular and hypercube linear bandits; we further evaluate our framework explicitly across spherical linear, quadratic concave, and sparse linear families.",
+        "abstract_url": "https://arxiv.org/abs/2612.44285v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.44285",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44285v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Qiwei Di, Qingyue Zhao, Kaixuan Ji, Quanquan Gu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Decision-Entropy Modulus: Sharp Complexity Characterizations for Offline Bandits",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

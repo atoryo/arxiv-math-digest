@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.44504",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A recorder observes a signal of amplitude $a$ and unknown sign along one of $n$ known unit directions in standard Gaussian noise. Knowing the active index, it could store the optimal sign decision in one bit with error probability $Q(a)$, the standard normal upper tail. We determine the minimum fixed storage length when only the decoder learns the index. To guarantee error probability at most $p = Q(a)^{\\eta}$ at each index and sign ($1/2 < \\eta < 1$), orthogonal directions require $\\max\\{K_{\\eta} n Q(t), \\log_{2}\\log_{2} n\\}$ bits to first order as $a, n \\to \\infty$ at arbitrary relative rates, where $t = a - Q^{-1}(p)$; we derive $K_{\\eta}$ explicitly and locate the transition between the two regimes. Each message selects a row of a fixed sign table, which must preserve signs near $t$ and distinguish its columns. Requiring uniform coverage of every sign-accuracy request forces these two costs to add, whereas under the statewise error constraint the true signed score falls near $t$ with probability $O(p)$; reserving worst-case coverage for the strongest scores while permitting a vanishing conditional failure probability near $t$ lets one table attain the larger cost. When the Gram matrix has bounded operator norm, directions separated on the scale $1/a$ can share a sign, replacing $n$ in the first term by an effective count whose logarithm is the R\\'enyi capacity of an auxiliary Gaussian channel that also reveals the local cluster. Averaging errors uniformly over states replaces this capacity with Sibson mutual information at the uniform input, both of order $1/(1 - \\sqrt{\\eta})$.",
+        "abstract_url": "https://arxiv.org/abs/2612.44504v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44504",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44504v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Wei Su, Xueqiao Wang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Storage Cost of a Delayed Index in Gaussian Sign Detection",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

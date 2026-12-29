@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.42314",
+  "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Partial identification replaces a single estimand by the image of all latent worlds compatible with the observed law. A partially identified object is represented as a finite-dimensional conic inverse image, and every approximate dual iterate is converted into an observable support-function certificate by adding a computable cone-feasibility residual. For a dictionary of $d$ bounded observable features, we prove a stitched confidence sequence that is uniform over the entire continuum of sparse linear certificates and has radius $\\mathcal O(\\sqrt{(\\log d+\\log\\log t+\\log(1/\\delta))/t})$. The resulting bounds are simultaneous over all sample sizes, support directions, solver iterates, and data- or computation-dependent stopping rules. Their excess width separates restricted-dual approximation, sequential statistical complexity, optimization error, cone-feasibility error, and directional discretization. We then exploit this decomposition algorithmically: solving only at dyadic sample sizes and only to the current statistical precision reduces the generic cumulative first-order-oracle cost through time $T$ from the from-scratch quadratic scale to $\\mathcal O(T)$ per support direction, while preserving the optimal statistical order. Matching lower bounds show that the $\\log d$ cost of certificate selection and the $\\log\\log t$ cost of indefinite monitoring cannot generally be removed. For discrete multi-marginal optimal-transport partial identification, the residual is the maximum violated Kantorovich inequality. When the latent payoff factorizes over a graph of treewidth $w$, this residual is computable by max-sum dynamic programming. Combining this separation oracle with ellipsoid optimization yields an oracle-polynomial, doubly-anytime algorithm whose every intermediate iterate is already a valid causal certificate.",
+        "abstract_url": "https://arxiv.org/abs/2612.42314v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42314",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42314v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Zhiheng Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Doubly-Anytime Dual Optimization for Sequential Partial Identification",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.44068",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper develops a novel linear, fully decoupled, and structure-preserving relaxation high-order finite difference scheme with variable time steps for the two-dimensional Schr{o}dinger-Poisson system. The scheme combines a fourth-order compact difference discretization in space with a staggered temporal discretization framework. Following Besse's relaxation approach, an auxiliary particle density variable is introduced; however, different from Besse's temporal discretization strategy, we update the relaxation variable through an equivalent evolution equation derived from the intrinsic structure of the Schr{o}dinger-Poisson system itself. Consequently, the entire system can also be computed sequentially and decoupled, requiring only the solution of two linear systems at each time level. We establish the unique solvability of the proposed linear relaxation compact difference (LRCD) scheme, along with its discrete mass conservation and density compatibility. The main theoretical contribution is a rigorous convergence analysis on nonuniform temporal grids, establishing optimal-order error bounds in the discrete norms. Most importantly, these error estimates are obtained without imposing any coupling condition between the temporal and spatial mesh sizes. In particular, this seems to be the first unconditional and optimal-order error estimate in the maximum norm for the variable-step relaxation-type methods in multiple space dimensions. Building on the proposed variable-step LRCD scheme, a reliable solution-variation-based adaptive time-stepping strategy is developed. Numerical experiments demonstrate the accuracy, efficiency, and structure-preserving performance of the proposed variable-step relaxation scheme.",
+        "abstract_url": "https://arxiv.org/abs/2612.44068v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44068",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44068v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Yifan Lin, Hongfei Fu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A variable-step linear relaxation compact difference scheme for the Schr\\\"{o}dinger--Poisson system and its optimal error estimates",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

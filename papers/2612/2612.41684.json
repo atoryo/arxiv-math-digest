@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.41684",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study phase-aware polynomial filtering (PAPF), a simple method for accelerating fixed-point iterations by exploiting the phases of local Jacobian eigenvalues. PAPF applies the degree-two filter $S_\\alpha=\\alpha I+(1-\\alpha)T^2$, with $\\alpha\\in(0,1)$, using two evaluations of the original operator per iteration; for a deterministic map it is the Lookahead update with two inner steps. For firmly nonexpansive operators with a nonempty fixed-point set, the filter preserves averagedness and fixed points, guaranteeing global convergence for every fixed mixing parameter. Beyond this setting, the improvement of the local convergence factor over the equal-cost baseline $T^2$ is governed by a criterion known from the analysis of Lookahead: for a differentiable map with Jacobian $G=J_T(z^\\star)$ and spectral radius $\\rho\\in(0,1)$, an improvement is possible if and only if every dominant eigenvalue $\\rho e^{i\\theta_j}$ satisfies $\\cos(2\\theta_j)<\\rho^2$. We show that for firmly nonexpansive operators this limits the asymptotic speedup in operator evaluations to less than $3/2$, compare the filter with relaxed Krasnosel'skii-Mann iteration at equal cost, and formulate parameter selection for the full spectrum as a one-dimensional convex problem. When the spectrum is unavailable, the parameter is selected from residuals alone, by a search over short residual probes or, with no additional operator evaluations, by re-estimating it in every step from the residuals of three consecutive steps. We apply the framework to primal-dual hybrid gradient iterations for quadratically regularized optimal transport and to the power method for nonsymmetric eigenvalue problems. Experiments on these applications and synthetic operators demonstrate reductions in operator evaluations in favorable spectral regimes and support the predicted dependence of acceleration on eigenvalue phase.",
+        "abstract_url": "https://arxiv.org/abs/2612.41684v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.41684",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41684v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Shixin Zheng, Ling Liang, Haizhao Yang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "PAPF: Phase-Aware Polynomial Filtering for Fixed-Point Acceleration",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

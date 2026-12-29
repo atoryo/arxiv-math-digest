@@ -2,7 +2,7 @@
   "arxiv_id": "2612.08843",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Let $f\\colon X\\times Y\\to Z$ be a total function on finite nonempty sets, let $I_z(f)$ denote the $\\{0,1\\}$-indicator matrix of $f^{-1}(z)$, and let $C_{\\mathrm{a}}^{\\mathrm{hd}}(f)$ be the deterministic half-duplex communication complexity of $f$ against a malicious adversary. We give a short, elementary proof of the partition-rank lower bound $\\sum_{z\\in Z}\\operatorname{rank}_{\\mathbb{R}} I_z(f)\\le 2^{C_{\\mathrm{a}}^{\\mathrm{hd}}(f)}$, which extends to ranks over an arbitrary field. With each round of a protocol we associate a real matrix indexed by the players' reachable local states and lift it to the next round using a one-parameter rank-two witness matrix on local events. Choosing a single positive integer parameter per round keeps a witness minor of maximum order nonzero in every color class simultaneously, so the sum of color-class ranks never decreases while the rank of the full matrix at most doubles.\n  As an immediate consequence, for every $n\\ge 1$ the Boolean inner product $\\mathrm{IP}_n(x,y)=\\bigoplus_{j=1}^n x_j y_j$ satisfies $C_{\\mathrm{a}}^{\\mathrm{hd}}(\\mathrm{IP}_n)=n+1$.",
+        "abstract_url": "https://arxiv.org/abs/2612.08843v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.08843",
+        "authors": null,
+        "categories": [
+          "cs.CC",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.08843v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Timur Kuptsov",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Partition-Rank Bounds for Adversarial Half-Duplex Communication and the Complexity of Inner Product",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

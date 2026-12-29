@@ -1,0 +1,63 @@
+{
+  "arxiv_id": "2608.06190",
+  "first_seen_at": "2026-12-29T10:59:20.612648+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.DS",
+          "type": "replace-cross"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace"
+        },
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A framework is developed for the inference of dynamics described by a generalized system of ordinary differential equations. A stochastic gradient method is coined that infers dynamics from observed marginal probability density functions using the joint probability density function of the observable and latent variables. The randomness lies in the initial state, and the joint density of the observable and latent variables satisfies the hyperbolic Liouville equation. The marginal distribution observed is the projection of these hyperbolic dynamics onto the observed coordinates, with the latent components carrying the randomness and memory. This reframing turns the inference of the dynamics into the recovery of the parameters of a deterministic Ordinary Differential Equation (ODE) from moments of the marginal observations. Instead of solving the high-dimensional Liouville equation for the joint density, the algorithm exploits its characteristic representation. The pathwise sensitivity with respect to parameters is obtained by sensitivity propagation along the characteristic lines, with a crossed U-statistic producing an unbiased gradient estimator, whose variance is derived exactly, which enables stochastic gradient descent. A Gauss-Newton preconditioner is built at no extra cost from a running estimate of the parameter sensitivities over past iterations. With it, the iteration reaches asymptotically the error of a one-shot least-squares fit of the moments that uses the same total number of simulated characteristics. Four experiments validate the method: recovery of a three-variable linear system observed through the marginal of a single variable; a nonlinear Gompertz growth model with a hidden variable; a bistable system in which the hidden variable decides which well each particle reaches; and Stokes-Oseen drag law recovery for particles in a cellular flow.",
+        "abstract_url": "https://arxiv.org/abs/2608.06190v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2608.06190",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "math.DS",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.DS",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:20.612648+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.06190v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Qi Wang, Gustaaf Jacobs",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inferring hidden dynamics from marginal observations along Liouville characteristics",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

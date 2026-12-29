@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.41741",
+  "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Categorical Admixture models, with Latent Dirichlet Allocation as a prominent example, characterize discrete observations through shared topic distributions and document-specific mixing proportions. As topic vectors approach one another, recovering the underlying latent parameters becomes increasingly difficult because the corresponding topics generate increasingly similar word distributions. Motivated by this challenge, we investigate how topic separation, document length, and the number of independent documents jointly govern latent parameter recovery in Categorical Admixture models. By differentiating the Dirichlet mean transform, we establish that $2K$ observations per document are necessary and sufficient, in general, for joint identifiability of the topic vectors and Dirichlet parameters, where $K$ denotes the number of topics. We then derive inverse inequalities relating discrepancies between document distributions to errors in recovering topic vectors and Dirichlet parameters, without requiring prior knowledge of the total concentration, the existence of anchor words, or full-rank assumptions on the topic matrices. For fixed document length, without imposing any cluster condition, the recovery rates are $n^{-1/2}\\mathrm{diam}(a^*)^{-3}\\Delta^{-(2K-4)}$ for topic vectors and $n^{-1/2}\\mathrm{diam}(a^*)^{-3}\\Delta^{-(2K-3)}$ for Dirichlet parameters, where $\\Delta$ and $\\mathrm{diam}(a^*)$ denote the minimum separation and the diameter of the true topics, respectively. Under a multi-cluster condition, these rates improve to $n^{-1/2}\\Delta^{-(2q-2)}$ and $n^{-1/2}\\Delta^{-(2q-1)}$, respectively, where $q$ denotes the largest cluster size. We further establish matching minimax rates demonstrating the sharpness of these parameter recovery rates. Finally, numerical experiments illustrate our theoretical findings.",
+        "abstract_url": "https://arxiv.org/abs/2612.41741v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.41741",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41741v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Viet Nguyen, Nhat Ho",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Geometry of Latent Recovery in Categorical Admixture Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

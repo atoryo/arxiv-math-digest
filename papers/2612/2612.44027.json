@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.44027",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a deterministic, discrete-time, zeroth-order (derivative-free) optimization theory and method with exponential (linear) convergence guarantees for smooth unconstrained problems with higher-order degenerate minima on $\\R^n$ ($n \\ge 1$), where $J(\\x) - J(\\x^*) \\asymp \\|\\x - \\x^*\\|^m$ for an even integer $m \\ge 2$ (quadratic and non-quadratic growth). When $m \\ge 4$, the gradient and Hessian vanish at $\\x^*$: first-order and available zeroth-order methods slow to polynomial rates, second-order/Newton methods may become ill-conditioned or fail, and recent $p$th-order tensor methods require higher-order derivative tensors (or $\\mathcal{O}(n^p)$ model/sample assembly) and costly inner subproblems. Exponential convergence guarantees for zeroth-order optimization on higher-order degenerate minima remain quite limited. By generalizing $(m-1)$-fold nested commutators, we construct a non-commutative Heun algorithm using only scalar $J(\\x)$ evaluations and $\\mathcal{O}(n)$ state memory (no derivative tensors or inner subproblems) that approximates order-$(m-1)$ directional derivatives and restores a locally linear descent rate in $\\R^n$. Using a quadratic Lyapunov function, we prove semi-global practical asymptotic stability, practical exponential stability with tighter moving-average filter bounds, and asymptotic convergence to $\\x^*$ under diminishing step sizes. For unknown growth degree $m^*$, we introduce a directional Chebyshev-node estimator with truncation-and-noise error bounds, exact local identification of $m^*$, and finite-time locking to $m^*$. Numerical experiments on $m = 4, 6, 8, 10$ (including nonzero $J(\\x^*)$), coupled 2D and 8D quartics, unknown-$m$ adaptation, and comparisons against a model-dependent third-order regularized tensor method validate the new optimization paradigm.",
+        "abstract_url": "https://arxiv.org/abs/2612.44027v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44027",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44027v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Hesham Abdelfattah, Victoria Grushkovskaya, Sameh A. Eisa",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Non-Commutative Map Approach to Zeroth-Order Optimization with Exponential Convergence for Higher-Order Nonquadratic Objectives",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

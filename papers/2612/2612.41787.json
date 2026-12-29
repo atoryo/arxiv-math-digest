@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.41787",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "AI platforms often allocate scarce capacity while requests remain queued but lose value. We study this retained-but-decaying primitive in adversarial, edge-weighted bipartite matching over $T$ batches. Future demand, compatibility, and edge scales are unknown; a public decay schedule and every arrived edge's complete value path are known. Decay-Aware Randomized Cutoff (DARC) converts the one-step losses $1-\\delta_t$ into cutoff probabilities and then computes a maximum-weight matching on the revealed graph. It needs neither an arrival law nor an ex-ante value range. We prove the exact all-policy minimax ratio $\\Gamma=[1+\\sum_{t<T}(1-\\delta_t)]^{-1}$ on the unrestricted finite-scale class, using fixed inputs chosen by an oblivious adversary before the private seed. We then quantify how realistic platform-side information changes this boundary. If arrivals are publicly restricted to $S=\\{s_1<\\cdots<s_m\\}$, a support-aware cutoff has the exact minimax value $\\Gamma_S=[1+\\sum_{j<m}(1-\\Delta_{s_j:s_{j+1}})]^{-1}\\geq\\Gamma$. Endpoint-disjoint compatibility components decompose exactly: the global value is the minimum component value, enabling component-specific cutoffs. For two stages and one supply vertex, a positive base-value range $[m,B]$ yields, for $\\delta<1$, the exact frontier $(1-\\delta m/B)/(2-\\delta-m/B)$; at $\\delta=1$ the value is one. A cap without a positive lower bound does not improve $1/(2-\\delta)$. Finally, an interval envelope for revealed paths collapses to its lower retention endpoint. These results separate what is gained from known decay, arrival support, topology, and value scale, and provide a distribution-free certificate that can complement learned allocation policies.",
+        "abstract_url": "https://arxiv.org/abs/2612.41787v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.41787",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41787v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Xiaoli Han, Zhen Xu, Xiaolin Xu, Donghao Zhu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Retained and Decaying Demand: Tight Guarantees for Online Matching with Public Decay Schedules",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

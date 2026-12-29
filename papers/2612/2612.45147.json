@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.45147",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Per-antenna power constraints (PAPC) arise wherever each RF chain drives its own power amplifier---in digital, hybrid, and cell-free arrays alike. Recent work shows that flat per-antenna power profiles raise amplifier efficiency, but existing flat-precoding designs reach flatness by re-solving a constrained beamformer, trading a small but nonzero rate. We show the trade-off is avoidable exactly. For the minimum mean-square-error (MMSE), equivalently regularised zero-forcing (RZF), baseline, the set of precoders sharing its effective channel forms a rate-invariant manifold. Every per-user signal-to-interference-plus-noise ratio (SINR) is fixed on this manifold, while its null-space coordinate reshapes the per-antenna power profile. We prove that any convex and nondecreasing functional of the power profile, such as the peak per-antenna power, is minimised over the manifold at exactly zero rate cost, by a convex program with active-set optimality. The resulting flat profile realises the minimax (Chebyshev, equiripple) optimum of the per-antenna loads and, when the array equalises, their max--min-fair allocation across the amplifiers. We call the design the generalized-inverse-matrix (GIM) precoder. Minimising the peak flattens the profile and shrinks the amplifier back-off, so GIM attains the amplifier-efficiency benefit of flat precoding while preserving the full sum rate, leaving every user rate exactly unchanged. We characterise the large-array scaling of the attainable gain, show that the peak-to-average ratio grows only logarithmically in the array, and prove that the zero-rate-cost property is an algebraic identity, hence exact under spatially correlated and line-of-sight channels and degrading only to second order under imperfect CSI. A single-loop subgradient solver realises the design at a per-iteration cost that grows only linearly with the array size.",
+        "abstract_url": "https://arxiv.org/abs/2612.45147v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45147",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45147v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Hernan X. Cordova",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Rate-Invariant Precoding: Chebyshev-Flat Per-Antenna Power for Energy-Efficient Massive MIMO at Zero Rate Cost",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

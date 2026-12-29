@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2610.09084",
+  "first_seen_at": "2026-12-29T10:59:08.221922+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:08.221922+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.CO",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In neutral-atom quantum simulators and computers, loaded atoms must be moved to target positions along paths of positions that are empty at the time of each move, and a target position may be reserved for one kind of atom. We introduce the corresponding decision problem, Single-Move Labeled Token Routing: each source and each target vertex of a graph is assigned a set of labels, and tokens occupy the sources. A solution matches each source to a compatible target (one whose label set intersects its own), chooses a route for each matched pair, and orders the moves so that, when a token is moved, its route contains no other token. When every source is compatible with every target, the problem is solvable in polynomial time; with exactly one compatible target per source, we prove that it remains $\\mathsf{NP}$-complete on grids and on planar graphs of maximum degree four even when the routes of a solution can be chosen pairwise edge-disjoint. Our main results concern trees. On trees of maximum degree three, the problem is $\\mathsf{W}[1]$-hard when parameterized by a bound on the solution edge multiplicity (the largest number of routes of a solution that use a common edge), even when a movement order is given as part of the input; on trees of unbounded degree, it is $\\mathsf{NP}$-complete even when the candidate edge multiplicity (the largest number of compatible source-target pairs whose paths use a common edge) is at most eight; and it is fixed-parameter tractable in the maximum degree plus the candidate edge multiplicity, neither parameter being omissible unless $\\mathsf{P}=\\mathsf{NP}$.",
+        "abstract_url": "https://arxiv.org/abs/2610.09084v3",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.09084",
+        "authors": null,
+        "categories": [
+          "cs.CC",
+          "cs.DM",
+          "cs.DS",
+          "cs.RO",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.CO",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:08.221922+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.09084v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Nicolas Bousquet, Remy El Sabeh, Amer E. Mouawad, Naomi Nishimura",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On the complexity of the single-move labeled token routing problem",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

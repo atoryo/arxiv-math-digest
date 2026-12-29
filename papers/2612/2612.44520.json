@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.44520",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Can a passive reconfigurable intelligent surface (RIS) match a full-duplex relay in integrated sensing and communication (ISAC)? We compare RIS-assisted and relay-assisted ISAC at 28 GHz for sixth-generation (6G) millimeter-wave (mmWave) networks with blocked direct user links. The two-way full-duplex decode-and-forward (TW-FD-DF) relay performs monostatic sensing locally. The RIS, also known as an intelligent reflecting surface (IRS), redirects probing signals and target echoes for sensing at the base station. We consider line-of-sight (LoS) and non-line-of-sight (NLoS) sensing in the presence of residual self-interference, communication-sensing interference, and radar clutter. For each architecture, we seek to maximize the sum of uplink and downlink rates subject to per-user quality of service (QoS) requirements, transmit power limits, and a minimum sensing signal-to-interference-plus-noise ratio (SINR) for target detection. We model each nonconvex resource allocation problem as a Markov decision process (MDP). Two deep reinforcement learning (DRL) algorithms, twin delayed deep deterministic policy gradient (TD3) and proximal policy optimization (PPO), learn joint policies for transmit beamforming and uplink power control. With one uplink user, one downlink user, and one target, the passive beamforming policy sets 2048 RIS phase shifts using just three angles and three weights. In simulations with one or two users per direction, the RIS generally delivers higher downlink rates, while the relay achieves higher uplink rates. With one user per direction and NLoS sensing, the relay meets the 10 dB sensing SINR threshold in nearly all channel realizations, compared with approximately 40% for the RIS with TD3 and 65% with PPO.",
+        "abstract_url": "https://arxiv.org/abs/2612.44520v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44520",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44520v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Hamidreza Hojjati, S. Mohammad Razavizadeh, Jiguang He",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "RIS vs. Relay: A DRL-Based Comparison for ISAC Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

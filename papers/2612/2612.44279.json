@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.44279",
+  "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a unified statistical framework for tabular foundation models from the perspective of operator learning, accommodating heterogeneous regression and classification tasks with varying covariate dimensions, numbers of classes, and sample sizes. TabPFN pretraining is interpreted as learning a regularization of the generally discontinuous operator $A^*$ that maps the joint distribution of $(X,Y)$ to the conditional density of $Y$ given $X$. We construct a family of Transformers that retain the architecture of TabPFN-v2, induce continuous and statistically stable operators on probability measures, and approximate $A^*$ under a shared spectral structure across tasks. Convergence rates are established for the conditional Kullback--Leibler risk of the pretrained Transformer, explicitly characterizing its dependence on the number of pretraining tasks, the pretraining context length, and the target sample size. We also establish the joint minimax prediction rate and characterize when pretraining strictly improves the minimax rate over learning from target data alone. Moreover, with sufficient pretraining, a single Transformer can attain the oracle minimax rate simultaneously over a prespecified range of target sample sizes. Finally, we show that the minimum sample size per source task required for rate optimality can first increase and then decrease with the pretraining budget.",
+        "abstract_url": "https://arxiv.org/abs/2612.44279v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.44279",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44279v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Yuwen Wang, Junhui Wang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Understanding Tabular Foundation Model via Operator Learning",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

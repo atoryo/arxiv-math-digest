@@ -1,0 +1,53 @@
+{
+  "arxiv_id": "2601.19811",
+  "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:28.790916+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.ST",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Processing high-volume, streaming data is increasingly common in modern statistics and machine learning, where batch algorithms are often impractical because they require repeated passes over the full dataset. This has motivated incremental stochastic estimation methods, including incremental stochastic Expectation--Maximization (EM) procedures formulated via stochastic approximation. In this work, we develop a novel incremental stochastic variant of the Majorization-Minimization (MM) algorithm for softmax-gated Mixture of Experts (MoE) models. We propose tractable surrogates that yield explicit incremental updates for these models, where the maximization step of EM has no closed form. We give conditions under which the iterates of the general algorithm converge to stationary points (vanishing objective gradient), and we verify, for the MoE models, the conditions under which the algorithm is well defined. Numerical experiments on softmax-gated Gaussian MoE regression, with synthetic data and three real data sets, compare the resulting incremental stochastic MM algorithm, with and without Polyak averaging, with stochastic gradient descent, Adam and an incremental EM algorithm. The results show that our algorithm can significantly improve over these baselines, in particular when combined with averaging or when the data stream is long. Considering the central role of softmax-gated MoE architectures in contemporary deep neural networks for scalable heterogeneous data modeling, this confirms the practical value of the principled stochastic MM theory we highlight.",
+        "abstract_url": "https://arxiv.org/abs/2601.19811v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2601.19811",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.AI",
+          "cs.LG",
+          "math.ST",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.ST",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:28.790916+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2601.19811v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "TrungTin Nguyen, Gersende Fort, Florence Forbes, Hien Duy Nguyen, TrungKhang Tran, Tung Doan, Binh T. Nguyen, Christopher Drovandi",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Tractable incremental estimation of softmax-gated mixtures of experts via stochastic majorization-minimization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.41760",
+  "first_seen_at": "2026-12-29T11:00:10.167094+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:10.167094+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.PR",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We determine the tight competitive ratio of the cost-minimization i.i.d. prophet inequality when costs are supported on $[1,b]$ ($b>1$), closing the $(1+\\ln b)$ gap left open by Li and Wu (arXiv:2609.06464). For all integers $n\\ge 2$ and all real $b>1$, writing $r=1-1/n$, we prove that the optimal distribution-aware competitive ratio $\\rho^*(n,b)$ satisfies $(1/8) \\cdot b^{r^n} / (\\min\\{n, 1+\\ln b\\})^{1-r^n} \\le \\rho^*(n,b) \\le 28 \\cdot b^{r^n} / (\\min\\{n, 1+\\ln b\\})^{1-r^n}$. Thus neither the upper bound $b^{r^n}$ nor the lower bound $b^{r^n}/(1+\\ln b)$ of Li and Wu is tight across the full $(n,b)$ plane: in the large-$b$ regime ($1+\\ln b \\ge n$) the sub-polynomial factor saturates at $n^{-(1-r^n)}$ independently of $b$, whereas in the moderate-$b$ regime ($1+\\ln b \\le n$) it scales as $(1+\\ln b)^{-(1-r^n)}$ with exponent $1-r^n \\to 1-e^{-1}$. For every fixed $n\\ge 2$, we further determine the exact leading constant as $b\\to\\infty$: $\\lim_{b\\to\\infty} \\rho^*(n,b)/b^{r^n} = C_n := \\alpha_0^{\\alpha_0}\\prod_{k=1}^n \\alpha_k^{\\alpha_k}$ with $\\alpha_0 = r^n$ and $\\alpha_k = \\frac{1}{n}r^{n-k}$, and prove $\\lim_{n\\to\\infty} C_n n^{1-r^n} = e^{-(1-e^{-1})} \\approx 0.53146$. Finally, for $n=2$ we establish an exact factor-$\\sqrt{2}$ separation between distribution-oblivious and distribution-aware algorithms: the optimal deterministic distribution-oblivious threshold algorithm achieves competitive ratio $\\frac{1}{2}b^{1/4}+O(1)$, whereas $\\rho^*(2,b) = \\frac{1}{2\\sqrt{2}}b^{1/4}+O(1)$.",
+        "abstract_url": "https://arxiv.org/abs/2612.41760v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.41760",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.GT",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.PR",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:10.167094+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41760v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Tianxing Yu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Exact Tight Competitive Ratio for the Bounded-Cost Minimization Prophet Inequality",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

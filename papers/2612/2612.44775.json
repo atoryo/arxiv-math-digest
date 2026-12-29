@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.44775",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When charging demand exceeds station capacity, how should an operator share the shortfall among electric vehicles (EVs) departing at different times? Because EVs staying longer can keep charging after others leave, proportionally fair instantaneous rates need not yield proportionally fair terminal service fractions, the proportions of requests met by departure. We study a station with Poisson arrivals where arriving EVs reveal requested work and parking duration, fairness weights chosen by the operator specify how shortages are shared, and welfare is the long-run weighted logarithmic utility of terminal service fractions. Under strict overload, individual feasibility, and any bounded joint type distribution, pooling capacity over time yields weighted proportionally fair (PF) targets and a static PF welfare benchmark bounding every admissible policy's long-run welfare at every station size. Given the shadow price of capacity, the Target Rate Policy (TRP) spreads target work over each stay, while its work-conserving extension (TRP+) reallocates capacity that TRP leaves unused. We further propose the Fairness Index Policy (FIP), a work-conserving policy that schedules directly from active EVs' current states across any choice of weights without estimating the arrival rate, type distribution, or shadow price. Specifically, FIP prioritizes active EVs by the average charging rate needed to finish their residual work in their remaining parking time, scaled by fairness weight per unit of requested work. As arrival rate and capacity scale by $n$, FIP matches TRP and TRP+ in driving both the long-run mean absolute deviation from PF targets and the long-run welfare gap to zero at rate $O(n^{-1/2})$, establishing asymptotic optimality. Simulations illustrate our asymptotic convergence results and show that FIP closely approaches the PF targets and performs well even under time-varying arrivals.",
+        "abstract_url": "https://arxiv.org/abs/2612.44775v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.44775",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44775v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Jie Liu, Hailun Zhang, Jiheng Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Proportional Fairness at Departure: Asymptotically Optimal Electric Vehicle Charging",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

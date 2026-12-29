@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.42469",
+  "first_seen_at": "2026-12-29T10:59:48.429143+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:48.429143+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.LO",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Grounded arithmetic is a family of paracomplete proof systems: a sentence may be neither true nor false and is asserted only when a computation or certificate backs it. The base system RGA is proof-grounded: its formulas are programs, a universal statement is true when RGA derives its open instance and every instance is true, and RGA derives exactly the formulas true in this sense. This paper asks whether such reasoning can share one system with classical set theory and dependent types, and at what cost. The main result is hybrid grounded arithmetic (HGA), one calculus in which they coexist: a grounded set calculus with global choice, every optional rule package and a universe axiom. It has RGA's rules and derives a translation of every theorem of ZFC, as a coded calculus over well-formed formulas; and a Martin-L\\\"of-style type calculus M with dependent products and sums, extensional identity and natural numbers is read in it. It is consistent, its closed arithmetic theorems true in the omega model, under one model hypothesis, uninstantiated in HOL: a structure of sets with the laws of ZFC in second-order form in which every set lies in a universe. By a partly mechanized argument, each instance is a $V_\\kappa$ at an inaccessible limit $\\kappa$ of inaccessibles. By a theorem, HGA is not proof-grounded. A second kind of extension stays proof-grounded: RGA with a strict rule-implication over a table of constants, whose introduction rule asks that the objects it speaks about be numbers, where RGA's asks that the hypothesis be decided. This system is consistent, with no model hypothesis, at tables meeting a table condition, and is proof-grounded when the table is computable on codes. At one such table it reads all of M and derives an RGA sentence that RGA does not: the type package is not free. No ordinal analysis or equiconsistency is claimed. Every theorem is mechanized in Isabelle/HOL.",
+        "abstract_url": "https://arxiv.org/abs/2612.42469v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42469",
+        "authors": null,
+        "categories": [
+          "math.LO",
+          "cs.LO",
+          "cs.PL"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.LO",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:48.429143+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42469v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Bryan Ford",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Grounded Arithmetic Coexists with Classical Sets and Dependent Types: One System from Priced Extensions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

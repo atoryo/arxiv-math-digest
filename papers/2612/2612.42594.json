@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.42594",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In long-context inference, self-speculative decoding reduces how often the GPU fetches an offloaded key-value (KV) cache, but each verification pass may still transfer the full history from the host. We show that the quantized KV cache used for drafting can also reduce the bytes transferred per pass. PanoSpec uses short codes to distinguish BF16 values in each quantization interval. The GPU infers code widths from these intervals for parallel, bit-exact recovery. These smaller transfers shorten verification and increase decoding throughput even when the draft predictions stay the same. Given a GPU memory budget and prescribed draft values, we derive the minimum fixed number of supplementary bits per block for bitwise recovery. Across two models, PanoSpec improves single-GPU decoding throughput by 37.5%-55.9% over the fastest sparse or quantized drafting baseline evaluated for each model.",
+        "abstract_url": "https://arxiv.org/abs/2612.42594v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.42594",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42594v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Hengrui Lu (Xidian University), Xiang Li (Xidian University), Wenjie Li (Hebei Normal University), Kai Fan (Xidian University)",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "PanoSpec: Draft-as-Prior for Communication-Efficient Speculative Decoding with KV Cache Offloading",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

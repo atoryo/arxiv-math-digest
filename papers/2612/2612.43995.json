@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.43995",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Code verification often rests on agreement of one final quantity with a reference. We ask which observables reveal implementation errors in history-dependent solid mechanics by applying competing checks to deliberately perturbed solvers. Five reference problems are released with an executable scorer: thermally driven annuli with an analytical contact history, a two-scale elastoplastic strip loaded along two paths to one displacement, a deposited wall with element activation and release, an elastoplastic cantilever design with its adjoint, and a manufactured elastic control. Nineteen seeded defects produced 29 defective submissions, of which 24 failed and five passed. Five of six defective annulus submissions reproduced the final exterior displacement exactly, because the response is reversible and ends with an open interface, yet all six failed the pressure and gap histories. Exchanging the isotropic and kinematic hardening moduli changed the strip reactions at the end of the first monotonic leg by less than $3\\times10^{-5}$, but the end-of-path reactions by 11-26%. A full-history norm passed a wrong hardening rate that the end reactions exposed, and did so again in a test whose predictions were recorded beforehand. Three defective gradients still produced designs within 0.5% of the best-known objective, which a design-quality check correctly accepts and a derivative check rejects. In the wall, omitting annealing changed the computed released deflection by 14-18% on four meshes, which no qualified reference can yet judge, whereas a wrong birth configuration changed it by only 0.03% because annealing removed almost all of the error.",
+        "abstract_url": "https://arxiv.org/abs/2612.43995v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.43995",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cond-mat.mtrl-sci",
+          "cs.CE",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43995v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Shuvodeep De",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Which observables reveal implementation errors in computational solid mechanics? Five reference problems and a fault-injection study",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

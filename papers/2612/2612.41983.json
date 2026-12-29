@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.41983",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Indoor dense wireless networks are constrained by co-channel interference, and area-based interference reduction reconfigurable intelligent surfaces (IR-RISs) offer a passive approach to interference mitigation by reshaping the propagation environment. However, existing area-based IR-RIS studies typically consider entire-wall or predetermined-region deployments, without accounting for the spatially non-uniform interference distributions imposed by indoor geometry. This paper proposes an environment-aware IR-RIS deployment framework that optimizes the allocation of limited IR-RIS resources in realistic indoor layouts. Deterministic ray tracing is first employed to characterize the received signal strength and phase of individual interference paths, together with their interactions with wall regions. The resulting propagation-path records enable repeated evaluation of candidate deployments without rerunning ray tracing and are used to construct an environment-specific interference distribution (ID) that identifies interference-critical wall regions. A practical deployment cost model is developed to account for both the total deployed RIS length and the fixed control-unit costs associated with spatially separated IR-RIS panels. Building on these components, ID-guided genetic algorithm (GA) and simulated annealing (SA) methods prioritize interference-critical regions and generate budget-feasible initial deployments, thereby improving search efficiency. Numerical evaluations across four indoor layouts demonstrate that the proposed ID-guided methods outperform their full-bin counterparts in average spectral efficiency under most tested budgets, achieving gains of up to 5.84 bps/Hz while converging faster. Furthermore, the proposed framework achieves a measured runtime speedup of up to 124.3 times compared with optimization that directly invokes ray tracing for each fitness evaluation.",
+        "abstract_url": "https://arxiv.org/abs/2612.41983v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.41983",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "eess.SP",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41983v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Wenji Xi, Haonan Hu, Yu Zheng, Zhicheng Du, Gang Yu, Jiliang Zhang, Jie Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Environment-Aware Deployment of Interference-Reduction RISs for Indoor Dense Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2610.02362",
+  "first_seen_at": "2026-12-29T10:59:54.677784+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:54.677784+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.MP",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A Lindblad generator that stabilizes a target state need not yield a control sequence that keeps the target fixed. In one qubit example, two generators have a stabilizing average, but no sequence of positive-duration holds fixes the target. In another, pulses conjugate an available generator into a stabilizing one at every cycle end, for any hold time, but every such sequence moves the target at some time. Such unitary pulses can keep the target fixed if and only if the conjugating unitary can be chosen to fix it. From a static Lyapunov certificate and error-bounded descriptions of all pulses, holds, and idle intervals, we derive checkable convergence and cost bounds for repeated sequences. For target-preserving sequences, the static decay factor plus the errors from static evolution to plan and from plan to execution bounds each cycle's contraction. If this bound is below one and controller settings recur every cycle, every state converges to the target, also within cycles, under cycle-varying errors. For leaky sequences, comparison with target-preserving ones bounds the distance. The static certificate is one input, but our shortest certified times come from a certificate on the population outside the target for a given sequence. In a four-level cascade with finite pulses, gain and timing errors, known dephasing, and weak leakage, the population certificate selects from a finite library a sequence that brings every state within trace distance 0.1 of the target by time 14.32 in inverse cascade-rate units and keeps it there. For a two-qubit singlet on hardware modeled after trapped-ion Bell-state pumping, collective rotations fix the target. Under gain and timing errors and known common dephasing, the contraction bounds certify infidelity at most 0.01 in three cycles and the population certificate in one.",
+        "abstract_url": "https://arxiv.org/abs/2610.02362v4",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.02362",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "math-ph",
+          "math.MP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.MP",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:54.677784+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.02362v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Yibin Wang, Ruifeng Liu",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "From Static Lindblad Stabilizability to Robust Physical Control Sequences",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.41734",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present proxax, an open-source Python library built on JAX for structured nonconvex composite, conic-constrained, spectral, multi-block, and min-max optimization with a posteriori Karush-Kuhn-Tucker (KKT) stationarity and feasibility guarantees. Whereas existing software largely splits between host-bound solvers that break compiler fusion and deep-learning optimizers that lack KKT certificates, proxax lowers a three-layer hierarchy of accelerated proximal, augmented Lagrangian, spectral, splitting, and semismooth-Newton solvers into fixed-shape Accelerated Linear Algebra (XLA) computation graphs. The library pairs these solvers with Ruiz equilibration, matrix-free and sparse linear operators, early-exit CPU and vectorized GPU batching, and damped KKT implicit differentiation for bilevel optimization. In single-host compilation ablations, whole-program XLA compilation accelerates proxax solves by nearly three to five orders of magnitude over eager Python, and compiled proxax (PANOC) runs $1.70\\text{-}3.04\\times$ faster than compiled matrix-free JAXopt (accelerated proximal gradient) on fast Fourier transform deconvolution. Across 304 benchmark configurations spanning literature replications, external CPU and GPU suites, Maros-Meszaros quadratic programs, differentiable layers, and closed-loop model predictive control rollouts, compiled proxax runs up to three orders of magnitude faster than explicit-matrix conic solvers on fast Fourier transform deconvolution and substantially faster than host-bound baselines on structured repeated-solve and differentiable workloads.",
+        "abstract_url": "https://arxiv.org/abs/2612.41734v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.41734",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.MS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41734v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Weiwei Kong",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Proxax: XLA-Compiled First-Order Optimization with Certified KKT Stationarity in JAX",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

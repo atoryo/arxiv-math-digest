@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.43171",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider a stochastic optimization problem that includes a nondifferentiable term. Problems in machine learning can be expressed as stochastic optimization problems, and the stochastic Bregman proximal gradient method is known as a method for solving them. This method can be analyzed without assuming Lipschitz continuity of the gradient, which often fails in machine learning problems. Since its performance depends on the batch size and the learning rate, we show the convergence rates of this method under four settings: (i) a constant batch size and a decaying learning rate, (ii) an increasing batch size and a decaying learning rate, (iii) a batch size and a learning rate that are both increased, and (iv) an increasing batch size and a learning rate that is decayed after warm-up. In (i), a variance term remains in the upper bound, whereas in (ii), the variance term approaches zero, and the expected squared norm of the stochastic Bregman gradient mapping approaches zero. In (iii), when the batch size and the learning rate are increased exponentially, this expected squared norm approaches zero faster than when they are increased polynomially. In (iv), a term determined by the length of the warm-up remains in the upper bound. As numerical results supporting the analysis, we also show that the norm of the stochastic Bregman gradient mapping and the objective function value with the diminishing learning rate are larger than those with the other learning rates.",
+        "abstract_url": "https://arxiv.org/abs/2612.43171v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.43171",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43171v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Yukiya Onodera, Hideaki Iiduka",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On the Convergence Behavior of the Stochastic Bregman Proximal Gradient Method under Increasing Batch Sizes and Learning Rates",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

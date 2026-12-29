@@ -2,7 +2,7 @@
   "arxiv_id": "2612.22812",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-16T04:53:36.841462+00:00",
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,45 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Long-term sequential decisions, such as infrastructure expansion, are usually planned myopically, which ignores lock-in effects, or with perfect foresight. Decision makers, however, need to know which of today's options enable good performance now and in the future. We introduce transformational corridors: the largest sets of decisions that lie on at least one near-optimal pathway, i.e. a pathway whose cost exceeds the optimal cost of every time period by at most a given slack. We compute corridors from samples of near-optimal solutions in time quadratic in the sample size and linear in the number of time periods, with bounded approximation error. The smallest slack for which a corridor exists follows from a bottleneck path computation; it measures intertemporal fairness. In a multi-period facility location problem, lock-in effects remove up to 99.9% of the near-optimal solutions of a time period, yet corridors and pathways therein exist for slacks of 0.75%. In a capacity expansion model, perfect-foresight alternatives within 5% of the total optimum exceed the optimum of a time period by up to 22%. There, perfect foresight would need about 30 times as long to compute as many alternatives. Under 94 cost scenarios, the cost-optimal pathway has a worst-case relative regret of 9.52%, whereas the corridor for a 1% slack under nominal costs already contains a pathway with the smallest achievable worst-case relative regret, i.e. 8.38%. Corridors keep options that myopic alternatives lose to lock-in and the least-regret pathway that perfect-foresight alternatives miss.",
+        "abstract_url": "https://arxiv.org/abs/2612.22812v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.22812",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.22812v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Felix Engelhardt, Sebastian Kebrich, Christina B\\\"using, Heidi Heinrichs",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Transformational Corridors for Sequential Decision Problems",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.42362",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Relay-BP decodes quantum low-density parity-check (LDPC) and surface codes by relaying one belief-propagation (BP) trajectory through a chain of disordered-memory legs until it has collected M syndrome-consistent corrections. Its accuracy is bought with serial depth: Relay-BP-5 is more accurate than Relay-BP-1 but needs several times the iterations, and its decode time has a heavy tail. We propose depth-adaptive parallel BP (DAP-BP), which spends the budget on width rather than serial depth and adapts the depth to each syndrome. In its fixed-depth form (M,K,Q), K independent Relay-BP trajectories each stop after M corrections, and the decoder selects the lowest-weight correction among the first Q trajectories that return one and cancels the rest. Adaptive depth decides syndromes with an early quorum at M=1 and continues late ones to a larger M without truth labels; random first-leg memory strengths diversify lanes that otherwise return the same answer on short codes. We evaluate three bivariate-bicycle (BB) codes and a surface code with separate X/Z or joint XYZ decoding. On BB144 with joint XYZ decoding at p=0.3%, a fixed-depth setting reduces Relay-BP-1's logical error rate (LER) by 51% within its mean critical-path iteration budget, and another reaches Relay-BP-5's LER with 80% fewer mean iterations; at lower LER, adaptive depth matches the fastest fixed-depth setting with 64% fewer mean iterations. On BB72 with joint XYZ decoding at p=0.2%, random first-leg strengths reduce LER by 47% relative to the best fixed setting within Relay-BP-1's budget. In a cycle-level ASAP7 model, a BB144 setting with no higher LER than Relay-BP-5 has an 82% lower 99th-percentile decode time than Relay-BP-5. On a measured batch-1 A100 kernel, a BB288 setting with separate X/Z decoding at p=0.5% reduces Relay-BP-1's LER by 75% within its GPU time.",
+        "abstract_url": "https://arxiv.org/abs/2612.42362v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.42362",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42362v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Minghai Qin",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Depth-Adaptive Parallel BP (DAP-BP): Quorum-Gated Quantum LDPC Decoding",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

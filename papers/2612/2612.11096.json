@@ -2,7 +2,7 @@
   "arxiv_id": "2612.11096",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -49,6 +49,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Can longer sequences of coherent queries replace quantum memory and adaptive feedback in learning unknown quantum dynamics? In unitary tomography, optimal query complexity can be achieved through ancilla-free sequential queries with adaptive feedback [Haah et al., FOCS 2023] or through nonadaptive parallel queries with substantial quantum memory [He, Li, and Yang, arXiv:2609.38145]. We show that coherent queries achieve Heisenberg scaling at high precision without ancillas or feedback. Our ancilla-free algorithm estimates a $d$-dimensional unitary channel within diamond distance $\\varepsilon$ using $O(\\min\\{d^2/\\varepsilon^2,d^{5/2}/\\varepsilon\\})$ queries. We fix all experiments in advance and refine the estimate in classical post-processing. For $\\varepsilon=O(d^{-1/2})$, our algorithm incurs an $O(\\sqrt{d})$ query overhead relative to the optimum of $\\Theta(d^2/\\varepsilon)$. We prove that this overhead is unavoidable up to logarithmic factors in $d$, even with unrestricted coherent query depth and ancillary dimension polynomial in $d$. In this regime, attaining the optimum without feedback requires ancillary dimension at least $\\exp[\\Omega(d)]$. We attain this optimum by compressing the parallel algorithm into an exact nonadaptive sequential implementation with peak ancillary dimension $\\exp[O(d^2\\log(2+1/\\varepsilon))]$. Our results show that achieving Heisenberg scaling and attaining optimal query complexity can require vastly different amounts of quantum memory.",
+        "abstract_url": "https://arxiv.org/abs/2612.11096v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.11096",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.11096v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Congcong Zheng, Kun Wang, Xutao Yu, Zaichen Zhang",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Quantum Memory Advantage for Nonadaptive Unitary Tomography",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

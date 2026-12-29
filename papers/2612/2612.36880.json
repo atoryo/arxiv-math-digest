@@ -2,7 +2,7 @@
   "arxiv_id": "2612.36880",
   "first_seen_at": "2026-12-23T06:30:44.718960+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-24T04:34:32.709153+00:00",
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -49,6 +49,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Detecting changes in the statistical behavior of a system is a core problem in monitoring, where the number of changes is often unknown. The Conformal LOwer bound on Changepoint Count (CLOCC) scheme returns a lower bound on this number with a finite-sample, distribution-free guarantee. Real sequences, however, frequently contain outliers that replace a random fraction of the samples. While the guarantee of CLOCC is preserved under corruption, the bound can fall below the true number of changepoints, since corruption weakens the evidence needed to rule out smaller counts. This paper proposes weighted CLOCC (W-CLOCC), which downweights observations with high classifier uncertainty and is proved to retain the guarantee of CLOCC. Since the fraction of corrupted samples is typically unknown, meta-learning W-CLOCC (MW-CLOCC) further fine-tunes the uncertainty model so that no knowledge of this fraction is needed. Experiments on CIFAR-100 show that both methods substantially increase the probability that the bound equals the true number of changepoints when many samples are corrupted, while maintaining the target coverage.",
+        "abstract_url": "https://arxiv.org/abs/2612.36880v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.36880",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.36880v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Seunghun Yu, Meiyi Zhu, Joonhyuk Kang, Osvaldo Simeone",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Conformal Inference on the Number of Changepoints with Corrupted Observations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

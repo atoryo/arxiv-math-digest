@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.39168",
+  "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:42.315531+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.IT",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Watermarks for autoregressive language models are typically applied one token at a time. Diffusion language models (DLMs) generate text in parallel by successively updating multiple token positions. Most existing DLM watermarks focus on side-information generation, leaving the other watermarking components similar to their autoregressive counterparts. In this work, we leverage the parallel nature of DLMs to jointly watermark multiple tokens. By jointly watermarking token blocks, we improve detection without increasing the watermark's distortion. To do that, we introduce TIDEmark (Transport-based Interaction for Distortion-free Embedding of watermarks), which leverages multi-marginal optimal transport. TIDEmark is a distortion-free watermark whose score function builds on intra-block token interactions. TIDEmark offer a computationally tractable joint watermark by solving an entropic MOT over sparse computational graphs that encode token interactions in the block. Consequently, TIDEmark's computational complexity scales linearly with the DLM's block size. We demonstrate TIDEmark's superior performance in several generation tasks, such as summarization, question answering, and code generation. For example, on Multi-News, TIDEmark attains up to 89%-99% TPR@5% while keeping ROUGE-L within 0.6 points of the unwatermarked baseline, while on LCC it reaches up to 82%-92% TPR@5% while maintaining higher code similarity. Code: https://github.com/omerlux/TIDEmark.",
+        "abstract_url": "https://arxiv.org/abs/2611.39168v2",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.39168",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.LG",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.IT",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:42.315531+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.39168v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Omer Luxembourg, Dor Tsur, Haim H. Permuter",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.42538",
+  "first_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T11:00:07.094704+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.OC",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Weighted-sum scalarization reduces a multi-objective integer program to a single-objective problem for each weight vector. Exact algorithms select these weights systematically to enumerate all extreme supported nondominated (ESN) points; however, a substantial fraction of their solves merely verify that no additional ESN points exist within a given region. When the search maintains the convex hull of the discovered points, the total number of solves required for complete enumeration is invariant to the discovery order. Consequently, any computational acceleration must come from discovering points earlier or terminating the search sooner. We propose the Stage Search Algorithm (SSA), in which a neural network trained on solved instances estimates, for each unexplored facet of the hull, the probability that solving its weighted-sum problem yields a new ESN point. SSA explores the most promising facet first and stops when no facet is promising enough, using a threshold calibrated to meet a target recall; without this rule, it is exact. On bi- and tri-objective knapsack and traveling salesman instances, SSA finds the most ESN points for a fixed budget of solves in almost all settings. For three objectives, it also reaches the target number of ESN points with about half as many solves as the exact algorithm. With its stopping rule, SSA recovers at least 83.8% of the ESN points in 44-84% of the time of a complete search. One model per problem class and number of objectives serves all instance sizes. Since SSA only selects weights, it is compatible with any exact single-objective solver.",
+        "abstract_url": "https://arxiv.org/abs/2612.42538v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.42538",
+        "authors": null,
+        "categories": [
+          "cs.AI",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.OC",
+        "html_url": null,
+        "observed_at": "2026-12-29T11:00:07.094704+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42538v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Taniya Shaji, Abhay Sobhanan, Hadi Charkhgard",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning to Accelerate the Weighted Sum Method for Multi-Objective Combinatorial Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.42996",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Discontinuous Galerkin finite element method (DG-FEM) solvers can be expressed as array programs that preserve much of the high-level structure of their numerical algorithms. Such programs primarily use array arithmetic, gather, and Einstein summation (\"einsum\") operations.\n  When we implement such high-level solvers in popular array programming frameworks, including JAX and CuPy, we find that their performance is poor relative to, e.g., handwritten CUDA implementations, with performance gaps of more than an order of magnitude in some cases, on identical hardware. We view this issue in the context of program transformation. From this angle, these gaps arise because of the transformation and execution strategies employed by array frameworks that yield suboptimal kernel fusion, loop transformations, and parallelization for the class of DG-FEM array programs.\n  We propose a transformation strategy that accepts a directed acyclic graph (DAG) of array expressions representing the solver and lowers it to high-performance GPU kernel code. The strategy has five stages. First, a term rewriting pass fuses inverse mass matrix application with face-mass and local derivative operations. Second, a materialization strategy ensures that each materialized node contains at most one unmaterialized einsum node. Third, indirection fusion combines successive indirections. Fourth, kernel fusion matches each kernel to a batched einsum. Finally, a database guides the selection of high-performance loop-transformation and work-division strategies.\n  We evaluate wave, Euler, and Maxwell DG-FEM operators at polynomial degrees 1-4 on NVIDIA Titan V and H200 GPUs, achieving geometric-mean speedups of $9.4\\times$ over JAX and $25.1\\times$ over CuPy. For the wave operator, the geomean throughput ratio relative to hand-tuned libParanumal is $0.97\\times$ across all four degrees and both GPUs.",
+        "abstract_url": "https://arxiv.org/abs/2612.42996v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.42996",
+        "authors": null,
+        "categories": [
+          "cs.MS",
+          "cs.DC",
+          "cs.NA",
+          "cs.PL",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.42996v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Kaushik Kulkarni, Andreas Kl\\\"{o}ckner",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

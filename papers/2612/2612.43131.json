@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.43131",
+  "first_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-29T10:59:57.793121+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-29T00:00:00-05:00",
+          "item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math.NA",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "High-dimensional parabolic equations arise in models of diffusion, transport, and probability density evolution. Tensor-product discretizations become increasingly expensive as dimension grows, while small predefined approximation spaces may fail to capture solution structure. We develop BRACE-PDE (Boundary-aware Residual Approximation with Compressed Enrichment) for high-dimensional linear parabolic equations with Dirichlet boundary conditions.\n  The solution is decomposed into a lifting function constructed from prescribed data and an unknown correction satisfying homogeneous lateral boundary conditions. Spatial basis functions are constructed from the initial correction and forcing through numerical shifted inverse actions of the differential operator. These functions are compressed together with their operator actions, and their time-dependent coefficients are determined by sequential space--time residual minimization.\n  We derive stability and error estimates accounting for boundary and initial errors, residual sampling, inexact auxiliary solves, and spatial basis truncation. Nine benchmark problems assess the method's components and compare alternative spatial approximation strategies.\n  For absorbing advection--diffusion, heterogeneous diffusion, and Fokker--Planck problems, BRACE-PDE achieves median relative root-mean-square errors below $3\\times10^{-6}$ in 100 dimensions. Comparisons with direct methods exploiting specific problem structures identify when operator adaptation is beneficial. For a challenging problem with overlapping coordinate interactions, the enriched space improves accuracy relative to direct Fourier Galerkin approximation, although errors remain at the percent level. These results demonstrate the potential of BRACE-PDE while highlighting the need for more general spatial dictionaries and efficient auxiliary solvers.",
+        "abstract_url": "https://arxiv.org/abs/2612.43131v1",
+        "announcement_date": "2026-12-29",
+        "announcement_type": "new",
+        "arxiv_id": "2612.43131",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math.NA",
+        "html_url": null,
+        "observed_at": "2026-12-29T10:59:57.793121+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.43131v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-29T11:00:28.798603+00:00",
+        "rss_creator": "Guangming Yao",
+        "rss_item_pub_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "BRACE-PDE: Boundary-aware residual approximation with compressed operator-adapted enrichment for high-dimensional parabolic equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
