@@ -1,0 +1,173 @@
+{
+  "arxiv_id": "2612.42188",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0550381d1fa92e350de73f17bd13c173ba7bd4e6ff394801ed04f73cd09f1441",
+  "comparison_key": "15419caa441be8dbf7f95a183732c8204e5f8724d55ef04d5b3dbe3a3ee7d8e0",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:56:54.580259+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "2c6b9e4e7c6b17ae914f34a1323913c74f8a144e8087c2ba7ad935c476d4ca4d",
+  "issues": [],
+  "key": "2612.42188v1",
+  "legacy_input_hash": "dad82deea6b2a1c0899314e2cd21e095ae0be56311dedc2c51bf05f757e92552",
+  "legacy_key": "35b89db7b6e0793c3a02a1e3a3ff03edb87997e310e5424b3a580972126dde17",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.42188",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "shimura varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 99,
+    "title": "Canonical Subgroups and Perfectoid Shimura Varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "8699f227213645e491c3a46bd2580d21",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.42188",
+    "evidence_spans": [
+      {
+        "end": 264,
+        "id": 1,
+        "start": 0,
+        "text": "We develop a group-theoretic analogue of the theory of canonical subgroups which works uniformly for integral canonical models of Shimura varieties with hyperspecial level, with bounds on the radius of overconvergence in terms of group-theoretic Hasse invariants. "
+      },
+      {
+        "end": 317,
+        "id": 2,
+        "start": 264,
+        "text": "This is achieved using prismatic Dieudonn\\'e theory. "
+      },
+      {
+        "end": 497,
+        "id": 3,
+        "start": 317,
+        "text": "We apply this to prove that all minimally compactified Shimura varieties at infinite level are perfectoid spaces for sufficiently large primes, including those of exceptional type."
+      }
+    ],
+    "inference": "プリズマティックコホモロジーやp進Hodge理論の技術が、Shimura varietiesの幾何学およびp進性質の解明に直接的に応用されている。",
+    "rationale": "Shimura varietiesの積分モデルに対する正規部分群の理論をプリズマティックDieudonn&#xE9;理論を用いて一般化し、無限準位でのShimura varietiesがperfectoid空間であることを証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "prismatic cohomology",
+        "role": "supporting"
+      },
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
