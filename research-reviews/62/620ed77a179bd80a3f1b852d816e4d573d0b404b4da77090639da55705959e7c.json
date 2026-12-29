@@ -1,7 +1,131 @@
 {
+  "arxiv_id": "2612.42609",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "620ed77a179bd80a3f1b852d816e4d573d0b404b4da77090639da55705959e7c",
+  "comparison_key": "a104b22d293b37b3461e4c85014e5199965f0ba7728141d450a0e55421a22bf4",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:59:44.064703+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "3bbc0b0342f781c5eabcc37f18cbf1a237730ba5a0a85c11bfab9403ad950646",
+  "issues": [],
+  "key": "2612.42609v1",
+  "legacy_input_hash": "3ce86db3761c5d83c73e416e45ab819ad9262401812b20ee2f2dce0731bf18cd",
+  "legacy_key": "48593fb487aef031b10ae13b03a2b7457f38d867ea4aa49514cde62cd3448514",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.42609",
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "math.AT",
+      "math.MP"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Dual symmetries in equivariant TMF and the symmetries of Gepner models",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "51cd1735a952491683475380b5153f31",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.42609",
+    "evidence_spans": [
+      {
+        "end": 214,
+        "id": 1,
+        "start": 0,
+        "text": "We realize Gepner models as elements of twisted equivariant topological modular forms, genuinely equivariant under their symmetry groups preserving $\\cN=(2,1)$ and, for K3 Gepner models, $\\cN=(4,1)$ supersymmetry. "
+      },
+      {
+        "end": 400,
+        "id": 2,
+        "start": 214,
+        "text": "The key input is the dual symmetry in $\\TMF$, from ongoing joint work of the second author with D.~Gepner, which refines gauging and keeps track of the quantum symmetry and its anomaly. "
+      }
+    ],
+    "inference": null,
+    "rationale": "位相的モジュラー形式(TMF)や共変TMFにおけるGepnerモデルの対称性を扱う数理物理・ホモトピー論的主張であり、代数幾何学の主要な対象とは関連が薄い。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
