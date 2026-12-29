@@ -1,7 +1,176 @@
 {
+  "arxiv_id": "2612.41980",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "c603bbd27fa1ef9236a7676bcecae330c03286b192ed726a2d563e9aad7cca2d",
+  "comparison_key": "cef88e997c4ee47fa1c3b3b5ed4e48d1267e8edd07fe0bcb4907e3ec485c4215",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:59:39.367067+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "b837ccb0055c1b719b92aee98f1b8a42f64878f81fea7401124e4c116d035298",
+  "issues": [],
+  "key": "2612.41980v1",
+  "legacy_input_hash": "50088f59a11f11e08d3eb0d1b9da2bd7d837e69c9c561525b7e6ee597ddf0968",
+  "legacy_key": "2f15580eb590da8d901c810f151aadb93154a600f9f4c0df338a61f5d3874096",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41980",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Derivatives of theta series and regularized theta lifts for O(n, 2)",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "2752e15c09614d8e92878a2dbac7c131",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        6
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.41980",
+    "evidence_spans": [
+      {
+        "end": 195,
+        "id": 1,
+        "start": 0,
+        "text": "We study derivatives of vector-valued theta series for even lattices $L$ of signature $(n+, 2-)$ ($n > 2$) and their regularized theta lifts to the Hermitian symmetric domain $\\mathfrak{Z}_{n}$. "
+      },
+      {
+        "end": 447,
+        "id": 2,
+        "start": 195,
+        "text": "Using Shimura's orthogonal differential operators $E_{z}$ and symplectic Maass operators, we establish intertwining identities between mixed-weight theta derivatives $\\Theta_{L^{-}}^{k-l, l}(\\tau, z; a)$ and non-holomorphic vector-valued theta series. "
+      },
+      {
+        "end": 1048,
+        "id": 3,
+        "start": 447,
+        "text": "For harmonic weak Maass forms $f \\in H_{2-\\kappa, L^{-}}^{+}$ ($l = 1$) and Maass--Poincare series $f_{\\beta, m}^{l} \\in \\mathcal{A}_{2l-\\kappa, L^{-}}^{!}$ ($2 \\le l \\le k$) with $k > 2$, we evaluate these lifts via hypergeometric functions ${}_{2}F_{1}$, prove they have algebraic singularities of order $l$ along special divisors, and show that the $E_{z}$-derivatives of $\\Phi^{k-1, 1}(f, z; a)$ and $E_{z} D_{\\lambda^{[k-2]}}$-derivatives of $\\Phi^{k-2, 0}(f, z; a)$ recover square-integrable theta lifts, giving a higher-weight counterpart to Bruinier's automorphic Green functions ($k = 2$).\n  "
+      },
+      {
+        "end": 1373,
+        "id": 4,
+        "start": 1048,
+        "text": "For weakly holomorphic modular forms $f \\in M_{2-\\kappa, L^{-}}^{!}$ (in the kernel of this second-order operator), we establish a cusp reduction formula for $\\Phi^{[k-2]}(f, z; h)$ along a primitive isotropic vector $\\mathfrak{z} \\in L$ on the full space of harmonic polynomials $\\mathcal{H}^{k-2}(Z_{\\mathbb{C}}^{\\perp})$. "
+      },
+      {
+        "end": 1853,
+        "id": 6,
+        "start": 1531,
+        "text": "When $k \\ge 4$ is even, we extract a unified lower-rank scalar lift along the sublattice $K$ with prefactor $\\Vert \\mathfrak{z}_{Z} \\Vert^{-1}$, which extends continuously across special divisors away from integral points, alongside the $O(\\Vert \\mathfrak{z}_{Z} \\Vert^{k-2})$ constant-term and $\\zeta(k-1)$ contributions."
+      }
+    ],
+    "inference": "特殊値予想や周期に関連する保型形式の解析ツールとして寄与する。",
+    "rationale": "Shimura多様体や保型形式、特殊値、L関数に関連するtheta liftsの微分を扱っており、数論幾何や保型形式の文脈で高い関連性を持つ。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "特殊値やL関数との具体的な結びつきの数式"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
