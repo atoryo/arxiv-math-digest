@@ -1,0 +1,167 @@
+{
+  "arxiv_id": "2612.43359",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "deab6f3b1bd108a90157ee21c9218b206411b6ace4d2720ab0989ee8fec9fe27",
+  "comparison_key": "1ea73a8b6420ffe02aff5530e9629112e8ecc791c7ab118aa63d4915aa52de60",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:58:19.459215+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "069606c7ae59116a59f7a2c3f81a2d6e2ed35feaf12775e9c4c71c89d41ee786",
+  "issues": [],
+  "key": "2612.43359v1",
+  "legacy_input_hash": "782a57e4db02e8e98cf3c49c42981d49a527f6188218f26a9028c630e1783c34",
+  "legacy_key": "c56868278b544db32c2a4cdd8c443f8bda60687ffa883bf55ebf3e4229072cfa",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43359",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Towards a Theory of Isogeny for Arboreal Representations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "a31b550050e24bee99d87760106c9f7e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4,
+        6
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4,
+        6
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.43359",
+    "evidence_spans": [
+      {
+        "end": 128,
+        "id": 1,
+        "start": 0,
+        "text": "Inspired by Faltings's isogeny theorem, we study Galois-equivariant isomorphisms of preimage trees for polynomials $f$ and $g$. "
+      },
+      {
+        "end": 281,
+        "id": 2,
+        "start": 128,
+        "text": "For non-special polynomials over a characteristic-zero field $K$, balanced periodic $K$-curves under $(f,g)$ give isomorphisms at non-center $K$-points. "
+      },
+      {
+        "end": 677,
+        "id": 4,
+        "start": 472,
+        "text": "Assuming the $abc$ and Vojta conjectures, we prove a non-isomorphism theorem for postcritically infinite polynomials over number fields when the pair of base points lies on no non-fibral periodic curve.\n  "
+      },
+      {
+        "end": 1024,
+        "id": 6,
+        "start": 765,
+        "text": "For postcritically infinite $f(x)=x^d+c$ over a number field $K$, with $d>1$ and $c$ a nonunit in $\\mathcal{O}_K$, we show that for any $g\\in K[x]$, either $K_\\infty(f,0)\\subseteq K_\\infty(g,0)$ or $K_\\infty(f,0)$ has infinite degree over their intersection. "
+      }
+    ],
+    "inference": "ガロア表現や数論的性質に関する議論が含まれるが、p進コホモロジーやモチーフそのものの構造定理には直接踏み込んでいない。",
+    "rationale": "Faltingsのアイソジェニー定理にインスパイアされた多項式の木に関するガロア表現の性質や体拡大の交わりを研究しており、数論的幾何学やガロア表現と一定の接点がある。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "mention"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "アーボリアル表現とモチーフやp進コホモロジー理論との具体的な接続が示されれば関連性が高まる。",
+    "unknowns": [
+      "アーボリアルガロア表現とp進コホモロジーの具体的な関連"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

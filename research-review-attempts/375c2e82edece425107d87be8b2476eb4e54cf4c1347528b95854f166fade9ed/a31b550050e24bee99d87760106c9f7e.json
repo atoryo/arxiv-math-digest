@@ -1,0 +1,165 @@
+{
+  "arxiv_id": "2612.43449",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "375c2e82edece425107d87be8b2476eb4e54cf4c1347528b95854f166fade9ed",
+  "comparison_key": "5db4f955d780b03e062e5210445f4c0746f28777f88c4e1939841278cd1ca8fd",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:58:19.459215+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "f33d3531bae9e446e1c12c4401fcdcb2b2d62bb5278ab84c3c30ec583ec19038",
+  "issues": [],
+  "key": "2612.43449v1",
+  "legacy_input_hash": "cbf691606daf80fd2e94a509c4c709dfbcddfa091998ff054de12788a1f21010",
+  "legacy_key": "311a3281fe87bac046bce03edb9c4904392e1fe8a7e7eb0769833ccd799bab97",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43449",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Transferring Conjecture (E) to symmetric powers and Weil restrictions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "a31b550050e24bee99d87760106c9f7e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.43449",
+    "evidence_spans": [
+      {
+        "end": 89,
+        "id": 1,
+        "start": 0,
+        "text": "Let $X$ be a smooth, projective, geometrically integral variety over a number field $k$. "
+      },
+      {
+        "end": 232,
+        "id": 2,
+        "start": 89,
+        "text": "Suppose that, for all finite extensions $L/k$, Conjecture (E) holds for $X_L$ and $\\operatorname{Br}(X_L)/\\operatorname{Br}_0(X_L)$ is finite. "
+      },
+      {
+        "end": 389,
+        "id": 3,
+        "start": 232,
+        "text": "We prove that Conjecture (E) holds for any smooth, projective, geometrically integral model of any symmetric power of $X$, over any finite extension of $k$. "
+      },
+      {
+        "end": 525,
+        "id": 4,
+        "start": 389,
+        "text": "We also prove an analogous result for the Weil restriction of $X$ to any subfield $k_0 \\subseteq k$, over any finite extension of $k_0$."
+      }
+    ],
+    "inference": "Conjecture (E)やブラウアー群の議論は、モチーフやエタール・p進コホモロジー、特殊値予想と深く結びついている可能性が高い。",
+    "rationale": "代数多様体の対称べきやWeil制限におけるConjecture (E)の転写を証明しており、算術的幾何学におけるコホモロジーやL関数に関連する予想の枠組みと深く関わっている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "Conjecture (E)の具体的な定式化とモチーフ理論等との繋がりが明示されればさらに評価が明確になる。",
+    "unknowns": [
+      "Conjecture (E)の詳細な定義とモチーフ・コホモロジー理論への帰結"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
