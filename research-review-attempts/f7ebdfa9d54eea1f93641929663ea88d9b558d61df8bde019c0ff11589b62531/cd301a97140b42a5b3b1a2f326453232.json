@@ -1,0 +1,172 @@
+{
+  "arxiv_id": "2612.43967",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "f7ebdfa9d54eea1f93641929663ea88d9b558d61df8bde019c0ff11589b62531",
+  "comparison_key": "7d9667d923a2ac52ab7de1d634c00ea89b205943b79bcd66d67e7dafff588447",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:59:19.441188+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "21413002b2e2a83e0ff95c1fa02ef8ab96399ce4f922daa010dfae90b9ae774a",
+  "issues": [],
+  "key": "2612.43967v1",
+  "legacy_input_hash": "352199776fac438b5e2433f09a431858665484382ce4a21a7420b69f14039d9e",
+  "legacy_key": "eb966012419ac757064bacf0594e8b1e83cf883b98c27d94dca85eb749d8cd02",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43967",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representation"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field",
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations",
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 68
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 72,
+    "title": "Higher-rank Euler system arguments without big-image hypotheses",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "cd301a97140b42a5b3b1a2f326453232",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.43967",
+    "evidence_spans": [
+      {
+        "end": 147,
+        "id": 1,
+        "start": 0,
+        "text": "Let $p$ be an odd prime and let $T$ be a $p$-adic Galois representation of a number field $F$ with absolutely irreducible residual representation. "
+      },
+      {
+        "end": 417,
+        "id": 2,
+        "start": 147,
+        "text": "We give an Euler system argument at the height-one prime $(\\varpi)$ of the cyclotomic Iwasawa algebra that needs no big image hypothesis and applies to Euler systems of arbitrary rank, and alongside we show that a nonzero Euler system forces the weak Leopoldt property. "
+      },
+      {
+        "end": 654,
+        "id": 4,
+        "start": 501,
+        "text": "As an application, we prove the cyclotomic Iwasawa main conjecture for $p$-ordinary modular forms under a residual hypothesis much weaker than big image."
+      }
+    ],
+    "inference": "オイラーシステムの議論と岩澤主予想の証明手法は、パデックな保型形式やガロア表現の制御において基盤的な役割を果たす。",
+    "rationale": "p進ガロア表現に対する高ランク・オイラーシステム引数と岩澤主予想を扱っており、ガロア表現および代数的整数論・算術幾何学の主要な関心事項に直接合致する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

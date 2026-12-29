@@ -1,7 +1,125 @@
 {
+  "arxiv_id": "2612.42904",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "b8ae387a617e9e8f778501c921e71de5235ff74ab76794bd4a8d29b389f0a67f",
+  "comparison_key": "1c320513df5ffc73ae65e8879bb7c6a39904cd38e93dc8038a4d6561babed962",
+  "data_commit": "4c6c0c57977a8bb2e9dd2305fabd5a39193dacd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T22:59:19.441188+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "3250c4f8d58fc126328e5801473db2d73b2826a093a3b4ca06555fc9fad35a96",
+  "issues": [],
+  "key": "2612.42904v1",
+  "legacy_input_hash": "91041320cd315ee7763a67a3538c9aa86dde2ff8b656813070ad513b7ba50892",
+  "legacy_key": "ed7434b7872247a390e55f41ee358e4c559f5ce85b29ecc710ee491a33075caf",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.42904",
+    "categories": [
+      "math.AC"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T22:56:39.082736+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "ideal class groups"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Subintegrality and ideal class groups of graded integral domains",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "cd301a97140b42a5b3b1a2f326453232",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.42904",
+    "evidence_spans": [
+      {
+        "end": 555,
+        "id": 3,
+        "start": 319,
+        "text": "Then we prove that, when $A \\subset B$ is an extension of positively graded integral domains, $A$ is almost subintegrally closed in $B$ if and only if the natural map $\\mathcal{I}(A_0,B_0)\\rightarrow\\mathcal{I}(A,B)$ is an isomorphism. "
+      },
+      {
+        "end": 763,
+        "id": 5,
+        "start": 631,
+        "text": "As an application, we provide an equivalent criterion characterizing when an extension of Rees rings is almost subintegrally closed."
+      }
+    ],
+    "inference": null,
+    "rationale": "可換環論における次数付き整域の亜整閉包とイデアル類群に関する論文であり、算術幾何学やp進コホモロジーといった登録関心との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
