@@ -1,0 +1,160 @@
+{
+  "arxiv_id": "2612.45015",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "63d2b215f2b507ff1f4a89e25d459cc83fd66eb946d381b91f5425b330ffbaf4",
+  "comparison_key": "ef659b971ab8d9a1371b5e8fdf7a98203397349959a28972c1444a00d043a2c2",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:58:52.258683+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "04a9b931030f56c591452731d7dfbdd35105a37ab9f844013cd3ee8d24179999",
+  "issues": [],
+  "key": "2612.45015v1",
+  "legacy_input_hash": "71483ffd2378e504907fad12561de1c61d48c0c74df0e04e310fd4be6b847478",
+  "legacy_key": "b09995264294de7c32e60252c39406b69365b8e6f8aec278ccb1d2b41499cf77",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45015",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "deligne mumford stacks"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Functorial Simple Normal Crossings Resolution of Quasi-Excellent Schemes in Characteristic Zero",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d603a23e31c74ccb94f5a86f24b5eae8",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.45015",
+    "evidence_spans": [
+      {
+        "end": 202,
+        "id": 1,
+        "start": 0,
+        "text": "We establish functorial simple normal crossings (SNC) principalization of ideals on regular quasi-excellent Noetherian schemes over Q and prove embedded and non-embedded SNC resolution in this setting. "
+      },
+      {
+        "end": 614,
+        "id": 5,
+        "start": 472,
+        "text": "The key step is to pass to weighted normal bundles and, in the non-embedded case, to embed intrinsic weighted normal cones into such bundles. "
+      },
+      {
+        "end": 713,
+        "id": 6,
+        "start": 614,
+        "text": "Vertical derivations on these bundles allow us to spread canonical formal centers Zariski-locally. "
+      },
+      {
+        "end": 843,
+        "id": 7,
+        "start": 713,
+        "text": "We give constructions by cobordant blow-ups and stack-theoretic weighted blow-ups, including versions for Deligne-Mumford stacks. "
+      }
+    ],
+    "inference": "特異点解消の技法は代数幾何学全般や算術幾何学の基礎技術として広く応用可能である。",
+    "rationale": "標数0の準優良ネーター・スキームおよびDeligne-Mumfordスタックにおける函手的な単純正規交差点(SNC)特異点解消とイデアルの主化を証明している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

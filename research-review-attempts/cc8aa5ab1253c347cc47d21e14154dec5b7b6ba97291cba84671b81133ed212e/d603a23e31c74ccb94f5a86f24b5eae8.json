@@ -1,0 +1,151 @@
+{
+  "arxiv_id": "2612.44920",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "cc8aa5ab1253c347cc47d21e14154dec5b7b6ba97291cba84671b81133ed212e",
+  "comparison_key": "f49130339666248f1f691acca0fd20e5a04d974e220129adf25a29e27d724496",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-29T23:58:52.258683+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "fef7c187f4e133c2117688815972aacc63ba2b822ef52d6a52b6b28731eff989",
+  "issues": [],
+  "key": "2612.44920v1",
+  "legacy_input_hash": "6aa02b0fd93a5b5ebc2ab41d3e8d5488ed2bbdc50d5e6c6ad2f297c166c381e9",
+  "legacy_key": "246ef3773b55ec50698ae3809cec8564bf2807baf5a95896b77a633062435b30",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.44920",
+    "categories": [
+      "math.AG",
+      "math.DS",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "The F-conjecture is false",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "d603a23e31c74ccb94f5a86f24b5eae8",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.44920",
+    "evidence_spans": [
+      {
+        "end": 192,
+        "id": 1,
+        "start": 0,
+        "text": "Over an algebraically closed field of characteristic $0$ (and indeed already over an explicit number field $k$) the F-conjecture for $\\overline{M}_{0,n}$ fails for all sufficiently large $n$. "
+      },
+      {
+        "end": 369,
+        "id": 3,
+        "start": 223,
+        "text": "Enumerating the points of $\\mathbb{P}^1\\bigl(k(t)\\bigr)$ gives an infinite sequence of rational curves in $\\overline{M}_{0,n}$ with $n\\to\\infty$. "
+      },
+      {
+        "end": 641,
+        "id": 4,
+        "start": 369,
+        "text": "Assuming that they are all $F$-effective, one obtains an invariant measure on the set of four-colorings of $\\mathbb{P}^1\\bigl(k(t)\\bigr)$ and derives a contradiction by obtaining incompatible estimates for the mass of a certain set of colorings of the Hesse configuration."
+      }
+    ],
+    "inference": null,
+    "rationale": "モジュライ空間 M_{0,n} 上の F-conjecture の反証を与え、数論的体上の有理曲線の挙動と測度論的評価を用いて矛盾を導いている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
