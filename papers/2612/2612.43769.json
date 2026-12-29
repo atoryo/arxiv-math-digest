@@ -43,8 +43,222 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "df309b50d6c541499d388f2afa26698e",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.43769",
+          "assumptions": "$\\mathcal M$ はレベル構造を持つ偏極カラビ・ヤウ $n$ 様体のモジュライ空間であり、$n\\geq3$ を満たし、その一般のマンフォード・テイト群の導来群が全連結偏極群であると仮定する。",
+          "background": "シン・トゥン・ヤウ（Shing-Tung Yau）は、レベル構造を持つ偏極カラビ・ヤウ多様体のモジュライ空間が、ヴェイユ・ピータースソン（WP）計量に関して全測地的な極大真代数的部分多様体を有限個しか含まないかどうかを問い掛けた。",
+          "concepts": [
+            "Calabi--Yau manifolds",
+            "Weil--Petersson metric",
+            "Hodge theory",
+            "weakly special",
+            "moduli space",
+            "logarithmic Higgs bundle",
+            "Kodaira--Spencer map"
+          ],
+          "conclusions": "代数的WP全測地軌跡は弱特殊であり、それらの和集合はザリスキー稠密ではなく、極大代数的WP軌跡の次数には一様な上界が存在する。特定の対数型小田原・スペンサー写像に関する条件の下でヤウの有限性予想が成り立つ。",
+          "japanese_title": "カラビ・ヤウ多様体のモジュライ空間におけるヴェイユ・ピータースソン全測地的部分多様体",
+          "main_results": "ホッジ理論を用いて代数的WP全測地軌跡のホッジ理論的特徴付けを与え、弱特殊であることを証明した。また、次元がモジュライ空間の次元未満であるすべてのWP全測地複素部分多様体の合算はザリスキー稠密ではなく、滑らかな軌跡がWP全測地であるような極大真既約閉複素解析的部分多様体はすべて代数的であることを示した。さらに、極大代数的WP軌跡の次数に対する一様な上界を確立し、ある滑らかな射影的コンパクト化において対数型小田原・スペンサー写像が条件を満たすという仮定の下で、ヤウの有限性予想を証明した。",
+          "methods": "ホッジ理論",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal M$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$n$",
+                "offset": 60
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$n\\geq3$",
+                "offset": 98
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal M$",
+                "offset": 248
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$S\\subset\\mathcal M$",
+                "offset": 636
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$0<\\dim S<\\dim\\mathcal M$",
+                "offset": 662
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal M$",
+                "offset": 712
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$\\overline{\\mathcal M}$",
+                "offset": 972
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal M$",
+                "offset": 999
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$\\Delta$",
+                "offset": 1050
+              },
+              "[[MATH_TOKEN_1_011]]": {
+                "field": "abstract",
+                "latex": "$(\\overline E,\\overline\\theta)$",
+                "offset": 1064
+              },
+              "[[MATH_TOKEN_1_012]]": {
+                "field": "abstract",
+                "latex": "$\\overline\\theta^{\\,n,0}$",
+                "offset": 1316
+              },
+              "[[MATH_TOKEN_1_013]]": {
+                "field": "abstract",
+                "latex": "$\\mathcal M$",
+                "offset": 1424
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_004]]"
+            ]
+          },
+          "question": "モジュライ空間はヴェイユ・ピータースソン計量に関して全測地的な極大真代数的部分多様体を有限個しか含まないか？",
+          "results": [
+            {
+              "assumptions": [
+                "$\\mathcal M$ はレベル構造を持つ偏極カラビ・ヤウ $n$ 様体のモジュライ空間であり、$n\\geq3$ を満たす",
+                "一般のマンフォード・テイト群の導来群が全連結偏極群である"
+              ],
+              "conclusion": "代数的WP全測地軌跡は弱特殊である。",
+              "evidence": "We first give a Hodge-theoretic characterization of algebraic WP totally geodesic loci and prove that they are weakly special.",
+              "evidence_span": [
+                438,
+                564
+              ],
+              "methods": [
+                "ホッジ理論"
+              ],
+              "name": "Hodge-theoretic characterization and weak specialness",
+              "object": "代数的WP全測地軌跡 (algebraic WP totally geodesic loci)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$S\\subset\\mathcal M$ は $0<\\dim S<\\dim\\mathcal M$ を満たす"
+              ],
+              "conclusion": "すべての WP 全測地複素部分多様体 $S\\subset\\mathcal M$ の合算は $\\mathcal M$ においてザリスキー稠密ではない。",
+              "evidence": "We show that the union of all WP totally geodesic complex submanifolds $S\\subset\\mathcal M$ with $0<\\dim S<\\dim\\mathcal M$ is not Zariski dense in $\\mathcal M$.",
+              "evidence_span": [
+                565,
+                725
+              ],
+              "methods": [],
+              "name": "Non-Zariski-denseness of WP totally geodesic submanifolds",
+              "object": "WP全測地複素部分多様体 $S\\subset\\mathcal M$ の合算",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "滑らかな軌跡が WP 全測地であるようなすべての極大真既約閉複素解析的部分多様体は代数的である。",
+              "evidence": "Every maximal proper irreducible closed complex analytic subvariety whose smooth locus is WP totally geodesic is algebraic.",
+              "evidence_span": [
+                726,
+                849
+              ],
+              "methods": [],
+              "name": "Algebraicity of maximal proper irreducible closed complex analytic subvarieties",
+              "object": "滑らかな軌跡が WP 全測地である極大真既約閉複素解析的部分多様体",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [],
+              "conclusion": "極大代数的WP軌跡の次数に対する一様な上界が成り立つ。",
+              "evidence": "We also establish a uniform bound on the degrees of maximal algebraic WP loci.",
+              "evidence_span": [
+                850,
+                928
+              ],
+              "methods": [],
+              "name": "Uniform bound on degrees",
+              "object": "極大代数的WP軌跡の次数",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "$\\overline{\\mathcal M}$ は単純正規交叉境界 $\\Delta$ を持つ $\\mathcal M$ の滑らかな射影的コンパクト化である",
+                "対数型小田原・スペンサー写像 $\\overline\\theta^{\\,n,0}$ が $\\mathcal M$ 内のすべての極大代数的WP軌跡の閉包上で同型に制限されるようなコンパクト化が存在する"
+              ],
+              "conclusion": "Yauの有限性予想が成り立つ。",
+              "evidence": "We prove Yau's finiteness conjecture provided that there exists such a compactification for which the logarithmic Kodaira--Spencer map $\\overline\\theta^{\\,n,0}$ restricts to an isomorphism on the closure of every maximal algebraic WP locus in $\\mathcal M$.",
+              "evidence_span": [
+                1181,
+                1437
+              ],
+              "methods": [
+                "デルニー標準拡張に関連する対数型ヒッグス束 $(\\overline E,\\overline\\theta)$ の利用"
+              ],
+              "name": "Proof of Yau's finiteness conjecture under condition",
+              "object": "Yau's finiteness conjecture",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "シン・トゥン・ヤウによるヴェイユ・ピータースソン全測地的部分多様体の finiteness conjecture に対する部分的な解決およびホッジ理論的アプローチの確立。",
+          "subject": "偏極カラビ・ヤウ多様体のモジュライ空間",
+          "summary": "本論文では、ホッジ理論を用いて偏極カラビ・ヤウ多様体のモジュライ空間におけるヴェイユ・ピータースソン全測地軌跡を研究し、それらが弱特殊であることを示している。さらに、そのような部分多様体の合算がザリスキー稠密ではないこと、極大真複素解析的部分多様体が代数的であることを証明し、次数の一様な上界を与えた上で、対数型小田原・スペンサー写像に関する条件の下でヤウの有限性予想を証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "419285fea21a7db44b9e6be364c6d0a131cbec850860ffcba9e5b1392af410c9",
+        "generated_at": "2026-12-29T23:56:35.392199+00:00",
+        "input_contract_hash": "c9de605cf55fac0ef0f98cd27ce0ae4ba4e4c7b576ea9e9701b37d04eb69f488",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "df309b50d6c541499d388f2afa26698e",
+        "request_tokens": {
+          "candidates_token_count": 1815,
+          "prompt_token_count": 1147,
+          "thoughts_token_count": null,
+          "total_token_count": 2962
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
