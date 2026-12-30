@@ -1,7 +1,91 @@
 {
+  "arxiv_id": "2612.36476",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "7cce6b2a2877624e38768487d1276e7f1643bdbd641587ac28ef5ea2a76b2fab",
+  "comparison_key": "ef16b03975b7ee1bcb48c62854db6afa7956d00102f279e940fb6193907b78c3",
+  "data_commit": "8321b63d3194650c217a172afe28938c275addcf",
   "day": "2026-12-29",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-30T03:12:19.047853+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "4db4dfef7d4b836bc9095d790feecc846a8d026671c1ace3a72c3d286c885c0b",
+  "issues": [
+    {
+      "characters": 146,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.36476v1",
+  "legacy_input_hash": "801f4ca6f83f8315c0585cd0052c4c2929b38fb42cf4b97f7fa1a802fea569f2",
+  "legacy_key": "c76fd336097bfb8a793173fb558f9ce1be289443c7925bbcdaafc48b9a190096",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36476",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T03:11:36.220058+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Uniform Lifting of Points on Local Models with Prescribed Residue Fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7c633f0baff349169c867d6c90d94ac9",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

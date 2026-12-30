@@ -1,7 +1,100 @@
 {
+  "arxiv_id": "2612.37126",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "ad99c554935e8132433fb4c106326d45f839c1aa12a37788731d483ae9d229d4",
+  "comparison_key": "a2b4169a37352799443f6ca4f132c82382dce9d12f3a2bb1539b3a7e2d2b8998",
+  "data_commit": "8321b63d3194650c217a172afe28938c275addcf",
   "day": "2026-12-29",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-30T03:12:19.047853+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "1b3e47b5c92ff1f478f9a07478741a2db513b045e6602231b4de82fd3f1c5910",
+  "issues": [
+    {
+      "characters": 159,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.37126v1",
+  "legacy_input_hash": "4cb38f4ad2d5d7ee0ae4c9b7cad7cded7ab6d1c165101eeb77a989c46f242ea9",
+  "legacy_key": "4327b5c3a8c1510ce6519caad2a66d3a875a12072ab30969852cc0cd52c1a7ad",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.37126",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T03:11:36.220058+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "title",
+        "points": 80,
+        "terms": [
+          "galois representations"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations",
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Lifting mod $p$ Galois representations over global fields with prescribed ramification",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "7c633f0baff349169c867d6c90d94ac9",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
