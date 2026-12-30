@@ -1,0 +1,90 @@
+{
+  "arxiv_id": "2612.45399",
+  "attempts": 1,
+  "attributed": true,
+  "cache_key": "ebd158e5fb9efd7d022f9e5d2514fae069a2f3d429e9a75953b93da79a4bc76c",
+  "comparison_key": "74e6f88f9fef60c35c6d6d17c6b4d9af2ace000dcff443c754dcf50acb462244",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
+  "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T22:59:07.415578+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "0878cfd99425333d7afa0ee70e05167bf0bc498c3aa0e2b17e1485f961b5e107",
+  "issues": [
+    {
+      "characters": 228,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.45399v1",
+  "legacy_input_hash": "a1c81f04da58ab7bb39ee555f92a0ed36e6cd91455735317918e03ffecf7c182",
+  "legacy_key": "d9eb387feca334ed19948da54ce59184777bbb79a155ed11a37109202ff74cfa",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45399",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motive"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 89,
+    "title": "The generalized Fermat equation $x^4+y^5=z^p$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "9737eacee48949cf9d867f4a3d338d32",
+  "result": null,
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

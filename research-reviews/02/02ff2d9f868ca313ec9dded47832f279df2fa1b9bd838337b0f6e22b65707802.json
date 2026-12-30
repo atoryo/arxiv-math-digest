@@ -1,7 +1,92 @@
 {
+  "arxiv_id": "2612.46531",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "02ff2d9f868ca313ec9dded47832f279df2fa1b9bd838337b0f6e22b65707802",
+  "comparison_key": "5a64dc1053a0ad7fe7fbfc9369da4ffba637a201873ab984c2b339e66d085f84",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
   "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T22:59:07.415578+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "0f8fd860625e167c867971af8d4987e732d1f016253031eb3303213a7ed8db2e",
+  "issues": [
+    {
+      "characters": 154,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.46531v1",
+  "legacy_input_hash": "e8b2e3c6ba2424d0ce4d760dcd704a89c44112df4aa51a7c8336aa2da4796d3b",
+  "legacy_key": "78a2e348ddcec2d07bafba788336f6e5bbef64dabdc4b0adb5c9fdce082b02e4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.46531",
+    "categories": [
+      "math.AG",
+      "math.CO",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motive"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 89,
+    "title": "Strong motivic representation stability of configuration spaces of fibers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "9737eacee48949cf9d867f4a3d338d32",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
