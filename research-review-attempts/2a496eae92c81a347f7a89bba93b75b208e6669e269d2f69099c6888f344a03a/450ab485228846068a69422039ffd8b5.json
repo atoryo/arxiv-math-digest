@@ -1,0 +1,126 @@
+{
+  "arxiv_id": "2612.45035",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "2a496eae92c81a347f7a89bba93b75b208e6669e269d2f69099c6888f344a03a",
+  "comparison_key": "ed03c83d57abdc3561fab9a6b9592276f3df2a867e808a682816b1b63c1b7754",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:00:17.513536+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "71316c8dccfbcda355603027fde57a4ceef2ac9bc88334591394d09341b6f0f0",
+  "issues": [],
+  "key": "2612.45035v1",
+  "legacy_input_hash": "5bfabb431b6929c5ca62845da93dff4be2a34026132cf5860c3cbf5244ff07c7",
+  "legacy_key": "9118590f4f0f908cc298df73ec4300ebe48c47cfaf8f5dffb34c1356daa64f78",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45035",
+    "categories": [
+      "math-ph",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "The excitation spectrum of the strongly coupled polaron",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "450ab485228846068a69422039ffd8b5",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        8
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.45035",
+    "evidence_spans": [
+      {
+        "end": 128,
+        "id": 1,
+        "start": 0,
+        "text": "We prove two-term strong-coupling asymptotics for the excited eigenvalues of the Fr\\\"ohlich Hamiltonian at zero total momentum. "
+      },
+      {
+        "end": 1260,
+        "id": 8,
+        "start": 1147,
+        "text": "Together with a sharp evaluation of the energy cost of the lift, this gives the predicted eigenvalue asymptotics."
+      }
+    ],
+    "inference": null,
+    "rationale": "数理物理のFröhlichハミルトニアンの励起固有値の強結合漸近挙動に関するものであり、代数幾何や数論の関心領域とは完全に独立している。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

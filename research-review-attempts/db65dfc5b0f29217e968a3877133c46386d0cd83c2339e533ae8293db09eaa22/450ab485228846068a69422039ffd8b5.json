@@ -1,0 +1,120 @@
+{
+  "arxiv_id": "2612.44420",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "db65dfc5b0f29217e968a3877133c46386d0cd83c2339e533ae8293db09eaa22",
+  "comparison_key": "bb93239d18594d4539cfac47722adcbac186929b3b88d3d8b33a2910027108c5",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:00:17.513536+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "b62274f3eee2a03c8078ceb7ebdde39c9558ded8238b5a56635c158edce9cbe0",
+  "issues": [],
+  "key": "2612.44420v1",
+  "legacy_input_hash": "b1da7a4f453a599dcd4c021379b4e5ac36cdedebef07df5883c493ab53d988ee",
+  "legacy_key": "181f96cef11251e50b8e44baab75483b7180081a70e1ed639991f7e5cfa1d122",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.44420",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Hecke algebras of types",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "450ab485228846068a69422039ffd8b5",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.44420",
+    "evidence_spans": [
+      {
+        "end": 299,
+        "id": 3,
+        "start": 194,
+        "text": "In this paper, We show the Hecke algebras of these types are isomorphic to twisted affine Hecke algebras."
+      }
+    ],
+    "inference": null,
+    "rationale": "非アルキメデス的局所体の還元群の表現論およびHecke代数に関する論文であり、代数幾何学や数論の主要関心であるp進コホモロジーやモティーフ等との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "局所Langlands対応やp進表現との関わりが本文中で言及されている可能性はあるが、アブストラクトからは判断できない。"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
