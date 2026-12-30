@@ -1,0 +1,127 @@
+{
+  "arxiv_id": "2612.45232",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ef2e93a18c6637c2fcbec2e1a533daa9c2e708d0055bff973e283b85dbe47a3f",
+  "comparison_key": "8b556ec58334006a693582497248b0977b3772224cd52eca2e1de19834892ef0",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:00:34.826030+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "5bb0a9665b488c2cd29dcab7fa445daa3f55ca1069ca7961013888b37cb41e23",
+  "issues": [],
+  "key": "2612.45232v1",
+  "legacy_input_hash": "a746fc3e34d34f0ed6558c2f39a024c629c4775fee81970b5160735cf80457ba",
+  "legacy_key": "d5d81d8340124718597feb65adfee2d9f98da175038025f6c998126d1da78cfa",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45232",
+    "categories": [
+      "math-ph",
+      "math.DG",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Einstein metrics on the four-sphere from Kerr",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "982e28a0faf54ca19be90b0d33e9db69",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.45232",
+    "evidence_spans": [
+      {
+        "end": 185,
+        "id": 1,
+        "start": 0,
+        "text": "We construct positive Einstein metrics on the standard smooth four-sphere collapsing to intervals of any prescribed length at most $\\frac43\\arctan\\sqrt{\\frac35}$ and bubbling off Kerr. "
+      },
+      {
+        "end": 360,
+        "id": 2,
+        "start": 185,
+        "text": "In particular, such metrics can have arbitrarily small diameter, and the moduli space of positive Einstein metrics on the four-sphere has infinitely many connected components."
+      }
+    ],
+    "inference": null,
+    "rationale": "微分幾何学における4次元球面の正のアインシュタイン計数の構成に関する論文であり、登録関心とは完全に無関係である。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
