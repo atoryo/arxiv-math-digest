@@ -1,0 +1,163 @@
+{
+  "arxiv_id": "2612.45858",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "e795cb6b9121102a5f2ba21444cc5bb036a83c7cc95b7242c2b423fba9b2be9a",
+  "comparison_key": "9fac0ce397102d38af53770aea710086e7be32f3b4b3e1dc707e134c29adafa4",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
+  "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T22:59:30.746507+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "c197af225d8c6dbd19c004503b0dd7032b05f6f33c9fffea190ce1a53c164566",
+  "issues": [],
+  "key": "2612.45858v1",
+  "legacy_input_hash": "4e2e3720fe8cc505ec10b2fc88db254b72476b64455eb891b90d909e720b89d5",
+  "legacy_key": "80ae9d31b7ee4b2966e58e85a101a541c10e903fbad13980ba27e7bcde3febdf",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45858",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "title",
+        "points": 80,
+        "terms": [
+          "galois representations"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representations"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Large residual images of six-dimensional essentially self-dual automorphic Galois representations of level one",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "6d8d585371504d44966da6d17fbcb027",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.45858",
+    "evidence_spans": [
+      {
+        "end": 243,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper we study the residual images of the Galois representations $\\rho_{\\pi,\\lambda}$ associated with level-one regular algebraic essentially self-dual cuspidal automorphic representations $\\pi$ of ${\\rm GL}_6(\\mathbb{A}_\\mathbb{Q})$. "
+      },
+      {
+        "end": 615,
+        "id": 2,
+        "start": 243,
+        "text": "We show that these Galois representations are symplectic and that, if $\\pi$ is genuine (i.e., up to twist, neither a symmetric-fifth lift nor a tensor-product lift), their projective residual images are ${\\rm PSp}_6(k_0)$ or ${\\rm PGSp}_6(k_0)$ for all but finitely many residual places $\\lambda$, where $k_0=k_0(\\lambda)$ is the minimal projective field of definition.\n  "
+      },
+      {
+        "end": 1547,
+        "id": 6,
+        "start": 1212,
+        "text": "Finally, we give a practical criterion for genuineness in terms of Hodge-Tate weights and apply it to the seven level-one symplectic automorphic representations of motivic weight $23$ classified by Chenevier-Ta\\\"ibi, obtaining ${\\rm PGSp}_6(\\mathbb{F}_\\ell)$ as their projective residual image for all sufficiently large primes $\\ell$."
+      }
+    ],
+    "inference": "保型表現とガロア表現の対応やHodge-Tate重みを通じた数論的幾何との間接的な接点を持つ。",
+    "rationale": "レベル1の6次元本質的自己双対保型ガロア表現の剰余像を研究し、シンプレクティック性や射影剰余像を決定している。モルティブウェイトの具体例への応用も含まれる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

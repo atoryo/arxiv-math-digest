@@ -1,7 +1,170 @@
 {
+  "arxiv_id": "2612.45776",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a791c31271980e01fdd7c67989b3b4b5bb23cc2fc50bddfb644e872d3007c6d2",
+  "comparison_key": "bcf0d81295ac9b59c79a83001a02cee3b4327797940e077d9be0a7a64d2c2618",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
   "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T22:59:30.746507+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "45bcd85a8a97a3655556dd7b79868663f7495e0fc3b6cf2e93fab70cfe738f42",
+  "issues": [],
+  "key": "2612.45776v1",
+  "legacy_input_hash": "599df979bdb4faed7436e65e9745417febf65a2fd01d018ceecbcc1f92ce3615",
+  "legacy_key": "d17d47a4f53d69d045b6750271ecdec9d6ace0f0ae04ead630fcb9b0715f0df1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45776",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "title",
+        "points": 80,
+        "terms": [
+          "galois representations"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representations"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations",
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Kolyvagin systems of rank 0 and Selmer groups for self-dual Galois representations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "6d8d585371504d44966da6d17fbcb027",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.45776",
+    "evidence_spans": [
+      {
+        "end": 332,
+        "id": 1,
+        "start": 0,
+        "text": "We develop a theory of Kolyvagin systems of rank $0$ for self-dual $p$-adic Galois representations over number fields, and prove a general structure theorem showing that the Bloch-Kato Selmer group is completely determined by only finitely many elements of the associated system, a phenomenon specific to self-dual representations. "
+      },
+      {
+        "end": 740,
+        "id": 2,
+        "start": 332,
+        "text": "For a rational elliptic curve, combining this result with analytic elements $\\delta^{\\rm Ku}_n$ arising from modular symbols yields an effective structure theorem for the Selmer groups, a formula for the $p$-Selmer rank, and a criterion for the bijectivity of the natural mod $\\ell$ reduction maps on the $p$-Selmer group (extending those on the Mordell-Weil group) for finite sets of Kolvagin primes $\\ell$."
+      }
+    ],
+    "inference": "Bloch-Kato予想や特殊値彩度に関連する特殊値・Selmer群の解析的・代数的側面の研究に直接資する。",
+    "rationale": "自己双対p進ガロア表現に対する階数0のコルイバジン系理論を展開し、Bloch-Kato Selmer群の構造定理を証明している。有理楕円曲線への応用やモジュラー記号からの解析的要素との結合も示されている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "supporting"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
