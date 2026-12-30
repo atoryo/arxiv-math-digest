@@ -45,22 +45,133 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 2,
-      "summary_failure": "http_503",
+      "summary_failure": null,
       "summary_request": "e93abdf31fb64f9ab95defa8b63f9197",
       "summary_result": {
-        "content": null,
-        "content_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-        "generated_at": null,
+        "content": {
+          "arxiv_id": "2612.37200",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "Grothendieck の節予想",
+            "射影フェルマー曲線",
+            "局所節定理",
+            "有限降下",
+            "モジュラ性"
+          ],
+          "conclusions": "有理数体 $\\mathbb Q$ 上の射影フェルマー曲線 $X^n+Y^n=Z^n$ において Grothendieck の節予想が証明された。",
+          "japanese_title": "有理数体上の射影フェルマー曲線に対する節予想",
+          "main_results": "あらゆる次数 $n\\geq4$ の射影フェルマー曲線 $X^n+Y^n=Z^n$ について、有理数体 $\\mathbb Q$ 上で Grothendieck の節予想が成り立つ。",
+          "methods": "OpenAI と望月 (Mochizuki) の局所節定理 (local section theorems)、ルジャンドル族 (Legendre family) の $\\ell$-ねじれ点上の射影作用 (projective action)、モジュラ性 (modularity)、有限降下 (finite descent) に関する Stoll の結果、および累乗写像 (power maps)。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb Q$",
+                "offset": 48
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$X^n+Y^n=Z^n$",
+                "offset": 93
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$n\\geq4$",
+                "offset": 123
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\ell\\geq5$",
+                "offset": 295
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 337
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$X_0(4\\ell)$",
+                "offset": 628
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$X_0(27)$",
+                "offset": 783
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$X_0(32)$",
+                "offset": 797
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_007]]",
+              "[[MATH_TOKEN_1_008]]"
+            ]
+          },
+          "question": "すべての次数 $n\\geq4$ について、有理数体 $\\mathbb Q$ 上の Grothendieck の節予想 (Grothendieck's section conjecture) を証明すること。",
+          "results": [
+            {
+              "assumptions": [
+                "次数が素数 $\\ell\\geq5$ であること"
+              ],
+              "conclusion": "節が直線 (line) を保存することを示し、節がリフトする有限エタール被覆 (finite \\'etale cover) を経由して $X_0(4\\ell)$ へ非定数写像され、Stoll の有限降下 (finite descent) の結果によって節が特定される。",
+              "evidence": "In prime degree $\\ell\\geq5$, the projective action on the $\\ell$-torsion of the Legendre family extends across the coordinate axes. We lift its composite with a section to a linear Galois representation and use modularity to show that it preserves a line. This gives a finite \\'etale cover to which the section lifts and which maps nonconstantly to $X_0(4\\ell)$. Stoll's results on finite descent then identify the section.",
+              "evidence_span": [
+                279,
+                702
+              ],
+              "methods": [
+                "ルジャンドル族の $\\ell$-ねじれ点上の射影作用の座標軸をまたぐ拡張",
+                "節との合成の線形ガロア表現へのリフト",
+                "モジュラ性の利用",
+                "Stoll の有限降下に関する結果"
+              ],
+              "name": "素数次数における結果",
+              "object": "素数次数 $\\ell\\geq5$ の射影フェルマー曲線",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "射影フェルマー曲線 $X^n+Y^n=Z^n$ (projective Fermat curves)",
+          "summary": "本研究では、あらゆる次数 $n\\geq4$ の射影フェルマー曲線 $X^n+Y^n=Z^n$ について、有理数体 $\\mathbb Q$ 上で Grothendieck の節予想を証明した。局所節定理により問題は局所点からの有理点復元に帰着され、素数次数 $\\ell\\geq5$ の場合、ルジャンドル族の $\\ell$-ねじれ点上の射影作用を座標軸を越えて拡張し、モジュラ性を用いて線形ガロア表現が直線体を保存することを示す。これにより節がリフトする有限エタール被覆が得られ、Stoll の有限降下に関する結果と累乗写像を用いることで残りの場合も解決される。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "df2c09b9c5e191374a45ee12cb9e505cef3f9b6d438f242f2205c8877159dd25",
+        "generated_at": "2026-12-30T03:11:28.580604+00:00",
         "input_contract_hash": "0e6d6bd14b537f28c40b6007a9e8fe9e7eaa1c12887be24b64f0b78a1e2320b0",
         "input_scope": "abstract",
         "model": "gemini-3.5-flash-lite",
         "prompt_version": "abstract-ja-7",
-        "request_id": "264019857937426f9ee99fc93a7654c6",
-        "request_tokens": {},
+        "request_id": "e93abdf31fb64f9ab95defa8b63f9197",
+        "request_tokens": {
+          "candidates_token_count": 1045,
+          "prompt_token_count": 911,
+          "thoughts_token_count": null,
+          "total_token_count": 1956
+        },
         "summary_schema_version": 2,
         "tokens_shared": false
       },
-      "summary_status": "reserved"
+      "summary_status": "complete"
     }
   }
 }
