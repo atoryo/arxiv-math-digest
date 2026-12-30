@@ -1,7 +1,163 @@
 {
+  "arxiv_id": "2612.46611",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "c38d079c2292b79b15720eb90684151b02bcba4aa3c4913acd8b2e5f31401db4",
+  "comparison_key": "6631124f6e94479ea719bdbca2aacfb6fc36da9bb0cec6b90ae2ddb2de5b2941",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
   "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T23:00:41.278161+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "9311c0b3a1f23f18c71c6b248c421a5782c42ce45314ed14e91ea3bbe50740b0",
+  "issues": [],
+  "key": "2612.46611v1",
+  "legacy_input_hash": "fb44334f6d4d7205bf264501d40a93cd6104ed03e9e93e9ffd653597f69ccc44",
+  "legacy_key": "72c4feb9c4af7a6a4d7e95dcfb614d0f7a71ab440095b5e8e25b339f2f58233d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.46611",
+    "categories": [
+      "math.AT",
+      "math.CT",
+      "math.RA",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "title",
+        "points": 65,
+        "terms": [
+          "homological algebra"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT",
+      "math.RA"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 65
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 69,
+    "title": "Deconstructing Auslander's formulas, II. Universal coefficients in homotopy theory and homological algebra",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "517558dcd98f4eb480a1a435e23f33c3",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        7,
+        9
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3,
+        7
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        7,
+        9
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        9
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.46611",
+    "evidence_spans": [
+      {
+        "end": 232,
+        "id": 1,
+        "start": 0,
+        "text": "Part I of this series associated with every additive functor fundamental sequences tying together its derived functors, satellites, and stabilizations, and used them to free Auslander's formulas from the finitely presented setting. "
+      },
+      {
+        "end": 476,
+        "id": 3,
+        "start": 310,
+        "text": "In the present paper, we show that these sequences explain when such theorems are functorial in the coefficients, when they split naturally, and what obstructs both. "
+      },
+      {
+        "end": 1344,
+        "id": 7,
+        "start": 1099,
+        "text": "For the homology of a flat complex with flat boundaries over an arbitrary ring, the universal coefficient sequence splits naturally if and only if its $k$-invariant is pure, equivalently, a composite of two phantom maps in the derived category. "
+      },
+      {
+        "end": 1911,
+        "id": 9,
+        "start": 1547,
+        "text": "Finally, we show that fundamental sequences retain information that spectral sequences discard: for an acyclic complex of projectives, a universal coefficient spectral sequence in the derived category has a zero target, while the fundamental sequences recover the cohomology of the Hom complex; for a complete resolution, this gives Tate cohomology in all degrees."
+      }
+    ],
+    "inference": null,
+    "rationale": "ホモトピー論やホモロジー代数、導出圏における普遍係数定理やファンタム写像などを扱っており、算術幾何やp進コホモロジーとの直接の接点は見当たらない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

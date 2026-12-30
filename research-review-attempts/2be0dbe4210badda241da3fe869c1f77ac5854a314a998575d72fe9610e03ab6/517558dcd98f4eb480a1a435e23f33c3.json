@@ -1,0 +1,152 @@
+{
+  "arxiv_id": "2612.45767",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "2be0dbe4210badda241da3fe869c1f77ac5854a314a998575d72fe9610e03ab6",
+  "comparison_key": "cbcfb867ff8f7a12646d8e8126e861bd0bf43ebe5f417e830dd9b8ff1ea83a40",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
+  "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T23:00:41.278161+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "908285499c9dd085445a193e533eef83a77fd7716231e99016dbcc83da05dcbf",
+  "issues": [],
+  "key": "2612.45767v1",
+  "legacy_input_hash": "1e41f8dc13bc3a43dd919c5edb52164c8997050653e9939cffdc21f42d0a72f3",
+  "legacy_key": "3af5c3de72c4ffe64de3313e6f83d881118b7297b3362a5e509885a834261958",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45767",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representation"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 68
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 72,
+    "title": "Rigidity of Euler systems",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "517558dcd98f4eb480a1a435e23f33c3",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.45767",
+    "evidence_spans": [
+      {
+        "end": 180,
+        "id": 1,
+        "start": 0,
+        "text": "In this paper, we show that, under mild hypotheses, the module of Euler systems for a general $p$-adic Galois representation is free of rank 1 over an appropriate Iwasawa algebra. "
+      },
+      {
+        "end": 339,
+        "id": 2,
+        "start": 180,
+        "text": "As an application, we describe the image of the homomorphism from the module of Euler systems to the module of Kolyvagin systems in terms of Tamagawa factors. "
+      },
+      {
+        "end": 429,
+        "id": 3,
+        "start": 339,
+        "text": "This result is closely related to refined non-vanishing conjectures for Kolyvagin systems."
+      }
+    ],
+    "inference": "p進ガロア表現や特殊値予想に関連する算術幾何・数論の文脈で主要な役割を果たす。",
+    "rationale": "p進ガロア表現のオイラー系の自由性やKolyvagin系との関係を扱っており、数論や岩澤理論の中心的な話題と深く結びついている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
