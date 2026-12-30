@@ -1,0 +1,146 @@
+{
+  "arxiv_id": "2612.44792",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "5bdbd1cae83580b1583d50ba38cbff18c39f9517f75ea2f2e74e96e1bff0f1c5",
+  "comparison_key": "0a1317f1d81db201b1d44e2e180278bf1e468d6c72621b47cac9aa39853569e1",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:01:45.650286+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "d639007f52dd4538113e9aa633d9192add976f674a8114ae447b21b119496120",
+  "issues": [],
+  "key": "2612.44792v1",
+  "legacy_input_hash": "435476cb64ba5e5eb65397b702ae46959945a987205502440b60965315931207",
+  "legacy_key": "c47b9bed34b7829c16ec0ab7743ae698d82fb4364c532748911694e4c6514321",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.44792",
+    "categories": [
+      "math.QA",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "monoidal category"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 51,
+    "title": "Cyclic Algebras, cp-Rigidity and Davydov-Yetter Homology",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "e87347e47dff48ad9197767ebebac03d",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.44792",
+    "evidence_spans": [
+      {
+        "end": 265,
+        "id": 1,
+        "start": 0,
+        "text": "The condition of cp-rigidity of a monoidal category $\\mathcal{A}$, i.e. the dualizability of every compact projective object, is, when combined with a cp-pivotal structure and a compact monoidal unit, a special case of a cyclic structure on that monoidal category. "
+      },
+      {
+        "end": 493,
+        "id": 2,
+        "start": 265,
+        "text": "We use this connection, as well as modular extension techniques, to define a homology theory on surfaces with coefficients in $\\mathcal{A}$, essentially by taking a homotopy colimit over configurations of points in the surface. "
+      },
+      {
+        "end": 1138,
+        "id": 5,
+        "start": 765,
+        "text": "As a consequence, the Davydov-Yetter (co)homology of a unimodular finite ribbon category $\\mathcal{A}$ with coefficients being $2g$ tensor copies of the canonical coend $\\mathbb{F}$, with half braiding inherited from the quantum moment map, and the unit $I \\in Z(\\mathcal{A})$, is shown to come with an action of the mapping class group of the closed surface of genus $g$. "
+      },
+      {
+        "end": 1310,
+        "id": 6,
+        "start": 1138,
+        "text": "We explain how these homological representations of mapping class groups are a derived version of the mapping class group representations built by Ben-Zvi-Brochier-Jordan. "
+      }
+    ],
+    "inference": null,
+    "rationale": "テンソル圏のホモロジーとマッピングクラス群の表現に関する論文であり、数論的幾何学やp進コホモロジーとの接点は見られない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "特になし",
+    "unknowns": [
+      "数論的コホモロジー理論との具体的な接点の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

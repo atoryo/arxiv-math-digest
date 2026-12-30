@@ -1,7 +1,137 @@
 {
+  "arxiv_id": "2612.41527",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "b9fa5e087ac8a20ec22284dffa018b56ffe98e701d635f9d075fa150f70defcd",
+  "comparison_key": "de4bd57fe0df2cc22f4cc9a5ab4f6fa29f91c2fb0880bffa655eebe2f5522893",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:01:45.650286+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "8af928cdcfcbfacd44bdfb9c21a3bd6f17920f91a598b48fa775859baee9c1a6",
+  "issues": [],
+  "key": "2612.41527v1",
+  "legacy_input_hash": "939bc6f134da0903027daf93f3b0a0291d54f0c8068a27feccb5f03875fe9068",
+  "legacy_key": "a88aea0d39ca093e26b4924b9b2143f0ad1bb2675c6b3bb96ffd9bdc0889f08e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41527",
+    "categories": [
+      "math.DS",
+      "math.GT",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "The action of $SL_2(\\mathbb{Z})$ on primitive integer triples $a+b=c$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "e87347e47dff48ad9197767ebebac03d",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.41527",
+    "evidence_spans": [
+      {
+        "end": 139,
+        "id": 1,
+        "start": 0,
+        "text": "We give two equivalent formulations of the $abc$ conjecture over $\\Q$, one on the Calkin--Wilf tree and the other in the hyperbolic plane. "
+      },
+      {
+        "end": 279,
+        "id": 3,
+        "start": 187,
+        "text": "Both formulations arise from the action of $\\SL_2(\\Z)$ on signed primitive triples $a+b=c$. "
+      },
+      {
+        "end": 843,
+        "id": 7,
+        "start": 672,
+        "text": "Assuming rational $abc$, we prove that $\\log c/\\log\\rad(abc)$ tends to $1/3$ on every eventually periodic branch whose repeating block contains both elementary additions. "
+      }
+    ],
+    "inference": "abc予想や過剰有限な分岐を通じた数論的性質の考察が含まれる。",
+    "rationale": "abc予想の新たな定式化を与えており、数論および代数的整数論に関連するが、p進コホモロジーやモチーフ等の直接的な主要対象ではない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "特になし",
+    "unknowns": [
+      "具体的なパデックな手法への応用の可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
