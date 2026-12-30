@@ -43,8 +43,142 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "dfbe3bb43e0c426f887bec55a408b1b2",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.46633",
+          "assumptions": null,
+          "background": "射影空間の $\\ell$ 乗写像のタワーおよびアーベル多様体の $\\ell$ 倍写像のタワーに沿って、閉部分多様体の $\\ell$ 法コホモロジーが極限においてその次元より上で消滅すること",
+          "concepts": [
+            "Artin-Scholze vanishing theorems",
+            "Hard Lefschetz operator",
+            "defect",
+            "Tate module",
+            "polarization"
+          ],
+          "conclusions": "Artin-Scholze 消滅定理が成り立ち、適切な滑らかな部分多様体に対するタワーの各ステップが defect を引き下げて最終的にゼロにし、中次元より上の $\\ell$ 法のクラスを消滅させ、中次元のクラスを整係数に持ち上げること。これは Tate 加群の等方部分格子による 3 つ目のタワーでも成り立つ。",
+          "japanese_title": "Hard Lefschetz と Artin-Scholze 消滅定理",
+          "main_results": "閉部分多様体の $\\ell$ 法コホモロジーが極限で次元より上で消滅する Artin-Scholze 消滅定理を示し、 polarisation が $\\ell$ で割り切れるため Hard Lefschetz 作用素の像が 1 ステップ後に $\\ell$ 法で消えることを確認した上で、適切な滑らかな部分多様体に対してタワーの各ステップが defect をゼロになるまで低下させ、中次元より上の $\\ell$ 法クラスを消滅させ、中次元のクラスを整係数クラスに持ち上げることを証明した。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 19
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 92
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 150
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 329
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 397
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 510
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 686
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 1,
+                "methods": 0,
+                "prior_work": 2
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_006]]"
+            ]
+          },
+          "question": "これらのタワーおよび Tate 加群の等方部分格子により定義される 3 つ目のタワーにおける、閉部分多様体のコホモロジーの消滅、Hard Lefschetz 作用素の像、および整係数クラスの defect（欠損）の振る舞いを明らかにすること",
+          "results": [
+            {
+              "assumptions": [
+                "射影空間の $\\ell$ 乗写像のタワーおよびアーベル多様体の $\\ell$ 倍写像のタワーに沿っていること"
+              ],
+              "conclusion": "閉部分多様体の $\\ell$ 法コホモロジーは極限においてその次元より上で消滅する。",
+              "evidence": "Along the tower of $\\ell$-th power maps of projective space and along the multiplication by $\\ell$ tower of an abelian variety, the cohomology modulo $\\ell$ of a closed subvariety vanishes above its dimension in the limit. We call these the Artin-Scholze vanishing theorems.",
+              "evidence_span": [
+                0,
+                274
+              ],
+              "methods": [],
+              "name": "Artin-Scholze vanishing theorems",
+              "object": "閉部分多様体の $\\ell$ 法コホモロジー",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "適切な滑らかな部分多様体であること",
+                "射影空間の $\\ell$ 乗写像のタワー、アーベル多様体の $\\ell$ 倍写像のタワー、または Tate 加群の等方部分格子により定義される 3 つ目のタワーに沿っていること"
+              ],
+              "conclusion": "タワーの各ステップは defect がゼロになるまで低下させ、中次元より上の $\\ell$ 法のクラスを消滅させ、中次元のクラスを整係数クラスに持ち上げる。",
+              "evidence": "For suitable smooth subvarieties we prove that each step of the tower lowers the defect until it is zero, annihilates the classes modulo $\\ell$ above the middle degree, and lifts those in the middle degree to integral classes. The same also holds for a third tower, defined by an isotropic sublattice of the Tate module.",
+              "evidence_span": [
+                549,
+                869
+              ],
+              "methods": [],
+              "name": "Defect reduction and class annihilation/lifting",
+              "object": "適切な滑らかな部分多様体の integral class の defect、中次元より上のクラス、および中次元のクラス",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "射影空間の $\\ell$ 乗写像のタワー、アーベル多様体の $\\ell$ 倍写像のタワー、および Tate 加群の等方部分格子により定義される 3 つ目のタワーにおけるコホモロジーと Hard Lefschetz 作用素",
+          "summary": "射影空間の $\\ell$ 乗写像のタワーおよびアーベル多様体の $\\ell$ 倍写像のタワーにおいて、閉部分多様体の $\\ell$ 法コホモロジーが極限で次元より上で消滅する Artin-Scholze 消滅定理を述べ、 polarisation が $\\ell$ で割り切れることに伴う Hard Lefschetz 作用素の像の消滅を考察している。さらに、中次元より上の整係数クラスの defect を定義し、適切な滑らかな部分多様体および Tate 加群の等方部分格子から定まる 3 つ目のタワーにおいて、タワーの各ステップが defect をゼロまで下げ、中次元より上の $\\ell$ 法のクラスを消滅させ、中次元のクラスを整係数クラスに持ち上げることを証明している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "02b7c57f9fe472fb04fad2302b52fb998e5017d66db01f31e4c668258da0a2d2",
+        "generated_at": "2026-12-30T23:55:39.049870+00:00",
+        "input_contract_hash": "c7afed89f11c48c0e0c2f395ffdba0704ae4283520548bae3671d3a56ae24782",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "dfbe3bb43e0c426f887bec55a408b1b2",
+        "request_tokens": {
+          "candidates_token_count": 1439,
+          "prompt_token_count": 876,
+          "thoughts_token_count": null,
+          "total_token_count": 2315
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
