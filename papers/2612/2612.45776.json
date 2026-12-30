@@ -43,8 +43,144 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "2f905131bc404379bec1dd57b023ce7f",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.45776",
+          "assumptions": "数体上の自己双対 p 進ガロア表現であること",
+          "background": null,
+          "concepts": [
+            "コリヴァギン系 (Kolyvagin systems)",
+            "自己双対 p 進ガロア表現 (self-dual p-adic Galois representations)",
+            "ブロック・カトウ・セルマー群 (Bloch-Kato Selmer group)",
+            "モジュラー記号 (modular symbols)",
+            "セルマー階数 (Selmer rank)",
+            "コリヴァギン素数 (Kolyvagin primes)"
+          ],
+          "conclusions": "ブロック・カトウ・セルマー群が関連する系の有限個の元によって完全に決定されること、および楕円曲線に対する有効な構造定理やセルマー階数の公式・還元写像の全単射性の判定基準が成り立つこと",
+          "japanese_title": "自己双対ガロア表現に対する階数 0 のコリヴァギン系とセルマー群",
+          "main_results": "自己双対 p 進ガロア表現に対する階数 0 のコリヴァギン系の理論を構築し、ブロック・カトウ・セルマー群が関連する系の有限個の元のみによって完全に決定されるという一般的な構造定理を証明したこと。また、有理数上の楕円曲線に対しては、モジュラー記号から生じる解析的元を組み合わせることで、セルマー群の有効な構造定理、p セルマー階数の公式、および有限個のコリヴァギン素数に対する p セルマー群上の自然な mod l 還元写像の全単射性に対する判定基準を得たこと。",
+          "methods": "コリヴァギン系の理論の展開、モジュラー記号から生じる解析的元の活用",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$0$",
+                "offset": 49
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 67
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\delta^{\\rm Ku}_n$",
+                "offset": 408
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 536
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 608
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 637
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\ell$",
+                "offset": 733
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_002]]"
+            ]
+          },
+          "question": "自己双対 p 進ガロア表現に対する階数 0 のコリヴァギン系の理論の構築、およびそれがセルマー群の構造をどのように決定するかという問題",
+          "results": [
+            {
+              "assumptions": [
+                "数体上の自己双対 p 進ガロア表現"
+              ],
+              "conclusion": "ブロック・カトウ・セルマー群が関連する系の有限個の元によって完全に決定される",
+              "evidence": "We develop a theory of Kolyvagin systems of rank $0$ for self-dual $p$-adic Galois representations over number fields, and prove a general structure theorem showing that the Bloch-Kato Selmer group is completely determined by only finitely many elements of the associated system, a phenomenon specific to self-dual representations.",
+              "evidence_span": [
+                0,
+                331
+              ],
+              "methods": [
+                "階数 $0$ のコリヴァギン系の理論の開発"
+              ],
+              "name": "一般構造定理",
+              "object": "ブロック・カトウ・セルマー群 (Bloch-Kato Selmer group)",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "有理数上の楕円曲線であること",
+                "モジュラー記号から生じる解析的元 $\\delta^{\\rm Ku}_n$ を用いること",
+                "有限集合のコリヴァギン素数 $\\ell$ を考えること"
+              ],
+              "conclusion": "有効な構造定理、$p$-セルマー階数の公式、および $p$-セルマー群上の自然な mod $\\ell$ 還元写像の全単射性に対する判定基準が成り立つ",
+              "evidence": "For a rational elliptic curve, combining this result with analytic elements $\\delta^{\\rm Ku}_n$ arising from modular symbols yields an effective structure theorem for the Selmer groups, a formula for the $p$-Selmer rank, and a criterion for the bijectivity of the natural mod $\\ell$ reduction maps on the $p$-Selmer group (extending those on the Mordell-Weil group) for finite sets of Kolvagin primes $\\ell$.",
+              "evidence_span": [
+                332,
+                740
+              ],
+              "methods": [
+                "一般構造定理と解析的元 $\\delta^{\\rm Ku}_n$ の組み合わせ"
+              ],
+              "name": "楕円曲線に対する応用",
+              "object": "有理数上の楕円曲線のセルマー群、p セルマー階数、および mod $\\ell$ 還元写像",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "自己双対表現に特有の現象として、無限に多くの元ではなく有限個の元の情報からセルマー群が完全に決定されることを示した点",
+          "subject": "自己双対 p 進ガロア表現に対する階数 0 のコリヴァギン系と、数体上のブロック・カトウ・セルマー群",
+          "summary": "本研究では、数体上の自己双対 p 進ガロア表現に対する階数 0 のコリヴァギン系の理論を構築し、自己双対表現に特有の現象として、ブロック・カトウ・セルマー群が関連する系の有限個の元によって完全に決定されるという一般的な構造定理を証明した。さらに、有理数上の楕円曲線に対してこの結果とモジュラー記号から生じる解析的元を組み合わせることで、セルマー群の有効な構造定理、p セルマー階数の公式、および有限個のコリヴァギン素数に対する mod l 還元写像の全単射性の判定基準を導出した。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "5f883c6b078e90298886a5097afbb020a0848201de387c6469828a18c3001c6a",
+        "generated_at": "2026-12-30T23:56:22.841152+00:00",
+        "input_contract_hash": "f7879af0246cd9538994b0150cfbe24c272a14a3ac27cbf4b11a7d4022b54b30",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "2f905131bc404379bec1dd57b023ce7f",
+        "request_tokens": {
+          "candidates_token_count": 1377,
+          "prompt_token_count": 854,
+          "thoughts_token_count": null,
+          "total_token_count": 2231
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
