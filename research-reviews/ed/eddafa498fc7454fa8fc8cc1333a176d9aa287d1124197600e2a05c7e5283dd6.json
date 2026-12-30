@@ -1,7 +1,162 @@
 {
+  "arxiv_id": "2612.46757",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "eddafa498fc7454fa8fc8cc1333a176d9aa287d1124197600e2a05c7e5283dd6",
+  "comparison_key": "bbbcf63f4a95a58fc108d3ce56e2b0bcb75093d33238c91124cf797d57f0b7b1",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
   "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T23:01:02.088212+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "5175a0ae619c9cb3da2cf504db17064c39797ff82d4105cb4a07f694febac4fa",
+  "issues": [],
+  "key": "2612.46757v1",
+  "legacy_input_hash": "a7683aed4995b8b6b513c42691e3928398754d0cc5d11b254b89307572178309",
+  "legacy_key": "92b28c5bc1915cbb8e89208b3ac1c10f2abc7068ef3926eb53a953ae5c3a0011",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.46757",
+    "categories": [
+      "math.KT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic K-theory",
+        "location": "title",
+        "points": 65,
+        "terms": [
+          "algebraic k theory"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic K-theory",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "algebraic k theory"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic K-theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.KT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 65
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 69,
+    "title": "Unstable operations on algebraic $K$-theory of derived schemes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "51cc4ad496ce46f897088f1dee000ee5",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.46757",
+    "evidence_spans": [
+      {
+        "end": 158,
+        "id": 1,
+        "start": 0,
+        "text": "We extend algebraic $K$-theory spaces and their associated operations from smooth affine schemes to quasi-compact and quasi-separated (qcqs) derived schemes. "
+      },
+      {
+        "end": 349,
+        "id": 2,
+        "start": 158,
+        "text": "In particular, we construct $\\lambda$-operations on the algebraic $K$-theory spaces of qcqs derived schemes and use them to define the corresponding $\\gamma$-operations and Adams operations. "
+      },
+      {
+        "end": 441,
+        "id": 3,
+        "start": 349,
+        "text": "We then compare our construction of Adams operations with that given by Annala-Hoyois-Iwasa."
+      }
+    ],
+    "inference": "派生代数幾何やホモロジー代数の手法はモチーフコホモロジー等の設定とも間接的な基盤上の繋がりを持つ。",
+    "rationale": "qcqs派生スキーム上の代数的K理論とラムダ操作の構成に関する論文であり、派生代数幾何および代数的K理論の枠組みに寄与する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic K-theory",
+        "role": "main"
+      },
+      {
+        "interest": "derived algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
