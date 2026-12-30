@@ -1,7 +1,141 @@
 {
+  "arxiv_id": "2612.41592",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "9b95fa238c4126fde5d517bef75d598b1dc7924d809d7c55cb04c5ef2bd4f9e6",
+  "comparison_key": "e0c2d38606d5483fcc31ce39d62d18a0500b0324e748cbe4df6436e440c6e476",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:02:02.583086+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "2386641c8294aea1f42a8b406751b10a76d736dba15d922e9e09bb8f0f49b3d7",
+  "issues": [],
+  "key": "2612.41592v1",
+  "legacy_input_hash": "02ce3c47562ef5947d869b01e2ac718d92f8b43307938abef84636a9868e243f",
+  "legacy_key": "a5015e13b35953d3081227caf40183ae83edd09538c2c58e88c9141da9b83d26",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41592",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Hermitian duals and the local Langlands correspondence for rigid inner twists",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5bc7836e23d74cb1ac66322c6f8a245d",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.41592",
+    "evidence_spans": [
+      {
+        "end": 123,
+        "id": 1,
+        "start": 0,
+        "text": "The local Langlands correspondence is a conjectural relation between representations of a $p$-adic group and L-parameters. "
+      },
+      {
+        "end": 432,
+        "id": 2,
+        "start": 123,
+        "text": "In this paper we state a conjectural enhanced local Langlands correspondence for representations of rigid inner twists and show, assuming this correspondence, that hermitian duality corresponds to twisting enhanced L-parameters by the antilinear involution on the L-group associated to the compact real form. "
+      },
+      {
+        "end": 524,
+        "id": 3,
+        "start": 432,
+        "text": "Along the way we prove a Langlands classification for representations of rigid inner twists."
+      }
+    ],
+    "inference": "局所ラングランズ対応の文脈はp進コホモロジーやガロア表現の理論と深く結びついている。",
+    "rationale": "p進群の局所ラングランズ対応におけるエルミート双対と拡張Lパラメータの性質を扱っており、p進ホッジ理論や数論との接点は間接的である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "剛的内側ひねりに対する局所ラングランズ対応の証明の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

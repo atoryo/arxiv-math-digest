@@ -1,7 +1,136 @@
 {
+  "arxiv_id": "2612.41574",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "35dc6fdf15199cc7014f3085d7ef6b6684fc39ab02fd8e017b9f4a57469a4e32",
+  "comparison_key": "91e296ead3da29bcea0e622e28365039b7f6e563b4d50c208c06910fde503f0d",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:02:02.583086+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "9858be9f66b0d46f0e76e76842360eedb194bf531bd466e08e8dda095ae77683",
+  "issues": [],
+  "key": "2612.41574v1",
+  "legacy_input_hash": "d32fe44a82226e59d9e2a3e3bdf689824c3faa596512f2ea3c0d15d16d3fa04e",
+  "legacy_key": "1bb3f336178291c8ac6655633cb277305ecfdb01d058ef9e5cf80b824d8a6632",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41574",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Central nonvanishing of Dirichlet twists and stabilization in cyclotomic towers",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5bc7836e23d74cb1ac66322c6f8a245d",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.41574",
+    "evidence_spans": [
+      {
+        "end": 253,
+        "id": 2,
+        "start": 83,
+        "text": "For all sufficiently large primes $p$ and every primitive Dirichlet character $\\xi$ of conductor $p^n$ with $n\\ge4$, the twist of $g$ by $\\xi$ has nonzero central value. "
+      },
+      {
+        "end": 480,
+        "id": 3,
+        "start": 253,
+        "text": "Consequently, if $A$ is an abelian quotient of $J_1(N)$ over $\\mathbb{Q}$ and $F/\\mathbb{Q}$ is finite abelian, the points of $A$ over $F(\\mu_{p^\\infty})$ are already defined over $F(\\mu_{p^3})$ for all sufficiently large $p$. "
+      }
+    ],
+    "inference": "アーベル多様体やモジュラー形式の文脈から、ガロア表現やL関数の特殊値に関する議論が背後にあると推測される。",
+    "rationale": "モジュラー形式の捩じりの中心値の非消滅とアーベル多様体のサイクロトミック拡大における有理点の安定化を証明しており、数論幾何学や代数的整数論に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "具体的なモジュラー形式のウェイトやレベルの条件の一般化"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
