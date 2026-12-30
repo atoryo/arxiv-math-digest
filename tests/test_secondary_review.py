@@ -364,7 +364,7 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(updated["status"], "unevaluated")
 
     def test_wait_and_deadline(self):
-        self.cfg["max_seconds"] = 5
+        self.cfg["max_seconds"] = 7  # 2秒待った後に予約余裕5秒を確保
         sleeper = Mock()
         with patch("evaluate_research.available_in", side_effect=[2, 0, 0, 0]):
             r, code = self.execute(maximum=1, clock=lambda: 0, sleep=sleeper)

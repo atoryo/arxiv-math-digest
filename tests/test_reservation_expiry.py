@@ -1,4 +1,5 @@
 """送信前後の境界を、予約保存と送信を分けた合成台帳で検証する。"""
+from contextlib import chdir
 import json
 import os
 from datetime import datetime, timedelta
@@ -16,7 +17,6 @@ class ExpiryTests(DailyFixture):
         self.elapsed = 0
         self.calls = []
         self.after_reserve = lambda mode: None
-        self.before_reserve = lambda: None
         self.sleep = self.advance
         self.error = None
 
@@ -38,8 +38,6 @@ class ExpiryTests(DailyFixture):
         self.now += timedelta(seconds=seconds)
 
     def transaction(self, fn):
-        if fn.__name__ == "reserve":
-            self.before_reserve()
         result = fn(self.root)
         if isinstance(result, dict) and result.get("status") == "reserved":
             self.after_reserve("review")
@@ -168,8 +166,9 @@ class ExpiryTests(DailyFixture):
         self.assertIs(event["request_sent"], True)
         self.assertNotIn("expiration_cause", event)
         self.assertIn("api_timeout", report["signals"])
+        self.assert_unknown(report)
         self.advance(3600)
-        self.assertIn("api_unknown", self.phase()["signals"])
+        self.assert_unknown(self.phase())
         self.assertFalse(self.calls)
 
     def test_e11_failed_finalize(self):
@@ -304,7 +303,11 @@ class ExpiryTests(DailyFixture):
     def test_e21_publish(self):
         self.seed()
         self.expire()
-        self.assertEqual(self.phase("publish")["evaluation_requests"], 0)
+        report = self.phase("publish")
+        self.assertEqual(report["evaluation_requests"], 0)
+        self.assertEqual(report["exit_code"], 0)
+        self.assertIn("expiration_hold", report["signals"])
+        self.assertNotIn("reservation_expired", report["signals"])
         self.assertFalse(self.calls)
 
     def test_e22_no_repeat(self):
@@ -347,10 +350,27 @@ class ExpiryTests(DailyFixture):
         self.assertFalse(self.records())
         self.assertFalse(self.calls)
 
+    def slow_history(self, module, seconds):
+        original = module.checked_history
+
+        def delayed(root, now):
+            result = original(root, now)
+            self.advance(seconds)
+            return result
+
+        with patch.object(module, "checked_history", side_effect=delayed):
+            return self.phase()
+
+    def test_review_inner_guard_after_checkout(self):
+        self.seed()
+        report = self.slow_history(dp.evaluate_research, 297)
+        self.assertEqual(report["review_stop"], "time_deferred")
+        self.assertFalse(self.records())
+        self.assertFalse(self.calls)
+
     def test_inner_guard_after_checkout(self):
         self.seed()
-        self.before_reserve = lambda: self.advance(297)
-        report = self.phase()
+        report = self.slow_history(dp.summarize, 297)
         self.assertEqual(report["summary_stops"], ["time_deferred"])
         self.assertEqual(len(self.records()), 1)
         self.assertEqual(self.calls, ["review"])
@@ -362,8 +382,9 @@ class ExpiryTests(DailyFixture):
         event, = [e for e in self.records().values() if e["mode"] == "persist"]
         self.assertIs(event["request_sent"], True)
         self.assertIn("api_timeout", report["signals"])
+        self.assert_unknown(report)
         self.advance(3600)
-        self.assertIn("api_unknown", self.phase()["signals"])
+        self.assert_unknown(self.phase())
         self.assertFalse(self.calls)
 
     def test_unverified_summary_expiry_not_retried(self):
@@ -384,3 +405,203 @@ class ExpiryTests(DailyFixture):
         self.advance(3600)
         self.assertIn("reservation_unverified", self.phase()["signals"])
         self.assertFalse(self.calls)
+
+    def assert_unknown(self, report):
+        self.assertEqual(report["exit_code"], 1)
+        self.assertIn("api_unknown", report["signals"])
+        self.assertFalse({"transient_hold", "transient_stopped"}.intersection(report["signals"]))
+
+    def test_transport_error_requires_reconciliation(self):
+        self.seed(4)
+        self.error = ConnectionError()
+        self.assert_unknown(self.phase())
+        self.assertEqual(self.calls, ["review"])
+        self.assert_unknown(self.phase("publish"))
+        self.assertFalse(self.calls)
+
+    def test_review_short_limit_skips_sleep_and_summary(self):
+        self.seed(4)
+        self.sleep = Mock(side_effect=AssertionError)
+        for delay in (57, 60):
+            # 初回だけ先頭2件を選出し、次の2件の評価で上限に達する。
+            waits = iter([0, delay] if delay == 57 else [delay])
+            ticks = iter([0])
+            with patch.object(dp.evaluate_research, "quota_wait", side_effect=lambda *_: next(waits, 0)):
+                report = self.phase(review_clock=lambda: next(ticks, 240))
+            self.assertEqual(report["review_stop"], "短期上限の解除が期限外")
+            self.assertIn("budget_limited", report["signals"])
+            self.assertEqual(report["exit_code"], 1)
+            if delay == 57:
+                self.assertEqual(self.calls, ["review"])
+                self.assertEqual(report["counts"]["selected"], 2)
+        self.sleep.assert_not_called()
+
+    def test_summary_short_limit_skips_sleep(self):
+        self.seed()
+        self.sleep = Mock(side_effect=AssertionError)
+        for delay in (57, 60):
+            ticks = iter([0])
+            with patch.object(dp.summarize, "available_in", return_value=delay):
+                report = self.phase(summary_clock=lambda: next(ticks, 240))
+            self.assertEqual(report["summary_stops"], ["short_limit_deadline"])
+            self.assertIn("budget_limited", report["signals"])
+            self.assertEqual(report["exit_code"], 1)
+            self.assertNotIn("summary", self.calls)
+        self.sleep.assert_not_called()
+
+    def test_pacific_wait_forecast(self):
+        self.seed()
+        self.now = datetime(2026, 12, 8, 7, 58, 55, tzinfo=dp.UTC)
+        self.sleep = Mock(side_effect=AssertionError)
+        with patch.object(dp.evaluate_research, "quota_wait", return_value=10):
+            self.assertEqual(self.phase()["review_stop"], "pacific_deferred")
+        with patch.object(dp.summarize, "available_in", return_value=10):
+            report = self.phase()
+        self.assertEqual(report["summary_stops"], ["pacific_deferred"])
+        self.assertEqual(report["exit_code"], 0)
+        self.sleep.assert_not_called()
+
+    def test_inner_pacific_rollover(self):
+        self.seed()
+        start = datetime(2026, 12, 8, 7, 58, 55, tzinfo=dp.UTC)
+        self.now = start
+        report = self.slow_history(dp.evaluate_research, 66)
+        self.assertEqual(report["review_stop"], "pacific_deferred")
+        self.assertFalse(self.records())
+        self.now = start
+        report = self.slow_history(dp.summarize, 66)
+        self.assertEqual(report["summary_stops"], ["pacific_deferred"])
+        self.assertEqual(self.calls, ["review"])
+
+    def check_unverified(self):
+        report = self.phase()
+        self.assertEqual(report["recovery_work"], {"reservation_unverified": 1})
+        self.assertIn("reservation_unverified", report["signals"])
+        self.assertEqual(report["exit_code"], 1)
+        self.assertFalse(self.calls)
+
+    def damaged_events(self, mode, fields):
+        self.seed()
+        self.expire(mode)
+        self.advance(3600)
+        (key, event), = [(k, e) for k, e in self.records().items() if e.get("reason") == "reservation_expired"]
+        for field in fields:
+            for value in (None, ["invalid"]):
+                with self.subTest(field=field, value=value):
+                    damaged = dict(event)
+                    if value is None:
+                        del damaged[field]
+                    else:
+                        damaged[field] = value
+                    budget.put(self.root, event["day"], key, damaged)
+                    self.check_unverified()
+
+    def test_review_damaged_event(self):
+        self.damaged_events("review", ("timestamp", "model", "day", "finished_at", "diagnostic"))
+
+    def test_summary_damaged_event(self):
+        self.damaged_events("summary", ("timestamp", "model", "day", "input_contract_hashes", "finished_at"))
+
+    def test_review_damaged_record(self):
+        self.seed()
+        self.expire()
+        self.advance(3600)
+        path, = (self.root / "research-reviews").glob("*/*.json")
+        saved = read(path)
+        for field in ("day", "request_id", "key", "model", "evaluated_at", "cache_key", "attempts"):
+            with self.subTest(field=field):
+                write(path, {k: v for k, v in saved.items() if k != field})
+                self.check_unverified()
+
+    def test_legacy_summary_with_diagnostic(self):
+        self.seed()
+        self.expire("summary")
+        (key, event), = [(k, e) for k, e in self.records().items() if e["mode"] == "persist"]
+        for field in ("request_sent", "expiration_cause", "reservation_version"):
+            del event[field]
+        self.assertEqual(event["diagnostic"]["request_id"], key)
+        budget.put(self.root, event["day"], key, event)
+        self.advance(3600)
+        self.check_unverified()
+
+    def manual_hold(self, expected):
+        send = Mock(side_effect=AssertionError)
+        report, code = dp.evaluate_research.run(
+            "evaluate", self.root, "fixture", json.loads(dp.PROFILE.read_text()), dp.review_settings(),
+            json.loads(dp.GEMINI.read_text()), self.root, self.transaction, send=send, daily_retry_at=None)
+        self.assertEqual(code, 1)
+        self.assertEqual(report["papers"][0]["retry_state"], expected)
+        self.assertEqual(report["usage"]["requests"], 0)
+        send.assert_not_called()
+
+    def test_manual_expiration_holds(self):
+        self.seed()
+        self.expire()
+        self.manual_hold("cooldown")
+        self.advance(7*86400)
+        self.manual_hold("transient_window_expired")
+        (key, event), = self.records().items()
+        budget.put(self.root, event["day"], key, dict(event, request_sent=True))
+        self.manual_hold("reservation_unverified")
+
+    def test_manual_timeout(self):
+        self.seed()
+        self.error = TimeoutError()
+        self.phase()
+        self.advance(3600)
+        self.manual_hold("api_unknown")
+
+    def test_summary_cooldown_boundary(self):
+        self.seed()
+        self.expire("summary")
+        self.advance(3599)
+        self.assertEqual(self.phase()["recovery_work"], {"cooldown": 1})
+        self.assertFalse(self.calls)
+        self.advance(1)
+        self.assertEqual(self.phase()["summary_requests"], 1)
+        self.assertEqual(self.calls, ["summary"])
+
+    def test_mixed_summary_daily_limit(self):
+        self.seed()
+        error = Exception()
+        error.code = 503
+        for i in range(3):
+            if i == 1:
+                self.expire("summary")
+            else:
+                with patch.object(self, "summary_api", side_effect=error):
+                    self.assertIn("transient_stopped", self.phase()["signals"])
+            self.advance(3600)
+        self.assertEqual(self.phase()["recovery_work"], {"budget": 1})
+        self.assertFalse(self.calls)
+
+    def test_scan_only_manual_holds_are_partial(self):
+        for kind in ("reservation_unverified", "api_unknown"):
+            def bind(*args):
+                args[-1][str(DAY)] = {kind: 1}
+
+            with (chdir(self.root), patch.dict(os.environ, GITHUB_RUN_ID="1", GITHUB_STEP_SUMMARY="",
+                                               GITHUB_EVENT_NAME="test"),
+                  patch("sys.argv", ["pipeline", "recover", "--first-day", str(DAY)]),
+                  patch.object(dp, "update", side_effect=lambda code, dry, fn: fn(self.root)),
+                  patch.object(dp, "bind_dispatch", side_effect=bind)):
+                self.assertEqual(dp.main(), 1)
+            saved = json.loads((self.root / "daily-pipeline.json").read_text())
+            self.assertEqual((saved["outcome"], saved["signals"]), ("partial", [kind]))
+
+    def check_summary_group_time(self, remaining):
+        self.seed(4)
+        self.phase(review_clock=Mock(side_effect=[0, 0, 0, 0, 297]),
+                   summary_clock=Mock(side_effect=[0, 297, 297]))
+        with patch.object(dp, "clock") as clock:
+            clock.monotonic.side_effect = [0, 300 - remaining]
+            report = self.phase()
+        self.assertEqual(report["summary_stops"][-1], "time_deferred")
+        self.assertIn("time_deferred", report["signals"])
+        self.assertEqual(self.calls, ["summary", "summary", "review"])
+
+    def test_summary_group_subsecond(self):
+        self.check_summary_group_time(0.5)
+
+    def test_summary_group_three_seconds(self):
+        self.check_summary_group_time(3)

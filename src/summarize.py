@@ -26,7 +26,7 @@ from gemini_summary import (
 import summary_inputs
 from history_branch import update
 from math_quality import QualityError, prepare
-from summary_budget import ReservationDeferred, check_start, expiration, day, events, available_in, prior, put
+from summary_budget import ReservationDeferred, check_start, expiration, day, events, available_in, prior, put, valid_usage, wait_stop
 from summary_transient import DAILY_LIMIT, retry_history
 from summary_retry import Attempt, FIXES
 from summary_recovery import list_open, manage
@@ -77,6 +77,8 @@ def require_running(root):
 
 def checked_history(root, now):
     history = prior(root, now)
+    if any(e.get("reason") == "reservation_expired" and not valid_usage(e) for e in history):
+        raise Blocked("期限切れ予約の利用量を確認できません")
     if any(e.get("reason") == "http_429" and e["day"] == str(day(now)) for e in history):
         raise Blocked("429 受信済み。次の太平洋暦日まで停止")
     return history
@@ -254,7 +256,7 @@ def plan(root, cfg, mode, verified, now, key, paper=None, *, skip=(), retry=None
                 p["arxiv_id"]: summary_inputs.signature(p, model, base_options) for p in canonical
             }
         if guard:
-            guard()
+            guard(now)
         event["reservation_version"] = 2
         retry_allowed = not retry and len(inputs) == 1
         if persist:
@@ -432,8 +434,9 @@ def execute(
                 report["stop"] = str(deferred)
                 break
             except ShortLimit as limit:
-                if limit.delay >= deadline - monotonic():
-                    report["stop"] = "short_limit_deadline"
+                stop = wait_stop(datetime.now(UTC), deadline - monotonic(), limit.delay)
+                if stop:
+                    report["stop"] = stop
                     break
                 sleep(limit.delay)
                 continue
@@ -491,8 +494,8 @@ def one(
         raise Blocked("未課金設定の確認と API キーが必要")
     key = uuid.uuid4().hex
 
-    def guard():
-        check_start(datetime.now(UTC), deadline - monotonic())
+    def guard(reference=None):
+        check_start(datetime.now(UTC), deadline - monotonic(), reference)
 
     guard()
 

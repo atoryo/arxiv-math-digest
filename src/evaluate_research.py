@@ -3,6 +3,7 @@
 import argparse
 import json
 import os
+import re
 import subprocess
 import time
 import uuid
@@ -39,7 +40,7 @@ from summarize import (
     require_running,
 )
 from summary_budget import (ReservationDeferred, available_in, check_start, day, events,
-                            expiration, put, unsent_expiration)
+                            expiration, put, unsent_expiration, wait_stop)
 from summary_transient import COOLDOWN, RETRY_WINDOW
 from summary_retry import FIXES
 
@@ -65,15 +66,17 @@ def load_history(root, row):
     if not path.exists():
         return {}
     record = read(path)
+    if record.get("reason") == "reservation_expired" and (
+            record.get("status") != "system_error" or record.get("key") != row["key"]
+            or record.get("cache_key") != row["cache_key"]):
+        # 読み取り時のみ照合不能にする。別の入力の試行記録を参照しない。
+        return record | {"status": "system_error", "cache_key": None}
     if record["status"] == "evaluated" and row.get("method_version") == independent.METHOD:
         result = record["result"]
         if (record["key"] != row["key"] or record["cache_key"] != row["cache_key"]
                 or result["arxiv_id"] != row["arxiv_id"] or type(result["version"]) is not int
                 or result["version"] != row["version"]):
             raise ValueError("評価履歴の帰属が一致しません")
-    if record.get("reason") == "reservation_expired" and (
-            record.get("key") != row["key"] or record.get("cache_key") != row["cache_key"]):
-        raise ValueError("期限切れ評価の帰属が一致しません")
     if record["status"] == "reserved":
         event = events(root, record["day"])[record["request_id"]]
         if event["status"] == "released_unknown":
@@ -106,19 +109,24 @@ def legacy_failure(root, row):
 
 
 def verified_expiration(root, saved, event):
-    key, identifier = saved["request_id"], saved["key"]
-    if not unsent_expiration(event, key, "research_review", identifier):
+    key, identifier = saved.get("request_id"), saved.get("key")
+    cache = saved.get("cache_key")
+    if not (isinstance(key, str) and re.fullmatch("[0-9a-f]{32}", key)
+            and isinstance(cache, str) and re.fullmatch("[0-9a-f]{64}", cache)
+            and unsent_expiration(event, key, "research_review", identifier)):
         return False
-    diagnostic = event["diagnostic"]
-    outcome = diagnostic.get("outcomes", {}).get(identifier, {})
-    path = root / "research-review-attempts" / saved["cache_key"] / (key + ".json")
-    return (event["day"] == saved["day"] == str(day(datetime.fromtimestamp(event["timestamp"], UTC)))
-            and event["model"] == saved["model"] and event["finished_at"] == saved["evaluated_at"]
-            and saved.get("attempts", 0) >= 1
-            and set(diagnostic.get("outcomes", {})) == set(event["ids"])
+    outcomes = event["diagnostic"].get("outcomes")
+    if not isinstance(outcomes, dict) or set(outcomes) != set(event["ids"]):
+        return False
+    outcome = outcomes.get(identifier)
+    path = root / "research-review-attempts" / cache / (key + ".json")
+    return (isinstance(outcome, dict) and event.get("day") == saved.get("day")
+            and event.get("model") == saved.get("model")
+            and event.get("finished_at") == saved.get("evaluated_at")
+            and type(saved.get("attempts")) is int and saved["attempts"] >= 1
             and outcome.get("regenerated") == saved.get("regenerated") == bool(event.get("retry_of"))
-            and outcome.get("status") == saved["status"] == "system_error"
-            and outcome.get("reason") == saved["reason"] == "reservation_expired"
+            and outcome.get("status") == saved.get("status") == "system_error"
+            and outcome.get("reason") == saved.get("reason") == "reservation_expired"
             and outcome.get("issues") == saved.get("issues") == [] and saved.get("result") is None
             and path.exists() and read(path) == saved)
 
@@ -126,9 +134,11 @@ def verified_expiration(root, saved, event):
 def daily_retry_state(saved, cfg, now, root=None):
     reason = saved.get("reason")
     if reason == "reservation_expired":
-        if root is None:
+        date, key = saved.get("day"), saved.get("request_id")
+        if not (root is not None and isinstance(date, str) and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", date)
+                and isinstance(key, str)):
             return "reservation_unverified"
-        event = events(root, saved["day"]).get(saved["request_id"], {})
+        event = events(root, date).get(key)
         if not verified_expiration(root, saved, event):
             return "reservation_unverified"
     elif reason in ("api_timeout", "transport_error"):
@@ -198,7 +208,7 @@ def reserve(root, batch, model, budget, limits, key, parent, cfg, guard=None):
     if wait > 0:
         raise ShortLimit(wait)
     if guard:
-        guard()
+        guard(now)
     event = dict(
         reservation_version=2,
         day=str(day(now)),
@@ -236,8 +246,8 @@ def process(
             raise Blocked("実行リクエスト上限")
         key = uuid.uuid4().hex
 
-        def guard():
-            check_start(datetime.now(UTC), deadline - clock())
+        def guard(reference=None):
+            check_start(datetime.now(UTC), deadline - clock(), reference)
 
         while True:
             guard()
@@ -247,8 +257,9 @@ def process(
                 )
                 break
             except ShortLimit as limit:
-                if limit.delay >= deadline - clock():
-                    raise Blocked("短期上限の解除が期限外") from None
+                stop = wait_stop(datetime.now(UTC), deadline - clock(), limit.delay)
+                if stop:
+                    raise Blocked("短期上限の解除が期限外" if stop == "short_limit_deadline" else stop) from None
                 sleep(limit.delay)
         for row in batch:
             row.update(status="reserved", request_id=key)

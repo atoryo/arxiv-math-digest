@@ -31,11 +31,11 @@ class Attempts:
             return "api_unknown"
         if reason == "reservation_expired":
             result = entry.get("summary_result") or {}
-            if not (self.expired_key and self.expired_contract
+            if not (isinstance(result, dict) and self.expired_key and self.expired_contract
                     and self.expired_key == entry.get("summary_request") == result.get("request_id")
                     and self.expired_contract == result.get("input_contract_hash")
                     and result.get("content") is None and result.get("request_tokens") == {}
-                    and entry.get("summary_attempts", 0) >= 1):
+                    and type(entry.get("summary_attempts")) is int and entry["summary_attempts"] >= 1):
                 return "reservation_unverified"
         return None
 
@@ -58,29 +58,39 @@ class Attempts:
         return None
 
 
+def reservation_order(pair):
+    stamp = pair[1].get("timestamp")
+    return stamp if type(stamp) in (float, int) else float("inf")
+
+
 def retry_history(root, now):
     """1トランザクションにつき一度集計し、予約直前にも同じ条件を適用する。"""
     history = defaultdict(Attempts)
     today = str(day(now))
     for path in sorted((root / "gemini-usage").glob("????-??-??.json")):
         records = ((k, e) for k, e in read(path)["requests"].items() if e.get("mode") == "persist")
-        for key, event in sorted(records, key=lambda pair: pair[1]["timestamp"]):
-            for identifier in set(event["ids"]):
+        for key, event in sorted(records, key=reservation_order):
+            ids = event.get("ids")
+            if not isinstance(ids, list) or not all(isinstance(i, str) for i in ids):
+                raise ValueError("要約予約の対象を確認できません")
+            for identifier in set(ids):
                 state = history[identifier]
-                if event["day"] == today:
+                if path.stem == today:
                     state.reservations_today += 1
                 state.expired_key = state.expired_contract = None
-                if event["status"] == "success":
+                if event.get("status") == "success":
                     state.first_failure = state.last_failure = None
-                elif event["status"] == "failed":
+                elif event.get("status") == "failed":
                     if event.get("reason") in TRANSIENT:
                         state.transient_failures += 1
                     elif unsent_expiration(event, key, "persist", identifier):
                         # 待機・日次制限を共有する。未送信でも累積予約数からは割り引かない。
-                        if path.stem != event["day"] or str(day(datetime.fromtimestamp(event["timestamp"], UTC))) != path.stem:
-                            raise ValueError("要約予約の利用日が一致しません")
+                        contracts = event.get("input_contract_hashes")
+                        contract = contracts.get(identifier) if isinstance(contracts, dict) else None
+                        if path.stem != event.get("day") or not isinstance(contract, str) or not contract:
+                            continue
                         state.expired_key = key
-                        state.expired_contract = event["input_contract_hashes"][identifier]
+                        state.expired_contract = contract
                     else:
                         continue
                     finished = max(datetime.fromisoformat(event["finished_at"]),

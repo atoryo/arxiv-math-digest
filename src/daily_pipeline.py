@@ -27,13 +27,13 @@ from history_branch import git, update
 from research_screen import PROFILE, screen
 from secondary_review import CONFIG as REVIEW
 from summary_inputs import fingerprint
-from summary_budget import day as quota_day, events
+from summary_budget import RESERVATION_MARGIN, day as quota_day, events
+from summary_transient import TRANSIENT as TRANSIENT_ERRORS
 
 JST = ZoneInfo("Asia/Tokyo")
 DAY = timedelta(days=1)
 RETRY_DAYS = 7
 HEADROOM = 20
-TRANSIENT_ERRORS = {"http_503", "http_504", "transport_error", "api_timeout"}
 DEFERRED = {"time_deferred", "pacific_deferred"}
 
 
@@ -47,7 +47,7 @@ def exit_code(report):
     failures = {"delivery_stopped", "review_stopped", "summary_stopped", "budget_limited",
                 "transient_stopped", "summary_deadline", "stage_error", "missed_deadline",
                 "delivery_unknown", "notice_unknown", "notice_failed", "reservation_pending",
-                "delivery_failed", "reservation_unverified", "api_unknown", "reservation_expired"}
+                "delivery_failed", "api_timeout", "reservation_unverified", "api_unknown", "reservation_expired"}
     return int(bool(failures.intersection(report.get("signals", []))))
 
 
@@ -418,7 +418,8 @@ def pipeline(day, phase, snapshot, transaction, now, *, evaluate=evaluate_resear
     def summarize_pending(group):
         nonlocal summary_seconds
         targets = group["selected"]
-        if summary_seconds < 1:
+        if summary_seconds < RESERVATION_MARGIN:
+            report["summary_stops"].append("time_deferred")
             report["signals"].append("time_deferred")
             return False
         started = clock.monotonic()
