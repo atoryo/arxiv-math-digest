@@ -43,8 +43,92 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "771919588d6442bdb59bd673578aba9d",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.45767",
+          "assumptions": "温和な仮定 (mild hypotheses)",
+          "background": null,
+          "concepts": [
+            "オイラーシステム (Euler systems)",
+            "$p$ 進ガロア表現 ($p$-adic Galois representation)",
+            "岩澤代数 (Iwasawa algebra)",
+            "コリュバギンシステム (Kolyvagin systems)",
+            "玉川因子 (Tamagawa factors)",
+            "非自明性予想 (non-vanishing conjectures)"
+          ],
+          "conclusions": "オイラーシステムの加群は適切な岩澤代数上で階数 1 の自由加群であり、オイラーシステム加群からコリュバギンシステム加群への準同型写像の像は玉川因子によって記述される。",
+          "japanese_title": "オイラーシステムの剛性",
+          "main_results": "温和な仮定のもとで、一般の $p$ 進ガロア表現に対するオイラーシステムの加群が適切な岩澤代数上で階数 1 の自由加群であることを示し、その応用としてオイラーシステム加群からコリュバギンシステム加群への準同型写像の像を玉川因子を用いて記述した。",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 94
+              }
+            },
+            "unknowns": {
+              "added": {
+                "methods": 1,
+                "prior_work": 2
+              },
+              "model_count": 1
+            },
+            "unused_in_summary": []
+          },
+          "question": "一般の $p$ 進ガロア表現に対するオイラーシステム加群の構造と、オイラーシステム加群からコリュバギンシステム加群への準同型写像の像の記述",
+          "results": [
+            {
+              "assumptions": [
+                "温和な仮定 (under mild hypotheses)"
+              ],
+              "conclusion": "一般の $p$ 進ガロア表現に対するオイラーシステムの加群は適切な岩澤代数上で階数 1 の自由加群であり、オイラーシステム加群からコリュバギンシステム加群への準同型写像の像は玉川因子を用いて記述される。",
+              "evidence": "In this paper, we show that, under mild hypotheses, the module of Euler systems for a general $p$-adic Galois representation is free of rank 1 over an appropriate Iwasawa algebra. As an application, we describe the image of the homomorphism from the module of Euler systems to the module of Kolyvagin systems in terms of Tamagawa factors.",
+              "evidence_span": [
+                0,
+                338
+              ],
+              "methods": [],
+              "name": "オイラーシステム加群の自由性と像の記述",
+              "object": "一般の $p$ 進ガロア表現のオイラーシステム加群およびコリュバギンシステム加群への準同型写像の像",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "コリュバギンシステムに関する精密な非自明性予想 (refined non-vanishing conjectures for Kolyvagin systems) と密接に関連している。",
+          "subject": "一般の $p$ 進ガロア表現に対するオイラーシステムの加群",
+          "summary": "この論文では、温和な仮定のもとで、一般の $p$ 進ガロア表現に対するオイラーシステムの加群が適切な岩澤代数上で階数 1 の自由加群であることを示している。さらにその応用として、オイラーシステム加群からコリュバギンシステム加群への準同型写像の像を玉川因子を用いて記述し、この結果がコリュバギンシステムに関する精密な非自明性予想と密接に関連していることを明らかにしている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "「温和な仮定 (mild hypotheses)」の具体的な内容",
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "91aba9bb14b0a4740611ed104e7c2e2764351f335cf7a36c1ab51a2946cb4df3",
+        "generated_at": "2026-12-30T23:56:00.399210+00:00",
+        "input_contract_hash": "617e8a66c5908f6b3cbdc87ed37a93fcdc86dae77025db1727af0b6af17f029d",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "771919588d6442bdb59bd673578aba9d",
+        "request_tokens": {
+          "candidates_token_count": 935,
+          "prompt_token_count": 618,
+          "thoughts_token_count": null,
+          "total_token_count": 1553
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
