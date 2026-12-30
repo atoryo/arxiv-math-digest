@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.47177",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+        "abstract_url": "https://arxiv.org/abs/2612.47177v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.47177",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "q-fin.MF"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47177v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Anastasis Kratsios, Chong Liu, Giulia Livieri, Philipp Schmocker",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

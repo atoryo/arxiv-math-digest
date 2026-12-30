@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.45609",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The discrete-time $H_\\infty$ state-feedback problem can be viewed as a zero-sum game between a controller and a disturbance. We study a simple single-loop algorithm for this game. In each iteration, a value matrix is updated by one damped Bellman update at the current gains with step size $\\alpha$, and the gains of the two players are then updated by one gradient step with base step size $\\eta$. We ask for which step sizes this algorithm converges, and we show how the ratio $\\alpha/\\eta$ affects convergence for small $\\eta$. First, near a solution of the game Riccati equation with a stable closed-loop matrix, no condition on the ratio is needed: the algorithm converges linearly for every $\\alpha\\in(0,1]$ and every sufficiently small $\\eta$. Second, suppose that $Q\\succ0$, $R\\succ0$, and that the least positive semidefinite solution in the admissible domain exists and is stabilizing. If $\\alpha/\\eta$ and $\\eta$ are small enough, the algorithm converges linearly from the zero value matrix and from any initial gains in a prescribed bounded set. These gains need not be stabilizing. Third, the ratio condition cannot be dropped in general: for a class of unstable scalar systems with a positive state penalty, the iterates started from zero diverge if $\\eta$ and $\\eta/\\alpha$ are small, even if the Riccati equation has such a solution. Thus the same game and zero initialization can give linear convergence or divergence depending on the relative step sizes. Divergence is also possible from a stabilizing gain pair. A numerical example, an inverted pendulum with a disturbance force, agrees with the theory.",
+        "abstract_url": "https://arxiv.org/abs/2612.45609v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45609",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45609v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Donghwan Lee",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Convergence and Divergence of a Single-Loop Policy Gradient Method for Discrete-Time $H_\\infty$ State-Feedback Control",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

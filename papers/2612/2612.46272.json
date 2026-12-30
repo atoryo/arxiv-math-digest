@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.46272",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present a characteristic predictor--Eulerian corrector (CPEC) method for scalar viscous conservation laws on surfaces, including the inviscid case. The method builds on our operator-split characteristic (OSC) formulation and addresses a difficulty that persists even for positive viscosity: although the solution may remain analytically smooth, its layers can become too thin for the node set to resolve, and strong-form numerical approximations may produce spurious oscillations. For a meshfree characteristic approximation based on RBF-FD, we establish discrete vanishing-viscosity estimates and show through a thin-layer consistency analysis why analytical smoothness alone is insufficient to ensure reliable numerical differentiation. These considerations motivate a dual-time look-ahead strategy based on Sobolev-scale native-norm profiles to estimate the regularity supported by scattered surface data. The estimated regularity guides the adaptation of the kernel smoothness order and identifies a small fraction of the surface where the original conservation law is to be recomputed in an Eulerian framework by local DG or FV methods. By analyzing the propagation of local errors, we derive a patch-radius criterion that accounts for both advection and diffusion. The recomputed solutions are selectively accepted in the detected regions while retaining the characteristic approximation elsewhere, thereby confining mesh-based calculations and their advective CFL restriction to local subdomains. Numerical experiments on closed and open surfaces illustrate the resolution of discontinuities and shocks without spurious oscillations across large, small, and zero viscosity, while restricting local mesh-based corrections to only a small fraction of the surface.",
+        "abstract_url": "https://arxiv.org/abs/2612.46272v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46272",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46272v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Xiaobin Li, Leevan Ling, Yizhong Sun",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Characteristic Prediction and Regularity-Guided Eulerian Correction for Viscous Conservation Laws on Surfaces",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

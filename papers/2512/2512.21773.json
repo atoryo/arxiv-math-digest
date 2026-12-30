@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2512.21773",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A semi-implicit, residual-based variational multiscale (VMS) formulation is developed for the incompressible Navier-Stokes equations. The convection term is linearized using an extrapolated (Oseen-type) convecting velocity, producing a linear advection operator whose adjoint can be written exactly. Because of this exact adjoint, unresolved-scale contributions enter the weak form without spatial derivatives of the fine-scale velocity, thereby eliminating the case-by-case adjustments that often accompany nonlinear residual-based VMS implementations. The formulation is presented for a generalized linear convection operator encompassing the convective, skew-symmetric, and divergence forms. Since the discrete method is linear by construction and monolithic for velocity and pressure, each time step requires only one linear solve. For the robust convective and skew-symmetric variants, this reduces wall-clock time by a factor of 2-4 on our three-dimensional benchmarks relative to fully implicit nonlinear formulations while maintaining comparable accuracy; the divergence-form variant exhibits boundary-condition-dependent loss of robustness. Second-order temporal convergence is verified for the convective and skew-symmetric variants. Validation on the lid-driven cavity, flow past a cylinder, turbulent channel flow, and flow over a NACA0012 airfoil at a high Reynolds number demonstrates the efficiency of the proposed approach on problems of practical scale.",
+        "abstract_url": "https://arxiv.org/abs/2512.21773v3",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2512.21773",
+        "authors": null,
+        "categories": [
+          "physics.flu-dyn",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2512.21773v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Biswajit Khara, Suresh Murugaiyan, Suriya Dhakshinamoorthy, Makrand Khanwale, Ming-Chen Hsu, Baskar Ganapathysubramanian",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Semi-Implicit Variational Multiscale Formulation for the Incompressible Navier-Stokes Equations via Exact Adjoint Linearization",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

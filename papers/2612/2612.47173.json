@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.47173",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guidance included, only change how often each example is returned; if a trained sampler copies less under them, the endpoint law of the exact flow does not account for it. Leaving the training set at constant coefficients then takes three or more fields, some subtracted. The conjunction of two conditions averages their fields and subtracts the unconditional one. If they favour one example each with log-odds $2B$, and no third example is as near to the midpoint of the two, it ends at this midpoint, a blend, with positive probability exactly when the guidance weight exceeds $1/\\sinh^2B$. Without label noise, two classes that share no example can blend at every nonnegative weight; for guidance at one class this is open. Our standard velocity networks trained in at most two dimensions with label noise do not reproduce the threshold, and whether deployed compositional samplers reach blends is open.",
+        "abstract_url": "https://arxiv.org/abs/2612.47173v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.47173",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47173v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Khoi Tran (FPT Smart Cloud, Hanoi, Vietnam), Minh-Khang Tran (Norwegian University of Science and Technology, Gj\\o{}vik, Norway), Minh-Hieu Duong (Viettel Networks, Hanoi, Vietnam)",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.46638",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study scalar root finding for concave decreasing functions with slope magnitudes bounded away from zero and infinity. Each exact query returns the function value and one supergradient. Given a bound on the initial error, we determine the minimax error rates after $n$ queries among deterministic methods with unrestricted memory and arbitrary scalar outputs. Without assuming differentiability, the minimax error is $\\exp(-n\\log n+O(n))$. Under uniform local H\\\"older smoothness of order $s\\in(1,4]$, it is $\\exp(-\\Theta(p_s^n))$, where $p_s=s$ for $s\\le2$ and $p_s=1+\\sqrt{s-1}$ for $s>2$. Classical Newton iteration attains these rates precisely for $s\\le2$. A single safeguarded method based on two-point inverse Hermite interpolation attains all these rates without knowing $s$. Its queries may cross the root while it retains a certified upper bound. Given the slope and initial error bounds, the method certifies the requested accuracy of this upper bound. For each fixed $1<s\\le4$, this costs at most a constant number of queries beyond the minimax budget. In fractional programming, the upper bound is the best observed feasible ratio. We prove matching lower bounds on its objective gap for problems with a convex numerator and a positive linear denominator when each query returns a parametric minimizer.",
+        "abstract_url": "https://arxiv.org/abs/2612.46638v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46638",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46638v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Jiulin Wang, Hanzhi Chen, Yong Xia",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimax-Optimal Root Finding for Monotone Concave Functions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

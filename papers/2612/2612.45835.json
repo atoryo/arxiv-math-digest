@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.45835",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Operator inference (OpInf) is a procedure to construct reduced-order models by learning low-dimensional polynomial operators directly from data. An appealing aspect of this method is that it is non-intrusive in the sense that explicit high-fidelity operators are not needed to construct the corresponding low-dimensional operators. Like other static surrogates, however, an OpInf model is predictive only while the dynamics remain within the regime represented by its offline training data. We develop an adaptive OpInf framework in which the reduced subspace and the learned dynamics are co-adapted online from occasional correction signals. We identify the transport of the learned operator and its regression memory across evolving subspaces as the central challenge, since naive transport can cause severe amplification and divergence under large subspace changes. We derive two transport rules that differ in what they project onto the updated subspace: the orthogonal rule projects the accumulated regression data directly, whereas the oblique rule projects the learned dynamics themselves and transports the regression memory accordingly. We show that the latter is substantially more robust under large subspace changes. A square-root realization of recursive least squares further improves numerical robustness. Across a variety of nonlinear partial differential equations, adaptive OpInf improves trajectory accuracy over static OpInf by one to two orders of magnitude, enabling accurate prediction far beyond the offline training window. We further show that a static model given the same full-order training budget still falls well short of the adaptive model. We then extend the framework to a digital twin setting by replacing full-order corrections with noisy sparse sensor measurements, where adaptation remains effective with only a handful of sensors when their locations change over time.",
+        "abstract_url": "https://arxiv.org/abs/2612.45835v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45835",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA",
+          "physics.comp-ph",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45835v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Amirpasha Hedayat, Laura Balzano, Karthik Duraisamy",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive operator inference via transport of learned dynamics across evolving subspaces",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

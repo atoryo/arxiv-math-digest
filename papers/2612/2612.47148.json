@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.47148",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a single model law, we prove that Gaussian score error at one low level can be exponentially small while model and data remain far apart, whereas integrating it over a finite band controls the KL divergence at its lower end. Guaranteeing total variation control of the clean laws requires reaching the rounding scale, with variance inversely logarithmic in sequence length, while the upper end stops at the single-letter scale independently of length, with truncation cost linear in $C$. Under uniform replacement noise, we prove that any single sufficiently low level suffices. For reverse samplers with arbitrary scores, we prove that errors above a dimension-free scale receive decaying weights and that, at any fixed positive stopping level, uniformly bounded sampler-side errors add KL error at most logarithmic in $C$, uniformly over starting levels. The single-level exponent is sharp in high dimension; for bits, the band endpoints, truncation cost, and leading logarithmic KL constants are optimal.\n  Our Gaussian bounds rest on a dimension-free Euclidean LSI for Gaussian convolutions of any sequence law with finite $C$. Although nontrivial discrete laws satisfy no Euclidean LSI and their support diameters can grow as the square root of sequence length, noise at the single-letter scale already couples the mixture. We prove this via a universal channel comparison: for every sequence law, Gaussian noise reveals no more in mean-squared estimation than uniform replacement noise at a matching level, reducing Euclidean entropy contraction to the discrete space.",
+        "abstract_url": "https://arxiv.org/abs/2612.47148v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.47148",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.PR",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47148v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Yi Han, Hai-Xiao Wang",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

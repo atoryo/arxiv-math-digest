@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.46313",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Adaptive experimental designs can approach the oracle Neyman allocation by dynamically adjusting treatment probabilities based on past observations. However, such adaptivity may leak sensitive information about participants, raising privacy concerns that remain largely unexplored. In this paper, we initiate a systematic study of differentially private adaptive designs under the design-based potential outcomes framework. We develop a new regression-adjusted adaptive design that combines stochastic gradient descent with online ridge regression. Rather than directly perturbing individual records, we propose a novel privacy mechanism that adds calibrated noise to the stochastic gradients and incremental regression statistics used for adaptive updates. By leveraging parallel composition and post-processing properties of differential privacy, our design protects the entire allocation sequence under a fixed privacy budget, regardless of the experiment horizon. We establish finite-sample regret bounds that explicitly and respectively quantify the costs of privacy protection and design learning. We show that the resulting adaptive augmented inverse probability weighted estimator is asymptotically normal and attains the optimal Neyman variance. We also construct Wald-type confidence intervals with asymptotically valid coverage. Our results provide practical guidance on when to adopt adaptive designs over fixed designs and how to determine the experiment horizon to realize efficiency gains under privacy constraints. Simulations are conducted to showcase the superior performance of our proposed methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.46313v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.46313",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46313v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Yaqi Zhou, Zihan Wang, Xinghao Qiao, Dong Li",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Differentially Private Adaptive Neyman Allocation for Sequential Experiments",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

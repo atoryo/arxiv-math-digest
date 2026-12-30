@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.47054",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose a deterministic algorithm that decides isomorphism of strongly regular graphs on $n$ vertices in time $n^{O(\\log\\log n)}$. For isomorphic inputs it returns an isomorphism and generators of the automorphism group within the same bound. This improves on the $n^{O(\\log n)}$ running time obtained in our resolution of two conjectures of Babai (arXiv:2612.24914). Both structural bounds behind that algorithm are asymptotically tight. Binary symplectic graphs have $n^{\\Theta(\\log n)}$ automorphisms, and even rigid strongly regular graphs can have Weisfeiler-Leman dimension $\\Theta(\\log n)$.\n  The new algorithm compares sets of vertices before determining how their individual members move. Its main structural tool is a Restriction-or-Linear-Structure dichotomy in the spirit of Babai's Split-or-Johnson. A local search either finds a set of blocks of intermediate size or partitions a large set of blocks into smaller classes whose labels move under a single linear map. A key step is to recognize equal differences from correlations among four columns of the adjacency matrix before the characteristic of the field is known.\n  An idea from statistical mechanics helps bound the cost of the search. We sample two independent rows subject to the same observations and use their overlaps to bound the conditional entropy of the remaining word. To control the recursion on linear maps, we encode sparse sets of vectors by pairwise independent binary columns with a fixed tag. Each successive sparse comparison reduces the logarithm of the ambient space size by a fixed factor. For sparse graphs we either recover an incidence structure and apply the dichotomy to generated subsystems or use overlapping lists of neighbors to grow a large connected component in $O(\\log\\log n)$ rounds.",
+        "abstract_url": "https://arxiv.org/abs/2612.47054v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.47054",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.CC",
+          "math.CO",
+          "math.GR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47054v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Rana Dbouk, Joe Germany, Amer E. Mouawad, Sara Najem",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An $n^{O(\\log\\log n)}$-Time Algorithm for Strongly Regular Graph Isomorphism",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.45873",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The liquid metal blanket is a key component in the design of a fusion reactor. Accurate modeling of the associated MHD behavior is essential for reliable performance assessment. However, the high computational cost of MHD simulations limits their utility in rapid parametric studies or optimization tasks. Surrogate modeling offers an efficient alternative by approximating these simulations with data-driven models that can deliver predictions at negligible cost once trained. Building on our earlier work with rectangular straight duct MHD flows (Tran et al., 2025), this study advances surrogate modeling to an electrically insulated duct with an expansion region that is representative of blanket inlet manifold geometries. We adopt Gaussian process regression as the surrogate of choice, as it is capable of learning smooth input-output maps from limited, unstructured training data and naturally equips every prediction with an a posteriori uncertainty estimate. The surrogates are trained on simulation data spanning a wide range of Hartmann numbers (Ha), Reynolds numbers (Re), and expansion angles; and their accuracy is assessed against numerical solutions from full 3D simulations. We show that in regular flow regimes, the GPs trained from only 41 samples achieve reasonable accuracy for the full pressure and velocity fields (below 10% and 20% relative L2 errors, respectively), as well as for scalar quantities of interest such as centerline pressure distributions and recirculation length. While accuracy is reduced in extreme regimes at high Ha and/or Re, the GP-predicted error identifies low-accuracy predictions with an AUROC between 0.82 and 0.91, comparable to the PCA-based anomaly detector but requiring no ground-truth data at prediction time. These findings establish GP uncertainty as a practical confidence indicator for MHD surrogate models in liquid metal blankets.",
+        "abstract_url": "https://arxiv.org/abs/2612.45873v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45873",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "physics.flu-dyn"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45873v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Hoang Tran, Yuchen Jiang, Miroslav Stoyanov, Cory Hauck, Sergey Smolentsev",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Gaussian process surrogates with predictive uncertainty for MHD flows in liquid metal fusion blankets: assessment in rectangular ducts with expansion",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

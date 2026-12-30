@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.45690",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Robust aggregation rules for federated learning come with upper bounds on their error. Lower bounds, which hold for every rule, show when no better rule exists and what privacy and Byzantine robustness cost together. We give machine-checked lower bounds for Byzantine-robust and differentially private aggregation, in Lean 4 on top of Mathlib, with no unproved steps and only the three standard axioms. First, with $n$ clients the breakdown point is $n/2$ in two senses: no rule is accurate once half the clients are corrupted, every translation-equivariant rule breaks down there, and below it the trimmed mean is exact on agreeing honest clients and bounded under replacement. Second, against $f$ Byzantine clients a probability-free two-worlds argument gives the error floor $(\\sigma/2)\\sqrt{f/(n-2f)}$ under an honest variance budget $\\sigma^2$, for deterministic rules and randomized mechanisms; an oblivious adversary already forces it, and it grows without bound as $2f\\to n$. Third, for a single mechanism that is $\\varepsilon$-differentially private and accurate to within $s$ with confidence $p$ against $f$ Byzantine clients on data in a ball of radius $R$, we prove that the costs add: $\\min((f+k)R/(n-f), \\sigma\\sqrt{(f+k)/(n-2f-k)})\\le 2s$ for every $k$ with $0<f+k$, $2f+k<n$ and $e^{k\\varepsilon}(1-p)<p$, so privacy costs about as much as $\\log(p/(1-p))/\\varepsilon$ extra corrupted clients. Beneath these sits a reusable toolkit: Le Cam's two-point testing and minimax-risk bounds; KL divergence, Pinsker's inequality and tensorization for the clean-sample Gaussian floor $\\Omega(\\sigma/\\sqrt n)$; Assouad's lemma; the arithmetic core of Fano's bound; capacity bounds for quantized and private mechanisms from one packing lemma; a Gilbert-Varshamov code behind the exponent of the $d R/(n\\varepsilon)$ private mean-estimation rate; and a high-probability form of the two-point floor.",
+        "abstract_url": "https://arxiv.org/abs/2612.45690v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.45690",
+        "authors": null,
+        "categories": [
+          "cs.CR",
+          "cs.IT",
+          "cs.LO",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45690v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Anuj Sharma, Kunal Parewa, Suresh Kumar",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

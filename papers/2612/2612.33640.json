@@ -2,7 +2,7 @@
   "arxiv_id": "2612.33640",
   "first_seen_at": "2026-12-22T10:55:27.381724+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-23T04:32:58.414883+00:00",
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The two-user Gaussian interference channel is described by the input output relationship $Y_i=X_i+h_{ij}X_j+Z_i$, $(i,j)\\in\\{(1,2),(2,1)\\}$, where $Z_1,Z_2$ represent independent standard Gaussian noise and the inputs $X_1,X_2$ are subject to transmit power constraints $P_1,P_2$, respectively. Defining $u_i = |h_{ji}|B_i$ and $B_i=1+h_{ij}^2P_j$, it is known that if $u_1+u_2\\le 1$ then treating interference as noise with independent full-power Gaussian codebooks (in short, TIN) achieves sum capacity. Focusing on the reduced parameters $(u_1,u_2)$, we prove that TIN achieves sum capacity on every channel with the prescribed pair $(u_1,u_2)$ if and only if $u_1^2+u_2^2\\le 1$. For arbitrary channel parameters, the converse yields a larger sufficient region for optimality of TIN, given by $u_1^2/B_1+u_2^2\\le 1$ and $u_1^2+u_2^2/B_2\\le 1$. Unlike the conventional approach of bounding the capacity of genie-aided channels, the converse here seeks to directly bound the sum-rate of the original channel. This involves bounding the difference of two key entropies. For this the converse traverses an incremental path from one entropy to the other, introducing auxiliaries along the way to account for entropy changes in a manner analogous to complementary counting.",
+        "abstract_url": "https://arxiv.org/abs/2612.33640v2",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.33640",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.33640v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Shuo Tan, Syed A. Jafar",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Exact Universal Noisy-Interference Region in Reduced Parameters for the Two-User Gaussian Interference Channel",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.46244",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When an automated system supports an action with parallel agent branches while an auditor inspects a random subset of $b$ of $d$ roles, the guarantee depends on how many distinct evidence histories remain selectable when audit information arrives. We model this timing interaction as a finite zero-sum inspection game where at most $K$ distinct violating histories remain available and the selector acquires at most $L$ nats of conditional mutual information about the audit draw. Let $m$ be the escape probability of a fixed violating history under uniform inspection. In a 4-of-12 symmetric example with omission size $h=2$, five disjoint omission pairs guarantee escape under full disclosure, whereas exact certainty at the minimum information budget $L_c = -\\ln m$ requires all 66 pairs---yet five disjoint pairs already reach 99.073% escape at $L_c$. Explaining this gap at fixed audit fraction and $h$, we prove a uniform scaling law for achieving escape $a = 1-\\tau > m$ within slack $\\eta$ nats of $\\mathrm{kl}(a \\Vert m)$: required menu size scales as a coverage cost $\\min\\{d, \\ln(1/\\tau)\\}$ plus a variance-flattening cost $\\min\\{\\binom{d}{h}, (a-m)^2/\\eta\\}$ (with boundary conventions), yielding a three-regime detection transition across $L_c$. For disjoint menus, we resolve the exact $O(1/K)$ transition window around $L_c$ with its finite-population correction; for general finite binary policies allowing co-feasible $K$-combinations from an optimal blind mixture, we prove a sharp binomial lower envelope. In a replay of 295 fixed-answer claims from 4,800 archived solutions, reusing the selection panel raised mismatch approval from 20.36% to 21.90% (gains on 21 claims). Matching full-disclosure approval required at most 1 bit of mutual information per claim on 20 of 21 claims with separate signals vs. at most 9 under one shared rule (13 vs. 5 for binary messages).",
+        "abstract_url": "https://arxiv.org/abs/2612.46244v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.46244",
+        "authors": null,
+        "categories": [
+          "cs.GT",
+          "cs.IT",
+          "cs.MA",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46244v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Jun He, Deying Yu",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Cost of Late Choice: How Audit Guarantees Scale in Multi-Agent Systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

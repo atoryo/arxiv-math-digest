@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.45920",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Existing wireless semantic communication (SemCom) frameworks are largely reconstruction-oriented, often requiring full source representations for task execution at the receiver. This creates unnecessary overhead under stringent latency, power, and reliability constraints, and underutilizes AI-native receivers equipped with pre-trained foundation models (FMs) capable of inference from partial observations. We propose INFERCOM, an inference-centric SemCom framework that transmits the task-relevant residual information needed by an FM-assisted receiver. The transmitter encodes each source--prompt pair into a compact Semantic--Rationale--Confidence (SRC) payload that aligns with FM reasoning by exposing decision-critical semantic cues, prompt-specific rationale, and transmitter-side uncertainty. We show the FM prior enlarges the receiver's decoding class in a Wyner--Ziv-style sense, reducing the operational transmission rate required to reach a target task distortion. INFERCOM is formulated as a bilevel optimization problem: the upper level learns compact SRC representations for FM-driven inference, while the lower level optimizes coding rate, modulation, and transmit power under block-error-rate (BLER), latency, and power constraints. As an output-level reliability layer, we apply split conformal prediction to quantify inference uncertainty beyond physical-layer BLER. Experiments on visual question answering, vehicular perception, and industrial fault diagnosis demonstrate higher task utility per transmitted bit than conventional baselines while satisfying reliability requirements.",
+        "abstract_url": "https://arxiv.org/abs/2612.45920v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45920",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.NI",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45920v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Long Tan Le, Phuong Tran, Tran Ngoc Thinh, Nguyen H. Tran",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Inference-Centric Semantic Communication for Foundation-Model-Assisted Wireless Inference",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

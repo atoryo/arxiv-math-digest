@@ -1,0 +1,57 @@
+{
+  "arxiv_id": "2506.05200",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Large language models are capable of in-context learning, the ability to perform new tasks at test time using a handful of input-output examples, without parameter updates. We develop a universal approximation theory to elucidate how transformers enable in-context learning. For a general function class --- in which each function represents a distinct statistical learning task --- we show that a single transformer can use a few noisy in-context examples to achieve vanishingly small prediction risk on any task in the class, without further weight updates. Unlike prior work that frames transformers as approximators of optimization algorithms (e.g., gradient descent), we integrate Barron's universal function approximation theory with the algorithm approximator viewpoint. Our approach yields approximation guarantees that are not constrained by the effectiveness of the mimicked algorithms, extending beyond convex tasks like linear regression; it also sheds light on how transformers can learn general-purpose representations while adapting to in-context examples. Our analysis hinges on showing that (i) any target function can be nearly linearly represented, with small $\\ell_1$-norm, over a set of universal features, and (ii) a transformer can be constructed to find the linear representation --- akin to solving Lasso --- at test time.",
+        "abstract_url": "https://arxiv.org/abs/2506.05200v3",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2506.05200",
+        "authors": [
+          "Gen Li",
+          "Yuchen Jiao",
+          "Yu Huang",
+          "Yuting Wei",
+          "Yuxin Chen"
+        ],
+        "categories": [
+          "cs.LG",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2506.05200v3",
+        "primary_category": "cs.LG",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Gen Li, Yuchen Jiao, Yu Huang, Yuting Wei, Yuxin Chen",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-06-05T16:12:51Z",
+        "title": "Transformers Meet In-Context Learning: A Universal Approximation Theory",
+        "updated_at": "2026-12-29T16:14:01Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

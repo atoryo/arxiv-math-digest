@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.45505",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Best $s$-term approximation is a key concept in the approximation of high-dimensional functions, especially when using sparse polynomial approximation techniques. However, the best $s$-term approximation itself is rarely computed, since, in general, it involves computing and sorting infinitely-many coefficients of the target function. We show that for functions with structured polynomial coefficients, namely separable functions, ridge functions and sums of a few such functions, the exact best $s$-term approximation can be computed efficiently even in high or infinite dimensions. We introduce an algorithm titled dimension-iterative search (DIS) that constructs the set of all coefficients above a threshold $\\varepsilon$ variable by variable. For separable functions, its cost is bounded by $4d^*S(\\varepsilon)+1$ operations, where $S(\\varepsilon)\\geq s$ is the size of the computed index set and $d^*$ is the number of active variables, independently of the dimension $d$. DIS is efficient, allowing, for example, the computation of best $s$-term approximations in several hundred dimensions and large values of $s$ (up to tens of thousands) in a matter of seconds. We also give conditions under which the DIS algorithm can compute best $s$-term approximations to functions of infinitely many variables. Having introduced DIS, we then apply it to numerically study best $s$-term approximation rates for several important classes of high- and infinite-dimensional functions. For holomorphic functions and the Legendre basis, we showcase the transition from exponential decay in low dimensions to dimension-independent algebraic decay. For ridge functions and Hermite polynomials, we demonstrate a similar transition from algebraic decay for finite $d$ to subalgebraic decay for $d=\\infty$.",
+        "abstract_url": "https://arxiv.org/abs/2612.45505v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45505",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45505v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Ben Adcock, Simone Brugiapaglia, Laura Weidensager",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Computing Exact Best s-Term Approximations in High Dimensions",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.46124",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Mitigation via subspace hiding (MASH) protects a multi-antenna base station from jammers by embedding user signals in a secret temporal subspace. Designed for flat fading, MASH applied per OFDM subcarrier is vulnerable to wideband jammers that need not use OFDM or obey the cyclic prefix (CP), potentially exhausting spatial degrees of freedom. It also incurs an overhead of at least one OFDM symbol per jammer antenna plus one per user. Here, the secret embedding is retained, but the jammer is nulled before CP removal via a short space-time convolutional filter. Dubbed convolutional MASH (C- MASH), the scheme requires only a few OFDM symbols of pilot overhead in total, as pilots both reveal the jammer and enable user channel estimation. Without channel knowledge, the pilots are canceled and the filter is blindly identified. It is proved that if the jammer is active at one sample position per OFDM symbol, one overhead symbol per jammer antenna is necessary and sufficient; at more positions, fewer can suffice. The CP must cover the user channels and filter, not the jammer channel. Simulations under strong CP-violating jamming show C-MASH outperforming even genie-aided per-subcarrier detection and approaching jammer-free performance with far more antennas than the jammer.",
+        "abstract_url": "https://arxiv.org/abs/2612.46124v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46124",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46124v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "M. A. Teeti",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Dual-Purpose Pilots for Blind Space-Time Nulling of Wideband Jammers in MIMO-OFDM",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

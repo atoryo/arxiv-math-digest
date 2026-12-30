@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.45875",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We identify the curvature pair that improves the Hessian approximation the most in a single BFGS update, as measured by the log-determinant divergence. This optimal pair is given in closed form by the extreme generalized eigenpairs of the target Hessian and its current approximation. Based on this pair, we propose a BFGS method for minimizing strongly convex functions with Lipschitz continuous gradients and Hessians. The method is parameter-free in that it requires no prior knowledge of problem-dependent constants. With eigenpairs approximated to a fixed relative accuracy, it converges globally at the superlinear rate $\\exp(-\\Omega(k^2))$ once the iteration count $k$ exceeds $\\tilde{O}(n + \\kappa)$, where $n$ is the dimension and $\\kappa$ is the condition number. With exact eigenpairs, it attains the doubly exponential rate $\\exp(-e^{\\Omega(k)})$, which is faster than the non-asymptotic rates of existing BFGS-type methods. Numerical experiments show that the proposed method requires fewer iterations than these methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.45875v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45875",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45875v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Junichi Kumada, Naoki Marumo, Akiko Takeda",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal Curvature Pairs for BFGS: Global Superlinear and Doubly Exponential Convergence",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2603.25390",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "High-index saddle dynamics (HiSD) is an effective approach for computing saddle points of a prescribed Morse index and constructing solution landscapes for complex nonlinear systems. However, for problems with ill-conditioned Hessians arising from fine discretizations or stiff potentials, the efficiency of standard HiSD deteriorates as its convergence rate worsens with the spectral condition number $\\kappa$. To address this issue, we formulate preconditioned HiSD (p-HiSD) in the metric induced by a symmetric positive definite preconditioner $M$. The formulation preserves critical points and Morse indices and permits generalized eigenspace computations without forming $M^{1/2}$. We characterize local exponential stability for fixed $M$ and establish a local error estimate for the state iteration when $M(x)$ is locally Lipschitz and depends only on the current state. The estimate assumes a uniform bound on the error in the approximate projector onto the unstable subspace. When this bound is sufficiently small relative to $1/\\kappa_\\ast$, preconditioning can reduce the local outer-iteration complexity from $O(\\kappa\\log(1/\\epsilon))$ to $O(\\kappa_\\ast\\log(1/\\epsilon))$, where $\\kappa_\\ast$ is the preconditioned condition number. We validate the method with seven numerical tests spanning finite-dimensional model problems, stiff lattice systems, and PDE discretizations. The results demonstrate that p-HiSD allows substantially larger step sizes and significantly reduces iteration counts and computational time.",
+        "abstract_url": "https://arxiv.org/abs/2603.25390v3",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace",
+        "arxiv_id": "2603.25390",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2603.25390v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Bingzhang Huang, Hua Su, Lei Zhang, Jin Zhao",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Computing Saddle Points in Stiff Problems via a Preconditioned High-index Saddle Dynamics Method",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

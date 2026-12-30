@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.46403",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Deep-learning hybrid iterative methods solve discretised physical problems by alternating a classical smoother with a correction computed by a neural operator. They can stagnate on error components too oscillatory for the network and too smooth for the smoother, a spectral gap. Existing theory either bounds norms or assumes which components each part removes. We analyse the cycle mode by mode, without such assumptions. When the corrector is linear in the residual, the cycle is a classical two-grid cycle, with the trunk as prolongation and the branch as restriction and coarse solve. Expanding the input of the corrector in the eigenvectors of the smoother gives an exact identity and shows what training cannot repair. A trunk with $p$ basis functions removes at best the $p$ slowest modes; the next one is reduced by the smoother alone, which limits the contraction of one cycle for any branch and any training. For indefinite problems one cycle can contract in norm only if $p$ reaches the number of negative eigenvalues. DeepONets trained end to end stay above this bound and, for Helmholtz problems, diverge at high wavenumbers. We instead train the trunk alone, without solution data, to capture the modes that the smoother leaves, and obtain the branch from a Galerkin solve. This reaches the bound for Helmholtz problems with Dirichlet conditions in one and two dimensions, and comes close to it with absorbing boundaries.",
+        "abstract_url": "https://arxiv.org/abs/2612.46403v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46403",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46403v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Jan Willem van Beek, Victorita Dolean, Florian Richard",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Train the trunk, solve for the branch: a two-grid theory of deep-learning hybrid solvers for diffusion and wave problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

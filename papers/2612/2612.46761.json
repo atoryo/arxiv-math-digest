@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.46761",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Quantum annealers often handle constraints through penalty terms in a quadratic unconstrained binary optimization (QUBO) model. Weak penalties can favor infeasible solutions, while excessive penalties can obscure cost differences. With several constraint groups, the weights also determine which violations take precedence. We interpret penalty calibration as a lexicographic multiobjective optimization problem and develop a sequential calibration algorithm based on one-directional dichotomic search that preserves earlier priorities under arbitrary tie breaking. For real-valued QUBO criteria, we establish a polynomial bound on the number of exact weighted-sum solves, independent of coefficient magnitudes and without requiring prior knowledge of objective gaps. For inexact solves, we derive necessary and sufficient conditions for preserving the higher-priority optimum under a prescribed additive error tolerance and quantify the resulting loss in the lower-priority objective. Building on this framework, we develop iterative biobjective and multiobjective calibration methods that adapt penalty factors using sampled solutions and repaired reference points. We further propose a modified Nelder--Mead algorithm that exploits lexicographic comparisons to optimize multiple penalty factors jointly without requiring prior knowledge of an optimal solution. We evaluate these methods on 185 unit commitment instances using a D-Wave quantum annealer. Further, we develop a problem-specific repair mechanism. Biobjective calibration and modified Nelder--Mead each find feasible schedules on 182 instances. Biobjective calibration reaches $95\\%$ coverage in fewer calls, while Nelder--Mead more frequently returns the cheaper schedule when both methods succeed. A randomized classical baseline achieves comparable feasibility rates, while Gurobi solves the corresponding MIPs faster on every instance.",
+        "abstract_url": "https://arxiv.org/abs/2612.46761v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.46761",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46761v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Pascal Halffmann, David Ribes Marz\\'a, Michael Trebing, Pedro Crespo del Granado, Tatiana Gonz\\'alez Grand\\'on",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Multiobjective Optimization Framework for Penalty Calibration in Quantum Annealing",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "arxiv_id": "2612.30003",
   "first_seen_at": "2026-12-21T05:43:37.657954+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-22T04:31:40.921351+00:00",
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -46,6 +46,47 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In a $p$-dimensional Gaussian copula model, the latent correlation matrix $\\Sigma$ determines the dependence structure, while the marginal distributions are unspecified. The normal-score, or van der Waerden, correlation matrix $\\widehat\\Sigma^{\\rm NS}$ is the sample correlation matrix computed after the ranks of $n$ independent observations are replaced by normal quantiles. In fixed dimension it is asymptotically efficient. In high dimension, a previous analysis gives an entrywise expansion, but its remainder bound constrains $p$ relative to $n$. We compare $\\widehat\\Sigma^{\\rm NS}$ with an oracle, the sample correlation matrix $\\widehat R^G$ of the latent Gaussian data, and prove that $\\Vert\\widehat\\Sigma^{\\rm NS}-\\widehat R^G\\Vert_{\\max}\\lesssim(\\log p+\\log\\log n)/n$ with high probability. This bound is tight in $n$: its $\\log\\log n$ term cannot be removed. When $\\log p=o(n)$, the distance to the oracle is negligible relative to the usual rate $\\sqrt{\\log p/n}$, so the oracle's entrywise and restricted-eigenvalue guarantees carry over to $\\widehat\\Sigma^{\\rm NS}$. In particular, for sparsity level $s$, the restricted eigenvalues of $\\widehat\\Sigma^{\\rm NS}$ are bounded away from zero whenever those of $\\Sigma$ are, once $n\\gtrsim s\\log p$. Moreover, $\\Vert\\widehat\\Sigma^{\\rm NS}-\\Sigma\\Vert_{\\max}\\lesssim\\sqrt{\\log p/n}$ with no restriction on $p$ relative to $n$, and when $\\log p=o(n)$ this rate is sharp. For sparse targets of any $\\ell_1$ norm, normal-score procedures for Gaussian copula regression and inverse correlation estimation therefore attain the usual $\\sqrt{s\\log p/n}$ rate at Gaussian-design sample sizes. This rests on comparing loss gradients with the oracle's, an argument that may be of independent interest. The proof couples each normalized score column with its latent column; their distance is Lipschitz in the latter, with mean square of order $\\log\\log n$.",
+        "abstract_url": "https://arxiv.org/abs/2612.30003v2",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.30003",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.LG",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.30003v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Tuo Zhao",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

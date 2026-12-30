@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.46442",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study a Bayesian nonparametric surrogate for the M\\\"obius function $\\mu(t)\\in\\{-1,0,1\\}$ and develop a discrete-state nonparametric Gaussian-process state-space framework for discrete time series. The Riemann Hypothesis is equivalent to $M(n)=O(n^{1/2+\\varepsilon})$, where $M(n)=\\sum_{k\\le n}\\mu(k)$, motivating random-sequence models for $\\mu$. We model $\\mu$ using log-Gaussian-process-driven transitions and investigate whether the true function belongs to the prior support, whether posterior prediction concentrates on it, when the surrogate Mertens function satisfies the RH-type bound, and whether the model can verify RH. We show that the truth belongs to the support topologically, but posterior prediction does not concentrate on it: instead, it concentrates on a marginal pseudo-true kernel $q^*$ differing from the true transition mechanism, while the infinite-sequence Kullback--Leibler divergence from the truth is infinite for every parameter value. The surrogate Mertens function satisfies the RH-type bound only under explicit mixing and zero-mean conditions; the model cannot verify RH.\n  We develop a model on any finite state space $S$, with transition and emission mechanisms given by softmax transformations of log-Gaussian processes. Its finite look-up table is exact, and, conditional on the latent field, the state process is a time-inhomogeneous Markov chain admitting an exact forward recursion for posterior prediction. The framework nests the continuous-state Gaussian-process state-space formulation of \\citet{Ghosh2014}, inherits its non-Markovian marginal structure, and accommodates arbitrary finite state spaces. We analyse AR(1), stationary mixing, and long-memory Gaussian latent-field regimes. Finally, we develop and apply a calibrated procedure that matches prior means to empirical transition statistics on a training prefix of the true M\\\"obius sequence.",
+        "abstract_url": "https://arxiv.org/abs/2612.46442v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46442",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "math.PR",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46442v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Durba Bhattacharya, Sourabh Bhattacharya",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "From M\\\"obius Function Characterization of Riemann Hypothesis to Discrete-State-Space Time Series: A New Bayesian Nonparametrics Bridge on Gaussian Process Pillars",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

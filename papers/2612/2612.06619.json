@@ -2,7 +2,7 @@
   "arxiv_id": "2612.06619",
   "first_seen_at": "2026-12-07T05:59:00.468743+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-24T04:34:32.709153+00:00",
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -85,6 +85,45 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In my 2003 diploma thesis at the Technical University of Sofia I introduced the MIACE criterion for PID tuning. In 2007 in Orebro, I devised a predictor scheme that allowed me to raise the output delay from 8 to 100 seconds without losing stability. This scheme is very fruitful, as this paper shows, and its results have many applications.\n  For any hold period and scalar plant with a finite signed impulse measure of known nonzero gain, a single predictor setting with a first-order model tracks constants for every bounded sequence of measurement ages without knowing the bound. The absolute sum of each return row approaches its lower bound of $1/2$ uniformly in age, even for infinite memory without moment bounds. I prove internal exponential stability for exponentially stable $C_0$-semigroup realizations with bounded input and output operators.\n  For integrator chains the common input cancels from the prediction error. With exact delayed positions, arbitrary prehistory and an unknown constant delay, waiting out its known upper bound is minimax from rest. Yet the wait changes the best motion. MIACE squares the total error area, so each unit saved later is worth more. For a double integrator a single period can replace a finite stop by infinitely many crossings, even at zero actual delay.\n  For the triple integrator with bounded held jerk I construct an optimal input from any displacement at rest as a limit of finite convex problems with an explicit bound on the error in the value. For absolute error area alone, one starting distance gives a unique optimum with zero position at every tick from the third onwards. The particle keeps moving. Nearby, every finite stop still costs more. For alternating geometric motions the cost itself selects the sampling zero, at midpoints in even order and at ticks in odd order. Lean 4 proofs cover all 93 results and the numerical claims in 23 diagrams.",
+        "abstract_url": "https://arxiv.org/abs/2612.06619v3",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.06619",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.06619v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Latchezar P. Tomov",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Internal Stability of Predictors with Arbitrarily Long Output Delays: How the Cost of Waiting Shapes Optimal Control",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.46709",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Randomized subspace gradient descent (RS-GD) uses low-dimensional projected gradients, offering potential savings in directional-derivative queries and communication volume. Under matrix smoothness, RS-GD can yield sharper oracle-complexity bounds than full-dimensional gradient descent. However, the stepsizes used to establish these guarantees require smoothness information, which may be difficult or costly to obtain.\n  We show that line search and Polyak-type stepsizes enable RS-GD to exploit the structure of the smoothness matrix without prior knowledge of it. In both approaches, the stepsize depends on the random sketch, so existing analyses of smoothness-informed RS-GD do not directly apply. We overcome this difficulty by deriving pathwise decrease bounds for line search and exploiting orthogonal invariance to control the random ratios arising in Polyak updates. Under both convexity and strong convexity, we recover the matrix-dependent oracle-complexity orders of smoothness-informed RS-GD for exact line search, two-way Armijo line search, and exact Polyak stepsizes. We extend the Polyak guarantees to the case where only a lower bound on the optimal value is available, with the same logarithmic overhead as in the full-dimensional adaptive Polyak method. Our oracle-complexity bounds can be sharper than those of the corresponding full-dimensional methods.",
+        "abstract_url": "https://arxiv.org/abs/2612.46709v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46709",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46709v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Gaku Omiya, Pierre-Louis Poirion, Akiko Takeda",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Randomized Subspace Gradient Descent without Smoothness Information: Adapting to Matrix Smoothness",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

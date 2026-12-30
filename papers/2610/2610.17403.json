@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2610.17403",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "To estimate the normalizing constant $Z$ of a density, one can draw from it and from a known density, fit a logistic regression that tells the two samples apart, and read $\\log Z$ off the intercept. This is optimal bridge sampling, Bennett's acceptance ratio, noise-contrastive estimation with known noise and, for $K$ distributions, MBAR. Its large-sample variance is classical, but at every sample size the two samples can be perfectly separated, and the estimate is then $0$ or $\\infty$. We show that its finite-sample error is governed by the overlap count $NH$, which is between one half and one times the expected number of the $N$ draws that the Bayes classifier mislabels. If $NH\\ge16\\log(2/\\delta)$, then $|\\log\\hat Z-\\log Z|\\le2\\{\\log(2/\\delta)/(NH)\\}^{1/2}$ with probability at least $1-\\delta$, without moment conditions on the density ratio. The standardized error is within $3.1\\{NH(1-I)\\}^{-1/2}$ of normal in Kolmogorov distance, where $I=H/(s_1s_2)$ for sampling fractions $s_1$ and $s_2$; this rate is attained on a two-point family, on which $\\hat Z\\in\\{0,\\infty\\}$ with probability at least $e^{-4NH}$. The proofs rest on an exact reduction: $\\log\\hat Z\\le\\log Z+t$ if and only if a sum of $N$ bounded terms is nonpositive. For $K$ distributions, $1/H$ becomes an effective resistance: the asymptotic variance of $\\log(Z_k/Z_l)$ is $(R_{kl}-s_k^{-1}-s_l^{-1})/N$, with $R_{kl}$ the resistance between $k$ and $l$ in the network whose conductances are the pairwise overlaps. MBAR satisfies a Bernstein bound with this variance once $N$ exceeds a constant times $\\{K+\\log(1/\\delta)\\}\\max_{i,j}R_{ij}$, and every estimator that does not use the base measure has an error of the same order on a neighbouring problem. The two-distribution bounds extend to posterior draws from a reversible Markov chain.",
+        "abstract_url": "https://arxiv.org/abs/2610.17403v2",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.17403",
+        "authors": null,
+        "categories": [
+          "stat.CO",
+          "math.ST",
+          "stat.ME",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.17403v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Giorgio Micaletto",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Finite-Sample Bounds for Estimating Normalizing Constants by Classification",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

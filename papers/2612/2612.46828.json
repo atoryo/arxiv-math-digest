@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.46828",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Classical work on reinforcement learning (RL) in average-reward Markov decision processes (AMDPs) has focused primarily on asymptotic convergence and optimizing policy performance. The optimal relative $Q$-function $Q^*$ also plays a central role in policy improvement, yet establishing sharp finite-sample guarantees for $Q$-learning remains challenging. A key obstacle is that the average-reward Bellman operator need not be contractive in the span seminorm, making it difficult to control the propagation of errors across $Q$-learning iterations. While introducing discounting restores contraction, it generally introduces approximation bias in $Q^*$. In this paper, we address this difficulty through $\\lambda$-targeting, which iteratively adjusts the rewards of an auxiliary discounted MDP while keeping the discount factor fixed at $1-\\lambda$. Under the unichain assumption, we establish sample complexity upper bounds of $\\widetilde{O}(|\\mathcal{S}||\\mathcal{A}|t_{\\mathrm{avg}}^4\\varepsilon^{-2})$ and $\\widetilde{O}(t_{\\mathrm{avg}}^4\\mu_\\wedge^{-1}\\varepsilon^{-2}+t_{\\mathrm{avg}}t_{\\mathrm{mix}}(P_{\\pi_b})\\mu_{\\wedge}^{-1})$ which accommodate both synchronous and asynchronous settings, respectively. $\\mathcal{S}$ and $\\mathcal{A}$ denote the state and action spaces, respectively; $t_{\\mathrm{avg}}$ is the averaging time, $t_{\\mathrm{mix}}(P_{\\pi_b})$ stands for the mixing time of the Markov chain induced by the behavior policy $\\pi_{b}$, and $\\mu_{\\wedge}$ is the minimum stationary state-action occupancy probability under the behavior policy. Furthermore, by incorporating the variance reduction technique, we propose an algorithm that matches the minimax lower bound of $\\widetilde{\\Theta}(|\\mathcal{S}||\\mathcal{A}|t_{\\mathrm{avg}}^{3}\\varepsilon^{-2})$ in estimating $Q^*$. Finally, we validate our theoretical findings through numerical experiments in an inventory management setting.",
+        "abstract_url": "https://arxiv.org/abs/2612.46828v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.46828",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46828v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Zijun Chen, Shengbo Wang, Zaiwei Chen, Nian Si",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Minimax-Optimal Average-Reward RL via $\\lambda$-Targeted Q-Learning",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

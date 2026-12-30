@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2609.18342",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the recursion $z_{k+1}=z_k+u_k$ in a Euclidean space $E$. At each step, $u_k$ minimizes $\\langle Az_k,u\\rangle$ over a finite set $U$ up to an additive error $B$. We assume $0\\in\\operatorname{conv} U$ and that the symmetric part of $A$ is positive definite. We construct a bounded polytope depending only on $A$ and $U$ whose sufficiently large dilations are invariant under every admissible update. The construction uses polarity and face cuts with depths determined by dimension. In the span of $U$, each nonempty proper face of $\\operatorname{conv} U$ gives exactly one facet of the polytope, even when zero lies on the boundary. Linear programming duality then yields a quantitative perceptron cycling theorem. Every trajectory satisfies $\\sup_k\\|z_k\\|\\le C(E,U,A)(1+\\|z_0\\|+B)$, where the computable constant is independent of $z_0$, $B$ and all admissible selections. We compute the smallest invariant dilation of this polytope by solving finitely many linear programs. For rational data, computing the facets and the exact threshold takes time polynomial in the binary input length and the number of facets. In any dimension, we can compute a certified upper bound for $C(E,U,A)$ in time polynomial in the input length alone, without constructing the polytope. We extend the results to weighted updates, scalar contractions, and bounded observation and selection errors. As applications, we derive termination bounds for greedy corrections of linear inequalities and an $O(1/k)$ last-iterate bound for the Frank--Wolfe method for affine strongly monotone variational inequalities on polytopes. The latter bound holds for solutions in the relative interior, step size $1/(k+1)$ and vertex oracle errors of order $1/k$. For a family of planar instances with regular polygons as increment hulls, we determine the optimal order of the number of edges of an invariant polygon.",
+        "abstract_url": "https://arxiv.org/abs/2609.18342v3",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace",
+        "arxiv_id": "2609.18342",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.GT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.18342v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Tobias Harks",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Polyhedral Invariance and Quantitative Bounds for Robust Greedy Dynamics",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

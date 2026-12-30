@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2611.31241",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Let $F$ be a function of $n$ independent random variables. To bound its variance, we divide the variables into groups and resample one group at a time. The Efron-Stein inequality bounds $\\mathrm{Var}(F)$ by half the sum of the mean squared changes in $F$.\n  Now subdivide the groups $H$ times, each part containing at most a fixed fraction $q<1$ of its parent group. Suppose that resampling a group of size $m$ changes $F$ by at most $\\sqrt m$. We require this bound only for the groups in the chosen partitions. Each level alone gives $\\mathrm{Var}(F)\\le n/2$. Combining the levels, we prove $\\mathrm{Var}(F)\\le \\frac{C_q n}{\\log(2+H)}$. The dependence on $H$ is optimal for every such sequence of partitions.\n  The right-hand side of the Efron-Stein inequality can only increase as we subdivide. It never exceeds $n/2$, so for large $H$ we can find two levels far apart where the increase is only $o(n)$. On average, the effects of many small independent parts are then nearly additive. If the variance per observation were large, a normal approximation would put too much mass beyond the bound for the whole group.\n  Suppose instead that the conditional mean of $F$ given the observations in any such group of size $m$ is at most $\\mathbb{E} F+C\\sqrt m$. Under a moment condition the same gain holds for the sum of the variances explained separately by the finest groups.\n  Four examples illustrate the method. We prove the central limit theorem conjectured by Steele for the planar traveling salesman problem. For the two-dimensional Anderson model with arbitrary i.i.d. potentials, we prove a joint central limit theorem for the eigenvalue counting function. We also study the entropy of random quantum subsystems and the heights of elastic interfaces in random environments.",
+        "abstract_url": "https://arxiv.org/abs/2611.31241v2",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.31241",
+        "authors": null,
+        "categories": [
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.31241v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Zi-Yao Su",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "How to improve on the Efron-Stein inequality",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

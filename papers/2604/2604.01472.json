@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2604.01472",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We show that the update of Muon, a prominent optimizer for training large language models, can be understood as an approximate closed-form Newton step under a classical quadratic model. More importantly, restoring the missing input geometry leads to our new optimizer, Newton-Muon. In the same spirit as Newton's method, we approximate the loss by a quadratic surrogate in the perturbation to a weight matrix $W$ using three matrices: the gradient $G$, an output-space curvature matrix $H$, and the layer-input matrix $Z$. By minimizing this surrogate in one step and adopting an isotropic assumption on the weight displacement, we obtain the closed-form update rule (up to momentum and weight decay) $W \\leftarrow W - \\eta \\cdot \\operatorname{polar}(G(ZZ^\\top)^{-1})$, where $\\eta$ is the learning rate and $\\operatorname{polar}(X) = UV^\\top$ if $X = USV^\\top$ is a compact singular value decomposition. This derivation shows that standard Muon is an implicit Newton-type method neglecting right preconditioning by the input second moment. On our reproduction of the earliest Modded-NanoGPT Muon record, Newton-Muon reaches Muon's final validation loss in $6.3\\%$ fewer steps and $4.6\\%$ less wall-clock time, with consistent gains on Qwen3-0.6B pretraining. On high-dimensional correlated softmax regression with population gradients and known input covariance, exact Newton-Muon attains vanishing one-step excess risk, whereas Muon and gradient descent cannot in any fixed number of steps.",
+        "abstract_url": "https://arxiv.org/abs/2604.01472v2",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace",
+        "arxiv_id": "2604.01472",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2604.01472v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Zhehang Du, Weijie Su",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Newton-Muon Optimizer",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

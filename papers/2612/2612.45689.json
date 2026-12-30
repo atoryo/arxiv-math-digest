@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.45689",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study a projected descent method for phase-field structural compliance optimization with pointwise bounds and an exact volume constraint. A mass-lumped finite element projection produces a feasible descent direction. A computable directional compliance estimate then determines a sufficient step by an explicit algebraic formula. The method dissipates the original discrete reduced energy and requires no trial-design elasticity solves and no iterative nonlinear energy solve. For fixed loads, a local stress bound reduces each outer iteration to one global linear elasticity solve; an optional current-matrix sensitivity solve provides a tighter certificate. We quantify the gap between these two bounds, retain signed potential curvature, and derive the largest step certified by a rational remainder bound on a prescribed interval. Positive convex nonlinear interpolation, including SIMP, is covered through a tangent-stiffness majorant. General positive twice differentiable scalar interpolation is treated by a complementary-energy bound involving local reciprocal curvature; for integer SIMP exponents this curvature is computed from finitely many explicit candidates. At a fixed mesh, every step is well defined, bounds and mass are preserved, the projected-gradient residual converges to zero, and every accumulation point satisfies the discrete KKT conditions. For integer SIMP and polynomial phase potentials, a KL argument proves finite length and convergence of the whole sequence to one KKT point. Small finite element experiments verify these structural properties. The method is positioned within the established projected-gradient and complementary-energy frameworks, with explicit certification replacing trial-state line searches.",
+        "abstract_url": "https://arxiv.org/abs/2612.45689v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45689",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45689v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Guanghua Ji",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A structure-preserving projected gradient method with explicit energy control for phase-field topology optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.46962",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Reduced-order models (ROMs) can reduce the cost of the repeated forward solutions required for inverse parameter estimation in large-scale and time-dependent problems, as in finite element model updating for digital twins. The reduced subspace, typically obtained by proper orthogonal decomposition (POD), is optimal for reconstructing snapshots but not necessarily for identifying parameters, and subspaces of similar reconstruction accuracy can lead to different estimates. In this study, we propose a method for linear steady and transient problems that considers the choice of the subspace as a source of model-form uncertainty and propagates this uncertainty to the estimated parameters with stochastic ROMs. Each realization of a stochastic subspace within the space spanned by the snapshots can be represented exactly by a small matrix that describes its deviation from the POD subspace. A first-order sensitivity analysis of the optimality condition, referred to as first-order propagation, uses discrete adjoints of the ROM to compute the resulting parameter shifts without re-optimization and at a cost per realization independent of the full-order dimension. The subspace variability, which controls the width of the resulting uncertainty intervals, is calibrated from the training data of the ROM. The method is demonstrated on a steady heat transfer problem and on the transient vibration of an aircraft wing box. The results indicate that the first-order propagation yields robust standard deviations of the parameter shifts that are close to those from Monte Carlo re-optimization in both examples, at a much lower computational cost.",
+        "abstract_url": "https://arxiv.org/abs/2612.46962v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46962",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46962v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Hyeonbin Moon, Hanbin Cho, Jecheon Yu, Yongsu Jung, Seunghwa Ryu",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "First-order propagation of subspace-induced uncertainty in parameter estimation using stochastic reduced-order models for linear steady and transient problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

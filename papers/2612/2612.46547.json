@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.46547",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Oversampling in fast Ewald summation trades larger fast Fourier transforms (FFTs) for smaller window support sizes. We analyze and test when this tradeoff pays off and how to choose the window shape, support size, and grid. We consider the Laplace and Yukawa potentials, the Stokeslet, rotlet, stresslet, and Brinkmanlet with Gaussian and prolate spheroidal wave function (PSWF) mollifiers of the Ewald split, and Gaussian, B-spline, and PSWF window functions, including the recent construction of Jiang et al., optimized for the potential. For uniformly distributed particles, the mean-square aliasing error is an exact weighted sum of mode errors, which separates the window function and grid from the kernel and mollifier. Oversampling reduces the aliasing near the Fourier cutoff but not the error floor of the lowest modes, so kernels with less weight on these modes gain more. We identify this aliasing as the error pollution of spectral Ewald methods. For periodic potentials at sufficiently high particle densities, oversampling with the window shape adapted to each grid makes the Fourier part several times faster for PSWF window functions and nearly an order of magnitude faster for B-spline window functions with PSWF mollifiers. Window functions without an error floor are the fastest, three to six times faster than the conventional PSWF choice at tight tolerances. In free space, where zero-padded FFTs take a larger share, similar gains require higher densities. Furthermore, a faster real-space part moves the balance to higher densities, where oversampling gains more.",
+        "abstract_url": "https://arxiv.org/abs/2612.46547v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46547",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46547v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Erik Bostr\\\"om",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Oversampling and aliasing errors in fast Ewald summation for periodic and free-space potentials",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

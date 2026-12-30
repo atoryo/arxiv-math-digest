@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.46784",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Complexity guarantees for stochastic nonconvex optimization typically bound the expected stationarity residual of a randomly selected iterate; they do not certify the point actually returned. To minimize the sum of a smooth, possibly nonconvex expectation and a proper closed convex function, we develop SPECTRA, a restart-and-certify framework that separates candidate generation from certification. A generator produces candidates by stochastic proximal-gradient steps, using estimates of the unknown smoothness and variance constants. A validator tests each candidate on fresh samples, with a preassigned share of the failure budget $\\bar p$; after repeated rejections, both estimates increase geometrically. Under abstract conditions on both components, SPECTRA stops almost surely, and its output has proximal-gradient residual at most $\\varepsilon$ with probability at least $1-\\bar p$. With SPECTRA, the expected number of stochastic gradient evaluations, including validation, is $O(\\varepsilon^{-4}+\\varepsilon^{-2}\\log(1/\\bar p))$ with fixed batches and, under mean-square smoothness, $O(\\varepsilon^{-3}+\\varepsilon^{-2}\\log(1/\\bar p))$ with variance reduction. For bounded noise, these bounds hold for two sequential validators: a Bennett-type sample-variance test and a new empirical Bernstein test that, given a range bound, adapts its sample size to the local variance. Both extend to unbounded noise under a sub-Gaussian tail condition. With exact gradients, we recover the $O(\\varepsilon^{-2})$ rate. We illustrate certified stopping on a synthetic problem, with and without $\\ell_1$ regularization, and in training comment-moderation classifiers on real data; in both settings, variance reduction lowered the median total cost per certified run.",
+        "abstract_url": "https://arxiv.org/abs/2612.46784v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46784",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46784v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Mert G\\\"urb\\\"uzbalaban, Mustafa A. Kutbay, N. Serhat Aybat",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "SPECTRA: Stochastic Proximal-Gradient with Explicit Certification for Stationarity, Restarts, and Adaptivity",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

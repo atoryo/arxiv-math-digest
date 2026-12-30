@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.45618",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study weak Galerkin (WG) methods for diffusion with a nonlinear Robin flux. Diffusion is treated by backward Euler and the flux is evaluated at the previous time step, so each step needs one linear solve. We show that this scheme can be unstable at every step size because the WG edge unknowns have no time derivative. For linear elements and the flux $g(s)=-Ls$, $L>0$, the smallest amplification eigenvalue lies below $-L/\\tau_\\Gamma$ and tends to it as $\\Delta t\\to0$, where $\\tau_\\Gamma$ is the minimum boundary stabilization weight. For $\\tau_\\Gamma<L$, the amplitude of the corresponding alternating error pattern grows without bound over a fixed time interval as $\\Delta t\\to0$. We identify the sharp energy stability threshold on a fixed mesh for any polynomial degree $k$. On meshes with comparable neighboring cell diameters, raising only the boundary weights to at least $2L$ gives a finite-time energy bound uniform in $h$ and $\\Delta t$, without a time-step restriction. This holds for globally $L$-Lipschitz fluxes on polygonal and curved domains. For smooth solutions the time-integrated energy error is $O(h^k+\\Delta t)$. Under homogeneous elliptic regularity the bulk and time-integrated boundary $L^2$ errors are $O(h^{k+1/2}+\\Delta t)$. Stronger assumptions on the flux and the domain improve the bulk error to $O(h^{k+1}+\\Delta t)$. Numerical experiments on the unit disk confirm the predicted instability and the effectiveness of the modified boundary weights, and support the convergence estimates.",
+        "abstract_url": "https://arxiv.org/abs/2612.45618v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45618",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45618v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Qingguang Guan",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Instability under time refinement in weak Galerkin methods for diffusion with explicit Robin fluxes on curved domains",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

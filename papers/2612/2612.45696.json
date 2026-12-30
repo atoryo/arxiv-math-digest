@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.45696",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Mixed-integer linear bilevel programs arise when hierarchical decisions must account for continuous and discrete follower choices. Multiparametric programming represents follower responses over critical regions, but constructing a complete representation can be expensive as the number of integer assignments and active-set combinations grows. We propose parametric-programming-inspired decomposition (PPID), in which the leader problem guides the generation of regional follower descriptions. Each description pairs a follower-integer assignment with an admissible linear programming basis and provides an affine follower objective value over its critical region. Conditional comparisons with these values yield an equivalent single-level reformulation. PPID solves a partial-catalog master, verifies its proposed response using the original follower problem, and generates violated regional comparisons as needed. The exact master provides a lower bound, and follower verification provides an upper-bound candidate. We prove finite catalog enrichment and show that exact extraction recovers a violated pair whenever the proposed response is suboptimal for the follower. We establish finite convergence under the stated assumptions on exact solves and attainment of the bilevel and master minima. In numerical solves, a positive separation margin can restrict the master feasible set. PPID reaches numerical convergence on all 15 small instances and has shorter median runtimes at all five sizes than the multiparametric implementation, which completes 14 runs. Within one hour, PPID reaches numerical convergence on 52 of 65 generated instances with the tree-based master and on 41 with the full-indicator formulation.",
+        "abstract_url": "https://arxiv.org/abs/2612.45696v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.45696",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.45696v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Zhifei Yuliu, Dustin Kenefake, Marianthi Ierapetritou",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Parametric-Programming-Inspired Decomposition for Mixed-Integer Linear Bilevel Programs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

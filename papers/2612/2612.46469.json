@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.46469",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper presents a wideband fast multipole method (WBFMM) to accelerate the boundary integral solver of high-frequency Helmholtz scattering problems in the half-plane. By leveraging the half-plane Green's function to formulate the boundary integral equation, the impedance boundary condition is satisfied inherently, eliminating the need for additional unknowns or equations on the half-plane boundary. The integral equation is discretized using a lowest-order collocation method. To accelerate the generalized minimal residual (GMRES) iterative solver for the resulting dense linear system, a novel WBFMM is developed. This method combines the classical WBFMM for the free-space component with a newly designed WBFMM for the reaction component. The latter is constructed within the same hybrid framework as its free-space counterpart but incorporates new far-field expansions, shift and translation operators, and an efficient discrete complex image method (DCIM) for evaluating high-order Sommerfeld integrals. Exponential convergence of these expansions and operators is established based on the well-known line-image representation of the reaction component. Numerical examples demonstrate the accuracy and efficiency of the proposed algorithm across a wide frequency range.",
+        "abstract_url": "https://arxiv.org/abs/2612.46469v1",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "new",
+        "arxiv_id": "2612.46469",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.AP"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.46469v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Linfeng Xia, Panxing Wang, Guidong Liu, Bo Wang",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A wideband fast multipole method with error analysis for Helmholtz scattering in the half-plane",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

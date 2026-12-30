@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2610.04815",
+  "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-30T05:59:23.907137+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-30T00:00:00-05:00",
+          "item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A diameter-two Moore graph attains the bound $n=k^2+1$ for maximum degree $k$. Equality forces a remarkably rigid structure. Although the only possible degrees are $2,3,7$ and $57$, we deliberately set aside this arithmetic restriction to study the difficulty of searching the Moore structure itself. Our emphasis is on exploiting problem structure in both algorithm design and efficient implementation.\n  Our starting point is a non-trivial human-developed algorithm exploiting a rooted permutation representation, incremental rejection of triangles and quadrangles, and symmetry normalization. Successive human-guided, AI-assisted refinements further reduce the search tree and the computational cost of exploring it. For degree 8, the reproduced single-threaded baseline takes 12 min 19 s on a six-core laptop and 4 min 33 s on a virtual EPYC host. The final solver takes only 65.3 and 29.7 ms, respectively---an improvement of approximately four orders of magnitude on both platforms. The human observation that the sum-to-$J$ condition can be enforced before the permutations are complete leads to two orthogonal exact-one incidence systems. Together with a relaxation of the composed-permutation constraints, these systems enable stronger propagation and incidence-based branching. Residual symmetry reduction and bit-parallel matching further exploit the structure. At degree 7, a separate completion benchmark distinguishes all 49 reference-labelled partial structures, reducing node count by 38.3% relative to short-cycle CSP. At degrees 8 and 9, the Less-is-Moore solver also outperforms tested SAT and CP-SAT formulations. Repeated controlled degree-9 ablations against an already symmetry-reduced solver show a 25.1-fold wall-time reduction. The degree-9 and degree-10 searches, which are infeasible for the baseline, now finish in 1.17 s and just under 14 h, respectively, with six workers on the laptop.",
+        "abstract_url": "https://arxiv.org/abs/2610.04815v2",
+        "announcement_date": "2026-12-30",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.04815",
+        "authors": null,
+        "categories": [
+          "cs.DM",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-30T05:59:23.907137+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.04815v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-30T05:59:23.946086+00:00",
+        "rss_creator": "Paul Stankovski Wagner",
+        "rss_item_pub_date": "Wed, 30 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Less is Moore",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
