@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.44774",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "1b894f9116b71605f5d0b1891195a2fe6511194d6ec0f67ba2df6dd9962670c3",
+  "comparison_key": "c5686d64eb412ea0444cc3e03b00e41c8f62bc5c7e4b23328f75bcad38dbe3aa",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:01:28.249939+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "a8d344ac9aba232694116ff987a99c1e75afa204a74fc8c078b0e213c532589c",
+  "issues": [],
+  "key": "2612.44774v1",
+  "legacy_input_hash": "512e088b1620e880ee4eeea7b353920e354463fbac1d545a8fa9b3d92dc0c3db",
+  "legacy_key": "4fadce86ab62089d0ba87e2eb53368981b378d281a37043ba492c1aaa100cc78",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.44774",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived categories"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "Gorensteiness and quasi-hereditariness on Hurwitz polynomials rings",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "01238e1cb06f437ab3e22eeb8d022e5f",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.44774",
+    "evidence_spans": [
+      {
+        "end": 205,
+        "id": 1,
+        "start": 0,
+        "text": "In order to know more information on Hurwitz polynomials rings, we characterize the dominant dimension of a Hurwitz polynomials ring, also give the criterion on when it is Gorenstein and quasi-hereditary. "
+      },
+      {
+        "end": 309,
+        "id": 2,
+        "start": 205,
+        "text": "We construct the relationship between their bounded derived categories and their singularity categories."
+      }
+    ],
+    "inference": null,
+    "rationale": "フルヴィッツ多項式環上のゴレンスタイン性や準遺伝的環、特異点圏などを扱う表現論・環論の論文であり、代数幾何学や数論の関心領域との接点がないため。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
