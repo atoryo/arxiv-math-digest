@@ -47,22 +47,104 @@
       },
       "metadata_status": "complete",
       "summary_attempts": 2,
-      "summary_failure": "http_503",
+      "summary_failure": null,
       "summary_request": "962f35b981be49cf94c3d6c81f43479d",
       "summary_result": {
-        "content": null,
-        "content_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-        "generated_at": null,
+        "content": {
+          "arxiv_id": "2612.37293",
+          "assumptions": "有限上の持ち上げ可能な滑らかな射影多様体上での考察",
+          "background": "有限上の持ち上げ可能な滑らかな射影多様体上での研究",
+          "concepts": [
+            "Verschiebung morphism",
+            "moduli space of irreducible integrable connections",
+            "overconvergent isocrystals",
+            "Frobenius structure",
+            "Lefschetz fixed-point formula",
+            "logarithmic poles",
+            "simple normal crossings divisor",
+            "tame overconvergent isocrystals"
+          ],
+          "conclusions": "Verschiebung射の周期点をFrobenius構造を持つ既約過収束isocrystalに関連づけ、その個数をLefschetz不動点公式で表すことができる",
+          "japanese_title": "isocrystalのモジュライに対するLefschetz不動点公式",
+          "main_results": "既約可積分接続のモジュライ空間の解析的開部分多様体上でのVerschiebung射の構成、その周期点とFrobenius構造を持つ既約過収束isocrystalとの関連づけ、およびLefschetz不動点公式による個数の表現",
+          "methods": null,
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "methods": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "Verschiebung射の周期点とFrobenius構造を持つ既約過収束isocrystalの関係づけ、およびそれらの個数のLefschetz不動点公式による表現",
+          "results": [
+            {
+              "assumptions": [
+                "有限上の持ち上げ可能な滑らかな射影多様体上"
+              ],
+              "conclusion": "Verschiebung射を構成し、その周期点をFrobenius構造を持つ既約過収束isocrystalに関連づけ、Lefschetz不動点公式によりその数を表現する",
+              "evidence": "We construct a Verschiebung morphism on an analytic open subspace of the moduli space of irreducible integrable connections. We relate its periodic points to irreducible overconvergent isocrystals admitting a Frobenius structure and express their number by a Lefschetz fixed-point formula.",
+              "evidence_span": [
+                0,
+                289
+              ],
+              "methods": [],
+              "name": "Verschiebung射の構成と周期点",
+              "object": "既約可積分接続のモジュライ空間の解析的開部分多様体",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "単純交差因子に沿った対数極を許容する"
+              ],
+              "conclusion": "指定された指数を持つ従属過収束isocrystalへ結果を拡張する",
+              "evidence": "More generally, we allow logarithmic poles along a simple normal crossings divisor and extend these results to tame overconvergent isocrystals with prescribed exponents.",
+              "evidence_span": [
+                363,
+                532
+              ],
+              "methods": [],
+              "name": "対数極と従属過収束isocrystalへの拡張",
+              "object": "単純交差因子に沿った対数極を持つ場合、および指定された指数を持つ従属過収束isocrystal",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "既約可積分接続のモジュライ空間の解析的開部分多様体上のVerschiebung射、およびFrobenius構造を持つ既約過収束isocrystal",
+          "summary": "本論文では、既約可積分接続のモジュライ空間の解析的開部分多様体上にVerschiebung射を構成し、その周期点をFrobenius構造を持つ既約過収束isocrystalに関連づけた上で、Lefschetz不動点公式を用いてその個数を表現している。さらに、単純交差因子に沿った対数極を許容するように設定を一般化し、指定された指数を持つ従属過収束isocrystalへとこれらの結果を拡張している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、具体的な研究方法は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "fea4b108f390cc72f8cea8a66c32b1995293ddf15df3c66b721eab0cf1846028",
+        "generated_at": "2026-12-30T03:11:12.407522+00:00",
         "input_contract_hash": "a21b267b2359125bf70e1cdeec3d6c73d887938e27b9ffc731cdc1e5b9c7eb6b",
         "input_scope": "abstract",
         "model": "gemini-3.5-flash-lite",
         "prompt_version": "abstract-ja-7",
-        "request_id": "6877296f821c4360aef4e40dca4b87d6",
-        "request_tokens": {},
+        "request_id": "962f35b981be49cf94c3d6c81f43479d",
+        "request_tokens": {
+          "candidates_token_count": 926,
+          "prompt_token_count": 630,
+          "thoughts_token_count": null,
+          "total_token_count": 1556
+        },
         "summary_schema_version": 2,
         "tokens_shared": false
       },
-      "summary_status": "reserved"
+      "summary_status": "complete"
     }
   }
 }
