@@ -1,7 +1,177 @@
 {
+  "arxiv_id": "2612.36414",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "b91e13fce6be92e4795f6b0c15fc415cbe0e5067aac3a8069b0b0394974e2ad7",
+  "comparison_key": "382387fa3928cc5c727f0e753cc0af663d3e9c7d2a8d8c053de7e69c743706c8",
+  "data_commit": "8321b63d3194650c217a172afe28938c275addcf",
   "day": "2026-12-29",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-30T03:11:46.249241+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "0e6a780b8e51ca96a7a1eb48a673a456e23a0609eae213cd7f373166b5f689d4",
+  "issues": [],
+  "key": "2612.36414v1",
+  "legacy_input_hash": "6d98a521207537ccf44d571cce2c6bbaffd293e4b0d85a912a46808d208fef05",
+  "legacy_key": "a239cd56b80315e227f880954f8757739831e03f76e07a9a84d7c10287803424",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.36414",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T03:11:36.220058+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "The distribution of supersingular isogeny classes of abelian varieties over finite fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5f1190c15be64470a6d206c6ecfd9f51",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.36414",
+    "evidence_spans": [
+      {
+        "end": 122,
+        "id": 1,
+        "start": 0,
+        "text": "Let $G_{q,g}$ be the number of $\\mathbb{F}_q$-isogeny classes of simple supersingular abelian varieties of dimension $g$. "
+      },
+      {
+        "end": 260,
+        "id": 2,
+        "start": 122,
+        "text": "Starting from exact formulas for $G_{q,g}$ in terms of the fibres of Euler's function $\\varphi$, we study $G_{q,g}$ as a function of $g$. "
+      },
+      {
+        "end": 481,
+        "id": 3,
+        "start": 260,
+        "text": "The number of $g\\leq x$ with $G_{q,g}>0$ has the same order of magnitude as the number of values of $\\varphi$ up to $x$, so $G_{q,g}=0$ for almost all $g$; nevertheless the mean value of $G_{q,g}$ exists and is positive. "
+      },
+      {
+        "end": 660,
+        "id": 4,
+        "start": 481,
+        "text": "Over nonsquare fields it is $\\mathcal{A}(1+p/(p^2-p+1))$ for $p$ odd and $\\tfrac32\\mathcal{A}$ for $p=2$, where $\\mathcal{A}=\\zeta(2)\\zeta(3)/\\zeta(6)$, with a strong error term. "
+      },
+      {
+        "end": 938,
+        "id": 5,
+        "start": 660,
+        "text": "Over square fields it is $2\\mathcal{A}$ for every $p$, with a second-order term of exact order $(\\log x)^{-2/3}$ for $p$ odd and $(\\log x)^{-17/24}$ for $p=2$; this term is the relative frequency of the classes whose endomorphism algebra over $\\mathbb{F}_q$ is non-commutative. "
+      }
+    ],
+    "inference": "超特異アーベル多様体の数え上げやゼータ関数の特殊値との関連から、p進コホモロジーやL関数の挙動に寄与する可能性がある。",
+    "rationale": "有限体上のアーベル多様体の超特異同種類分布に関する統計的・数論的結果であり、算術幾何学や有限体上のアーベル多様体の研究に深く関わる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "同種類の分布の解析が他のコホモロジー理論やゼータ関数の特殊値予想へ与える影響の大きさ。",
+    "unknowns": [
+      "オイラーのφ関数のファイバーとの厳密な関係性",
+      "非可換な自己準同型環を持つクラスの寄与の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

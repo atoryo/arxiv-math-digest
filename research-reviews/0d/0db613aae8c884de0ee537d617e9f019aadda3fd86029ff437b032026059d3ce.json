@@ -1,7 +1,164 @@
 {
+  "arxiv_id": "2612.35850",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "0db613aae8c884de0ee537d617e9f019aadda3fd86029ff437b032026059d3ce",
+  "comparison_key": "12e2b00136c09f6ae180e9438f0ed6d4c678d9d286a42b0773a49f4d8eb405a5",
+  "data_commit": "8321b63d3194650c217a172afe28938c275addcf",
   "day": "2026-12-29",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-30T03:11:46.249241+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "874777a2a55a81c362c147ca9226fa37f06d14265ad98005a88bd047aeba02ac",
+  "issues": [],
+  "key": "2612.35850v1",
+  "legacy_input_hash": "5d82755fecd6d0bae68772cf3ca7f023caf4c7cac44c66ed5656d6def70e634d",
+  "legacy_key": "987941613249785608cdc39e945ac1e77d8aff0ddfbfba142f71af74240407bc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35850",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T03:11:36.220058+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "Infinitely many supersingular primes for abelian varieties parametrized by Shimura curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5f1190c15be64470a6d206c6ecfd9f51",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.35850",
+    "evidence_spans": [
+      {
+        "end": 211,
+        "id": 1,
+        "start": 0,
+        "text": "We extend our earlier generalization of Elkies' theorem on the infinitude of supersingular primes for certain Kuga-Satake abelian varieties by removing the genus-zero assumption on the underlying Shimura curve. "
+      },
+      {
+        "end": 425,
+        "id": 2,
+        "start": 211,
+        "text": "The key idea is to use Hecke correspondences to construct a rational function whose zeros and poles all lie in the Hecke orbit of a given non-CM point, and to study the intersections of its divisor with CM cycles. "
+      },
+      {
+        "end": 584,
+        "id": 3,
+        "start": 425,
+        "text": "We use our earlier results on the reduction of CM cycles at finite places and refine our analysis of real CM points to remove certain class number assumptions."
+      }
+    ],
+    "inference": "Shimura多様体の還元やCMサイクルの挙動に関する結果であり、p進コホモロジーやガロア表現の文脈とも間接的な繋がりが期待される。",
+    "rationale": "Shimura曲上のアーベル多様体における超特異素数の無限性に関する結果であり、算術幾何学およびアーベル多様体・モジュラー曲線に関連する主要な結果を含んでいる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "p進コホモロジーやガロア表現への直接的な応用が本文でどのように扱われているかによる。",
+    "unknowns": [
+      "CMサイクルの還元結果の具体的な応用範囲",
+      "Hecke対応を用いた構成のほかの数論的対象への一般化"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
