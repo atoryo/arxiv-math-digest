@@ -1,7 +1,148 @@
 {
+  "arxiv_id": "2612.46099",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a379ef8ad75847fc72045fd64e020f4982b86d192eb0c00ea395ff9fe409aaca",
+  "comparison_key": "243e06015c18270128fa361bb856372079808a98145592fad1d2d70fd03311d1",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
   "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T23:00:19.460217+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "063610139e5cdf3113e7cea4aa87a38e2b584e8babe765b32d6fc66e1a8497c4",
+  "issues": [],
+  "key": "2612.46099v1",
+  "legacy_input_hash": "2fee227d65ba247abf75fa3c79174a17acb03e052314a68217e10acbbffc2267",
+  "legacy_key": "bb9d0e4027e7f744d497f22c2f9205c956faff28f98c0fc85a8bfdcf7fe816e4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.46099",
+    "categories": [
+      "math.GR",
+      "math.GT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Discreteness of subgroups of $\\mathrm{SL}_2(\\mathbb{K})$, $\\mathbb{K}$ a non-Archimedean local field",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "69162bc3436e4c82b0b06ee7b0951075",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.46099",
+    "evidence_spans": [
+      {
+        "end": 86,
+        "id": 1,
+        "start": 0,
+        "text": "Let $k$ be a global field and $\\mathbb{K}$ its completion at a non-Archimedean place. "
+      },
+      {
+        "end": 295,
+        "id": 2,
+        "start": 86,
+        "text": "We give an algorithm which decides whether a finitely generated subgroup of $\\mathrm{SL}_2(k)$ is discrete in $\\mathrm{SL}_2(\\mathbb{K})$ and solves the constructive membership problem for discrete subgroups. "
+      },
+      {
+        "end": 638,
+        "id": 4,
+        "start": 390,
+        "text": "For a group in which all torsion is unipotent, we give a Nielsen reduction on the Bruhat-Tits tree which either exhibits a certificate of indiscreteness or expresses the group as a free product of finite elementary abelian groups and a free group. "
+      }
+    ],
+    "inference": "Bruhat-Tits木上の作用や局所体の一般論は数論的幾何学の背景で用いられることがあるが、本論文は群論・幾何学的群論に属する。",
+    "rationale": "非アルキメデス的局所体の定義や大域体からの完備化という用語が現れるが、主体は群論およびアルゴリズム、Bruhat-Tits木上の作用である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "数論的多様体の基本群やp進局所系への具体的な応用の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,0 +1,174 @@
+{
+  "arxiv_id": "2612.46162",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "614ccbe022eabd42ab59b52c3c7da6e46e4bdab97702d87ffd06fdd30b4cbf07",
+  "comparison_key": "89b6a9e49e35cd636458ae654c80f65c2fbd81342348a334e9222ba99a22213f",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
+  "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T23:00:19.460217+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "ee2551b6652be0c4625f50f61769248cac86f12f9f0a55fa716cdba2c20ddb43",
+  "issues": [],
+  "key": "2612.46162v1",
+  "legacy_input_hash": "148ad827d32ddf19b144efbc91c53a817f183016e48dff5c8f059da8b342605e",
+  "legacy_key": "6071f80325574296bebd01be2d2bbb2d4b066abdb6df0f334e93af0ed3bb8fb5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.46162",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "modular forms"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular form",
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Divisibility of Fourier coefficients and the $U_p$-operator on weakly holomorphic modular forms",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "69162bc3436e4c82b0b06ee7b0951075",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        6
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.46162",
+    "evidence_spans": [
+      {
+        "end": 209,
+        "id": 1,
+        "start": 0,
+        "text": "We give a unified approach to partition congruences modulo prime powers by studying the $p$-adic divisibility of the iterates $U_p^bF$ of a weakly holomorphic modular form $F$ with an eta-quotient multiplier. "
+      },
+      {
+        "end": 472,
+        "id": 3,
+        "start": 269,
+        "text": "Under suitable $p$-adic hypotheses on the Fourier expansions of $F$ at the cusps, we prove that $v_p(U_p^bF)$ is a linear function of $b$ up to an eventually periodic error unless some iterate vanishes. "
+      },
+      {
+        "end": 590,
+        "id": 4,
+        "start": 472,
+        "text": "We give an explicit bound, linear in $s$, for the least $b$ such that $v_p(U_p^bF)\\ge s$, whenever such a $b$ exists. "
+      },
+      {
+        "end": 693,
+        "id": 5,
+        "start": 590,
+        "text": "We also obtain a common linear recurrence for the iterates modulo each $p^s$ beyond an explicit depth. "
+      },
+      {
+        "end": 849,
+        "id": 6,
+        "start": 693,
+        "text": "Our proofs are based on a geometric interpretation of Watson's method in terms of two alternating trace operators on spaces of overconvergent modular forms."
+      }
+    ],
+    "inference": "過収束モジュラー形式の理論やp進性質は、p進コホモロジーや数論的幾何学におけるp進Hodge理論の文脈と技法を共有する。",
+    "rationale": "弱正則モジュラー形式のFourier係数とUp作用素のp進的挙動に関する結果であり、過収束モジュラー形式の空間上のtrace作用素という幾何学的解釈を用いている。algebraic number theoryやp-adic cohomology周辺の技法に関連するが、主要対象はモジュラー形式の係数の整除性である。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "具体的なp進コホモロジーとの直接的な関わりの有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
