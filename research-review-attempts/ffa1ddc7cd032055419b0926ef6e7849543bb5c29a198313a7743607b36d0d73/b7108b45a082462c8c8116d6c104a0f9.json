@@ -1,0 +1,133 @@
+{
+  "arxiv_id": "2612.46270",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ffa1ddc7cd032055419b0926ef6e7849543bb5c29a198313a7743607b36d0d73",
+  "comparison_key": "c703c38a27073dee7a8ef1135fa60fbfe11e1f90bdd7c777ac3bd5b644f49fed",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
+  "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T22:59:58.419464+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "cb615425e4e7b8de676b0969866a30f1effca2c9c33ff4e70e5ea34fbfe55d3f",
+  "issues": [],
+  "key": "2612.46270v1",
+  "legacy_input_hash": "5b1943be2db2ac0004f8b9a9928ca9ffec28968839d0a2568c332c30dddcb1eb",
+  "legacy_key": "ccd61a03c5158197d648b0fe246b4e185f7f2422c4affcb809b36d39247a14ed",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.46270",
+    "categories": [
+      "cs.IT",
+      "math.IT",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "elliptic curve",
+            "rational points"
+          ]
+        ],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Covering Radii and Deep Holes of Elliptic Curve Codes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "b7108b45a082462c8c8116d6c104a0f9",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.46270",
+    "evidence_spans": [
+      {
+        "end": 613,
+        "id": 4,
+        "start": 503,
+        "text": "In this paper, we prove that $\\rho(C)=n-k-1$ over every finite field whenever $n\\ge q+3$ and $2\\le k\\le n-3$. "
+      },
+      {
+        "end": 1022,
+        "id": 7,
+        "start": 813,
+        "text": "For $q$ sufficiently large in terms of $\\varepsilon$ and $c$, if $n\\ge(\\frac{1}{2}+\\varepsilon)q$ and $\\lceil c\\ln q\\rceil\\le k\\le n-11$, then $\\rho(C)=n-k-1$ and these families exhaust all deep holes of $C$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "楕円曲線を用いた符号理論（Error-Correcting Codes）に関する結果であり、代数幾何学や数論の他の関心領域とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
