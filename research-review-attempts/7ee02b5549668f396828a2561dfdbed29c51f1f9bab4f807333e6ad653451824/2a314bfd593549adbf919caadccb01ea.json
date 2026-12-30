@@ -1,0 +1,141 @@
+{
+  "arxiv_id": "2612.46117",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "7ee02b5549668f396828a2561dfdbed29c51f1f9bab4f807333e6ad653451824",
+  "comparison_key": "82d26bc552764cc0319208e7e134861668a7d0e092156ab047751ca5cf585750",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
+  "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T23:01:30.178680+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "47f7e76b1d86e6326f7313055cb58a294a03ed8084e032efb3cbdb7ac51b87cc",
+  "issues": [],
+  "key": "2612.46117v1",
+  "legacy_input_hash": "2a7cce35c397350f6763484748a888a7f91107e81f3b1d5cb1f14dbf846f5fd7",
+  "legacy_key": "365954b542df03ed2caa32e55fc958b695a1639efaa9b92a3d05acbca84b7cec",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.46117",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "$q$-series proofs of congruences for sums of powers of parts in partitions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2a314bfd593549adbf919caadccb01ea",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.46117",
+    "evidence_spans": [
+      {
+        "end": 209,
+        "id": 2,
+        "start": 87,
+        "text": "These numbers coincide with the frequency moments recently studied by Bal by means of half-integral weight modular forms. "
+      },
+      {
+        "end": 453,
+        "id": 3,
+        "start": 209,
+        "text": "In this paper, we give $q$-series proofs of the congruences $S_3(7n)\\equiv S_3(7n+5)\\equiv0\\pmod7$, $S_3(11n+6)\\equiv0\\pmod{11}$ and $S_7(11n+6)\\equiv0\\pmod{11}$, and deduce further congruences for $S_r(n)$ with $r$ in suitable residue classes."
+      }
+    ],
+    "inference": "モジュラー形式とq級数論を通じた数論的性質の解析手法としての背景的つながりが想定される。",
+    "rationale": "半整数ウェイトのモジュラー形式への言及があるが、主結果は分割数や和に関するq級数の合同式であり、代数的整数論やモジュラー形式の深部とは直接の接点・応用が明確ではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

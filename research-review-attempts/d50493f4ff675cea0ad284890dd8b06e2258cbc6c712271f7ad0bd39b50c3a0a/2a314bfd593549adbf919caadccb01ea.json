@@ -1,0 +1,136 @@
+{
+  "arxiv_id": "2612.45804",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "d50493f4ff675cea0ad284890dd8b06e2258cbc6c712271f7ad0bd39b50c3a0a",
+  "comparison_key": "e9ff93c6a8018b93006fd5a9761b8416883378a16b8103bc09ae69295121b14f",
+  "data_commit": "2008fee3b6db14ee66d45c7018e47eb7e3fb3f5e",
+  "day": "2026-12-30",
+  "digest_date": "2026-12-31",
+  "evaluated_at": "2026-12-30T23:01:30.178680+00:00",
+  "first_candidate_date": "2026-12-31",
+  "input_hash": "b1650dcda5ab082a1fd767de8320ceb6ec3a021de782c358c60199a741cf4673",
+  "issues": [],
+  "key": "2612.45804v1",
+  "legacy_input_hash": "d5e4c7e9cf3bf7925fb5f0903f02ce4e0a43a13c303423e8e70e9828524afcbb",
+  "legacy_key": "86c4dd9a8b7bce3c8ee82780497797fb084be9324ad5a0c9e749f91d5377d9ee",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.45804",
+    "categories": [
+      "cs.GT",
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T22:58:53.694769+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic variety"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Local multilateral and pseudo Nash equilibrium",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "2a314bfd593549adbf919caadccb01ea",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.45804",
+    "evidence_spans": [
+      {
+        "end": 423,
+        "id": 3,
+        "start": 232,
+        "text": "In this paper we introduce a framework to study different coalition-based totally mixed Nash equilibria by defining corresponding algebraic conditions that give rise to an algebraic variety. "
+      },
+      {
+        "end": 570,
+        "id": 4,
+        "start": 423,
+        "text": "We then introduce coalition-based local TMNE, and also define corresponding algebraic conditions giving rise to different varieties that we study. "
+      },
+      {
+        "end": 836,
+        "id": 5,
+        "start": 570,
+        "text": "In particular, we define k-pseudo TMNE to the set of points such that for each coalition, there is at least one player that cannot benefit from collusion, and proceed by giving examples and computational results for local k-pseudo TMNE in the $2\\times2\\times2$ case."
+      }
+    ],
+    "inference": null,
+    "rationale": "ゲーム理論におけるNash均衡や代数多様体を用いた条件設定を扱っており、登録関心である代数幾何学や数論の主要テーマとは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
