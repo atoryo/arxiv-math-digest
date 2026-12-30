@@ -1,0 +1,136 @@
+{
+  "arxiv_id": "2612.43828",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "bf68678e6a1832e306740243cd4ccb4b4d5008326756bf12617ed3d2c29f0974",
+  "comparison_key": "b13df2f45f00a4b4cd87e9c090024045c35dc848b2ad0b547079f7ef810d33d9",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:01:10.516583+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "75c8cdf4454ee730b3501828bf563b617f108401c266741629cc5db4620ae1a1",
+  "issues": [],
+  "key": "2612.43828v1",
+  "legacy_input_hash": "c94e5a48564b96b8bef015a42bf8c8761478806e615a843562fa3a119dc5bccd",
+  "legacy_key": "f59537391fa527a7844f7b2fa4f2d08e9f03b17915e4bfcd104fd784a6bcf4b5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43828",
+    "categories": [
+      "math.AT",
+      "math.KT",
+      "math.OA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "homological algebra"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.KT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 59,
+    "title": "Relative homology and cohomology of ample groupoids",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "21ad8d24b85443aca6ec739246ba97a4",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.43828",
+    "evidence_spans": [
+      {
+        "end": 342,
+        "id": 1,
+        "start": 0,
+        "text": "We use modules $M$ and homological algebra to define the relative homology $H_*(\\mathcal G,\\mathcal G';M)$ and relative cohomology $H^*(\\mathcal G,\\mathcal G';M)$ for ample groupoids $\\mathcal G, \\mathcal G'$ when $\\mathcal G'$ is a subgroupoid of $\\mathcal G$ with the same unit space, or a quotient of $\\mathcal G$ with special properties. "
+      },
+      {
+        "end": 510,
+        "id": 2,
+        "start": 342,
+        "text": "We prove exact sequences relating $H_*(\\mathcal G,\\mathcal G';M)$ and $H^*(\\mathcal G,\\mathcal G';M)$ to the homology and cohomology of $\\mathcal G$ and $\\mathcal G'$. "
+      },
+      {
+        "end": 744,
+        "id": 3,
+        "start": 510,
+        "text": "For $\\mathcal G'\\subseteq \\mathcal G$ clopen we prove that $H^*(\\mathcal G,\\mathcal G';M)$ is isomorphic to the relative sheaf cohomology $H^*_c(\\mathcal G, \\mathcal G';\\mathcal M)$, defined using cocycles vanishing on $\\mathcal G'$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "アンプル・グループイドの相対ホモロジーとコホモロジーに関する研究であり、数論幾何やコホモロジー理論等の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

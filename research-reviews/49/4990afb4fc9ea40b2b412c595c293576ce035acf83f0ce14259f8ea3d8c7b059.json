@@ -1,7 +1,125 @@
 {
+  "arxiv_id": "2612.44494",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "4990afb4fc9ea40b2b412c595c293576ce035acf83f0ce14259f8ea3d8c7b059",
+  "comparison_key": "cd7f0cedfec02e13af63605e2757579b65bd09f3ad75c061e2184330580d72ae",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:01:10.516583+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "6a4fe584b0181510771143f6dc687adba130565d732beafb2917d174bba00a10",
+  "issues": [],
+  "key": "2612.44494v1",
+  "legacy_input_hash": "4aefe74debb5ae50d5b9408aa2b5bfc8f5536022d1b073710089ca10a87e03f7",
+  "legacy_key": "142356494fe3d51675a3a05c5bdfd5b71f1266f1ae9b5f265b7fc2529ce002bc",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.44494",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 59,
+    "title": "Connected components of spaces of stability conditions on twisted K3 surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "21ad8d24b85443aca6ec739246ba97a4",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.44494",
+    "evidence_spans": [
+      {
+        "end": 206,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that, for any complex projective twisted K3 surface, the autoequivalence group of its derived category acts transitively on the connected components of the space of Bridgeland stability conditions."
+      }
+    ],
+    "inference": null,
+    "rationale": "複素射影的ねじれK3曲面の導来圏におけるブリッジランド安定性条件の連結成分に対する自己同値群の推移的作用を示したものであり、代数幾何学に属するが、p進コホモロジーやモチーフ等の本人の主要関心とは直接の接点が見当たらない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
