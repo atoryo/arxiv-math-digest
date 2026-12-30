@@ -1,0 +1,148 @@
+{
+  "arxiv_id": "2612.43284",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "873128869f95042fc2d1454f8ee888e48722a20003aa7d76e4b88444e7728bc8",
+  "comparison_key": "b3295533c6c6d44f4b5da80bcd99a5f94104a755ffaad2fcd0c1a4f280f52def",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
+  "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:00:00.469814+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "3ddbdb8d0899151e8a04c3cf4a6975a4fb7bd07b86abcc1d67ef67e0570c39a7",
+  "issues": [],
+  "key": "2612.43284v1",
+  "legacy_input_hash": "3a850d138104ff059a3efe41d8c1d8dc12015e2554e7dfc3f0bf85935dd9a387",
+  "legacy_key": "b6d4bf573fb98267eccded55463f0694180b3b5f41b4c854d351de906930e50f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.43284",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Types for reductive $p$-adic groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "82fb63d39b744188a92e6dd6d3a76277",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.43284",
+    "evidence_spans": [
+      {
+        "end": 107,
+        "id": 1,
+        "start": 0,
+        "text": "Let $G$ be the group of rational points of a connected reductive group over a non-archimedean local field. "
+      },
+      {
+        "end": 350,
+        "id": 2,
+        "start": 107,
+        "text": "In this paper, we introduce the notion of cuspidal pairs, and show that compact induction establishes a bijection between conjugacy classes of cuspidal pairs and isomorphism classes of irreducible complex supercuspidal representations of $G$. "
+      },
+      {
+        "end": 494,
+        "id": 3,
+        "start": 350,
+        "text": "We then construct a compact open type for each Bernstein component and a cover that works for every parabolic with the prescribed Levi subgroup."
+      }
+    ],
+    "inference": "p進局所体上の代数群の表現論やGalois表現の文脈において、スーパーカスピダル表現の構造を理解するための基礎的道具を提供する。",
+    "rationale": "局所体上の還元群の表現論と型理論に関する結果であり、p進ホッジ理論やガロア表現の背景に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

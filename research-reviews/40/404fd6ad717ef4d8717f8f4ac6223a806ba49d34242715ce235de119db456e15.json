@@ -1,7 +1,133 @@
 {
+  "arxiv_id": "2612.42799",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "404fd6ad717ef4d8717f8f4ac6223a806ba49d34242715ce235de119db456e15",
+  "comparison_key": "f82e581b32deb62ac65853bb83641d70f47cb585d419c3696292f201ae0a8a54",
+  "data_commit": "a7335e83be61b5f702535d2579eb6c77eb100cd0",
   "day": "2026-12-29",
+  "digest_date": "2026-12-30",
+  "evaluated_at": "2026-12-30T00:00:00.469814+00:00",
+  "first_candidate_date": "2026-12-30",
+  "input_hash": "078b924cc5ecb3a79b59e0a1b9baf332a24ec5b55a2ab25ed5c5d34616688095",
+  "issues": [],
+  "key": "2612.42799v1",
+  "legacy_input_hash": "1256def8d7cfa54d93882a78733ca3d0cad263e7fc9a028b60761e7b397b9579",
+  "legacy_key": "eb22819f7a410a13e210d18bed2dc7e1f14c8354d1c3df5ddaf71897079d4997",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.42799",
+    "categories": [
+      "math.CO",
+      "math.MG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-29T23:57:20.850591+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Tilings of the Plane by Congruent Pentagons",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "82fb63d39b744188a92e6dd6d3a76277",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        10
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.42799",
+    "evidence_spans": [
+      {
+        "end": 120,
+        "id": 1,
+        "start": 0,
+        "text": "We classify all tileable simple pentagons with no angle equal to $\\pi$, allowing reflections and partial side contacts. "
+      },
+      {
+        "end": 272,
+        "id": 2,
+        "start": 120,
+        "text": "Up to similarity and dihedral relabelling, we obtain twenty-five irredundant families, including two new one-parameter families of concave pentagons.\n  "
+      },
+      {
+        "end": 1311,
+        "id": 10,
+        "start": 1213,
+        "text": "We parametrise the moduli spaces and determine the image and fibre dimensions of each period map. "
+      }
+    ],
+    "inference": null,
+    "rationale": "平面充填タイル張りに関する論文であり、登録関心である数論や代数幾何学などの分野とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
