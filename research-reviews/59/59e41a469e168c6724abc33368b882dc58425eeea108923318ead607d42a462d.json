@@ -1,7 +1,162 @@
 {
+  "arxiv_id": "2612.35676",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "59e41a469e168c6724abc33368b882dc58425eeea108923318ead607d42a462d",
+  "comparison_key": "e489c09aa0283fd60b69e42245e81639311a144a5c19558fe7ba675b1db56e87",
+  "data_commit": "8321b63d3194650c217a172afe28938c275addcf",
   "day": "2026-12-29",
+  "digest_date": "2026-12-24",
+  "evaluated_at": "2026-12-30T03:12:02.728679+00:00",
+  "first_candidate_date": "2026-12-24",
+  "input_hash": "1dd780e4813c039c90d7db341e22e414732013c22e6f700bdce4815fd90e98aa",
+  "issues": [],
+  "key": "2612.35676v1",
+  "legacy_input_hash": "66d83672c036b7621e8d44a9687cbd89774eafd44022d56bef223addec044fd1",
+  "legacy_key": "8e9422dcc4eda1d3cf64a0f55dc53fa740682e9e304c47117e671f34217bc0c3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.35676",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-30T03:11:36.220058+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Azumuya algebras on Abelian torsors",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "40e9f209112845da9441d9f0ea409dd4",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.35676",
+    "evidence_spans": [
+      {
+        "end": 240,
+        "id": 1,
+        "start": 0,
+        "text": "In this article we study Grothendieck's question on the surjectivity of the Brauer map $\\mathrm{Br}(X) \\hookrightarrow \\mathrm{Br}'(X)=H^2(X,\\mathbb{G}_m)_{\\mathrm{tors}}$ when $X/S$ is a family of abelian varieties over a base scheme $S$. "
+      },
+      {
+        "end": 604,
+        "id": 4,
+        "start": 498,
+        "text": "In the case when $X/S$ is an abelian scheme, we determine the action of $[n]^*$ on $H^2(X,\\mathbb{G}_m)$. "
+      },
+      {
+        "end": 756,
+        "id": 5,
+        "start": 604,
+        "text": "This is achieved by proving a theorem of the cube for the functor $H^2(-,\\mu_n)$ when $n$ is not necessarily invertible, extending a result of Hoobler. "
+      },
+      {
+        "end": 1132,
+        "id": 7,
+        "start": 942,
+        "text": "Some key ingredients are slicing techniques to neutralize gerbes, the representability of the second higher cohomology sheaf of $\\mu_p$ when $p$ is nilpotent on $S$, and Elkik approximation."
+      }
+    ],
+    "inference": "アーベル多様体上のコホモロジーやH^2の計算、立方体の定理の拡張手法は、算術幾何学や代数幾何学の基盤的な議論に貢献する。",
+    "rationale": "アーベル多様体の家族におけるBrauer写像の全射性や、H^2(X, G_m)に関するHooblerの結果の拡張、立方体の定理の証明などを行っており、算術幾何学およびアーベル多様体に関連する深い結果を扱っている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
