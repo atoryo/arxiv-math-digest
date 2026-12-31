@@ -1,7 +1,144 @@
 {
+  "arxiv_id": "2612.47294",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a86ed79e52a6963c217e7c2dc98d02fb41eaf48517a0d69c9fba45911c28519e",
+  "comparison_key": "31b820e90bd330c6f096f191a8269f8d3da6c159b312aadefc8aa19a42c9d388",
+  "data_commit": "cc3838c3bca3e083e89d7af211dae70267dbf891",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T22:58:56.634738+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "dcef17926b2317c18c1e2a4b87d0e0968189656d8d2a948f1a647bd7ddcf3951",
+  "issues": [],
+  "key": "2612.47294v1",
+  "legacy_input_hash": "39c7323f2cf17a7bc63b23de00e4415de7cdf383e448a43ba9f161544dfcce84",
+  "legacy_key": "21f64591e6b8e02455e77547000ad663824467493b414bbe89c6f2b5ad727271",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.47294",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T22:57:52.363485+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Finiteness of good moduli spaces of graded points",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "b000dfecdda648c18b412dd851873a28",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.47294",
+    "evidence_spans": [
+      {
+        "end": 235,
+        "id": 1,
+        "start": 0,
+        "text": "We give a brief, conceptual proof that, given a quasi-compact algebraic stack $\\mathcal X$ with good moduli space $X$, the good moduli space of every quasi-compact connected component of $\\mathrm{Grad}(\\mathcal X)$ is finite over $X$. "
+      },
+      {
+        "end": 439,
+        "id": 2,
+        "start": 235,
+        "text": "Our main intermediate result states that if a stack $\\mathcal Y$ is a $\\Theta$-action retract onto a stack $\\mathcal Z$ with good moduli space $Z$, then $Z$ is a categorical moduli space for $\\mathcal Y$."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数スタックの準コンパクトな連結成分の良好なモジュライ空間の有限性を示し、Theta作用レトラクトに関する中間結果を得ているが、登録関心領域との具体的な接点は見当たらない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "アルジェブリックスタックのモジュライ理論における応用範囲の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
