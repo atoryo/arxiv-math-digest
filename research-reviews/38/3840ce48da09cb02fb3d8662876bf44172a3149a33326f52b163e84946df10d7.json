@@ -1,7 +1,180 @@
 {
+  "arxiv_id": "2612.48326",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3840ce48da09cb02fb3d8662876bf44172a3149a33326f52b163e84946df10d7",
+  "comparison_key": "0144953a417477710f6c39eb1c6017a24069d83a8c306bbe5b00d99246502544",
+  "data_commit": "c8539bb5edb01fe52c3126cb9a1051ad12338983",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T23:55:40.900147+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "0a92a60c759ecfce7fa6453142ea9f47716fe68702a2db93f361ea5e0228a72c",
+  "issues": [],
+  "key": "2612.48326v1",
+  "legacy_input_hash": "b15e2a595b05dd2eba5cd0f4041ba0a8b954da9e2aa71fe322f8e6e9605e8a91",
+  "legacy_key": "5a3015bf19bd9207245d80d6bd351d1b825ba55f9f3f77f1a5c384abae87dc7e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.48326",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T23:54:20.408161+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "abelian surface"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry",
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "The Parity Conjecture for semistable genus-$2$ Jacobians",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "f0bef9a853144689a9c20285e500555b",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.48326",
+    "evidence_spans": [
+      {
+        "end": 102,
+        "id": 1,
+        "start": 0,
+        "text": "Consider a semistable curve $C$ of genus $2$ over a number field $F$ and let $A$ denote its Jacobian. "
+      },
+      {
+        "end": 273,
+        "id": 2,
+        "start": 102,
+        "text": "Dokchitser and Maistret proved the parity conjecture for $A$ assuming finiteness of the Tate-Shafarevich group and good ordinary reduction of $C$ at all places above $2$. "
+      },
+      {
+        "end": 377,
+        "id": 3,
+        "start": 273,
+        "text": "Reinterpreting one of their local formulas in terms of a Brauer class, we remove the second assumption. "
+      },
+      {
+        "end": 497,
+        "id": 4,
+        "start": 377,
+        "text": "Combined with the recently established finiteness of Tate-Shafarevich groups, this gives the parity conjecture for $A$. "
+      },
+      {
+        "end": 624,
+        "id": 5,
+        "start": 497,
+        "text": "As a corollary, we obtain the parity conjecture for every semistable principally polarized abelian surface over a number field."
+      }
+    ],
+    "inference": "局所公式の解釈の変更とテイト・シャファレヴィッチ群の有限性の組み合わせにより、大域的な算術的予想が解決されている。",
+    "rationale": "数論的体上のアーベル曲面・ヤコビ多様体に関するパリティ予想を証明し、テイト・シャファレヴィッチ群や局所的条件の仮定を外す成果であるため、算術幾何学や代数多様体、L関数に関連する予想への貢献が非常に高い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
