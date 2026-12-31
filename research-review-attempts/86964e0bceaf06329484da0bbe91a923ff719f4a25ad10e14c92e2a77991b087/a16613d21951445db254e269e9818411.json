@@ -1,0 +1,186 @@
+{
+  "arxiv_id": "2612.38008",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "86964e0bceaf06329484da0bbe91a923ff719f4a25ad10e14c92e2a77991b087",
+  "comparison_key": "29781253925f3b3d22dd727454e46836cb87e1340a72ac91c73527addf29e96b",
+  "data_commit": "b30635d6edb0fcb1ac403062d56b55c9d7f8151c",
+  "day": "2026-12-30",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-31T03:11:55.397284+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "514cf58a9450de68968b3c6e5e59ac182d8d43614c23566f321acf7aef893a5a",
+  "issues": [],
+  "key": "2612.38008v1",
+  "legacy_input_hash": "1e86ee49c9c744bbdb59dda835db64c536536602a4f9e183feea6f5695c90e4b",
+  "legacy_key": "48b56a6f52588c2628460c5e9eaa6d1bd3a596da58a8ab269d827e1533f12f45",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.38008",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T03:11:44.628568+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motives"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "p-adic Hodge theory",
+        "location": "title",
+        "points": 85,
+        "terms": [
+          "p adic hodge theoretic"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "p-adic Hodge theory",
+        "location": "abstract",
+        "points": 72,
+        "terms": [
+          "p adic hodge theoretic"
+        ]
+      }
+    ],
+    "fields": [
+      "motives",
+      "p-adic Hodge theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 93,
+    "title": "$p$-adic Hodge-theoretic multiple zeta values",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "a16613d21951445db254e269e9818411",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.38008",
+    "evidence_spans": [
+      {
+        "end": 159,
+        "id": 2,
+        "start": 22,
+        "text": "We construct $p$-adic Hodge-theoretic analogs of multiple zeta values in Fontaine's $p$-adic period ring $\\mathbb{B}_{\\mathrm{cris}}^+$. "
+      },
+      {
+        "end": 675,
+        "id": 4,
+        "start": 349,
+        "text": "We further prove that the $p$-adic Hodge-theoretic version of Grothendieck's period conjecture for mixed Tate motives over $\\mathbb{Z}$ holds if and only if $L_p(n, \\omega^{1-n}) \\neq 0$ for every odd integer $n \\geq 3$, where $L_p$ denotes the Kubota--Leopoldt $p$-adic $L$-function and $\\omega$ the Teichm\\\"uller character. "
+      },
+      {
+        "end": 743,
+        "id": 5,
+        "start": 675,
+        "text": "In particular, the conjecture holds for every odd regular prime $p$."
+      }
+    ],
+    "inference": "p進Hodge理論、p進コホモロジー、及び特殊値予想を結ぶ具体的な架け橋となっている。",
+    "rationale": "Fontaineのp進周期環内でのp進Hodge理論的多重zeta値の構築と、混合Tateモティーフに対するGrothendieck周期予想のp進版とKubota--Leopoldt p進L関数の非零性との同値性を証明しているため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "main"
+      },
+      {
+        "interest": "motives",
+        "role": "main"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "main"
+      },
+      {
+        "interest": "p-adic cohomology",
+        "role": "supporting"
+      },
+      {
+        "interest": "motivic L-functions",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
