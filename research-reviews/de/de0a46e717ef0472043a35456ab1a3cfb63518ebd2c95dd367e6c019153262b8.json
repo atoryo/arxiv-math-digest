@@ -1,7 +1,102 @@
 {
+  "arxiv_id": "2612.48462",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "de0a46e717ef0472043a35456ab1a3cfb63518ebd2c95dd367e6c019153262b8",
+  "comparison_key": "5bac499c5be7091eaf409b7917b45311efd218b7c7ea3b3a40c352a6ee42bf34",
+  "data_commit": "cc3838c3bca3e083e89d7af211dae70267dbf891",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T22:59:20.536549+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "1fd237e86f165035718b943fdb034cd3f10cba89f49c66d660f99578bdb79bdf",
+  "issues": [
+    {
+      "characters": 259,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.48462v1",
+  "legacy_input_hash": "9eeb6ec26ccf68a8643b8ec9f7b46110038f2c4e0a2fde35d3dd2dcb8a5369f1",
+  "legacy_key": "aca8170e129ce05ff4e984b00adf45bdf829fc4bf47ba5105873763213d2bf07",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.48462",
+    "categories": [
+      "math.AG",
+      "math.AP",
+      "math.CV",
+      "math.DG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T22:57:52.363485+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "algebraic varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic variety"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Harmonic functions on affine algebraic varieties: logarithmic growth and positive functions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "65affb0a93744930b3f1c4ae8b30f73c",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
