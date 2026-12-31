@@ -1,7 +1,142 @@
 {
+  "arxiv_id": "2612.47831",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "a5323b5a7aeffa3ca9e435479ce414d9f03ac1009262bc51c367cb13a3ee11cd",
+  "comparison_key": "707bcbe623331cc874f4bb32eb18a3a2d45e5fa4c99c195539b9eec79b84d8c9",
+  "data_commit": "c8539bb5edb01fe52c3126cb9a1051ad12338983",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T23:54:55.299171+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "74844f5cc33f2d942c8e644ea2d2efc359f776a6562900151934a9adb42030ea",
+  "issues": [],
+  "key": "2612.47831v1",
+  "legacy_input_hash": "f4f375dc8c312bee23ea8f98e06b919c1c9154d83d92a39c0fa77c9da8d861aa",
+  "legacy_key": "8ed72d06f293528f2eed4c7e30549e0656c749b0e958434745363fcdeb7b310b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.47831",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T23:54:20.408161+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Nonvanishing of the Family of $\\Gamma_1(q)$-Automorphic $L$-functions at $s=1/2$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "dc83cf77d07b44a695f237d36ebf6201",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.47831",
+    "evidence_spans": [
+      {
+        "end": 228,
+        "id": 1,
+        "start": 0,
+        "text": "We show that at least $\\frac{1}{2}$ of the $L$-functions associated to the basis of holomorphic modular forms of fixed weight $k$ with respect to $\\Gamma_1(q)$ do not vanish at the central value, as $q\\to\\infty$ through primes. "
+      },
+      {
+        "end": 319,
+        "id": 2,
+        "start": 228,
+        "text": "This improves previous best known proportion of $\\frac{1}{3}$ from the work of Djankovi\\'c."
+      }
+    ],
+    "inference": "L関数の特殊値やモジュラー形式の文脈から、数論的測度や算術幾何におけるL関数の研究と接続する可能性がある。",
+    "rationale": "モジュラー形式に関連するL関数の中心値の非消失割合についての結果であり、代数的数論やL関数の専門分野に直接関連する。具体的な割合の改善を示している。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

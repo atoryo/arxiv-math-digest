@@ -1,7 +1,151 @@
 {
+  "arxiv_id": "2612.48012",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "d5e715dc3424c9749ef4b306687979690721c65a34fe62b00ca888657ce9028c",
+  "comparison_key": "fe3539b1093c555a302db435453648ad9146f1d06fa99adc6da68b4e28b1290f",
+  "data_commit": "c8539bb5edb01fe52c3126cb9a1051ad12338983",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T23:54:55.299171+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "32210a489c95f05aa739c1239ee4077cf2f889d29c270417545c826fc3fbc8b1",
+  "issues": [],
+  "key": "2612.48012v1",
+  "legacy_input_hash": "f66b9fa6b59593051edb8d486c683f07ea042609ec9d217a8af168190fa1f78c",
+  "legacy_key": "40e290b5de53dc7e86697bfaadde9246115b0fe546c6a2cca17c553d78a02ce2",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.48012",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T23:54:20.408161+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "On least primitive roots and narrow ideal classes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "dc83cf77d07b44a695f237d36ebf6201",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        6
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.48012",
+    "evidence_spans": [
+      {
+        "end": 369,
+        "id": 2,
+        "start": 100,
+        "text": "Assuming GRH for Dedekind zeta functions, we prove that \\[\n  \\log\\frac{\\#\\{p\\le x:G(p)>y\\}}{\\#\\{p\\le x:g(p)>y\\}}\n  \\sim\\kappa\\,\\frac{y}{(\\log y)^3},\\qquad \\kappa=0.97069\\ldots, \\] uniformly as $x,y\\to\\infty$ with $y/\\log y\\le c_*\\log x$ for sufficiently small $c_*>0$. "
+      },
+      {
+        "end": 660,
+        "id": 5,
+        "start": 517,
+        "text": "Over a number field the leading terms for norms of totally positive primitive roots differ precisely when the narrow class number exceeds one. "
+      },
+      {
+        "end": 760,
+        "id": 6,
+        "start": 660,
+        "text": "We also prove the mean value conjectures of Elliott and Murata for $p$ and their analogues for $2p$."
+      }
+    ],
+    "inference": "代数的数論や数体のイデアル類群の性質に関する議論が中心であり、算術幾何への直接的応用は限定的だが背景として共鳴する。",
+    "rationale": "原始根や狭義イデアル類、デデキント・ゼータ関数のGRH下での挙動、Elliott-Murataの平均値予想の証明について論じており、代数的数論の深い結果を含んでいる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
