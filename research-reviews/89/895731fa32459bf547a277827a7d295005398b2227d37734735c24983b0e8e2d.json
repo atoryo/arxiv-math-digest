@@ -1,7 +1,164 @@
 {
+  "arxiv_id": "2612.48352",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "895731fa32459bf547a277827a7d295005398b2227d37734735c24983b0e8e2d",
+  "comparison_key": "f37bd5d277c0517cf372880637da2587ad8265870fc6bbff1245d2aa09b49e91",
+  "data_commit": "cc3838c3bca3e083e89d7af211dae70267dbf891",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T22:58:31.337736+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "389b29646a5b1acddded005776c886684eb64468e3699e93114233327ea13177",
+  "issues": [],
+  "key": "2612.48352v1",
+  "legacy_input_hash": "55b198d5f0bd6dcbf248f28ef82711cbcab4911a2ea4ce1b53591004ca90b25b",
+  "legacy_key": "57ed40ff751288beb167d8515a6c0680db411fe8164f1bdb859296bd0ab683db",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.48352",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T22:57:52.363485+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [
+          [
+            "special values",
+            "l functions"
+          ]
+        ],
+        "field": "special value conjectures",
+        "location": "abstract",
+        "points": 76,
+        "terms": []
+      }
+    ],
+    "fields": [
+      "special value conjectures"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 76
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 80,
+    "title": "Rankin-Cohen brackets and linear relations in the Kohnen plus space",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "e995de13922e4a2198c0f0ae7ae90818",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.48352",
+    "evidence_spans": [
+      {
+        "end": 146,
+        "id": 1,
+        "start": 0,
+        "text": "We extend the Rankin-Cohen bracket identities of Choie-Kohnen-Zhang from level $4$ to level $4M$, where $M$ is an arbitrary odd positive integer. "
+      },
+      {
+        "end": 360,
+        "id": 2,
+        "start": 146,
+        "text": "We evaluate the Petersson inner product of a cusp form in the Kohnen plus space of level $4M$ with a Rankin-Cohen bracket involving the classical theta series and an integral-weight Poincar\\'e series of level $M$. "
+      },
+      {
+        "end": 487,
+        "id": 3,
+        "start": 360,
+        "text": "As a consequence, we express a weighted sum of Rankin-Cohen brackets in terms of an orthogonal basis of the Kohnen plus space. "
+      },
+      {
+        "end": 787,
+        "id": 5,
+        "start": 570,
+        "text": "We illustrate our results in weight $13/2$ and level $12$, where we determine the oldform contribution explicitly and evaluate certain infinite sums of Fourier coefficients in terms of special values of $L$-functions."
+      }
+    ],
+    "inference": "L関数の特殊値の評価が現れるため特殊値予想等の背景に関連しうるが、主張自体はモジュラー形式の恒等式に留まる。",
+    "rationale": "モジュラー形式のレベル4Mにおけるランキン・コーエン括弧とKohnenプラス空間の関係を扱い、L関数の特殊値との結びつきを示す。代数的数論のモジュラー形式の範囲に副次的に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "得られたL関数の特殊値公式がBSD予想等の特殊値予想の文脈に応用できるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
