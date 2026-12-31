@@ -1,7 +1,163 @@
 {
+  "arxiv_id": "2612.48935",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "f307486aa3bf0853d8f111dd150c46de601e1527dcfdb525cc0c683c727477da",
+  "comparison_key": "e60d411ffb809d394506cf28fc1da80686c506283ef9117b77b67225b3862fcf",
+  "data_commit": "c8539bb5edb01fe52c3126cb9a1051ad12338983",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T23:56:27.685116+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "72cf1a1cefc17709bf38a2753cd70cca42eaa05e6a10ce8cb6b52a8a90394ae0",
+  "issues": [],
+  "key": "2612.48935v1",
+  "legacy_input_hash": "e2900ab6b26b8a0fe4caf49c1a296515db7280501d22a604d4f1d4a864ffd73c",
+  "legacy_key": "989471c2d94d69234a96bb17051e96a44e98ecfe4bc79a1bbbdccf1846fba580",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.48935",
+    "categories": [
+      "math.GR",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T23:54:20.408161+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "On the $p$-adic cofiltration of special orthogonal groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "12daf2a0280c42afb2754194f938bee5",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        8
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.48935",
+    "evidence_spans": [
+      {
+        "end": 271,
+        "id": 1,
+        "start": 0,
+        "text": "Given a non-degenerate ternary quadratic form $q$ over $\\mathbb{Q}$, we show that the denominators of the matrices of the special orthogonal group $\\mathrm{SO}(q,\\mathbb{Q})$ are bounded at a prime $p$ if and only if the corresponding quaternion algebra ramifies at $p$. "
+      },
+      {
+        "end": 660,
+        "id": 3,
+        "start": 444,
+        "text": "The images of these reductions form an inverse system whose limit is the compact group $\\mathrm{SO}(q,\\mathbb{Q}_p)$, in which $\\mathrm{SO}(q,\\mathbb{Q})$ is dense; these results extend to an arbitrary number field. "
+      },
+      {
+        "end": 984,
+        "id": 5,
+        "start": 755,
+        "text": "For the standard form and $p=2$, we study in depth the finite groups obtained by the reductions: we compute their orders, we determine the lower central series, the exponent and the nilpotency class of their Sylow $2$-subgroups. "
+      },
+      {
+        "end": 1074,
+        "id": 6,
+        "start": 984,
+        "text": "This proves open conjectures on the 2-adic cofiltration of $\\mathrm{SO}_{3}(\\mathbb{Q})$. "
+      },
+      {
+        "end": 1310,
+        "id": 8,
+        "start": 1137,
+        "text": "Finally, we provide a closed form, as $p$-adic series, for the logarithms of some matrices of $\\mathrm{SO}(q,\\mathbb{Q})$ which allows us to approximate them by truncations."
+      }
+    ],
+    "inference": "p進還元やコンパクト群としてのSO(q, Q_p)の記述は、p進的性質の理解に寄与しうる。",
+    "rationale": "特殊直交群のp進数係数や還元、p進級数への言及があるが、コホモロジー理論やガロア表現そのものを主たる対象としては扱っていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
