@@ -1,7 +1,156 @@
 {
+  "arxiv_id": "2612.48707",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "5a76c4ef0f4e0c8f84771979fcd42dd813c06129c8a3d00a9190869e38bb8b24",
+  "comparison_key": "65119abe945b72061ed6024f514e9193d67062fb8f84262a9468c7922fe54b32",
+  "data_commit": "c8539bb5edb01fe52c3126cb9a1051ad12338983",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T23:57:09.909612+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "99cf3e44c5bba2ade5dcd65204ba3c5f2d7eabf4ab0e2f37ec92fa7ed69f0f67",
+  "issues": [],
+  "key": "2612.48707v1",
+  "legacy_input_hash": "c330c531cea4bd685cd5f0e17e267dde59e448025ae57823f658202aa4f43d96",
+  "legacy_key": "fd5abf7eafa6e32308e9c52e143697dd6958772b5096dd15b59912eb19554d5a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.48707",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T23:54:20.408161+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Construction of supercuspidal representations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5d257b39cc884de2b9eb9cf8b6a33a83",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        10,
+        17
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        17
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        17
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        9,
+        17
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.48707",
+    "evidence_spans": [
+      {
+        "end": 106,
+        "id": 1,
+        "start": 0,
+        "text": "Let $G$ be the group of rational points of a connected reductive group over a nonarchimedean local field. "
+      },
+      {
+        "end": 226,
+        "id": 2,
+        "start": 106,
+        "text": "We construct supercuspidal representations of $G$ by a method that also gives types for arbitrary Bernstein components. "
+      },
+      {
+        "end": 824,
+        "id": 9,
+        "start": 731,
+        "text": "If the center is compact, these pairs themselves induce the supercuspidal representations.\n  "
+      },
+      {
+        "end": 987,
+        "id": 10,
+        "start": 824,
+        "text": "We determine exactly which irreducible representations of the pro-unipotent radical of a parahoric admit a supercuspidal completion and construct all completions. "
+      },
+      {
+        "end": 1875,
+        "id": 17,
+        "start": 1655,
+        "text": "We recover each space from a character and identify the refined inducing pair with Yu's pair for generic cuspidal data in odd residue characteristic and with the extended maximal simple type for the general linear group."
+      }
+    ],
+    "inference": "局所体上の表現論として代数的整数論の枠組みと間接的に関連する。",
+    "rationale": "非アルキメデス的局所体の簡約代数群の表現論、超尖端表現の構成やYuのペアとの関係を扱っており、代数的整数論や局所体上の表現論に関連するが、コホモロジー理論やモティーフとは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
