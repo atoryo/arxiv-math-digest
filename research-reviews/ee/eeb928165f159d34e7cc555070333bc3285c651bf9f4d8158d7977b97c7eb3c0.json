@@ -1,7 +1,90 @@
 {
+  "arxiv_id": "2612.39525",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "eeb928165f159d34e7cc555070333bc3285c651bf9f4d8158d7977b97c7eb3c0",
+  "comparison_key": "fafa1be6050fc1bce36842b4eda51709117860bfc046675be5c1e0f208e50858",
+  "data_commit": "b30635d6edb0fcb1ac403062d56b55c9d7f8151c",
   "day": "2026-12-30",
+  "digest_date": "2026-12-25",
+  "evaluated_at": "2026-12-31T03:12:29.656268+00:00",
+  "first_candidate_date": "2026-12-25",
+  "input_hash": "7f5be45384168f6da38db0d76ab22808d82fc3305c85b149632ba4ee1ab6e005",
+  "issues": [],
+  "key": "2612.39525v1",
+  "legacy_input_hash": "e639fb6b86d5edba623b2f0a00d7914017999f9bd05a2b95048328bedd068c47",
+  "legacy_key": "02046f55291228f7582e08766442fef34a90f6709544dd8fa08ee4e692917c13",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39525",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T03:11:44.628568+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Del Pezzo surfaces of degree 1 over finite fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "http_503",
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "a1afb9a89124477b933d3b018569fabd",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "system_error",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
