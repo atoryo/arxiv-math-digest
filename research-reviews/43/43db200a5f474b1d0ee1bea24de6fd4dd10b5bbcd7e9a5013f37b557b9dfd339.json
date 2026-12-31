@@ -1,7 +1,150 @@
 {
+  "arxiv_id": "2612.48116",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "43db200a5f474b1d0ee1bea24de6fd4dd10b5bbcd7e9a5013f37b557b9dfd339",
+  "comparison_key": "ed9e65e0c2e1d3593b9500ddfffd01068d57f7356b5626f7949868db798c1824",
+  "data_commit": "c8539bb5edb01fe52c3126cb9a1051ad12338983",
   "day": "2026-12-31",
+  "digest_date": "2027-01-01",
+  "evaluated_at": "2026-12-31T23:55:17.912145+00:00",
+  "first_candidate_date": "2027-01-01",
+  "input_hash": "ed04a68b9fd07797761f47ed737a5786f5c6ba90dcef4b58e2031bdca0cea6dc",
+  "issues": [],
+  "key": "2612.48116v1",
+  "legacy_input_hash": "ac5832f26fbfbdbf1809bc079f8d16e50395f8da04e38fd9434c1f49d215f52c",
+  "legacy_key": "9fd617103c96cf84d088844b77d825530fd59bde2f9afc6d5876914f30ed544b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.48116",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2026-12-31T23:54:20.408161+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "New cases of the unramified Fontaine-Mazur conjecture in dimension three",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "057aadaca45a4d62b2402f949f0b3b3a",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.48116",
+    "evidence_spans": [
+      {
+        "end": 178,
+        "id": 1,
+        "start": 0,
+        "text": "We prove new cases of the unramified Fontaine-Mazur conjecture in dimensions two and three without assuming that $\\rho$ is odd or that $\\bar{\\rho}$ is geometrically irreducible. "
+      },
+      {
+        "end": 622,
+        "id": 2,
+        "start": 178,
+        "text": "More precisely, our result in dimension three asserts that if $\\rho:G_{\\mathbb{Q},\\{2,\\infty\\}}\\to \\mathrm{GL}_3(F)$ is a continuous group homomorphism where $G_{\\mathbb{Q},\\{2,\\infty\\}}$ is the Galois group of a maximal extension over $\\mathbb{Q}$ unramified at all finite places $v\\neq 2$ of $\\mathbb{Q}$, and $F$ is a local field with a finite residue field of cardinality $q\\equiv 3\\mod 2^3$, then the image of $\\rho$ is a finite $2$-group."
+      }
+    ],
+    "inference": "ガロア表現の性質やp進Hodge理論的手法が背後で関与している可能性があるが、Abstractからはその詳細が明示されていない。",
+    "rationale": "Fontaine-Mazur予想の未分岐の場合をガロア表現の文脈で扱っており、ガロア表現や数論的幾何学の関心と関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "p進Hodge理論やコホモロジー的比較定理が具体的な証明の道具としてどのように使われているかによって関連性が高まる。",
+    "unknowns": [
+      "証明に用いられる保型形式やp進ガロア表現の具体的な構成手法"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
