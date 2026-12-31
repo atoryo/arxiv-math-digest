@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2602.07817",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Adaptive mesh refinement (AMR) is widely used to efficiently resolve localized features in time-dependent partial differential equations (PDEs) by selectively refining and coarsening the mesh. However, in long-horizon simulations, repeated intergrid interpolations can introduce systematic drift in conserved quantities, especially for variational discretizations with continuous basis functions. While interpolation from parent-to-child during refinement in continuous Galerkin (CG) discretizations is naturally conservative, the standard injection-based child-to-parent coarsening interpolation is generally not.\n  We propose a simple, scalable field-conserving coarsening operator for parallel, octree-based AMR. The method enforces discrete global conservation during coarsening by first computing field conserving coarse-element values at quadrature points and then recovering coarse nodal degrees of freedom via an $L^2$ projection (mass-matrix solve), which simultaneously controls the $L_2$ error. We evaluate the approach on mass-conserving phase-field models, including the Cahn--Hilliard and Cahn--Hilliard--Navier--Stokes systems, and compare against injection in terms of conservation error, solution quality, and computational cost.",
+        "abstract_url": "https://arxiv.org/abs/2602.07817v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace",
+        "arxiv_id": "2602.07817",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math-ph",
+          "math.MP",
+          "physics.comp-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2602.07817v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Kumar Saurabh, Makrand A. Khanwale, Masado Ishii, Hari Sundar, Baskar Ganapathysubramanian",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Field conserving intergrid transfer for continuous Galerkin discretizations on massively parallel adaptive octree meshes",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

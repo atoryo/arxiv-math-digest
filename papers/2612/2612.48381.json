@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.48381",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Motivated by the question of effective context length in large language models (LLMs), we introduce temporal information to measure how far back in time observations of a stationary source remain informative about the present. For a regular stationary process $\\{X_t\\}$, we define $T(d)=H(X_t)-H(X_t\\mid X_{-\\infty}^{t-d})=I(X_t;X_{-\\infty}^{t-d})$, the information about $X_t$ contained in the entire past up to time $t-d$. As $d$ increases, $T(d)$ decreases from $T(1)$, the predictive information of the entire past, to $T(\\infty)=0$. We characterize the decay of $T(d)$ across source classes. For finite-order Markov and hidden Markov sources, $T(d)$ decays geometrically at twice the decay exponent of the subdominant eigenvalue. For $\\psi$-mixing sources, it is bounded by the square of the mixing coefficient. Under long memory, $T(d)\\sim c\\,d^{-\\alpha}$. We give closed-form expressions for the effective delay $d_\\epsilon=\\min\\{d:T(d)\\le\\epsilon\\}$ for each class. It grows logarithmically in $1/\\epsilon$ for sources with geometric decay and as $\\epsilon^{-1/\\alpha}$ for long-memory sources. For samples of length $n$, the detectable range grows as $\\log n$ for short memory and as $n^{1/\\alpha}$ for long memory. On natural-language text, we show that estimates of $T(d)$ decay to a predictable estimation floor. Using a small autoregressive transformer with a masked gap, we find that the full-past estimate of $T(d)$ exceeds the two-point mutual information $I(X_t;X_{t-d})$ at short delays. The detectable range scales with sample size as predicted. A source with known $T(d)$ also provides a calibrated test signal for sequence models. The memory transfer function $\\mathcal H(d)=\\widehat T(d)/T(d)$ is the ratio of the temporal information used by the model at delay $d$ to that available from the source. On a noisy-echo source, it distinguishes self-attention, a linear state-space model, and an LSTM.",
+        "abstract_url": "https://arxiv.org/abs/2612.48381v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.48381",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.48381v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Wojciech Szpankowski, Ugo Vaccaro",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Temporal Information",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

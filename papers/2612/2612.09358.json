@@ -2,7 +2,7 @@
   "arxiv_id": "2612.09358",
   "first_seen_at": "2026-12-08T09:51:00.673172+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-09T04:02:09.334906+00:00",
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -47,6 +47,48 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The least squares estimator (LSE) and its regularized counterparts have been widely used across statistics and modern machine learning. The $L_2$ convergence theory of LSEs has been well developed. Recently, in several safety-critical application areas of machine learning, there has been a pressing need to assess the performance of estimators beyond the usual $L_2$ loss. In particular, sup-norm convergence has attracted renewed attention, given its close connection to robustness under input perturbations and the uniform estimation guarantee required by downstream tasks. However, much of the existing sup-norm theory relies on explicit representations of LSEs, which are typically unavailable in modern nonparametric settings such as neural network regression. What common mechanism underlies the sup-norm convergence of general nonparametric LSEs remains largely unclear.\n  In this paper, we study the convergence of nonparametric LSEs via a local perturbation method. Inspired by a recent work of Schmidt-Hieber and Zamolodtchikov (2024), we generalize this perturbation argument substantially to general working model classes and establish a basic inequality for regularized LSEs under potential model misspecification. By constructing suitable local perturbations, we derive sup-norm convergence bounds for Lipschitz LSEs in all dimensions and show an optimality transition phenomenon. For polynomial sieve LSEs, we reveal the statistical role of regularization in restoring their sup-norm optimality. We further uncover a nuanced interplay between overparameterization and regularization in ReLU network LSEs. In particular, we identify and explain an interesting phenomenon called the \\emph{blessing of overparameterization}, whereby increasing the network size can improve the sup-norm convergence rate in certain case even when the smaller network can represent the true regression function exactly.",
+        "abstract_url": "https://arxiv.org/abs/2612.09358v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.09358",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "cs.LG",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.09358v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Jingfu Peng",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sup-norm convergence rates of nonparametric least squares estimators via local perturbations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

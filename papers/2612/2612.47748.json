@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.47748",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose a syndrome-conditioned framework for the calibration of priors used in the decoding of error syndromes for quantum low-density parity-check (qLDPC) codes to increase both accuracy and speed. The method exploits a spacetime graph neural network (GNN) to adjust circuit error-mechanism probabilities on a per-shot basis. The framework may also extend to non-Clifford syndrome-extraction circuits admitting compatible spacetime representations. For three representative bivariate bicycle (BB) codes, including the Gross code, we train a 30-block GNN at one physical error rate and evaluate it without retraining across seven different error rates. Using identical decoding shots, GNN calibration of priors reduces the logical error rate (LER) per round for belief propagation (BP) in all combinations of code--rate settings, with a mean relative reduction of $71.7\\%$. For BP with ordered-statistics decoding (BP-OSD), calibration achieves a mean reduction of $48.8\\%$ across all settings with nonzero baseline LER. Both variants record zero logical failures over one million shots in the remaining setting. Accounting for the generation and delivery of priors, calibration reduces mean end-to-end latency in 19 of 21 settings for each decoder, yielding geometric mean speedups of $3.10\\times$ for BP and $3.68\\times$ for BP-OSD. Notably, calibrated BP outperforms original-prior BP-OSD in both accuracy and latency in 10 of 21 settings. Under a decoding deadline of 20\\,ms, calibration also increases the fraction of shots decoded correctly from $42.84\\%$ to $98.29\\%$ for Relay-BP and from $0.96\\%$ to $99.70\\%$ for Tesseract. These results demonstrate that the calibration of priors improves BP decoding accuracy and efficiency, reduces reliance on OSD post-processing, and enhances decoding performance under stringent time constraints.",
+        "abstract_url": "https://arxiv.org/abs/2612.47748v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.47748",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT",
+          "quant-ph"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47748v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Xiangjun Mi, Huiyang Zhou, Frank Mueller",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Neural Calibration of Priors for Circuit-Level Quantum LDPC Decoding",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

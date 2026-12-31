@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.48647",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive control (MPC) reaches a verified goal and how much more execution can cost than the best certified plan under the same action budget and execution rules. Methods We use a fuzzy representation of the measured state and an estimate of the closed-loop sensitivity to correct the MPC parameters for a selected action. We bound the number of attempts while allowing each attempt to start where the preceding one ended. At each decision, the planner preserves a feasible continuation within a decreasing budget. Results Under explicit conditions on correction, verification and planning time, the task finishes in finite time. We bound the excess cost in terms of action-cost errors, errors in the value of a continuation, and search error. A decision-error bound strictly below the smallest positive action-value gap guarantees a reference-optimal action. Across three deterministic simulation studies, the controller with correction completed all 1,237 missions, compared with 158 for MPC alone. In manufacturing, accounting for correction changed the preferred order in 45 of 121 settings. Conclusions A planner can certify completion despite model mismatch. Reliable cost comparisons also require estimates of the effort spent correcting each action.",
+        "abstract_url": "https://arxiv.org/abs/2612.48647v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.48647",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.RO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.48647v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Vyacheslav Kungurtsev",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

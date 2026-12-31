@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.48663",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Many metrics report the share of questions on which a model's success probability $p$ exceeds a threshold; for two possible answers, the limiting accuracy of majority voting is the case $p>1/2$. We determine how accurately such metrics can be estimated from $Q$ questions with $n$ answers each. In the worst case, deciding question by question resolves $p$ to order $n^{-1/2}$. Pooling questions improves this worst-case resolution to order $(n\\log(eQ))^{-1/2}$, but never beyond order $1/n$. If, for every $t$, at most a fraction of order $t^\\beta$ of questions lies within $t$ of the threshold, the minimax error has order $\\max\\{Q^{-1/2},\\varepsilon^\\beta\\}$, where $\\varepsilon$ is the pooled resolution. This holds for all $n$, $Q$ and $\\beta>0$ and closes the gaps left by Zhang and Amini (arXiv:2610.21363) for majority voting. Under such conditions at its breakpoints, the same resolution, with another power, governs the mean of a fixed piecewise polynomial in $p$. One estimator attains the rate without knowing $\\beta$. For majority voting, we give confidence intervals valid for every distribution of $p$. On public question pools with four answers per question, an estimator designed for the worst case beats counting majorities in $12$ of $17$ groups of pools, both for a smoothed distribution of $p$ and with recorded majorities as the truth.",
+        "abstract_url": "https://arxiv.org/abs/2612.48663v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.48663",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.48663v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Wencong Lin, Ruiqi He, Pengchen Liang, Jianguo Chen",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Estimating Majority-Vote Accuracy and Other Threshold Metrics from Few Answers: Minimax Rates",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

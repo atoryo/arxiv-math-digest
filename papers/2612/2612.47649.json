@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.47649",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A Newton iteration can satisfy a stringent residual tolerance at a root whose sign differs from that of the desired solution. For the multilinear system F(x) = A x^{m-1} - b = 0, weighting row i by e^{x_i} yields the shifted Jacobian J(x) + diag(F(x)) after row scaling. This exponentially weighted (EW) matrix is invertible at the origin for m >= 3 and b > 0, yet a positive start can still converge to a negative solution. For a semi-symmetric strong M-tensor with positive solution 1, EW converges from all sufficiently small positive starts to -1 for odd m and to +1 for m = 4, and this sign selection persists under small perturbations of b. Along an invariant line, a specific target magnitude makes the second linear system inconsistent. In two sparse families with nonuniform solutions and dimensions up to 512, all 432 EW runs at orders three and five passed the residual test near the negative solution. In dense order-three tests, unconstrained trust-region and Levenberg-Marquardt iterations reached mixed-sign endpoints from small positive starts. Comparisons with a nonnegative diagonal shift and a positive homotopy separate the effects of sign, scale and initialization on root selection. When the 640 Newton and EW runs of two dense studies were repeated, 37 classifications changed; all 37 lie on paths where the predicted rounding error reached the size of the iterate.",
+        "abstract_url": "https://arxiv.org/abs/2612.47649v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.47649",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47649v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Parisa Tayerani, Mahmood Mousavi",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On the sign and scale of diagonal shifts in Newton's method for multilinear systems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

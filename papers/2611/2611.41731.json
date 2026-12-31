@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2611.41731",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We show that a single parameter-free adaptive method can match the optimal oracle complexity of algorithms that know the smoothness and growth of the objective at every accuracy level. We characterize this complexity through the cumulative cost of acceleration across successive objective levels. For regular classes of unconstrained convex problems, we derive matching upper and lower bounds, with the lower bound applying even to randomized methods supplied with both profiles. Our analysis identifies regimes in which acceleration persists despite the simultaneous disappearance of upper and lower curvature at the solution. We attain these guarantees with ELENCHUS, a restart-free accelerated proximal method for composite convex minimization that requires neither the optimal value nor a prescribed accuracy. {ELENCHUS adapts the stepsize by backtracking at a fixed extrapolated point, using only one gradient evaluation per iteration. It adapts momentum by combining the current proximal cut with an affine lower bound accumulated over previous iterations, choosing the aggregation weight in closed form.} On consistent quartic regression, ELENCHUS achieves linear convergence with deterministically optimal dependence on the conditioning of the design. Under local smoothness and quadratic growth, it automatically recovers accelerated linear convergence. It also achieves optimal rates across the full range of H\\\"older smoothness without additional logarithmic factors.",
+        "abstract_url": "https://arxiv.org/abs/2611.41731v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.41731",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.41731v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Ilya Kuruzov, Alexander Vyguzov, Ivan Dorofeev, Alexander Gasnikov",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Universal Restart-Free Proximal Acceleration with Upper and Lower Curvature Adaptation",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

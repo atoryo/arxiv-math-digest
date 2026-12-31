@@ -2,7 +2,7 @@
   "arxiv_id": "2612.44504",
   "first_seen_at": "2026-12-29T10:59:42.315531+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-30T04:01:52.004162+00:00",
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -41,6 +41,46 @@
         "title": "The Storage Cost of a Delayed Index in Gaussian Sign Detection",
         "updated_at": null,
         "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A recorder observes a signal of amplitude $a$ and unknown sign along one of $n$ known unit directions in standard Gaussian noise. With the active index known, one bit achieves the optimal sign error probability $Q(a)$, the standard normal upper tail. We determine the minimum fixed message length when only the decoder receives the index. For orthogonal directions, error at most $p=Q(a)^\\eta$ per index and sign (fixed $1/2<\\eta<1$) requires $\\max\\{K_\\eta nQ(t),\\log_2\\log_2 n\\}$ bits to first order as $a,n\\to\\infty$ at arbitrary relative rates, where $t=a-Q^{-1}(p)$. We derive $K_\\eta$ explicitly and locate the regime transition. The first term accounts for preserving signs of projections near magnitude $t$, while the second arises because any two indices must yield opposite decoded signs for some message. As $nQ(t)\\to\\infty$, these costs add to first order if a discretized optimal accuracy allocation (including exact sign recovery for the largest-magnitude projections) must hold for all index and sign patterns of prescribed group sizes. In each state, however, the true signed projection falls within $O(1/a)$ of $t$ with probability $O(p)$. Reserving exact sign coverage for the retained extreme projections while allowing the remaining requirements to fail near $t$ with conditional probability vanishing uniformly across states adds only $o(p)$ error, so one code attains the larger cost. With bounded Gram operator norm, directions within acute angle $O(1/a)$ can share a sign. In the first term, $n$ is then replaced by an effective count whose logarithm is the R\\'enyi capacity of an auxiliary Gaussian channel that also reveals the local group. Averaging errors equally over states replaces this capacity with Sibson mutual information at the uniform input, both of R\\'enyi order $1/(1-\\sqrt{\\eta})$.",
+        "abstract_url": "https://arxiv.org/abs/2612.44504v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.44504",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.44504v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Wei Su, Xueqiao Wang",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Storage Cost of a Delayed Index in Gaussian Sign Detection",
+        "updated_at": null,
+        "version": 2
       },
       "metadata_status": "pending",
       "summary_status": "pending"

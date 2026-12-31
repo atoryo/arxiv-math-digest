@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.49000",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider time-harmonic scattering of a guided mode at a two-dimensional junction connecting two semi-infinite waveguides with Dirichlet walls. The problem is reduced to the bounded junction by exact Dirichlet-to-Neumann (DtN) operators on the ports and recast as a direct boundary integral equation, whose unknown Cauchy data are represented by a Boundary Integral Neural Network (BINN) trained on the residual of the collocated equation. Our goal is to optimize the shape of the junction such that the transmitted energy is maximal. The walls are parametrized by Non-Uniform Rational B-Spline (NURBS) curves with $C^1$ coupling to the guides, and we propose a BINN-based shape optimization: a trust-region method with a BINN that receives the shape parameters and the wave number as additional inputs and serves as a differentiable surrogate of the transmission, followed near the optimum by a trust-region quasi-Newton method with shape gradients from a forward and an adjoint BINN. The first phase explores the design space non-locally, the second refines the design locally with the accuracy of a BINN trained for a single shape. In numerical studies, the BINN accurately reproduces boundary element solutions, including those of strongly reflecting junctions. For a sharp S-bend, the optimization with a broadband objective and a bending-energy penalty yields a smooth junction that transmits almost all of the incident energy over the design band and coincides with the design of an adjoint-based optimization with a boundary element method.",
+        "abstract_url": "https://arxiv.org/abs/2612.49000v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49000",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49000v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Mehdi Elasmi, Tim Laufer, Nilo Schwencke, Willy D\\\"orfler",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Shape optimization of waveguide junctions with Boundary Integral Neural Networks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

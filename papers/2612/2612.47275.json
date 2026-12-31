@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.47275",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Extreme learning machines (ELMs) reduce the training of a physics-informed network for a linear differential problem to a single linear least-squares problem. The resulting matrix is dense and ill-conditioned, hence difficult to solve: a dense factorization costs the cube of the number of features, and iterative solvers stall. In this work, we show that multiplying the neurons by the functions of a flat-top partition of unity, called gates, makes the feature matrix sparse, and that its blocks naturally supply the preconditioners. Moreover, on uniform cells, in any dimension and for any activation, every block of the Gram matrices of the features and of their derivatives is a power of the cell size times one of finitely many reference blocks, which in one dimension form a block-Toeplitz matrix. We further analyse preconditioners built from local singular value decompositions. We show that plateau blocks bound the spectrum from below; block Jacobi bounds it from above and makes the preconditioned normal equations banded, so that they are solved directly at linear cost; an additive Schwarz method on overlapping patches of gates has a condition-number bound that is computed once from reference configurations and holds for every number of cells. Gating does not systematically improve accuracy; what it provides is a better structure and a natural preconditioner to accelerate the computations.",
+        "abstract_url": "https://arxiv.org/abs/2612.47275v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.47275",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47275v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Davide Elia De Falco, Francesco Calabr\\`o, Victorita Dolean",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Sparse by design: block preconditioners for gated extreme learning machines",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.49052",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We consider a status update system consisting of a source, a sampler, a monitor, and an energy harvesting battery at the sampler. The capacity of the battery is $1$ unit of energy and the energy arrivals follow an independent and identically distributed (i.i.d.) Bernoulli process with parameter $p$. The sampler aims to sample fresh update packets from the source and transmit them to the monitor. The communication channel between the sampler and the monitor is error-prone, with the probability of successful transmission being $q$. Each update packet consists of $\\ell$ sub-packets, where $\\ell\\geq2$. At time slot $t$, the sampler can transmit only one sub-packet. The transmitter employs a rateless coding scheme, under which the monitor successfully decodes an update packet after receiving $\\ell$ coded sub-packets of that packet. Transmission of a sub-packet requires $1$ unit of energy. When there is no update packet available to transmit, the sampler has to decide whether to sample a fresh update packet or stay idle. When there is an update packet available for transmission and the battery has energy, the sampler has to decide whether to stay idle, transmit another sub-packet of the available packet, or drop that packet, sample a fresh packet and transmit its first sub-packet. We formulate this problem as a Markov decision process (MDP), and identify several structural properties of an optimal policy. We establish the existence of an optimal stationary policy and derive a lower bound of $\\frac{\\ell+0.11}{pq}$ on the optimal average age of the monitor. We propose a low-complexity policy with a threshold on the age of the monitor and a threshold on the age of the packet, and characterize its average age. With an appropriate choice of thresholds, the policy achieves an approximation factor of at most $\\frac{3\\ell-1}{2(\\ell+0.11)}$.",
+        "abstract_url": "https://arxiv.org/abs/2612.49052v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49052",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.NI",
+          "cs.SY",
+          "eess.SY",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49052v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Subhankar Banerjee, Sennur Ulukus",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Information Freshness With Energy Harvesting and Rateless Coding",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

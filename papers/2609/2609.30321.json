@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2609.30321",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Adaptive arm selection changes the data a bandit algorithm collects, but need not change their limiting spectrum. We study Gaussian bandit designs whose dimension and sample size grow proportionally. A quantitative coupling theorem compares any causal selection rule with an independent Gaussian design. When the logarithm of the pool size is sublinear in the dimension, the empirical spectral distribution converges to the Marchenko-Pastur law uniformly over policies, and the comparison extends to candidate laws with a dimension-free transportation inequality and to dependent pools. Hence posterior uncertainty and information acquisition in Gaussian Bayesian bandits have policy-independent first-order limits. Selection still leaves directional traces. For linear-score selection we obtain the exact law of the selected arm. Two-arm selection gives an exactly Wishart Gram matrix, so its largest eigenvalue has Tracy-Widom fluctuations under every such policy, whereas a fixed selection direction produces an explicit eigenvalue and eigenvector transition governed by the second moment of a Gaussian maximum. In a fixed finite-dimensional subspace, outliers depend on the directions only through their occupation matrix, and persist for learned directions that settle. Thompson sampling and greedy selection, whose directions keep moving, provably create an outlier. We identify their occupation spectrum and a feedback term that, in simulations, lifts the outlier further; the covariates alone then reveal the direction of the unknown parameter. Centering removes every upper outlier but creates one below the bulk, even for two arms. For arbitrary policies, the largest singular value exceeds its independent-design value by at most $(2n\\log K/d)^{1/2}$ in expectation. Exponentially large pools change the bulk limit, and largest-norm selection attains the rate, so both conditions are sharp.",
+        "abstract_url": "https://arxiv.org/abs/2609.30321v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2609.30321",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.PR",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2609.30321v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Sudarshan Manikantan (Abstract Math Institute), Abhishek Bhattacharjee (Abstract Math Institute)",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive Random Matrices in Gaussian Bandits: Spectral Universality and Selection-Induced Outliers",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

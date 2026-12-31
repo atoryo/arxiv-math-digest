@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.49097",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We construct numerical boundary flux functions for the two-dimensional shallow water equations with a variable bottom topography that provably bound the boundary contribution to the total energy, which is the mathematical entropy, by external data in every flow regime. In the spirit of Roe, the fluxes are built from characteristic variables and the signs of the flux Jacobian eigenvalues. Here, however, the characteristic variables are nonlinear and derived from an energy analysis of the full nonlinear equations. This analysis yields a one-parameter family of boundary matrices, and the free parameter is fixed by requiring congruence to the diagonal matrix of eigenvalues. The bottom topography then enters the characteristic variables through the total water height and a solution dependent scaling. We derive explicit fluxes for subcritical and supercritical inflow and outflow that are consistent, reduce to known versions in the absence of a bottom topography, and can be used in any discretization that weakly imposes boundary conditions through a numerical flux. In numerical experiments with a high-order discontinuous Galerkin spectral element method, the fluxes remain stable on curved boundaries and in long-time simulations for which standard boundary treatments can crash, as well as when a moving shoreline crosses an open boundary. We also show that the bound restricts the reference level of the bottom topography, e.g., when heights are measured from the mean sea level, and give a simple remedy.",
+        "abstract_url": "https://arxiv.org/abs/2612.49097v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49097",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49097v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Andrew R. Winters",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Provably stable open boundaries for shallow water flows over variable bathymetry",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.47481",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Discrete prolate spheroidal sequences (DPSSs) are an efficient basis for wavenumber-bandlimited MIMO channels. A recent channel estimator based on prolate spheroidal wave functions (PSWF-CE) uses their concentration eigenvalues only to truncate the basis, which discards the information carried by weakly concentrated modes and leaves an error floor at high SNR. This paper proposes AG-PSWF-CE, an adaptive greedyBayesian estimator for far-field uniform linear arrays (ULAs) in which the eigenvalues serve three purposes. They form a Slepian prior on the complete DPSS basis, they guide a sequential pilot allocation by the marginal reduction of the posterior meansquare error, and they motivate core-to-boundary probes that estimate the unknown spatial bandwidth while measuring the dominant modes. On 12x12 ULAs, blind AG-PSWF-CE lowers the normalized mean-square error (NMSE) of the published PSWF-CE code by 3.7 to 18.3 dB at 0 to 30 dB SNR (3.0 to 17.0 dB when both use the same bandwidth likelihood) in 39% of its runtime. With known bandwidth it comes within 0.7 dB of a genie-aided reference. A factorial ablation and nonadaptive controls identify the prior and the pilot design, rather than the bandwidth estimate, as the main sources of the gain. On 3GPP clustered delay line channels the gain is about 1 to 4 dB for line-of-sight and narrow-spread profiles and vanishes for wide-spread non-line-of-sight profiles. Eigenvalue-informed pilot design is therefore best suited to spatially concentrated far-field channels.",
+        "abstract_url": "https://arxiv.org/abs/2612.47481v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.47481",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47481v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Xuan-Quy Dao, Ngoc-Bich Le",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Adaptive Greedy-Bayesian PSWF Channel Estimation for Far-Field Wavenumber-Bandlimited MIMO Channels",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.48641",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In dynamic assignment problems, modifying an existing solution can be costly. Even a single conflict may require extensive reassignment. We study the minimum-recourse graph packing problem. We seek to make two graphs on the same vertex set edge-disjoint by moving as few vertices as possible while keeping a prescribed subset of vertices fixed. We show that the decision version is NP-complete even for instances that admit a packing. We establish a sharp degree condition under which the minimum recourse is at most twice the minimum number of free vertices needed to cover all common edges. A single conflict can force arbitrarily many vertices to move. We develop an exact algorithm and a local search heuristic. The exact algorithm exploits fixed vertex restrictions to decompose the problem into independent subproblems under a common recourse budget. The heuristic searches for short cyclic exchanges that eliminate conflicts without introducing new ones and verifies each repair by updating only the affected adjacency lists. Extensive experiments on large graphs from three public collections are complemented by targeted tests on synthetic instances. Decomposition roughly halves the median running time on instances built from independent copies. Cycle search is particularly effective at high packing loads. On SuiteSparse, the heuristic achieves a median speedup of $2.26\\times$ over a baseline combining safe transpositions, cycle search and tabu search, increasing to $3.66\\times$ at high packing loads. At least $95.5\\%$ of the first repairs found by the heuristic are provably optimal. For interacting conflicts, our selection rule favors exchanges that reuse previously moved vertices and eliminate more conflicts. Compared with a fixed vertex order, it more than doubles the number of instances solved to optimality and reduces the average optimality gap by approximately $65\\%$.",
+        "abstract_url": "https://arxiv.org/abs/2612.48641v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.48641",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.48641v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Manting Guo, Peiru Kuang, Yan Wang",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Untangling graph packings with minimum recourse",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

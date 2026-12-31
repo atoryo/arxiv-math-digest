@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2611.30100",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We prove that the silver stepsize schedules are optimal up to constant factors for gradient descent with predetermined stepsizes. Our lower bounds for a fixed number of steps hold for the best iterate and allow arbitrary real stepsizes. Let $p=\\log_2(1+\\sqrt{2})\\approx 1.2716$. We prove that $\\sup_{f,x_\\star,x_0}\\min_{0\\le i\\le n}\\frac{2(f(x_i)-f(x_\\star))}{L\\|x_0-x_\\star\\|^2}\\ge c n^{-p}$ for every schedule of length $n$, where $c>0$ is an absolute constant and the supremum is over convex $L$-smooth functions $f$, minimizers $x_\\star$ and starting points $x_0\\ne x_\\star$. We show that $n\\ge c\\kappa^{1/p}\\log(1/\\varepsilon)$ is necessary to guarantee $\\min_{0\\le i\\le n}\\|x_i-x_\\star\\|^2\\le\\varepsilon\\|x_0-x_\\star\\|^2$ for all $L$-smooth, $L/\\kappa$-strongly convex functions and all starting points whenever $\\kappa\\ge2$ and $0<\\varepsilon\\le1/2$. We derive both lower bounds from a sharp upper bound on the expected number of stepsizes above a given threshold up to a random index. To prove this upper bound we construct a trajectory as an orthogonal sum of five one-dimensional sequences, one for each of five partitions of an interval of steps. For smooth convex functions we extend a known sharp anytime lower bound for the last iterate from nonnegative to arbitrary real stepsizes by showing that every infinite schedule satisfies $\\sup_{f,x_\\star,x_0}\\frac{2(f(x_n)-f(x_\\star))}{L\\|x_0-x_\\star\\|^2}\\ge c n^{-2p/(1+p)}$ for infinitely many $n$.",
+        "abstract_url": "https://arxiv.org/abs/2611.30100v3",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.30100",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.30100v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Yechan Jeong, Youngjoon Hong",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Silver rate is sharp for gradient descent",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

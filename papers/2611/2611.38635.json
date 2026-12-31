@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2611.38635",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For convex splitting schemes of gradient flows, we ask whether the iteration count at a prescribed residual tolerance remains bounded under mesh refinement when earlier steps are solved inexactly. We propose a secant-based alternating direction method of multipliers (SecADMM) combining a maximal convexity-preserving quadratic transfer, a safeguarded secant update and prediction from accepted fields. In exact arithmetic with exact subproblem solves, tracking the moving fixed point yields a mesh-uniform geometric bound for the projected gradient of the original objective in the discrete \\(L^2\\) norm without assuming convergence of the splitting parameters. For the unforced stabilized second-order scheme with backward Euler startup and the prescribed initialization, the logarithmic iteration bound has constants independent of the mesh and the number of time steps. At fixed time step size \\(\\tau\\), it holds for every absolute tolerance \\(0<\\delta_j<1\\) in two molecular beam epitaxy models and the phase field crystal equation. For sufficiently small normalized tolerances, it holds at fixed \\(\\tau\\) for the film models and uniformly in \\(0<\\tau\\le\\tau_0\\) for the crystal model. In six two-dimensional simulations of 100 time steps, SecADMM reduced iteration counts by 71.0--82.9\\% and median solve times by 70.2--88.1\\% relative to ADMM. Compared with preconditioned steepest descent, the reductions were 23.1--45.3\\% and 23.2--50.8\\%, respectively.",
+        "abstract_url": "https://arxiv.org/abs/2611.38635v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace",
+        "arxiv_id": "2611.38635",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.38635v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Peng Jiang, Tiao Lu",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Mesh-Uniform Linear Convergence of a Secant-Based ADMM for Convex Splitting Schemes of Gradient Flows",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

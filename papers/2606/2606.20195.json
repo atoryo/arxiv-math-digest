@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2606.20195",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Randomized sketching replaces large matrices with smaller surrogates that preserve geometry for downstream numerical linear algebra. Sparse sketches promise faster formation than dense projections, but irregular GPU atomic updates become costly when each input row contributes to several output rows, as in SparseStack. On NVIDIA H200 with four nonzeros per column, complete cuSPARSE FP16 formation is slower than FP32. Our kernel pairs FP32 inputs and signed products with packed, result-discarding FP16 atomic accumulation, halving sketch storage and 32-bit update count. On H200, it forms complete sketches up to $1.91\\times$ faster than FP32 scatter and up to $1.58\\times$ faster than cuSPARSE FP32, while leading all tested four-nonzero sketch sizes on L40S and A100.\n  Under stated independence and range assumptions, random signs cancel round-to-nearest conversion-error cross terms in expectation, giving expected squared Frobenius conversion error no greater than ideal stochastic rounding. For repeated FP16 accumulation, we derive a state-space recurrence for sign-averaged mean-square error capturing inter-step correlations, plus a localization bound for identity-plus-tail inputs. On GH200, predicted Gaussian accumulation errors match measured medians within $0.8\\%$ over depths $256$--$4096$, an ordered stress test confirms $7.4\\times$ cross-term amplification and $63\\times$ order sensitivity, and identity-plus-tail norms lie within $2.3\\%$ of prediction across 60 trials.\n  On two $2{,}097{,}152$-by-$1024$ H200 least-squares systems at sketch dimension twice the width, the pipeline runs $1.44$--$1.47\\times$ faster than FP32 scatter with median paired residual increases below $0.4\\%$, while low-noise floors, right rotations, weak singular directions, and rescaling delineate FP16 limits.",
+        "abstract_url": "https://arxiv.org/abs/2606.20195v3",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2606.20195",
+        "authors": null,
+        "categories": [
+          "cs.PF",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2606.20195v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Aryaman Jeendgar, Cl\\'ement Flint, Hartwig Anzt",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "On the Robustness of Sparse Randomized Sketching to FP16 Rounding on GPUs",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

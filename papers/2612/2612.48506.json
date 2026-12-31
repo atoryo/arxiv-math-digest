@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.48506",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a dual-space Langevin sampling method for linear inverse problems with strongly convex, possibly nonsmooth regularizers. We exploit the differentiability of the convex conjugate to construct a dual posterior of Gibbs form relative to a Gaussian reference measure without smoothing the regularizer. A recovery map derived from convex duality induces the corresponding primal distribution. We prove that both measures are well defined and locally Lipschitz in the data with respect to the Hellinger distance. For finite-dimensional data, we introduce the Dual Unadjusted Langevin Algorithm (DULA), which generates a Markov chain in the data space. The recovery map sends the dual posterior mode to the unique Tikhonov minimizer. We derive second-moment bounds and nonasymptotic Wasserstein sampling error estimates for the dual and primal iterates. For fixed data dimension, under a source condition and suitable choices of parameters and burn-in, the laws of the primal iterates converge to the point mass at the regularizer-minimizing solution at rate $O(\\sqrt{\\delta})$ in $2$-Wasserstein distance as the noise bound $\\delta\\to0$. The sample averages have mean-square error $O(\\delta)$. Numerical experiments in seismic travel-time tomography and computed tomography illustrate the effectiveness of DULA in recovering sparse and piecewise constant structures.",
+        "abstract_url": "https://arxiv.org/abs/2612.48506v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.48506",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.48506v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Chaofeng Dong, Qinian Jin, Wei Wang, Yuxin Xia",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Dual-Space Langevin Sampling Framework for Linear Inverse Problems with Nonsmooth Regularization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

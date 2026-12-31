@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.47479",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Given a collection of shapes that share similar features but with subtle geometric variations, establishing consistent correspondence across the collection is challenging. Existing registration methods typically rely on pairwise alignment, treating shapes independently, overlooking the intrinsic relationships within the collection. Moreover, by restricting correspondences to existing sampled points, they may miss more accurate correspondences lying between sample. In this paper, we introduce Iteratively Reweighted Shape Registration via Horizontal Random Walks (IRSR), a framework that shifts the registration problem from individual shapes to the geometry of the shape space as a whole. Building on Horizontal Diffusion Maps (HDM), IRSR exploits a joint spectral representation that captures both within-shape geometry and cross-shape relationships. Through an iterative projection and weighted pull-back procedure, the method generates new sampling points on each shape while simultaneously refining the learned shape-space geometry. This establishes a feedback mechanism in which improved registration leads to a refined representation of the shape space, which, in turn, guides subsequent registration. On the theoretical side, we study the spectral convergence of HDM and establish perturbation bounds for its spectral representation. We characterize how geometric and sampling perturbations affect the learned shape-space coordinates, providing a mathematical foundation for the iterative registration framework. We first demonstrate the method on a synthetic model - a manifold of ellipses with varying eccentricities, equal perimeters, and different levels of sampling perturbations. Later, we apply IRSR to a collection of anatomical surfaces motivated by questions in evolutionary anthropology.",
+        "abstract_url": "https://arxiv.org/abs/2612.47479v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.47479",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.LG",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47479v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Shira Faigenbaum-Golovin, Alex Winn, Doug Boyer, Ingrid Daubechies",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Propagate Till You Make It: Fine Shape Registration via Horizontal Random Walks in Shape Space",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

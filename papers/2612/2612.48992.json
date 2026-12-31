@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.48992",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In the bottleneck assignment problem (BAP), the goal is to find a perfect matching of a weighted bipartite graph that minimizes the weight of its heaviest edge. The BAP arises in many applications, including assigning robots to spatially distributed tasks to minimize the longest travel time and assigning computing tasks to edge devices to minimize the largest energy expenditure. In such settings, distributed message-passing algorithms, such as belief propagation (BP), are attractive because they rely only on local computation and communication. An existing BP algorithm for the BAP provably finds the optimal matching on complete bipartite graphs, provided this matching is unique. We propose a simpler message-passing algorithm, motivated by a fixed-point property of this BP algorithm. Although the two algorithms are closely related at their fixed points, their message trajectories differ in general, and the computation-tree analysis used for the original algorithm does not apply directly. Instead, we threshold the real-valued messages at the optimal bottleneck value and show that the resulting Boolean variables evolve according to a monotone Boolean system. This reduction is used only for analysis and does not require the nodes to know the optimal bottleneck value. Under the same uniqueness assumption, we show that, on an $n\\times n$ bipartite graph, not necessarily complete, the proposed algorithm recovers the optimal matching within $n$ synchronous iterations. Using the same Boolean framework, we further establish correctness under the totally asynchronous model of Bertsekas and Tsitsiklis, allowing arbitrary update times, stale information, communication delays, and out-of-order message delivery under the standard total-asynchronism assumptions.",
+        "abstract_url": "https://arxiv.org/abs/2612.48992v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "new",
+        "arxiv_id": "2612.48992",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "cs.DS",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.48992v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Stavros Mitrolaris, Sennur Ulukus, Aggelos Bletsas",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Simple Message Passing for Bottleneck Assignment: Synchronous and Asynchronous Guarantees via a Boolean Reduction",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

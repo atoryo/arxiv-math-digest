@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2507.08849",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Machine Learning models are increasingly used to detect anomalies in complex systems. In this work, we take a step further: we aim to identify the optimal control strategy that restores the system to a safe state with minimal disruption. We frame this challenge as a counterfactual problem, in which the safe state is defined by the physical consequences of the action, and not by an anomaly label: given the observed (possibly degraded) condition of the component, which trajectory of power caps keeps its predicted temperature below a protection limit while changing the power production of the turbine as little as possible? To solve it, we embed a monotone XGBoost model of the transformer temperature in a multi-period mixed-integer program, anchored to the current condition of the component and protected by safety margins computed by conformal prediction. The model is solved again every hour with the new measurements. Thanks to the close collaboration with a leading energy company, we have been able to test our methodology on an offshore transformer that was curtailed to a flat power cap for a full year after a fault. A closed-loop counterfactual re-run of that year shows that our approach recovers 98% of the energy lost to the flat cap, while exceeding the protection limit in 1 hour instead of 14.",
+        "abstract_url": "https://arxiv.org/abs/2507.08849v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2507.08849",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.LG",
+          "cs.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2507.08849v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Martina Fischetti, Roshell Haaker, Emilio Carrizosa, Juan Miguel Morales",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Counterfactual optimization for fault mitigation in offshore wind turbines",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

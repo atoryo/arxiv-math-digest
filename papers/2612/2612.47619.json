@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.47619",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Pretrained generative models are often deployed under constraints that were absent from their training, such as new obstacles in the workspace of a robot. Retraining the model for each new constraint is costly, and impossible when only its samples are available, while projecting infeasible samples onto the constraint set collapses their mass onto its boundary. We develop an optimization framework for transport maps that correct the samples and leave the model unchanged. The framework minimizes the displacement of the samples over a parametrized family of maps, subject to a chance constraint on the transported distribution and a hard constraint at every point of a designated set of inputs, with an entropy term that keeps the map from collapsing mass. It covers neural networks, nonconvex constraints, and maps that tear between separated targets, since we only require the map to be Lipschitz on each of finitely many cells. To solve the problem, we propose a proximal majorize--minimize method that finds stationary points at the rate $O(1/k)$, and a global solution of a convex upper bound when the constraints are convex and the maps are linear in their parameters and strongly monotone. We also give explicit margins under which constraints imposed at finitely many points and samples hold on the whole designated set and, with high probability, under the original distribution. In experiments, the map corrects the plans of a pretrained robotic policy, and on a planar problem with a nonconvex target, tearing lowers the displacement by a factor of about five.",
+        "abstract_url": "https://arxiv.org/abs/2612.47619v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.47619",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47619v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Irina Wang, Jieh-Sheng Hsu, Yunqin Zhu, Yao Xie",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning Constrained Transport Maps for Generative Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

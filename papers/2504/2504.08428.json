@@ -1,0 +1,55 @@
+{
+  "arxiv_id": "2504.08428",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A general standardization framework for weighted ranking correlation coefficients is developed, with Monte Carlo sampling and polynomial regression used to estimate the distributional parameters required for the transformation. A fundamental problem in statistics is measuring the correlation between two rankings of a set of items. Kendall's $\\tau$ and Spearman's $\\rho$ are well established correlation coefficients whose symmetric structure guarantees zero expected value between two rankings randomly chosen with uniform probability. In many modern applications, however, greater importance is assigned to top-ranked items, motivating weighted variants of these coefficients. Many common weighting schemes, in particular those in which the weights depend on the positions in both rankings, break the symmetry of the original formulations; the expected value under independence is then non-zero, so that zero no longer serves as a reference value for the absence of association. We propose a general standardization function $g(\\cdot)$ that transforms a ranking correlation coefficient $\\Gamma$ into a standardized form $g(\\Gamma)$ with zero expected value when the two rankings are independent and one of them is uniformly distributed over all complete rankings without ties. The transformation preserves the domain $[-1,1]$, satisfies the boundary conditions, is continuous and increasing, and reduces to the identity for coefficients that already satisfy the zero-expected-value property. The construction of $g(x)$ depends on three distributional parameters of $\\Gamma$: its mean, variance, and left variance; since their exact calculation becomes infeasible for large ranking lengths $n$, we develop accurate numerical estimates based on Monte Carlo sampling combined with polynomial regression to capture their dependence on $n$.",
+        "abstract_url": "https://arxiv.org/abs/2504.08428v3",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2504.08428",
+        "authors": [
+          "Pierangelo Lombardo"
+        ],
+        "categories": [
+          "stat.ME",
+          "cond-mat.stat-mech",
+          "cs.LG",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2504.08428v3",
+        "primary_category": "stat.ME",
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Pierangelo Lombardo",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": "2025-04-11T10:37:19Z",
+        "title": "Standardization of Weighted Ranking Correlation Coefficients",
+        "updated_at": "2026-12-30T08:46:43Z",
+        "version": 3
+      },
+      "metadata_status": "complete",
+      "summary_status": "pending"
+    }
+  }
+}

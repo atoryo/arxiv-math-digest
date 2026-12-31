@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2608.30121",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We develop a variational-Markov construction of detailed-balance master-equation discretizations for Fokker-Planck equations directly from their energy-dissipation laws. Rather than discretizing the differential operator directly, we construct a master equation by identifying the forward and backward jump rates between neighboring grid points. On each edge, the discrete energy-dissipation law determines the net flux, while detailed balance fixes the rate ratio. Together, these two conditions determine an exact edge coefficient, which is approximated through local reconstruction from neighboring grid-point values. A reconstruction based on a logarithmic mean recovers the classical Scharfetter-Gummel/Wang-Peskin-Elston rates, while alternative reconstructions yield other reversible schemes. The resulting semi-discrete systems conserve mass, preserve nonnegativity, satisfy detailed balance, and dissipate a discrete free energy. The construction extends naturally to state-dependent and degenerate mobilities, nonlocal interaction energies, and higher-dimensional problems. The corresponding implicit and semi-implicit fully discrete schemes are linear, mass-conservative, positivity-preserving, and energy-stable. A time-step restriction in the energy-stability analysis is needed only for nonlocal interactions whose kernel is not negative semidefinite. For the linear problem with a smooth potential, we establish optimal-order error estimates of $O(\\Delta t+h^2)$. Numerical experiments confirm the expected spatial convergence rates and demonstrate equilibrium accuracy, positivity preservation, and free-energy decay in examples involving smooth and discontinuous potentials, saturation, nonlocal interactions, and two-dimensional problems.",
+        "abstract_url": "https://arxiv.org/abs/2608.30121v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace",
+        "arxiv_id": "2608.30121",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2608.30121v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Satish Chandran, Yiwei Wang",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Structure-Preserving Detailed-Balance Master-Equation Discretizations for Fokker--Planck Equations",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

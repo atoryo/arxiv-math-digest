@@ -2,7 +2,7 @@
   "arxiv_id": "2612.26328",
   "first_seen_at": "2026-12-17T06:25:00.484974+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-18T04:27:54.433222+00:00",
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -45,6 +45,46 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Each node of a directed cycle draws a private random label, reads the labels of its two neighbors and chooses one of two colors. We determine the minimum expected fraction of monochromatic edges over all common measurable rules. For every cycle of length at least four it is $p_*=\\frac{1}{4}-\\frac{u_T(1-u_T)^2}{16}=0.2411583850844628\\ldots$, where $r$ is the positive root of $r^3+3r=1$ and $u_T$ is the smallest positive root of $(4-6r^2)u^3-9u^2+6u-1=0$. An explicit recursive rule attains the bound. To prove optimality, we allow a payment for an omitted interval of labels. Among maximizers with the same total length and the same gap between the two cuts, we choose one with the shortest retained interval. After reflection and rescaling, the unchanged part of the rule competes in the same enlarged problem. This comparison recovers the parameters of the recursion. The proof is written for a human reader, and its numerical comparisons, some with small margins, can be confirmed in exact rational arithmetic. An existing Lean formalization establishes the theorem by a different argument.",
+        "abstract_url": "https://arxiv.org/abs/2612.26328v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.26328",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.26328v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Paris Moschovakos",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The exact optimum for 2-coloring cycles in one round",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

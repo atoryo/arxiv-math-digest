@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.48590",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The OR-Library contains thirty instances of the 0-1 Multidimensional Knapsack Problem with 30 constraints and 250 variables. Seven of them were solved in 2010; the other twenty-three had been open since 1998. We prove all thirty optimal, twenty-three of them for the first time. A proof takes from four minutes to 34 hours of 64-core servers and a few hundred megabytes of memory; twenty-eight proofs ran on one server, and the two longest were divided between two. Our solver, PRS (parallel resolution search), runs many copies of the resolution search of Chv\\'atal (1997) in parallel. Its main ingredient, which we call split-and-keep-half, lets a busy worker give away half of its region and keep every clause it has learned. The core oracle was also brought in line with current branch-and-bound practice, which is where most of the speed-up over our earlier solver comes from. Every optimal value equals the best value heuristics had already found without being able to prove it. On the same machines a state-of-the-art mixed-integer programming solver is slower on the proofs it completes, needs orders of magnitude more memory, and fails on seven instances. An ablation study measures what each ingredient contributes. In particular, on six 100-variable instances, resolution search does not make a proof shorter when the optimal solution is given, but it makes the solver several times faster than branch and bound alone when the optimal solution has to be found on the way. The optimal solutions are publicly available.",
+        "abstract_url": "https://arxiv.org/abs/2612.48590v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.48590",
+        "authors": null,
+        "categories": [
+          "cs.DM",
+          "cs.DC",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.48590v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Sylvain Boussier, Michel Vasquez, Eric SanJuan",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Closing the OR-Library instances of the 0-1 Multidimensional Knapsack Problem with 30 constraints and 250 variables by parallel resolution search",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

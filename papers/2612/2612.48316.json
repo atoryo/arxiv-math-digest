@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.48316",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Take K trees and all their nodes. One can fit the values of all nodes together, by a single ridge regression, or fit each tree on its own and average the K predictions. The trees, the nodes, the weights and the data are the same. Only the fit differs. Averaging shrinks, so a fair comparison must let the average be rescaled. We compare the joint refit with the average h after any affine correction A+Bh. Penalties, weights, A and B are fixed before the draw. Trees are grown independently of the data, inputs and splits are uniform, and errors are averaged over the trees. When the signal is the sum of two linear effects and their product, an interaction, the mean squared error of A+Bh is at least of order n^(-a*), up to logarithms. This holds for all positive penalties, possibly different between trees, all convex weights and any number of trees. The exponent a* falls with the dimension, from 0.551 for d=2 to 0.172 for d=10. When K is a multiple of d and at least (n+1)^(2/3), the joint refit with a suitable penalty has mean squared error at most of order n^(-2/3), up to logarithms, in every fixed dimension. So no such correction gives the average the rate of the joint refit of the same trees. The same separation holds for averages of leaf means, at every leaf size. The reason is short: for large n, a tree ridge loses a larger share of the interaction than of the two linear effects on average, and one factor cannot restore both. For a linear signal alone, one factor can undo the expected shrinkage. The bounds are about rates. They promise no gain at a given sample size. In a paired experiment in dimension 5, with a protocol fixed before the run and all tuning done on the data, the corrected average has a smaller mean error than the joint refit in 7 of the 30 combinations of signal, noise level and sample size, all at the higher noise level, and a larger one in the other 23.",
+        "abstract_url": "https://arxiv.org/abs/2612.48316v1",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.48316",
+        "authors": null,
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.48316v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Nicolas Mahler",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Refit or Average? Joint and Separate Ridge Fits on the Same Randomly Grown Trees",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

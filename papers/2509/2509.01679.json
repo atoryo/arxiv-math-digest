@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2509.01679",
+  "first_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2026-12-31T06:00:17.624981+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2026-12-31T00:00:00-05:00",
+          "item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Operator-learning models provide flexible, general-purpose frameworks for approximating solution operators of partial differential equations (PDEs). At the same time, individual governing equations often contain mathematical or physical structure that can be used more directly in model design. In this work, we investigate lightweight, problem-informed customization of Deep Operator Networks (DeepONets), in which known problem structure is used to motivate small, targeted changes to what information is made directly available to the model and where that information enters the architecture. Using the branch-trunk decomposition of DeepONet as a concrete testbed, we construct a family of variants that modify the information available to the branch and trunk networks while preserving the basic architecture and much of the simplicity of the vanilla DeepONet. Some of these changes in information access are inspired by Transformer-style attention, although the variants use no Transformer or attention modules. We evaluate these variants on four PDE benchmarks (advection, diffusion-reaction, Burgers', and Korteweg-de Vries equations) using physics-informed operator learning. Across the problems considered, the resulting lightweight variants retain much of the computational efficiency of the vanilla DeepONet while approaching or, in several cases, exceeding the predictive accuracy of the modified DeepONet. These results illustrate the practical potential of using known problem structure to motivate limited changes in information access without substantially redesigning the DeepONet backbone. We further assess the robustness of the observed performance differences using statistical analyses, including Wilcoxon Two One-Sided Tests, Glass's Delta, and Spearman's rank correlation.",
+        "abstract_url": "https://arxiv.org/abs/2509.01679v2",
+        "announcement_date": "2026-12-31",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2509.01679",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2026-12-31T06:00:17.624981+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2509.01679v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2026-12-31T06:00:17.677750+00:00",
+        "rss_creator": "Zhi-Feng Wei, Wenqian Chen, Panos Stinis",
+        "rss_item_pub_date": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Lightweight Problem-Informed Customization of Deep Operator Networks",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
