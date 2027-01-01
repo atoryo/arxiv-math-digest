@@ -1,0 +1,130 @@
+{
+  "arxiv_id": "2612.39869",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "b178443a6e81436ccd213f8946b362554d10ec84f1f608bccb0cdfb5f4f8ca54",
+  "comparison_key": "569635831544e84edce6dc94778c2ee14e565915eef68c24bf8d57fa28ec1d0d",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
+  "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:10:34.391586+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "79b3d26be19762331522146b70a7049ddf4702b331214c8b142e7419c2aa57f3",
+  "issues": [],
+  "key": "2612.39869v1",
+  "legacy_input_hash": "da550bdb746f9f884dbf4c6c34567817316e4ab9d81b504467d3216579853afe",
+  "legacy_key": "d54114d904896c4ce5ca272b858cde97ff2d05789a15ee89733f98ab1ab09849",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39869",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "algebraic varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Counterexamples to Mukai's conjecture on syzygies of algebraic varieties",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "3b3f2bbfaedf4e71b1259abb12739a63",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.39869",
+    "evidence_spans": [
+      {
+        "end": 456,
+        "id": 3,
+        "start": 329,
+        "text": "These results provide counterexamples to Mukai's conjecture on syzygies of algebraic varieties in every dimension at least two."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数多様体の syzygy に関する Mukai 予想に対する反例の構成に関する論文であり、算術幾何学やコホモロジー理論等の登録関心とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
