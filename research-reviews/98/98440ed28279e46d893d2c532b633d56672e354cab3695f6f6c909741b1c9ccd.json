@@ -1,7 +1,164 @@
 {
+  "arxiv_id": "2612.50575",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "98440ed28279e46d893d2c532b633d56672e354cab3695f6f6c909741b1c9ccd",
+  "comparison_key": "9f14d3ace5defdb6c2298a6a5fe58f17acfa9f6a433a92ad98465feb79eeaa7a",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:56:56.700352+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "e42e38d70da93afe67e5c3ccde2b83d384350f63da57506688a3cb30dcbfe32f",
+  "issues": [],
+  "key": "2612.50575v1",
+  "legacy_input_hash": "c9b80863f4938b41509f1b34a400043299cf80cd2dbb7b4fb17c54540d3487db",
+  "legacy_key": "5994e2d83d422a79888fad280af8d20bb95f59e991e311f528da3e42d38a2089",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50575",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian variety"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory",
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 84,
+    "title": "Eisenstein-Kronecker classes and $p$-adic Rankin-Selberg L-functions",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5aff202b5e1d4137b8b7650748d92b43",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.50575",
+    "evidence_spans": [
+      {
+        "end": 448,
+        "id": 3,
+        "start": 296,
+        "text": "For a fixed CM type and tame conductor bound, we construct a $p$-adic distribution of finite order interpolating the balanced Rankin--Selberg L-values. "
+      },
+      {
+        "end": 654,
+        "id": 4,
+        "start": 448,
+        "text": "This is achieved by realizing mirabolic Eisenstein cohomology classes of varying weights as moments of a single Eisenstein--Kronecker class attached to a CM abelian variety, as studied by Kings and Sprang. "
+      }
+    ],
+    "inference": "CMアーベル多様体やEisensteinコホモロジーを経由してp進L関数やGalois表現・モティーフ関連の研究へ接続する。",
+    "rationale": "CMアーベル多様体に付随するEisenstein-Kroneckerクラスを用いて、Rankin-Selberg L関数のp進L関数を構成する主要結果を扱う。p進Hodge理論や保型表現・L関数の特殊値に関わる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "supporting"
+      },
+      {
+        "interest": "Galois representations",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "ordinary refinementの具体的な構成方法と統制範囲"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,7 +1,128 @@
 {
+  "arxiv_id": "2612.51098",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "c0a7f532131eb4ff805e1dc41eba0eb7111e8b4793b88fa8d13295fa308a2b3c",
+  "comparison_key": "825ee8a3d3af79b9ef899d0de85af5376800f77623109663220708d8edc54c29",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:56:56.700352+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "8b4f47e86d046d29e8690a2beba4f748bb39ae2e66018aa611e9a474f6157ebb",
+  "issues": [],
+  "key": "2612.51098v1",
+  "legacy_input_hash": "da75637d39322b1e3d33671c9398f5245996ed87e0232b57a1a29fc066fd11f4",
+  "legacy_key": "7f72c4a64bd924f03de74b4593324a0c3a74bb81369ffa63c51717db2fce1094",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.51098",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "motives",
+        "location": "abstract",
+        "points": 85,
+        "terms": [
+          "motives"
+        ]
+      }
+    ],
+    "fields": [
+      "motives"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 85
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 89,
+    "title": "Hirose's refinement of Brown's theorem: an exposition",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5aff202b5e1d4137b8b7650748d92b43",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.51098",
+    "evidence_spans": [
+      {
+        "end": 225,
+        "id": 1,
+        "start": 0,
+        "text": "In this exposition, we present self-contained proofs of two fundamental results in the theory of multiple zeta values, namely the dimension bound due to Terasoma and Deligne--Goncharov and Brown's theorem on Hoffman indices. "
+      },
+      {
+        "end": 339,
+        "id": 2,
+        "start": 225,
+        "text": "Our proofs are based on Hirose's approach and require neither the theory of mixed Tate motives nor even calculus. "
+      }
+    ],
+    "inference": null,
+    "rationale": "多元ゼータ値に関するTerasoma-Deligne-Goncharovの次元上界とBrownの定理の解説論文であり、混合Tateモティーフを用いない証明を与える。登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
