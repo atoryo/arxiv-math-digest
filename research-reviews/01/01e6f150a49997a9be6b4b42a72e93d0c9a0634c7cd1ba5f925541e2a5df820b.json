@@ -1,7 +1,122 @@
 {
+  "arxiv_id": "2612.39964",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "01e6f150a49997a9be6b4b42a72e93d0c9a0634c7cd1ba5f925541e2a5df820b",
+  "comparison_key": "055b1f3b0965f8988e53828e832a6b9adc264acd1717a6fe35836a39482a7186",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
   "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:13:56.605343+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "e17608e81c28261873c18f3a6636b483ee618a43d59ddd56056ca19b80c36f1e",
+  "issues": [],
+  "key": "2612.39964v1",
+  "legacy_input_hash": "1cc35a68c971d5908cf14fdebc0f8657d823b465d7d718db25c9aa05b0084a1b",
+  "legacy_key": "ced39867b41c5f3fdcb6be8462f1cac475a01c301209db02fb9c181a4892a1e5",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39964",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 8,
+    "title": "A Fourier-Mukai kernel for Kemboi-Segal",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "9120d2026bbc4e23964b631999b24616",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.39964",
+    "evidence_spans": [
+      {
+        "end": 209,
+        "id": 1,
+        "start": 0,
+        "text": "For $X$ a cubic fourfold with Kuznetsov category $\\operatorname{Ku}(X)$, Kemboi and Segal gave an equivalence $D^b(F(X))\\xrightarrow{\\sim}\\operatorname{Sym}^2\\operatorname{Ku}(X)$ using matrix factorisations. "
+      },
+      {
+        "end": 282,
+        "id": 2,
+        "start": 209,
+        "text": "We give a geometric equivalence induced by a simple Fourier-Mukai kernel."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数幾何学における立方四面体とクズネツォフ圏に関するフーリエ・向井核の幾何学的同値を与えているが、算術幾何学や数論的コホモロジー理論との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "導来代数幾何や圏論的モチフとの接続の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
