@@ -1,0 +1,132 @@
+{
+  "arxiv_id": "2612.51131",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "d6013369eff6d5b7ebc4fb839884fc9bc26a6a752b56140a687ec54c8c82ba4f",
+  "comparison_key": "89cbb9861b507364d5846ec3abf6e028700a798af312faa65066eaba8ab46154",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:00:52.873998+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "04ab53eeac6e8acde1bdc63d26ae91539196cb11700b74c41641e61b1bec11a9",
+  "issues": [],
+  "key": "2612.51131v1",
+  "legacy_input_hash": "4b0ecf96d8d99e89117f0470a98dbf8cc2c8b165b4391ddb553edd8bff631ee2",
+  "legacy_key": "92d32349d8a7af409bd553f87b7fbad51e99bbdf39e45c2ba95464883eba9ed8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.51131",
+    "categories": [
+      "math.QA",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "On modular data of Lie type",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "7119b7eb65fc40e4a340df0b103e759e",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.51131",
+    "evidence_spans": [
+      {
+        "end": 210,
+        "id": 1,
+        "start": 0,
+        "text": "We introduce deformations of the characters of finite groups of Lie type via Deligne-Lusztig theory specialized at units in real number fields, and name the resulting character tables modular data of Lie type. "
+      },
+      {
+        "end": 480,
+        "id": 2,
+        "start": 210,
+        "text": "Explicit modular data in relative rank one, that is $\\mathrm{SL}_2$, $\\mathrm{SU}_3$, and the Suzuki and Ree groups, is presented as a hands-on introduction to a new, yet familiar, world of representation-theoretic tools for studying fusion and modular fusion categories"
+      }
+    ],
+    "inference": null,
+    "rationale": "Deligne-Lusztig理論を用いた有限群の指標の変形とモジュラーデータの構築に関するものであり、数論・代数幾何学の主要な対象とは直接結びつかないが、実数体上の特殊化などに言及がある。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
