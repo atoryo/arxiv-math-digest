@@ -1,0 +1,149 @@
+{
+  "arxiv_id": "2612.49722",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "a2c7ff11c0e356126bbe5c5a9ddd0c402696b8959fc5ed2688aa81f3f459ef90",
+  "comparison_key": "4ca23d9a8557f34c50726dc0d42401b6709dd5f8e91b4c49b3da12a267d632f7",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:58:44.501231+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "e00ab62e71f8535a775d74948a7a5ea9015d64efed3e8c545e0dd624d1dbd043",
+  "issues": [],
+  "key": "2612.49722v1",
+  "legacy_input_hash": "f055cbbd424d6953af6163ac75372a5fa428664beaf188c8df6ff73f2c4f898b",
+  "legacy_key": "aed061636863210514e96183dede59ee1c5f3baf7ec3aba1da5a3d2e9dab62a1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49722",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Bounds for the Real Sum-Product Exponent",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "0472aa67c2a6435fb0eb627a7c452311",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.49722",
+    "evidence_spans": [
+      {
+        "end": 69,
+        "id": 1,
+        "start": 0,
+        "text": "For a finite set $A$ of real numbers, let $M(A)=\\max\\{|A+A|,|AA|\\}$. "
+      },
+      {
+        "end": 203,
+        "id": 2,
+        "start": 69,
+        "text": "We prove that the lower limit of $\\log M(A)/\\log|A|$, minimized at each cardinality, lies strictly between $1.338794$ and $1.897789$. "
+      },
+      {
+        "end": 468,
+        "id": 4,
+        "start": 395,
+        "text": "For the upper bound, we use a family of number fields constructed by Yu. "
+      }
+    ],
+    "inference": "数論的対象（代数体）が組合せ論的バウンドの構成例として背景的に利用されている。",
+    "rationale": "実数の和積現象（sum-product phenomenon）に関する加法的組合せ論の結果であり、代数体の一族を構成に用いる言及はあるが主要テーマではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
