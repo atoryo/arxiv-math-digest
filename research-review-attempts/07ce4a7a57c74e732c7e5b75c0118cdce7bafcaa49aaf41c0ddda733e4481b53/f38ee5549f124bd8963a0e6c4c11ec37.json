@@ -1,0 +1,172 @@
+{
+  "arxiv_id": "2612.40668",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "07ce4a7a57c74e732c7e5b75c0118cdce7bafcaa49aaf41c0ddda733e4481b53",
+  "comparison_key": "e58fae7fe00083c73cb568852eb513435594a43aa348ab81689a3f9b61497256",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
+  "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:09:34.842698+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "99adb6302e0e10cf819feaae5dc43afc5e8afa4aef3883455bd6f5cc2dcc065c",
+  "issues": [],
+  "key": "2612.40668v1",
+  "legacy_input_hash": "4e397d6decbc45ac20b07a13cd540ae6a936d4ddbf3e386cf69cf2f3b2740faa",
+  "legacy_key": "56688657aa5ccb201ebc61787910cefaa5a730f0bae21a5f0754268a370b68eb",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40668",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "title",
+        "points": 95,
+        "terms": [
+          "abelian varieties"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "abelian variety"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory",
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 95
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 100,
+    "title": "On effective integral points in abelian varieties minus several ample divisors",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f38ee5549f124bd8963a0e6c4c11ec37",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.40668",
+    "evidence_spans": [
+      {
+        "end": 180,
+        "id": 1,
+        "start": 0,
+        "text": "Let $A$ be an abelian variety of dimension $g$ over a number field $K$, and let $D_1,\\dots,D_n$ be ample effective divisors on $A$ over $K$, any $g$ of which meet in a finite set. "
+      },
+      {
+        "end": 427,
+        "id": 2,
+        "start": 180,
+        "text": "We prove that if $S$ is a finite set of places of $K$ with $n>(g-1)|S|$, then the N\\'eron--Tate height of the $S$-integral points of $A\\smallsetminus(D_1\\cup\\dots\\cup D_n)$ is bounded by an explicit expression in effectively computable constants. "
+      },
+      {
+        "end": 576,
+        "id": 3,
+        "start": 427,
+        "text": "The proof combines Runge's method with lower bounds for linear forms in abelian logarithms and generalizes the work of Bosser and Surroca for $g=1$. "
+      }
+    ],
+    "inference": "ダイオファンタジー幾何学における高さ不等式や有効的数論の発展に寄与する。",
+    "rationale": "アーベル多様体上の有効なS整数点に関する明示的評価を証明しており、数論的幾何学やアーベル多様体の文脈で関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
