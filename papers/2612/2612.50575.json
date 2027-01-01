@@ -44,8 +44,158 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "53af47f16c9f414ea8bb01a844d591e7",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.50575",
+          "assumptions": "$L$ は CM フィールドを含む数体であり、$\\Sigma,\\Sigma'$ はそれぞれ $\\mathrm{GL}_n(\\mathbb{A}_L)$, $n\\ge 2$ のコホモロジー的保型表現であり、素数 $p$ で通常整歪み（ordinary refinements）を持つ。$\\Sigma$ はおとなしく等圧的（tamely isobaric）かつ無限遠で遺伝的（generic）であり、$\\Sigma'$ は尖頭的（cuspidal）である。",
+          "background": null,
+          "concepts": [
+            "アイゼンシュタイン・クロネッカー類",
+            "ランキン・セルベルグ L 関数",
+            "$p$ 進 L 関数",
+            "保型表現",
+            "ミラボリック・アイゼンシュタイン・コホモロジー",
+            "フーリエ・ヤコビ周期"
+          ],
+          "conclusions": "固定された CM 型と迷う導手の境界に対して釣合型ランキン・セルベルグ L 値を補間する有限階数の $p$ 進分布が構成される。CM 型が通常のとき一意な有界 $p$ 進測度が得られ、ねじれイェーガー加群を用いて有理性体の完備化へ降下される。さらに、ユニタリ群のフーリエ・ヤコビ周期への応用が得られる。",
+          "japanese_title": "アイゼンシュタイン・クロネッカー類と $p$ 進ランキン・セルベルグ L 関数",
+          "main_results": "固定された CM 型と迷う導手（tame conductor）の境界に対し、釣合型ランキン・セルベルグ L 値を補間する有限階数の $p$ 進分布の構築、ならびに CM 型が通常（ordinary）の場合の一意な有界 $p$ 進測度の構成と有理性体への降下、およびユニタリ群のフーリエ・ヤコビ周期への応用。",
+          "methods": "Kings と Sprang によって研究された CM アーベル多様体に付随する単一のアイゼンシュタイン・クロネッカー類のモーメントとして、異なる重みを持つミラボリック・アイゼンシュタイン・コホモロジー類を実現すること。ねじれイェーガー加群による正規化。",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "title",
+                "latex": "$p$",
+                "offset": 33
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$L$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$\\Sigma,\\Sigma'$",
+                "offset": 56
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$\\mathrm{GL}_n(\\mathbb{A}_L)$",
+                "offset": 121
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$n\\ge 2$",
+                "offset": 152
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 199
+              },
+              "[[MATH_TOKEN_1_007]]": {
+                "field": "abstract",
+                "latex": "$\\Sigma$",
+                "offset": 217
+              },
+              "[[MATH_TOKEN_1_008]]": {
+                "field": "abstract",
+                "latex": "$\\Sigma'$",
+                "offset": 273
+              },
+              "[[MATH_TOKEN_1_009]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 357
+              },
+              "[[MATH_TOKEN_1_010]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 711
+              }
+            },
+            "unknowns": {
+              "added": {
+                "prior_work": 0
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "CM フィールドを含む数体上のコホモロジー的保型表現に対する、釣合型ランキン・セルベルグ L 値を補間する $p$ 進分布の構築。",
+          "results": [
+            {
+              "assumptions": [
+                "$L$ は CM フィールドを含む数体である",
+                "$\\Sigma,\\Sigma'$ は $\\mathrm{GL}_n(\\mathbb{A}_L)$, $n\\ge 2$ のコホモロジー的保型表現であり、素数 $p$ で通常整歪みを持つ",
+                "$\\Sigma$ はおとなしく等圧的かつ無限遠で遺伝的である",
+                "$\\Sigma'$ は尖頭的である"
+              ],
+              "conclusion": "固定された CM 型と迷う導手の境界に対し、釣合型ランキン・セルベルグ L 値を補間する有限階数の $p$ 進分布が構成される。",
+              "evidence": "For a fixed CM type and tame conductor bound, we construct a $p$-adic distribution of finite order interpolating the balanced Rankin--Selberg L-values. This is achieved by realizing mirabolic Eisenstein cohomology classes of varying weights as moments of a single Eisenstein--Kronecker class attached to a CM abelian variety, as studied by Kings and Sprang.",
+              "evidence_span": [
+                296,
+                653
+              ],
+              "methods": [
+                "Kings と Sprang により研究された CM アーベル多様体に付随する単一のアイゼンシュタイン・クロネッカー類のモーメントとして、異なる重みを持つミラボリック・アイゼンシュタイン・コホモロジー類を実現する"
+              ],
+              "name": "$p$ 進分布の構成",
+              "object": "釣合型ランキン・セルベルグ L 値",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "CM 型が通常である"
+              ],
+              "conclusion": "一意な有界 $p$ 進測度が得られ、ねじれイェーガー加群を用いて有理性体の完備化へ降下される。",
+              "evidence": "When the CM type is ordinary, we obtain a unique bounded $p$-adic measure, and we normalize it using twisted Yager modules to descend to the completion of the rationality field.",
+              "evidence_span": [
+                654,
+                831
+              ],
+              "methods": [
+                "ねじれイェーガー加群を用いた正規化"
+              ],
+              "name": "$p$ 進測度の構成と降下",
+              "object": "$p$ 進測度",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "$p$ 進ランキン・セルベルグ L 関数とアイゼンシュタイン・クロネッカー類",
+          "summary": "本論文では、CM フィールドを含む数体上のおとなしく等圧的かつ無限遠で遺伝的なコホモロジー的保型表現 $\\Sigma$ と尖頭的保型表現 $\\Sigma'$ に対し、固定された CM 型と迷う導手の境界のもとで釣合型ランキン・セルベルグ L 値を補間する有限階数の $p$ 進分布を構成している。手法として Kings と Sprang の研究した CM アーベル多様体に付随する単一のアイゼンシュタイン・クロネッカー類のモーメントを用いる。さらに CM 型が通常のときには一意な有界 $p$ 進測度を得て、ねじれイェーガー加群により有理性体の完備化へと降下させ、最終的にユニタリ群のフーリエ・ヤコビ周期への応用を与えている。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "5b15f1302f83fa53c8dc514daeaf3590be802632cea0fab0d47e0b5d24e7ba01",
+        "generated_at": "2027-01-01T23:02:52.098377+00:00",
+        "input_contract_hash": "d28e734d019604fc117015ca55e646bae1ae49308c48acc623bc6024708bfc7c",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "53af47f16c9f414ea8bb01a844d591e7",
+        "request_tokens": {
+          "candidates_token_count": 1624,
+          "prompt_token_count": 976,
+          "thoughts_token_count": null,
+          "total_token_count": 2600
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
