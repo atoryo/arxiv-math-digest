@@ -1,7 +1,118 @@
 {
+  "arxiv_id": "2612.49327",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "3818e165062139c4821f75f7a705f8a20f5a3821da635097ad4fb85d0e5f378c",
+  "comparison_key": "528741cbafb599bd8154307e6eeae59da4485b13e4677bba0247847b085bbf5d",
+  "data_commit": "975dd90d65a78223967ff84fe98f700ae92869b7",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:56:00.815882+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "44373d28639626e5858e50af1fcc9cf2f96287967f16585d8768538597e8cba8",
+  "issues": [],
+  "key": "2612.49327v1",
+  "legacy_input_hash": "379ee833d6892ae669fc6f706cc15748aa7663192a9273064750bd5d46e91528",
+  "legacy_key": "cf85b4e9d52b9dd0613d1082c8454bbdd36cb0ba29fe485a33af9f060dc79807",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49327",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T23:54:41.513595+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Proof of the Polynomial Identity Underlying the $\\vec M$-Versions of the Andrews-Gordon Identities",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "08d8ba6e122747258f784a1536f8e46e",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49327",
+    "evidence_spans": [
+      {
+        "end": 155,
+        "id": 1,
+        "start": 0,
+        "text": "We prove Conjecture 3.2 of arXiv:2609.07490, the polynomial identity underlying the $\\vec M$-versions of the Andrews-Gordon identities, for general $\\nu$. "
+      },
+      {
+        "end": 551,
+        "id": 4,
+        "start": 439,
+        "text": "As a consequence, the $\\vec M$-versions themselves (Conjecture 4.1 of arXiv:2609.07490) hold for general $\\nu$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "この論文はアンドリュース・ゴードン型恒等式に関する多項式恒等式を証明するものであり、組合せ論および解析的数論に近い。代数的整数論や数論的幾何学の登録関心との明確な接点は見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "q-多項式や関連する組合せ論的恒等式と数論的L関数等の特殊値との間の具体的な関連"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
