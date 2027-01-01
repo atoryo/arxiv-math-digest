@@ -43,8 +43,118 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "81440455ce4c45888945993b54c92b20",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.50741",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "mod-$p$ ガロア表現 (mod-$p$ Galois representations)",
+            "局所変形空間 (local deformation spaces)",
+            "モジュラー形式 (modular forms)",
+            "Breuil--M\\'ezard サイクル (Breuil--M\\'ezard cycles)",
+            "パッチされた加群 (patched modules)",
+            "ゴースト予想 (ghost conjecture)",
+            "結晶変形空間 (crystalline deformation spaces)",
+            "ホッジ・テイト重み (Hodge--Tate weights)"
+          ],
+          "conclusions": null,
+          "japanese_title": "変形空間上の保型点の分布について",
+          "main_results": "成分上の固有形式の数が、Breuil--M\\'ezard サイクルに沿った多重度の重み付き和と、低ウェイトおよび小導手で定義される大域的シードデータの和に等しいという正確な公式を得たこと。また、ゴースト予想の最近の証明を用いて、可約かつ十分に一般的な局所 mod-$p$ ガロア表現の結晶変形空間上の成分数に対する下界を証明したこと。",
+          "methods": "パッチされた加群の可換代数的性質の利用、局所的なパッチされた加群への解析の適用、およびゴースト予想の最近の証明の利用",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 78
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$p$",
+                "offset": 628
+              }
+            },
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": "mod-$p$ ガロア表現の局所変形空間上におけるモジュラー形式の分布を調べること",
+          "results": [
+            {
+              "assumptions": [],
+              "conclusion": "成分上の固有形式の数は、Breuil--M\\'ezard サイクルに沿ったその成分の多重度の重み付き和と、低ウェイトおよび小導手で定義される大域的シードデータの和に等しい。",
+              "evidence": "We show an exact formula: the number of eigenforms on a component equals a weighted sum of the component's multiplicities along Breuil--M\\'ezard cycles, together with global seed data defined in low weight and small conductor.",
+              "evidence_span": [
+                106,
+                332
+              ],
+              "methods": [
+                "パッチされた加群の可換代数的性質に基づく解析"
+              ],
+              "name": "正確な公式",
+              "object": "成分上のモジュラー形式の固有形式の数",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            },
+            {
+              "assumptions": [
+                "局所 mod-$p$ ガロア表現が可約かつ十分に一般的であること"
+              ],
+              "conclusion": "結晶変形空間上の成分数に対する下界が成り立つ。非分解可約表現の場合、形式的滑らかな成分の数がホッジ・テイト重みに関して線形に増大することがこの下界から従う。",
+              "evidence": "Applying the analysis to local analogues of patched modules, and using the recent proof of the ghost conjecture, we also prove a lower bound on the number of components on crystalline deformation spaces for local mod-$p$ Galois representations that are reducible and sufficiently generic. In the case of non-split reducible representations, our bound implies the number of formally smooth components grows linearly in terms of Hodge--Tate weights.",
+              "evidence_span": [
+                411,
+                858
+              ],
+              "methods": [
+                "局所 analogues of patched modules への解析の適用",
+                "ゴースト予想の最近の証明の利用"
+              ],
+              "name": "結晶変形空間の成分数の下界",
+              "object": "局所 mod-$p$ ガロア表現の結晶変形空間上の成分数",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": null,
+          "subject": "mod-$p$ ガロア表現の局所変形空間上のモジュラー形式の分布",
+          "summary": "本論文では、mod-$p$ ガロア表現の局所変形空間上のモジュラー形式の分布を研究し、成分上の固有形式の数が Breuil--M\\'ezard サイクルに沿った多重度の重み付き和と低ウェイト・小導手の大域的シードデータに等しいという正確な公式を示す。この解析はパッチされた加群の可換代数に基づいている。さらに、局所的パッチ加群への解析の適用とゴースト予想の証明を用いて、可約かつ十分に一般的な局所 mod-$p$ ガロア表現の結晶変形空間における成分数の下界を証明し、非分解可約表現の場合には形式的滑らかな成分数がホッジ・テイト重みに関して線形増大することを示す。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "4ea983f42c249c025d5119a6c7865e9e655848bbd455ae0cd116701cb8c77b3e",
+        "generated_at": "2027-01-01T23:01:46.431468+00:00",
+        "input_contract_hash": "be891de4d43ff9ea94f4c6ee7b10587ace598ba00184d10d58197dfacd24215f",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "81440455ce4c45888945993b54c92b20",
+        "request_tokens": {
+          "candidates_token_count": 1191,
+          "prompt_token_count": 715,
+          "thoughts_token_count": null,
+          "total_token_count": 1906
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
