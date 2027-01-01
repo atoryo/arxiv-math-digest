@@ -1,7 +1,119 @@
 {
+  "arxiv_id": "2612.39921",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "89b65b823822124cbc9edbc346b64d5173946a2fcc01969e881b6b85ea217f93",
+  "comparison_key": "557fa5eea025df52e3658da74dbbe10b5664057a95bd93dc1a15eb0a5e7ee91a",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
   "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:13:36.144430+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "e7f6ea2a195b9caf6f738ca0e94b261f10802b886a0819fc6cf417bae4334340",
+  "issues": [],
+  "key": "2612.39921v1",
+  "legacy_input_hash": "faaa36da64baee43cba54e173e618b1db71a9646fb828aa31e2498d72595cd06",
+  "legacy_key": "3c82be38a6cdeda39ddc9f35f3b73c0e97e4867459d13a47dad1b80549ec177b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.39921",
+    "categories": [
+      "math.CO",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "homological algebra"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "Higher tropical friezes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "55ed5456e93c44acaded4738021e82ac",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.39921",
+    "evidence_spans": [
+      {
+        "end": 936,
+        "id": 6,
+        "start": 749,
+        "text": "We show that they do not, but that this shortcoming disappears if we switch to relative indices with respect to higher rigid subcategories as introduced by Shah and one of the authors.\n  "
+      }
+    ],
+    "inference": null,
+    "rationale": "本論文は表現論および組合せ論におけるトロピカルフリーズとクラスター圏に関する研究であり、算術幾何学やコホモロジー理論との接点は認められない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,0 +1,131 @@
+{
+  "arxiv_id": "2612.41411",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "fc6261057e187697f72ff6abf8965b529bd103775872317540a7a1e14fdb13d2",
+  "comparison_key": "06019f6f93bdb21d3b3dd634de2a6d2de9257a169028a160857855db9297e17f",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
+  "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:13:36.144430+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "55ef927e9e0ee4986305639501a3781e02096d65fc4d221bf5605b9b0ed57f26",
+  "issues": [],
+  "key": "2612.41411v1",
+  "legacy_input_hash": "11c90ff0e09da285f693b4c96a2255acb42b7c7e7d9e6df1e71aba4575f5c6a3",
+  "legacy_key": "65fe03a2a81813cb2f2ce5725b7bf72ae5301a2482565ee231a90e2820fbc51b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41411",
+    "categories": [
+      "cond-mat.str-el",
+      "cs.IT",
+      "hep-th",
+      "math-ph",
+      "math.IT",
+      "math.MP",
+      "quant-ph"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "category theory"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 51,
+    "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "55ed5456e93c44acaded4738021e82ac",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.41411",
+    "evidence_spans": [
+      {
+        "end": 166,
+        "id": 1,
+        "start": 0,
+        "text": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. "
+      },
+      {
+        "end": 386,
+        "id": 2,
+        "start": 166,
+        "text": "Its guiding principle is that a gate is determined by two pieces of data: the cohomology operation, which fixes the operator and the type of intersection of logical membranes that it counts, and the underlying topology. "
+      }
+    ],
+    "inference": null,
+    "rationale": "本論文は量子誤り訂正符号や位相的データ処理に関するものであり、タイトルや抽象にコホモロジー等の用語が現れるものの、登録されている代数幾何学や数論のコホモロジー理論とは分野が異なる。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
