@@ -1,7 +1,129 @@
 {
+  "arxiv_id": "2612.49761",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "e94d6e81f58e57f0b064bd985e54f19d9d115c53d6dacb2568ff8de70284ae77",
+  "comparison_key": "5b0244781c4bf5c2c596d97e529da156521ab4705e0087e7650dc255f8c5faed",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:00:34.715772+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "a72c5c2d56e9a6dd22c9cdc6c40b5f53d1004d0903e3ec5651db17c82a8f8337",
+  "issues": [],
+  "key": "2612.49761v1",
+  "legacy_input_hash": "443c28b4f6b351ff9301375e4686b0848dfc1768a5508e674fe9ad34d50b62bd",
+  "legacy_key": "fc8a8d5bf87096be24cf986dac4ba91bbfbdd29d7147aa2c8db25bc68140dc0f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49761",
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "math.MP"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Ruijsenaars-Schneider model and defects in 5d $\\mathcal{N}=1^*$ theory",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "0e7517e5280c4bd68525957ce038573b",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49761",
+    "evidence_spans": [
+      {
+        "end": 433,
+        "id": 2,
+        "start": 140,
+        "text": "Mathematically, the vacuum expectation value (vev) of the monodromy defect is the generating function of the equivariant Chern polynomial integrals over the moduli space of instantons on the orbifold space $\\mathbb{C}_1\\times \\mathbb{C}_2/(\\mathbb{Z}/p\\mathbb{Z})$, a.k.a affine Laumon space. "
+      },
+      {
+        "end": 637,
+        "id": 3,
+        "start": 433,
+        "text": "We show that the vev of the regular monodromy defect in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory is the eigenfunction of the elliptic Ruijsenaars-Schneider model in the Nekrasov-Shatashvili limit."
+      }
+    ],
+    "inference": null,
+    "rationale": "数理物理の超対称ゲージ理論と可積分系に関する論文であり、代数幾何学的なモジュライ空間の用語が含まれるが、算術幾何学やp進コホモロジー等の主要関心とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "アフィンLaumon空間上のChern多項式積分と代数幾何学・表現論の具体的な結びつきの有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
