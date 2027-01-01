@@ -1,7 +1,163 @@
 {
+  "arxiv_id": "2612.40692",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "d1ef85ec8512dc3547f71206c4cd8ce1bf432a6b15415d04143ec4597877acfc",
+  "comparison_key": "62ae1e4e7fba0e1e1a28ee96425a6da99dfd581f239c353745e5458f7001dd49",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
   "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:10:54.945004+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "e6da558d963371d5ac01c7e67ddd4cef5d0e682a3cbd90bc58e86caddcd56a86",
+  "issues": [],
+  "key": "2612.40692v1",
+  "legacy_input_hash": "0ea42a628ac8ff1321a41953ce6426549fdfbb17112aa9d12f1367fe2aac5549",
+  "legacy_key": "c4a6305d750817e6f2de96052d7e4c3d5e016c6f4772c40198b89d98e4471023",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40692",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "number fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 83,
+    "title": "Semistable models of $X_0(p^r)$ over number fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "638b2fb3fe314249b42a75e2c1703d1a",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.40692",
+    "evidence_spans": [
+      {
+        "end": 233,
+        "id": 2,
+        "start": 143,
+        "text": "In this paper, we obtain a semistable model of $X_0(p^r)$ over number fields for any $r$. "
+      },
+      {
+        "end": 562,
+        "id": 4,
+        "start": 417,
+        "text": "We get around this by splitting the corresponding function field extension on the special fiber into its separable and purely inseparable parts. "
+      },
+      {
+        "end": 729,
+        "id": 5,
+        "start": 562,
+        "text": "As an application of our computations, we obtain an asymptotic formula for stable Faltings heights and an effective version of the Bogomolov conjecture for $X_0(p^r)$."
+      }
+    ],
+    "inference": "モジュラー曲線や算術多様体の研究において、保型形式やガロア表現、特殊値予想との間接的なつながりが期待される。",
+    "rationale": "モジュラー曲線 X_0(p^r) の半安定モデルの構成と、ファルティングス高さの漸近公式およびボゴモロフ予想の有効版という算術幾何学的な主要結果が得られている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "数論的応用における具体的なガロア表現やL関数の詳細な関連性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
