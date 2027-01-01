@@ -1,0 +1,129 @@
+{
+  "arxiv_id": "2612.50187",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "f36e834edfb2ad6eee172106147ba0f433f1782f686a9c2030f54d3c23341f4e",
+  "comparison_key": "2bb39c62716685935de85c5e66f467100c9ae002bebdfbd7a4f478560dbb36d7",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:58:08.836079+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "0014014e358d8bb78c1840a53d5fdf3706230edb4aaaaf56bd123b941aed1c84",
+  "issues": [],
+  "key": "2612.50187v1",
+  "legacy_input_hash": "af9d7779f47bbce1ed7db9adcc61761112e175f06cbca7f67dfb4cd1139d89aa",
+  "legacy_key": "3a8e40a5df080a36c58d119d7c85d9d0fa7929d27b300f6301813478cf0eabed",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50187",
+    "categories": [
+      "math.GT",
+      "math.MG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli space"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space",
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Large-scale comparison between Gromov-Hausdorff metric and Teichm\\\"uller metric on moduli space",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "dc0a5c84427744a0a578f34a29947736",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 50
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.50187",
+    "evidence_spans": [
+      {
+        "end": 447,
+        "id": 3,
+        "start": 171,
+        "text": "By constructing a coarse model for $\\mathcal{M}_{g,p}$ equipped with the Gromov-Hausdorff (pseudo)metric, we prove that the Gromov-Hausdorff metric is quasi-isometric to the Teichm\\\"uller metric on $\\mathcal{M}_{g,p}$ if and only if $g=0$ or $(g,p)\\in \\{(1,1),(1,2),(2,0)\\}$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "モジュライ空間の幾何学（タイヒミュラー計量とグロモフ・ハウスドルフ計量の比較）に関する論文であり、代数幾何学・数論的幾何学や登録関心領域との接点は見られない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

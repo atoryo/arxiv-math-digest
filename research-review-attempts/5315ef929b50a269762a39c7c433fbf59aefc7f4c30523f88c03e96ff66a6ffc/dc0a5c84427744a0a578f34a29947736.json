@@ -1,0 +1,144 @@
+{
+  "arxiv_id": "2612.50368",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "5315ef929b50a269762a39c7c433fbf59aefc7f4c30523f88c03e96ff66a6ffc",
+  "comparison_key": "ffc5fb06f27169ee743776f350429ad0a12185af5d94cbb1d61a10be82c2fe42",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:58:08.836079+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "86d5154472f7665085a1dfa851d896bc043c97d5451f731b92bbc75cbf3952de",
+  "issues": [],
+  "key": "2612.50368v1",
+  "legacy_input_hash": "7130bb8114af9bf9a6a6e255560cb5ec954ea3756d676316ce91a7e8c9e18efc",
+  "legacy_key": "5859931a212e5e74bb018689186e3e767efb4f6d781ec6716d8dd505a9fc6200",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50368",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "local fields"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "local field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "A variant of the Kazhdan isomorphism over close local fields",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "dc0a5c84427744a0a578f34a29947736",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.50368",
+    "evidence_spans": [
+      {
+        "end": 80,
+        "id": 1,
+        "start": 0,
+        "text": "Let $G$ be a connected, reductive group over a non-archimedean local field $F$. "
+      },
+      {
+        "end": 306,
+        "id": 2,
+        "start": 80,
+        "text": "For a field $F'$ sufficiently close to $F$, we show that the Hecke algebra $H(G(F), I_n)$, where $I$ is an Iwahori subgroup of $G(F)$ and $I_n$ the $n$-th congruence subgroup of $I$, is isomorphic to its counterpart over $F'$."
+      }
+    ],
+    "inference": "局所体の変形やヘッケ代数の同型という観点から、p進局所Langlands予想の文脈やガロア表現との間接的なつながりが推測されるが、本要旨内には明示されていない。",
+    "rationale": "局所体上のレダクティブ群のヘッケ代数に関する結果であり、代数数論や表現論の周辺に位置するが、p進コホモロジーやモティーフなどの登録関心との直接的な接点はAbstractから見出せない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "p進Hodge理論やガロア表現の具体的な記述が本文に含まれる場合、関連性が高まる可能性がある。",
+    "unknowns": [
+      "局所体の近さの定義や結果のガロア表現への応用の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
