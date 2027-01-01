@@ -1,7 +1,166 @@
 {
+  "arxiv_id": "2612.40229",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "03a8b8b56f50030f3eec423be3d023ba42b0fb65ef27af14023de97c0c033501",
+  "comparison_key": "7108380b966a7a8194495520048365042d10454fd69f5798d7cd90b22f31d7b1",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
   "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:11:55.394008+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "1fd88662ab45a15ea0de3de3d1c9d045578f24168b7bbc429b2d16e042d96e0e",
+  "issues": [],
+  "key": "2612.40229v1",
+  "legacy_input_hash": "5afbf58c27e108edae8f8e67f50082788e2219a2068528798517bf91b22c015e",
+  "legacy_key": "ebe7d15032f42d0c07bf6197335e24d6eedad05a9746a02d74304e142bc48b52",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40229",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Separating Galois orbits of dessins d'enfants",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "0cb62d09c407465cad7e8fde0957b1fc",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        7
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.40229",
+    "evidence_spans": [
+      {
+        "end": 159,
+        "id": 1,
+        "start": 0,
+        "text": "The dessins d'enfants with a given passport form a $\\mathrm{Gal}(\\overline{\\mathbb{Q}}/\\mathbb{Q})$-stable set, which often splits into several Galois orbits. "
+      },
+      {
+        "end": 483,
+        "id": 3,
+        "start": 294,
+        "text": "We prove that, for the $88$ split passports of the database of Musty, Schiavone, Sijsling and Voight whose orbit data its authors have not flagged, the stored orbits are the Galois orbits. "
+      },
+      {
+        "end": 1306,
+        "id": 6,
+        "start": 989,
+        "text": "Lifting invariants of Schur covers, Ellenberg's braid invariant and Hurwitz curves of four-point covers then separate the orbits of $81$ of the $88$ passports, including both examples singled out by Musty; one splitting comes from a mod-$3$ braid image $\\mathrm{PSU}(3,3){:}C_4$ inside $\\mathrm{Sp}_6(\\mathbb{F}_3)$. "
+      },
+      {
+        "end": 1651,
+        "id": 7,
+        "start": 1306,
+        "text": "For the fourteen passports left before Hurwitz curves, counting lifts to finite extensions of the monodromy group gives nothing beyond the refined passport and the Schur lifting invariant, but the orbits always differ in their reduction at $5$ or $7$; in one passport we find the bad reduction at $7$ of each orbit with Wewers' special $G$-maps."
+      }
+    ],
+    "inference": "ガロア表現や還元特性の議論が含まれるが、p進コホモロジーやモティーフそのものの研究とは直接結びつかない。",
+    "rationale": " dessins d'enfantsのガロア軌道とモジュロ幾何学的不変量に関する結果を扱い、代数的整数論や算術幾何学の周辺に背景としてかすかに接続する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "mention"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "還元特性の具体的な計算手法"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
