@@ -1,0 +1,136 @@
+{
+  "arxiv_id": "2612.49619",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "7e7a78b2a72bc38977edafb88453b1997e16a4d60863910f79df057cd8771615",
+  "comparison_key": "c2b5d11b3895d7839fd8cf2c06e45ad90375bf902efaa91547c267ba654cb33c",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:00:16.877914+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "251346fc871999ac67a6347087fce5a527f73b1c7b5d6985bd92f6ee027dd59a",
+  "issues": [],
+  "key": "2612.49619v1",
+  "legacy_input_hash": "5f97e7ff318bdc1c7b77f18f30e79fc3a926d0ce201ad1105cf15912d274b6c7",
+  "legacy_key": "13efa38c846ca7ea528758e4f3d12ff2047fbb887fe1cc1c367e1aaac212e45c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49619",
+    "categories": [
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 63,
+    "title": "Moduli of Representations of Strongly Simply Connected Algebras of Polynomial Growth",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "a0e5d27db3a045c7a25ddb48091d105e",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49619",
+    "evidence_spans": [
+      {
+        "end": 187,
+        "id": 1,
+        "start": 0,
+        "text": "We prove irreducible components of moduli spaces of semistable representations of strongly simply connected algebras of polynomial growth are isomorphic to products of projective spaces. "
+      },
+      {
+        "end": 573,
+        "id": 3,
+        "start": 370,
+        "text": "We then employ \\'etale slices and one-parameter subgroups to reduce the computation of the completed local rings of the moduli scheme to the invariant theory of directed cycles, establishing smoothness. "
+      },
+      {
+        "end": 698,
+        "id": 4,
+        "start": 573,
+        "text": "The main theorem extends the analogous product-of-projective-spaces phenomenon for special biserial and tame tilted algebras."
+      }
+    ],
+    "inference": null,
+    "rationale": "多項式増大度を持つ強く単連結な代数の表現のモジュライ空間の既約成分に関する結果であり、代数幾何学の周辺話題だが算術幾何学やコホモロジー理論との直接の接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

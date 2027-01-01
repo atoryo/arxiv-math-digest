@@ -1,7 +1,141 @@
 {
+  "arxiv_id": "2612.51052",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "68f7734ae345b507cb6401c12e229d677147630f9d550df3bff0b6a6a275bb80",
+  "comparison_key": "77fd4436fa7622f1ab9061dc163b73094a0958f65f95d2cd1342e683b200f1ff",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:00:16.877914+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "f75f43d450bb5e156f542194f7e1d0eeeca2400db4015e0544f8e77d9c15985c",
+  "issues": [],
+  "key": "2612.51052v1",
+  "legacy_input_hash": "099c7ff39eb0a270faf5faa74b8d2888c6647bdd2ea6c741a468de268dce2365",
+  "legacy_key": "80b969c79ecf0f94e049a9ef05e8f741c7f1cf26d045d884bf5ef683191cd00c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.51052",
+    "categories": [
+      "math.AT",
+      "math.CT",
+      "math.QA"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "title",
+        "points": 60,
+        "terms": [
+          "category theory",
+          "higher category"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 60
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 64,
+    "title": "Cauchy completeness and dualizability in higher category theory",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "a0e5d27db3a045c7a25ddb48091d105e",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.51052",
+    "evidence_spans": [
+      {
+        "end": 193,
+        "id": 1,
+        "start": 0,
+        "text": "We extend Lawvere's notion of Cauchy completeness to enriched $\\infty$-categories, unifying various notions from higher algebra, such as idempotent completeness, semiadditivity, and stability. "
+      },
+      {
+        "end": 740,
+        "id": 4,
+        "start": 568,
+        "text": "Our main theorem establishes that full Cauchy completion preserves the existence of adjoints at all levels, and, in the symmetric monoidal setting, the existence of duals. "
+      },
+      {
+        "end": 946,
+        "id": 5,
+        "start": 740,
+        "text": "In particular, the full Cauchy completion of the $n$-fold delooping of a symmetric monoidal $(\\infty,1)$-category with all duals is a symmetric monoidal $(\\infty,n+1)$-category with all duals and adjoints. "
+      }
+    ],
+    "inference": null,
+    "rationale": "高次圏におけるCauchy完全性と双対性に関する論文であり、登録関心との直接的な接点はないが、圏論的な枠組みの一般論を展開している。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
