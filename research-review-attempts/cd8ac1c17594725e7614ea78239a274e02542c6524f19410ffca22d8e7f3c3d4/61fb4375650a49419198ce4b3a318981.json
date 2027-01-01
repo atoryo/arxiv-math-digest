@@ -1,0 +1,161 @@
+{
+  "arxiv_id": "2612.40117",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "cd8ac1c17594725e7614ea78239a274e02542c6524f19410ffca22d8e7f3c3d4",
+  "comparison_key": "17e0957ab6115d8217c16498d06feb4580c266042ec378cfdb763f0a4b4e1fd5",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
+  "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:11:35.454728+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "77a175fee07f66d223936c8464108fe121119d06138c45199e33565006bd3acb",
+  "issues": [],
+  "key": "2612.40117v1",
+  "legacy_input_hash": "c8e953f953672a81d8e749a0eb0a063836b554b1fb257d40aa9132365a9d56bb",
+  "legacy_key": "17d7d734cda8e5b2670516ad19bf83fc8e697fb26290eabf46bd085839c0b051",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40117",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "quadratic fields"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Supersingular primes of degree-two $\\mathbb{Q}$-curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "61fb4375650a49419198ce4b3a318981",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.40117",
+    "evidence_spans": [
+      {
+        "end": 212,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that every non-CM quadratic $\\mathbb{Q}$-curve of degree $2$ has infinitely many primes of good supersingular reduction with no hypothesis imposed on the reduction type of the curve at primes above $2$. "
+      },
+      {
+        "end": 370,
+        "id": 2,
+        "start": 212,
+        "text": "The real quadratic case follows from Elkies' theorem; for imaginary quadratic fields we use auxiliary CM class polynomials on the Fricke quotient $X_0^+(2)$. "
+      },
+      {
+        "end": 617,
+        "id": 4,
+        "start": 412,
+        "text": "By combining ramified CM deformation theory with explicit quaternionic constructions and ring class field splitting conditions, we obtain a dyadic norm condition for the auxiliary class-polynomial values. "
+      },
+      {
+        "end": 709,
+        "id": 5,
+        "start": 617,
+        "text": "Hecke-character equidistribution and Hilbert reciprocity then yield the asserted infinitude."
+      }
+    ],
+    "inference": "CM変形理論やHecke指標の分布論を用いた算術幾何学の手法が展開されている。",
+    "rationale": "虚二次Q-曲線の超特異還元に関する成果であり、算術幾何学や代数的整数論に関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

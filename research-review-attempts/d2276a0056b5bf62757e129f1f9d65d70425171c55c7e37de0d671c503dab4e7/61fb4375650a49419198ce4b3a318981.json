@@ -1,0 +1,135 @@
+{
+  "arxiv_id": "2612.40389",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "d2276a0056b5bf62757e129f1f9d65d70425171c55c7e37de0d671c503dab4e7",
+  "comparison_key": "3b58c5921a6ecbef89b2255052af2c7823eb3a8e25e0613301fc382ed20ac990",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
+  "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:11:35.454728+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "fc526889e8f311647481cce516d2d5b6b90ab05a77b6e477b6ba0303e549ac36",
+  "issues": [],
+  "key": "2612.40389v1",
+  "legacy_input_hash": "a601783d253e1698c793f7d9dac4d8e28dbbf5ccccd9e04524105c624898ccdd",
+  "legacy_key": "0f2871ed2a5e3a4b1387ff8be8355b6b256e9799dc61c38a5a704f90e1e2a63f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40389",
+    "categories": [
+      "cs.IT",
+      "math.IT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "algebraic geometry"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 75,
+    "title": "Explicit One-Point Algebraic Geometry Codes Achieving List Decoding Capacity",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "61fb4375650a49419198ce4b3a318981",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.40389",
+    "evidence_spans": [
+      {
+        "end": 314,
+        "id": 2,
+        "start": 174,
+        "text": "In this paper, we explicitly construct one-point algebraic geometry codes achieving list decoding capacity over alphabets of constant size. "
+      },
+      {
+        "end": 739,
+        "id": 4,
+        "start": 453,
+        "text": "Over this field, for every sufficiently large integer $n$ and every integer $1\\leq k<(1-\\varepsilon)n$, we construct an AG code of length $n$ and dimension $k$ that can be list decoded from a fraction $1-k/n-\\varepsilon$ of errors with list size at most $\\floor{2(1-k/n)/\\varepsilon}$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "代数幾何符号（AG codes）の構成とリスト復号に関する情報科学の論文であり、純粋数学の登録関心とは接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
