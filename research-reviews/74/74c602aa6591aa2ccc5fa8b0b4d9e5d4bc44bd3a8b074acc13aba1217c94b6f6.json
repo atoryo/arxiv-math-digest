@@ -1,7 +1,164 @@
 {
+  "arxiv_id": "2612.41199",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "74c602aa6591aa2ccc5fa8b0b4d9e5d4bc44bd3a8b074acc13aba1217c94b6f6",
+  "comparison_key": "07426216d87c7be3d378ee9f7ff187c06e18d487885de8fb6a647f5cf9badb42",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
   "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:10:15.063178+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "b2416ba93b7cde8efb07679a6ecd87092a6cfe406821153484e14cc6d6b8a795",
+  "issues": [],
+  "key": "2612.41199v1",
+  "legacy_input_hash": "7295ea54c3faa2174a8f86ff3027bf61060f2b83e5bd2d66b981ffe9509a0d8a",
+  "legacy_key": "acc93c62f9e44eb1c5b7b582776849ae0f921656de62c8bd53984726d5d02a77",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41199",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "arithmetic geometry",
+        "location": "abstract",
+        "points": 80,
+        "terms": [
+          "shimura varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "arithmetic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 80
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 88,
+    "title": "Periods and central $L$-derivatives for unitary groups",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5cf6b6e41cee4dde8e1750715adb9d7c",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.41199",
+    "evidence_spans": [
+      {
+        "end": 290,
+        "id": 1,
+        "start": 0,
+        "text": "We show that the central first derivatives of the completed standard $L$-functions of a class of cuspidal automorphic representations of quasi-split unitary groups over totally real fields, with arbitrary finite ramification, are quotients of periods in the sense of Kontsevich and Zagier. "
+      },
+      {
+        "end": 466,
+        "id": 2,
+        "start": 290,
+        "text": "Moreover, the denominators are given explicitly in terms of the real period matrices of the middle-degree cohomology of certain unitary Shimura varieties and powers of $2\\pi$. "
+      },
+      {
+        "end": 538,
+        "id": 3,
+        "start": 466,
+        "text": "Our proof builds on the work of Li and Liu on arithmetic theta lifting. "
+      }
+    ],
+    "inference": "モティーフやL関数の特殊値予想に関連する背景を持つ。",
+    "rationale": "ユニタリ群のL関数の中心微分とシムラ多様体のコホモロジー周期との関係を示しており、算術幾何学やL関数、周期の文脈で高い関連性を持つ。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "motivic L-functions",
+        "role": "main"
+      },
+      {
+        "interest": "special value conjectures",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "ピリオドの厳密な定義やBeilinson予想等への直接の応用範囲"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
