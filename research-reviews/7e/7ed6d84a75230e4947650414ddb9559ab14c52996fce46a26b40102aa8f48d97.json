@@ -1,7 +1,160 @@
 {
+  "arxiv_id": "2612.51196",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "7ed6d84a75230e4947650414ddb9559ab14c52996fce46a26b40102aa8f48d97",
+  "comparison_key": "81c39ecd24fe915133a1687f5c2f5fa0ba14c8275d9c8c96e83cbeb3ad5973bc",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:59:57.783546+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "fcf59fbd57eda80dec7961ec6d9b6e44d9b64c16ab4af93d9c685218ff6cf868",
+  "issues": [],
+  "key": "2612.51196v1",
+  "legacy_input_hash": "9a8435124bc04f09b6b42e7267c2b6c8dab7a0774cc07966ee5e49bebba4e18d",
+  "legacy_key": "ede7d82563b27efb527a314fa7c305cdd7f2ff176c8e21b2123e5baca58e2623",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.51196",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Infinitely many primes of basic reduction for some abelian six-folds",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "4270ff7ff1b9463d83715a68337a8c2e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "arxiv_id": "2612.51196",
+    "evidence_spans": [
+      {
+        "end": 443,
+        "id": 3,
+        "start": 198,
+        "text": "Li, Mantovan, Pries, and Tang later extended this result to the family of smooth projective curves with affine equation $C_t: y^m=x(x-1)(x-t)$ for $m=5$, showing that the Jacobians of these curves have basic reduction at infinitely many primes. "
+      },
+      {
+        "end": 512,
+        "id": 4,
+        "start": 443,
+        "text": "In this paper, we obtain the same result for the family where $m=7$. "
+      },
+      {
+        "end": 821,
+        "id": 5,
+        "start": 512,
+        "text": "Note that while we adapt closely the methods of Li--Mantovan--Pries--Tang, we are able to retain our result not just for curves over $\\mathbb{Q}$ but for curves defined over a number field with at least one real embedding (subject to a mild technical condition), much in the spirit of Elkies's original proof."
+      }
+    ],
+    "inference": "supersingular reductionや基本還元に関する結果は、p進コホモロジーやアーベル多様体の数論的性質と深く結びついている。",
+    "rationale": "数論的スキーム上のアーベル多様体の還元（basic reduction / supersingular reduction）および代数的数論・算術幾何学の話題を直接扱っている。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "main"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": "p進コホモロジーなどの理論がどの程度直接的に使われているかによって研究関連性の評価が微調整される。",
+    "unknowns": [
+      "証明におけるp進的手法の詳細"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

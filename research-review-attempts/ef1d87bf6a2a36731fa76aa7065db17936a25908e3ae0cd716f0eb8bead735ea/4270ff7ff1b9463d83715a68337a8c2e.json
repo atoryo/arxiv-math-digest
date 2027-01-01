@@ -1,0 +1,157 @@
+{
+  "arxiv_id": "2612.51127",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ef1d87bf6a2a36731fa76aa7065db17936a25908e3ae0cd716f0eb8bead735ea",
+  "comparison_key": "c990e816db95b5944b09e695cfe22d6d759098c92ecef9065e23331d8bb83d90",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:59:57.783546+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "3c175eb3ff712f600f4c3c08b34e84eb95ecad08ec9ede624436ae3afd5f99fd",
+  "issues": [],
+  "key": "2612.51127v1",
+  "legacy_input_hash": "cc15b49cc9a647da336f4aa1aa0ae9a58e18a77b124cbeeb0e08d176dffe3c99",
+  "legacy_key": "37f10bc724e2b6097f1b78bc10645591e919dce89c99c40e4a6694f9935a6a9e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.51127",
+    "categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "del pezzo surfaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Stably irrational universal torsors over geometrically rational surfaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "4270ff7ff1b9463d83715a68337a8c2e",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.51127",
+    "evidence_spans": [
+      {
+        "end": 293,
+        "id": 1,
+        "start": 0,
+        "text": "Over any finitely generated extension $k$ of $\\mathbb Q$, we construct relatively minimal conic bundles over $\\mathbb P^1$ with $n\\geq6$ singular geometric fibers admitting universal torsors with $k$-rational points and third unramified cohomology modulo constants of $2$-rank at least $n-5$. "
+      },
+      {
+        "end": 418,
+        "id": 2,
+        "start": 293,
+        "text": "We also exhibit $k$-unirational conic bundle surfaces $X$ for which the map $X(k)/R\\to\\mathrm{CH}_0(X)$ has infinite fibers. "
+      },
+      {
+        "end": 567,
+        "id": 3,
+        "start": 418,
+        "text": "Finally, we construct non-retract-rational universal torsors with rational points over del Pezzo surfaces of degrees two and one, of Picard rank one."
+      }
+    ],
+    "inference": "unramified cohomologyなどを扱うため、コホモロジー理論の観点から代数幾何や数論的側面への間接的なつながりが想定されるが、直接的な主結果ではない。",
+    "rationale": "代数幾何学における有理性、普遍的トルソル、Chow群のサイクル写像などを扱い、一部の用語が代数幾何や算術幾何と関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": "どのようなコホモロジーやモチーフ的手法が証明の核心にあるかにより評価が変わる可能性がある。",
+    "unknowns": [
+      "使用されるコホモロジーの具体的な種類",
+      "Chow群とモチーフの関係"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
