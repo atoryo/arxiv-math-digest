@@ -1,0 +1,143 @@
+{
+  "arxiv_id": "2612.49834",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "b6cd3da7b75187de96432c0c8db11f80a54958410f948cce5cbeafb2c851a29a",
+  "comparison_key": "4f7e2a6da0ef75994af246804ab9afd910e00230cb79162c53924bc13cc44e97",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:59:02.272262+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "1126de4c8b49756fc48d97fdb707a729ef6d971b5d2f93f67db98ffe0e797711",
+  "issues": [],
+  "key": "2612.49834v1",
+  "legacy_input_hash": "602c7517e1faf23d889f37ce1f565c967c45a0a627e82fa981b5b9c4fe8b584c",
+  "legacy_key": "54d5ba614c10e8c638f44e2881bb5639c8418bde9630ae3df1a806040ac6f397",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49834",
+    "categories": [
+      "math.AG",
+      "stat.ML"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "The Euclidean distance degree of lightning self-attention",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "00ef9f23f69c4764845df123af8fd69a",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49834",
+    "evidence_spans": [
+      {
+        "end": 236,
+        "id": 1,
+        "start": 0,
+        "text": "We use classical complex algebraic geometry to compute the Euclidean distance degree of the decision boundary of a lightning self-attention layer with scalar rank-one weights, for every number of tokens $t$ and embedding dimension $d$. "
+      },
+      {
+        "end": 506,
+        "id": 2,
+        "start": 236,
+        "text": "For general weights with nonzero readout bias, and the Frobenius metric, it is $3$, $9$ and $12$ for $t=1$, and $7$, $17$ and $20$ for $t\\ge2$, where $d=1$, $d=2$ and $d\\ge3$ respectively, in agreement with the numerical computations of Alexandr, Duan and Mont\\'{u}far. "
+      },
+      {
+        "end": 752,
+        "id": 3,
+        "start": 506,
+        "text": "Our strategy is to consider the projective closure of the boundary and to analyse the singularities and Euler characteristic of the locus added at infinity, allowing an application of the Euler characteristic formula of Maxim, Rodriguez and Wang."
+      }
+    ],
+    "inference": null,
+    "rationale": "機械学習におけるアテンション層のユークリッド距離次数を古典代数幾何を用いて計算するものであり、登録された代数幾何や数論の主要関心とは直接的な接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
