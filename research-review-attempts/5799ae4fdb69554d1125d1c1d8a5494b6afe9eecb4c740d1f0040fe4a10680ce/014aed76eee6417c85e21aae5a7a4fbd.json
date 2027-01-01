@@ -1,0 +1,94 @@
+{
+  "arxiv_id": "2612.49297",
+  "attempts": 1,
+  "attributed": true,
+  "cache_key": "5799ae4fdb69554d1125d1c1d8a5494b6afe9eecb4c740d1f0040fe4a10680ce",
+  "comparison_key": "c8c5b2819785f782b17d4bc0435bf6617a97edd5b9015f03b6580e1230f1ff08",
+  "data_commit": "975dd90d65a78223967ff84fe98f700ae92869b7",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:54:54.966118+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "1a322421a44f1dcffeadd2674df99592ac136a9edd8e1d27e497c323c15528cf",
+  "issues": [
+    {
+      "characters": 184,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        0,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.49297v1",
+  "legacy_input_hash": "3a850b7f019806ec53d3c7850d26b933130aaf46a0438b8d167a302028b8ad2c",
+  "legacy_key": "f26ff13386b8b4705b95acdd028612431e32d5e445c2ecd1b6a9a1e5c28ebf12",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49297",
+    "categories": [
+      "math-ph",
+      "math.AG",
+      "math.MP",
+      "math.QA",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T23:54:41.513595+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 59,
+    "title": "Double Affine Hecke Algebras from Lie Superalgebras",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "014aed76eee6417c85e21aae5a7a4fbd",
+  "result": null,
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

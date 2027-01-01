@@ -1,7 +1,90 @@
 {
+  "arxiv_id": "2612.50606",
   "attempts": 1,
+  "attributed": true,
+  "cache_key": "ac455057c0d67abb3e51f4402392f020607e88956e7beb2e76de7a75ec75c889",
+  "comparison_key": "7ee8dee84807a4e2d06452417fed65c4ad0085768c2e5170b7ec3ee2166eb279",
+  "data_commit": "975dd90d65a78223967ff84fe98f700ae92869b7",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:54:54.966118+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "fcbcf001da99bb7b8184638e096470b21b552eb03b55379e8f7e619eb2ac2abf",
+  "issues": [
+    {
+      "characters": 243,
+      "code": "non_japanese_summary",
+      "japanese_characters": 0,
+      "path": [
+        "papers",
+        1,
+        "rationale"
+      ],
+      "whitespace_only": false
+    }
+  ],
+  "key": "2612.50606v1",
+  "legacy_input_hash": "000990e5791ad1579e5ccd8fd8e1791aa6fe9a269b8e180926ad0788c1e32d95",
+  "legacy_key": "ace44624a32b860c340e0d7cb1cc166dc9748e99db3a21fd67a43443d89c00f6",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50606",
+    "categories": [
+      "math.CO",
+      "math.RT",
+      "math.SG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T23:54:41.513595+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "homological algebra",
+        "location": "abstract",
+        "points": 55,
+        "terms": [
+          "derived category",
+          "derived categories"
+        ]
+      }
+    ],
+    "fields": [
+      "homological algebra"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 0,
+      "content": 55
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "Tamari lattices as Fukaya categories",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": "non_japanese_summary",
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "014aed76eee6417c85e21aae5a7a4fbd",
+  "result": null,
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "failed",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -49,6 +49,54 @@
     },
     "014aed76eee6417c85e21aae5a7a4fbd": {
       "day": "2027-01-01",
+      "diagnostic": {
+        "finish_reason": "STOP",
+        "issues": [],
+        "outcomes": {
+          "2612.49297v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "characters": 184,
+                "code": "non_japanese_summary",
+                "japanese_characters": 0,
+                "path": [
+                  "papers",
+                  0,
+                  "rationale"
+                ],
+                "whitespace_only": false
+              }
+            ],
+            "reason": "non_japanese_summary",
+            "regenerated": false,
+            "status": "failed"
+          },
+          "2612.50606v1": {
+            "attributed": true,
+            "issues": [
+              {
+                "characters": 243,
+                "code": "non_japanese_summary",
+                "japanese_characters": 0,
+                "path": [
+                  "papers",
+                  1,
+                  "rationale"
+                ],
+                "whitespace_only": false
+              }
+            ],
+            "reason": "non_japanese_summary",
+            "regenerated": false,
+            "status": "failed"
+          }
+        },
+        "reason": "non_japanese_summary",
+        "request_id": "014aed76eee6417c85e21aae5a7a4fbd",
+        "retry_of": null
+      },
+      "finished_at": "2027-01-01T23:54:54.966118+00:00",
       "ids": [
         "2612.49297v1",
         "2612.50606v1"
@@ -56,11 +104,19 @@
       "manual_from": {},
       "mode": "research_review",
       "model": "gemini-3.5-flash-lite",
+      "reason": "non_japanese_summary",
+      "request_sent": true,
       "reservation_version": 2,
       "reserved_input": 12792,
       "retry_of": null,
-      "status": "reserved",
-      "timestamp": 1798847689.55627
+      "status": "failed",
+      "timestamp": 1798847689.55627,
+      "tokens": {
+        "candidates_token_count": 550,
+        "prompt_token_count": 2673,
+        "thoughts_token_count": null,
+        "total_token_count": 3223
+      }
     },
     "0472aa67c2a6435fb0eb627a7c452311": {
       "day": "2027-01-01",
