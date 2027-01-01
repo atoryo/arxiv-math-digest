@@ -1,7 +1,139 @@
 {
+  "arxiv_id": "2612.50749",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "f07c30999d6b0b12eab09f8c07586d893fe64d841faa32d3b966aaafc10ae826",
+  "comparison_key": "74a7bc31903ec49950eabc59bd68d5a0717b8810395b730133a2060eadeb3fa2",
+  "data_commit": "975dd90d65a78223967ff84fe98f700ae92869b7",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:55:16.270668+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "c51186c0ac14d5d2e228e125bc328b142a97c9c253e156b11e199b80c38590fe",
+  "issues": [],
+  "key": "2612.50749v1",
+  "legacy_input_hash": "0ede5d02ae0d2a3d9026cde21ad7aef374a72f65117cf3cccadca3b040128a3e",
+  "legacy_key": "bb34ff57ce3bffe6b7ddd02880402c925e109e0c799b658b02ce00bb6c54c8c0",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50749",
+    "categories": [
+      "cond-mat.str-el",
+      "hep-th",
+      "math.CT",
+      "math.QA"
+    ],
+    "cross_only": true,
+    "evaluated_at": "2027-01-01T23:54:41.513595+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "category theory",
+        "location": "abstract",
+        "points": 51,
+        "terms": [
+          "higher categories"
+        ]
+      }
+    ],
+    "fields": [
+      "category theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 51
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 55,
+    "title": "How to Build a Commuting Projector Model",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "aa39a7d517aa4eb88a7f8024111390c2",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        8
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        6,
+        7,
+        8
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.50749",
+    "evidence_spans": [
+      {
+        "end": 957,
+        "id": 6,
+        "start": 832,
+        "text": "We work out these sequences of condensations to describe commuting projector Hamiltonians in $(1+1)$ and $(2+1)$ dimensions. "
+      },
+      {
+        "end": 1070,
+        "id": 7,
+        "start": 957,
+        "text": "In $(1+1)$ dimensions, we classify all the condensations from the vacuum and solve the resulting models exactly. "
+      },
+      {
+        "end": 1245,
+        "id": 8,
+        "start": 1070,
+        "text": "The algebras which define them need not have a unit, and we show that the phase can nevertheless always be recovered, by a non-unital version of the Tannakian reconstruction. "
+      }
+    ],
+    "inference": null,
+    "rationale": "物性物理学（凝縮系物理）の格子模型やトポロジカル相に関する論文であり、代数幾何学や数論に関連する対象は扱われていない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
