@@ -1,7 +1,170 @@
 {
+  "arxiv_id": "2612.50980",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "97ea3713fd52f4d2104864ce921adf974ccdf59fecb98b1971e700ee355aa59a",
+  "comparison_key": "54bc5172c7f7c2b5b5767087b624af69f177b74c17999f91892225429a45739c",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:59:38.992557+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "621eef96bb4f63429461b7493b3baada9182e82760ea141653a7c005c18bf969",
+  "issues": [],
+  "key": "2612.50980v1",
+  "legacy_input_hash": "fc77a693ece8456e5b5d2ce566e4bbfc988f929d36c7cd78aeaa1fa0b5116b52",
+  "legacy_key": "e91329e34e669eac1fe4fc814a15d99fc8d8f9652022c65d705ff849274d3386",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50980",
+    "categories": [
+      "math.AG",
+      "math.LO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic variety"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG",
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "The exponential connection and Schanuel's conjecture for power series",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "fd51820306304be8aa7be183eac3d7eb",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        7
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.50980",
+    "evidence_spans": [
+      {
+        "end": 116,
+        "id": 1,
+        "start": 0,
+        "text": "In this expository paper, we give two proofs of Schanuel's conjecture for power series, first proved by Ax in 1971. "
+      },
+      {
+        "end": 295,
+        "id": 2,
+        "start": 116,
+        "text": "Our starting point is the observation that the graph of the exponential function is a horizontal leaf for two different principal connections on $\\mathbb{A}^1\\times\\mathbb{G}_m$. "
+      },
+      {
+        "end": 710,
+        "id": 4,
+        "start": 431,
+        "text": "We show that the Ax--Schanuel theorem of Bl\\'azquez-Sanz, Casale, Freitag and Nagloo, even when restricted to trivial principal bundles with vector structure groups, yields both a proof of Schanuel's conjecture for power series and a proof of Ax's analytic intersection theorem. "
+      },
+      {
+        "end": 852,
+        "id": 5,
+        "start": 710,
+        "text": "We also announce the two main results of a forthcoming joint paper with Jakub Gogolok, the Displacement Theorem and the Formal Orbit Theorem. "
+      },
+      {
+        "end": 1055,
+        "id": 7,
+        "start": 891,
+        "text": "A consequence of the latter describes the local image of an algebraic variety in horizontal coordinates and yields our first proof of Ax's theorem for power series."
+      }
+    ],
+    "inference": "指数写像や微分加群、主接続（principal connections）の幾何学的視点は代数多様体の構造解析に応用可能であるが、本論文自体は数論的幾何学の主要関心（モティーフやコホモロジ論）と直接結びついていない。",
+    "rationale": "べき級数に関するシャヌール予想（Schanuel's conjecture for power series）やアックスの解析的交叉定理（Ax's analytic intersection theorem）の接続や証明に関する解説論文であり、算術幾何学や数論の広範な中心問題への直接的な寄与よりも微分代数やモデル論的手法に重きが置かれているため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "今後の共同論文における詳細な応用範囲が明らかになれば関連性が高まる可能性がある。",
+    "unknowns": [
+      "変位定理（Displacement Theorem）および形式軌道定理（Formal Orbit Theorem）の具体的な主張と応用"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

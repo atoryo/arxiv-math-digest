@@ -1,0 +1,145 @@
+{
+  "arxiv_id": "2612.50916",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "48c3fc62b1abd8fdcc9d423a93458d3cc4ace00ecf83a5e0d9eaf8d96e0ab29d",
+  "comparison_key": "90bf9df474a4010cd4f780acbf025e04c8c9d83a5aa33ba49fd7c03a58bfd72a",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:59:38.992557+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "53cfb8b28e4c9a541c63c2987f21b5c4934ee8fe96d73a4aceba222f73d6a4be",
+  "issues": [],
+  "key": "2612.50916v1",
+  "legacy_input_hash": "6c2654b49a462a62c5134d804cb9aa195ae4ce03a81842375ccfa0b8f7c5b27b",
+  "legacy_key": "2558f8a8df025fc8e860700aaae47746cd19fc401861cd5272b6f8f883f093f8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50916",
+    "categories": [
+      "math.AG",
+      "math.AT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Report on the first Jane Street Math+AI Workshop",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "fd51820306304be8aa7be183eac3d7eb",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        3
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.50916",
+    "evidence_spans": [
+      {
+        "end": 232,
+        "id": 1,
+        "start": 0,
+        "text": "From November 30 to December 11, 2026, a group of 18 mathematicians in algebraic geometry and algebraic topology gathered at Jane Street in New York to explore interactions between mathematics research and advanced AI capabilities. "
+      },
+      {
+        "end": 444,
+        "id": 2,
+        "start": 232,
+        "text": "This report, inspired by Oberwolfach Reports, compiles thirteen mathematical articles, ranging from traditional papers to non-traditional contributions, which showcase some of the work done during the two weeks. "
+      },
+      {
+        "end": 557,
+        "id": 3,
+        "start": 444,
+        "text": "Also included are prefaces that explain the motivations and goals for the program as well as the technology used."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数幾何学を含む数学研究とAIの相互作用に関するワークショップの報告書であり、個別の数学的結果の証明や具体的な定理の進展は含まれないため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "掲載される13本の数学的寄稿の具体的な内容"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
