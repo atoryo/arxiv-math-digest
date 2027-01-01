@@ -1,7 +1,137 @@
 {
+  "arxiv_id": "2612.49442",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "703690390135aa81bb55b47260fe71f8db14113c07ed817e7f589c39ce855962",
+  "comparison_key": "34e1274100ff6e0fade00a46c8013bb25c0c2f3a3a00a9dbfa0b4bf53939e1a9",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:57:51.040799+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "da9012bf63588f765604b5657bbf88dc83927dc861bd0680c4038b66fd43624c",
+  "issues": [],
+  "key": "2612.49442v1",
+  "legacy_input_hash": "09be9043ecf84fa489a3529a7c3b330e7a20fbcf2373db6b4f337e1a89058008",
+  "legacy_key": "0b1e2f6af3949256e4f7be20d533da47b6fad53c37567808869a897288750060",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49442",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "K-stability of moduli spaces of rank-two bundles over curves",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "40fc5c22a836426aab5834c2745cfd17",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49442",
+    "evidence_spans": [
+      {
+        "end": 116,
+        "id": 1,
+        "start": 0,
+        "text": "Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree. "
+      },
+      {
+        "end": 235,
+        "id": 2,
+        "start": 116,
+        "text": "We prove that the moduli space $X=SU_C(2,L)$ of stable rank-two vector bundles on $C$ with determinant $L$ is K-stable."
+      }
+    ],
+    "inference": null,
+    "rationale": "代数曲線のベクトル束のモジュライ空間のK安定性に関する結果であり、登録関心との直接的な接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,0 +1,144 @@
+{
+  "arxiv_id": "2612.50676",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "6ccec03dbf8a9cecf856b5df267a8bbfbfb193594994731af3e98674d2e1a587",
+  "comparison_key": "da3ec72d6ad30876ac42edfdf5ee5293f0aaf9df5e10334c2030c0d7b3bc8914",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:57:51.040799+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "4242fa0bc452e4dc0c58c840b1d5199251a3d6abcdeadbb734ea7a447f1e66e6",
+  "issues": [],
+  "key": "2612.50676v1",
+  "legacy_input_hash": "1d6ff41d8080ba855611d70e16548feb06a4a49209c652931bd61ac5c5677ccc",
+  "legacy_key": "23802eb5bb7d0b17146cc2b7f28390fd226a952228f1056d953435229ec8850b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50676",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "title",
+        "points": 75,
+        "terms": [
+          "moduli spaces"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli space"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "strong",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 75
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 79,
+    "title": "Rationality of Quiver Moduli spaces, their Galois descents and Hurwitz spaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "40fc5c22a836426aab5834c2745cfd17",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.50676",
+    "evidence_spans": [
+      {
+        "end": 453,
+        "id": 2,
+        "start": 83,
+        "text": "For a finite quiver $Q$, a dimension vector $d$ and a stability parameter $\\theta$, King's moduli space $\\cM^{\\theta\\text{-}ss}_{Q,d}$ of semistable representations acquires $k$-forms from two independent sources: a Galois action permuting the vertices and arrows of $Q$, and a Galois twist of the coefficients by a Brauer class, as studied by Hoskins and Schaffhauser. "
+      },
+      {
+        "end": 674,
+        "id": 3,
+        "start": 453,
+        "text": "We assemble both into a single twisting group $\\sA=\\Gbar_{Q,d}\\rtimes\\Aut(Q,d,\\theta)$ and prove that for \\emph{every} twist $c\\in Z^1(\\Gal,\\sA(\\ks))$ with nonempty semistable locus the $k$-form $M_c$ is $k$-unirational. "
+      },
+      {
+        "end": 808,
+        "id": 4,
+        "start": 674,
+        "text": "We then bound the Brauer class of the generic $\\Gbar_c$-torsor, and show that $M_c$ is stably $k$-rational when that torsor is split. "
+      }
+    ],
+    "inference": null,
+    "rationale": "クィバー表現のモジュライ空間のガロア降下と有理性に関する代数幾何学の論文であり、算術幾何学やコホモロジー理論との直接の接点は記載されていない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
