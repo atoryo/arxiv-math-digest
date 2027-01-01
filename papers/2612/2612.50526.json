@@ -43,8 +43,88 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "a12ad5a38220426bb796e3d9818966b5",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.50526",
+          "assumptions": "特定の仮定 (certain assumptions)",
+          "background": "エタール降下 (\\'etale descent) により、結晶コホモロジーおよびリジッドコホモロジーをDeligne-Mumfordスタックへ形式的に拡張することはできるが、スキームに対する対応する結果から、いくつかの期待される性質が形式的には従わないように思われる。",
+          "concepts": [
+            "結晶コホモロジー (crystalline cohomology)",
+            "リジッドコホモロジー (rigid cohomology)",
+            "Deligne-Mumfordスタック (Deligne--Mumford stacks)",
+            "エタール降下 (\\'etale descent)",
+            "一様収束的de Rhamコホモロジー (overconvergent de Rham cohomology)",
+            "Berthelot管状近傍 (Berthelot tube)"
+          ],
+          "conclusions": "滑らかな固有Deligne-Mumfordスタックに対する結晶コホモロジーとリジッドコホモロジーの間の有理的比較が特定の仮定の下で成り立つ。",
+          "japanese_title": "Deligne-Mumfordスタックの結晶コホモロジーおよびリジッドコホモロジーに関するノート",
+          "main_results": "Berthelot管状近傍の特定の一様収束的de Rhamコホモロジー (overconvergent de Rham cohomology of the Berthelot tube) に対するエタール降下特性を示すことにより、特定の仮定の下でこれら2つのコホモロジー間の有理的比較を確立した。",
+          "methods": "Berthelot管状近傍の特定の一様収束的de Rhamコホモロジーに対するエタール降下特性の証明 (showing an \\'etale descent property for certain overconvergent de Rham cohomology of the Berthelot tube)",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "prior_work": 1
+              },
+              "model_count": 1
+            },
+            "unused_in_summary": []
+          },
+          "question": "滑らかな固有Deligne-Mumfordスタックに対するこれら2つのコホモロジー理論間の有理的比較 (rational comparison) は成り立つか。",
+          "results": [
+            {
+              "assumptions": [
+                "特定の仮定 (certain assumptions)"
+              ],
+              "conclusion": "結晶コホモロジーとリジッドコホモロジーの間の有理的比較が成り立つ。",
+              "evidence": "We establish it under certain assumptions by showing an \\'etale descent property for certain overconvergent de Rham cohomology of the Berthelot tube.",
+              "evidence_span": [
+                332,
+                481
+              ],
+              "methods": [
+                "Berthelot管状近傍の特定の一様収束的de Rhamコホモロジーのエタール降下特性を示すこと"
+              ],
+              "name": "有理的比較の確立 (Establishment of rational comparison)",
+              "object": "滑らかな固有Deligne-Mumfordスタック (smooth proper Deligne--Mumford stacks)",
+              "scope": "abstract",
+              "unknowns": [
+                "特定の仮定の具体的な内容"
+              ],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "著者らのEamon Quinlan-Gallegoとの今後の研究において、準斉次多項式 (quasi-homogeneous polynomials) のBernstein-Sato根を研究するために使用される予定である。",
+          "subject": "Deligne-Mumfordスタックの結晶コホモロジーおよびリジッドコホモロジー (crystalline and rigid cohomology of Deligne--Mumford stacks)",
+          "summary": "本論文では、Deligne-Mumfordスタック上の結晶コホモロジーとリジッドコホモロジーの関係性を研究している。スキームの場合から形式的に従わない滑らかな固有Deligne-Mumfordスタックに対するこれら2つのコホモロジー理論間の有理的比較について、Berthelot管状近傍の特定の一様収束的de Rhamコホモロジーに関するエタール降下特性を示すことにより、特定の仮定の下でそれを確立した。この結果は準斉次多項式のBernstein-Sato根の研究に応用される予定である。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "ここで用いられている「特定の仮定」の具体的な定義や条件",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "8e735cbec0622c999db3d91e9777b5b3105618b576b8ae3c828dc6868dfc0e8e",
+        "generated_at": "2027-01-01T23:02:07.444293+00:00",
+        "input_contract_hash": "1397a2ead2a668901dea6ca8a6d389be428712e13af06ef6d9ba3f77ff0b6417",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "a12ad5a38220426bb796e3d9818966b5",
+        "request_tokens": {
+          "candidates_token_count": 964,
+          "prompt_token_count": 656,
+          "thoughts_token_count": null,
+          "total_token_count": 1620
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
