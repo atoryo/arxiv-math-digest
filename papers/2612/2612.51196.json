@@ -43,8 +43,115 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "d86ceb45562d480ea9d09a0fdb32e27c",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.51196",
+          "assumptions": "数体上で定義されており、少なくとも1つの実埋め込みを持つこと（軽い技術的条件に従う）。",
+          "background": "Elkiesはユークリッド流の論法を用いて、少なくとも1つの実埋め込みを持つ数体上で定義された楕円曲線 $E$ が超特異還元の素点を無限個持つことを証明した。後にLi、Mantovan、Pries、Tangは、アフィン方程式 $C_t: y^m=x(x-1)(x-t)$ （$m=5$ の場合）を持つ滑らかな射影曲線の族へとこの結果を拡張し、これらの曲線のヤコビ多様体が無限個の素点で基礎還元を持つことを示した。",
+          "concepts": [
+            "楕円曲線 (elliptic curve)",
+            "超特異還元 (supersingular reduction)",
+            "基礎還元 (basic reduction)",
+            "ヤコビ多様体 (Jacobian)",
+            "実埋め込み (real embedding)"
+          ],
+          "conclusions": "$m=7$ の場合のアフィン方程式を持つ曲線の族のヤコビ多様体は、基礎還元を持つ素点を無限個持つ。",
+          "japanese_title": "一部のアーベル6多様体における基礎還元を持つ無限個の素点",
+          "main_results": "$m=7$ の場合のアフィン方程式を持つ曲線の族に対して、そのヤコビ多様体が基礎還元を持つ素点が無限個存在することを得た。",
+          "methods": "Li-Mantovan-Pries-Tangの方法に密接に従い適応させつつ、Elkiesの元の証明の精神に則り、有理数体 $\\mathbb{Q}$ 上だけでなく、少なくとも1つの実埋め込みを持つ数体上で定義された曲線に対しても結果を維持した。",
+          "prior_work": "Li, Mantovan, Pries, and Tangは $m=5$ の場合の結果を示した。本論文はそれを $m=7$ の場合に拡張した。",
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {
+              "[[MATH_TOKEN_1_001]]": {
+                "field": "abstract",
+                "latex": "$E$",
+                "offset": 4
+              },
+              "[[MATH_TOKEN_1_002]]": {
+                "field": "abstract",
+                "latex": "$E$",
+                "offset": 139
+              },
+              "[[MATH_TOKEN_1_003]]": {
+                "field": "abstract",
+                "latex": "$C_t: y^m=x(x-1)(x-t)$",
+                "offset": 318
+              },
+              "[[MATH_TOKEN_1_004]]": {
+                "field": "abstract",
+                "latex": "$m=5$",
+                "offset": 345
+              },
+              "[[MATH_TOKEN_1_005]]": {
+                "field": "abstract",
+                "latex": "$m=7$",
+                "offset": 505
+              },
+              "[[MATH_TOKEN_1_006]]": {
+                "field": "abstract",
+                "latex": "$\\mathbb{Q}$",
+                "offset": 645
+              }
+            },
+            "unknowns": {
+              "added": {},
+              "model_count": 0
+            },
+            "unused_in_summary": [
+              "[[MATH_TOKEN_1_002]]"
+            ]
+          },
+          "question": "$m=7$ の場合のアフィン方程式を持つ曲線の族のヤコビ多様体が無限個の素点で基礎還元を持つかという問題。",
+          "results": [
+            {
+              "assumptions": [
+                "少なくとも1つの実埋め込みを持つ数体上で定義されていること",
+                "軽い技術的条件を満たすこと"
+              ],
+              "conclusion": "ヤコビ多様体が基礎還元を持つ素点が無限個存在する。",
+              "evidence": "In this paper, we obtain the same result for the family where $m=7$. Note that while we adapt closely the methods of Li--Mantovan--Pries--Tang, we are able to retain our result not just for curves over $\\mathbb{Q}$ but for curves defined over a number field with at least one real embedding (subject to a mild technical condition), much in the spirit of Elkies's original proof.",
+              "evidence_span": [
+                443,
+                821
+              ],
+              "methods": [
+                "Li-Mantovan-Pries-Tangの方法を適応させる手法",
+                "Elkiesの元の証明に類似したユークリッド流の論法"
+              ],
+              "name": "基礎還元の無限性",
+              "object": "アフィン方程式 $C_t: y^m=x(x-1)(x-t)$ （$m=7$ の場合）を持つ曲線のヤコビ多様体",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "$m=7$ に対するアーベル多様体の基礎還元の無限性を示し、Elkiesの手法をより広い数体上の文脈に拡張した。",
+          "subject": "アーベル多様体の還元 (reduction of abelian varieties)",
+          "summary": "本論文では、$m=7$ の場合のアフィン方程式 $C_t: y^m=x(x-1)(x-t)$ で定義される曲線の族を対象とし、少なくとも1つの実埋め込みを持つ数体上で定義されたこれらの曲線のヤコビ多様体が、基礎還元を持つ素点を無限個持つことを証明している。これはLi-Mantovan-Pries-Tangによる $m=5$ の場合の先行研究の結果を拡張し、Elkiesの元の証明の精神に基づいて有理数体以外の数体上へと結果を広げたものである。",
+          "summary_schema_version": 2,
+          "unknowns": [],
+          "version": 1
+        },
+        "content_hash": "745f34182a8ac06476ee040fa04c91664a6d0c50530dbe2b2707de17435623b6",
+        "generated_at": "2027-01-01T23:02:29.162095+00:00",
+        "input_contract_hash": "7e78cbd0d4270136de7577d395765e4ecbc0c32d7e91d32390d31e451217d8cf",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "d86ceb45562d480ea9d09a0fdb32e27c",
+        "request_tokens": {
+          "candidates_token_count": 1082,
+          "prompt_token_count": 855,
+          "thoughts_token_count": null,
+          "total_token_count": 1937
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
