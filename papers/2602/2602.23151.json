@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2602.23151",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "3": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the asymptotics of high-dimensional Laplace-type integrals $I(\\lambda):=(\\lambda/(2\\pi))^{d/2}\\int_{\\mathbb{R}^d} g(x)e^{-\\lambda f(x)}\\,dx$ in the regime where $d,\\lambda\\gg1$. Until now, rigorous bounds for Laplace expansions in growing $d$ have been restricted to the regime $d^2/\\lambda\\to0$. This excludes the practically important regime $\\sqrt\\lambda\\lesssim d \\ll \\lambda$, in which concentration still holds. Here, we close this gap. For each $L\\ge1$, under mild global growth and local regularity, we prove after standard normalization that $$ \\log I(\\lambda)=\\sum_{k=1}^{L-1} b_k(f,g)\\lambda^{-k}+O(d^{L+1}/\\lambda^L),\\qquad d^{L+1}/\\lambda^L\\to0.$$ The coefficients $b_k(f,g)=O(d^{k+1})$ coincide with those arising from a formal cumulant-based expansion and depend only on derivatives of $f$ and $\\log g$ at $f$'s minimizer. The proof is based on iterative Gaussianization through polynomial changes of variables. We show our remainder bound is sharp. In addition, we study the problem of computing expectations against, and sampling from, concentrating Laplace-type probability densities $\\pi(x)\\propto e^{-\\lambda f(x)}$. For expectations of smooth $g$, we obtain a deterministic approximation with rigorous relative error control. Remarkably, the expansion coefficients $b_k(f,g)-b_k(f,1)$ are $O(d^k)$, not $O(d^{k+1})$, and involve lower-order derivatives of $f$. For approximate sampling, we use our polynomial changes of variables to construct a family of push-forward measures $\\hat\\pi_L:=(x_L)_\\#N(0,\\lambda^{-1}I_d)$ with explicit polynomial maps $x_L$ and accuracy $\\mathrm{TV}(\\pi,\\hat\\pi_L)\\lesssim d^{L+1}/\\lambda^L$. Thus Laplace-type integrals, expectations, and densities, all admit explicit approximations, and increasing $L$ allows $d$ to approach the concentration threshold $d=o(\\lambda)$ arbitrarily closely. We apply our results to a Bayesian inverse problem.",
+        "abstract_url": "https://arxiv.org/abs/2602.23151v3",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "replace",
+        "arxiv_id": "2602.23151",
+        "authors": null,
+        "categories": [
+          "math.CA",
+          "math.PR",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2602.23151v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Alexander Katsevich, Anya Katsevich",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "High-dimensional Laplace asymptotics up to the concentration threshold",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

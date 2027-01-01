@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.50919",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A transformer is certified when a quantity read from its output is provably bounded over all admissible perturbations of its inputs. Existing verifiers for transformers propagate bounds operation by operation and do not say how far the resulting bound on this quantity lies from the worst case. A failed certificate, therefore, cannot distinguish a fragile model from a loose verifier. This paper develops an accuracy theory for conic certificates of transformers of any depth, written as networks of softmax, quadratic and normalization relations. We prove that one moment relaxation of the whole network, a semidefinite program with exponential cones for the softmax, has a gap of second order in the perturbation radius through any depth. The constant of this gap is a sum of local defects weighted by adjoint sensitivities, and it equals the value of a semidefinite program at the nominal point, a value that is the same for every interval method that is exact to first order and explicit for one attention head. At any radius, the network evaluated at the solution of the relaxation bounds the gap, tightly to second order. Sparse relaxations that make whole layers tractable keep this order. On synthetic networks and on attention layers of GPT-2 small, the measured orders are those predicted, and with a fixed query, the joint relaxations of three GPT-2 layers lie within a third of a percent of their constants at small radii.",
+        "abstract_url": "https://arxiv.org/abs/2612.50919v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.50919",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50919v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Masoud Ataei",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Conic Programming for Transformer Certification",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

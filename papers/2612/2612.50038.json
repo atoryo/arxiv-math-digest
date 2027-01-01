@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.50038",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "It was recently established that vanishing sensitivities to fast decay rates can hinder shooting based training of stiff neural ODEs. Does addressing this difficulty require fundamentally new training methods? We investigate how established representation and training techniques can be combined to avoid differentiation through an initial value solve. Specifically, we combine a production rate parameterization with a derivative matching initialization and simultaneous collocation. Analytically, we show for the Dahlquist test equation $u'=-au$, $a>0$, that transformed derivative matching with exact targets retains a restoring gradient for overestimated rates. On one Radau IIA interval with fixed positive damping, the initial joint collocation step retains a nonvanishing log-rate correction as the corresponding shooting step vanishes. With sufficiently small damping and an interpolated initial trajectory, full joint steps converge to the discrete fit from any overestimate. We also show by counterexample that exact trajectory and derivative fits need not identify fast Jacobian eigenvalues. Experimentally, we evaluate both trajectory fitting and extrapolation on six stiff benchmarks. With the same architecture and derivative-matching initialization, collocation achieves lower minimum training errors than shooting on every benchmark where both methods complete. Extrapolation also improves on several systems, although even accurate training fits can extrapolate poorly.",
+        "abstract_url": "https://arxiv.org/abs/2612.50038v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.50038",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50038v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Jake Chuharski, Theodoros Xenakis, Saket Murali, Alan Edelman, Christopher V. Rackauckas",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Overcoming Stiffness Barriers in Neural ODE Training",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

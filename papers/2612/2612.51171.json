@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.51171",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Entropic optimal transport from a distribution to itself (self-EOT) has recently been used to estimate densities, scores and diffusion operators. We compare these estimators with their classical Gaussian kernel counterparts by expanding the self-EOT potential $f_\\varepsilon$ as the regularization parameter $\\varepsilon$ tends to zero. For squared Euclidean cost and a sufficiently regular density $\\rho$ on $\\mathbb R^d$, we prove \\[\n  f_\\varepsilon=-\\frac{\\varepsilon d}{4}\\log(\\pi\\varepsilon)\n  -\\frac{\\varepsilon}{2}\\log\\rho\n  -\\frac{\\varepsilon^2}{8}\\frac{\\Delta\\sqrt\\rho}{\\sqrt\\rho}\n  +o_{L^2(\\rho)}(\\varepsilon^2). \\] The quadratic term gives the leading bias of the density estimator proportional to $e^{-2f_\\varepsilon/\\varepsilon}$. For a standard Gaussian, self-EOT halves the leading density and score biases relative to Gaussian kernel estimation at matched bandwidths. For other densities, the kernel estimates can be more accurate locally. Under stronger regularity assumptions on $\\rho$, we extend the expansion to any fixed order. Since the cubic term vanishes, Richardson extrapolation of the self-EOT log density at just two bandwidths gives $O(\\varepsilon^3)$ errors in density and score. For diffusion operators, extrapolation yields approximations of any prescribed order. For any fixed $m\\ge1$, we approximate $f_\\varepsilon$ to within $O(\\varepsilon^{m+1})$ in $L^2(\\rho)$ using $m$ symmetric Sinkhorn updates, each requiring one Gaussian convolution. For empirical inputs, the discrepancy between computed and prescribed marginals bounds the potential error and gives a stopping rule.",
+        "abstract_url": "https://arxiv.org/abs/2612.51171v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.51171",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "math.OC",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.51171v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Alex Kokot, Marina Meila, Alex Luedtke",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Higher-Order Expansions and Bias Correction for Entropic Self-Transport",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

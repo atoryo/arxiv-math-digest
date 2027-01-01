@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.49967",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Steady-state AC power flow traditionally models controls and operating limits through bus classifications (PQ, PV, Slack) and auxiliary buses. This paper presents a generalized finite-element power-flow (GFEM-PF) formulation that restores the primary modeling unit to physical devices and substructures across both smooth Newton iterations and nonsmooth continuation. Every busbar acts as a passive Kirchhoff Current Law (KCL) junction carrying polar voltage coordinates $x_i = [\\theta_i, |V_i|]^\\top$, while each element---transformers, generating stations, grid-forming (GFM) voltage-source converters (VSCs), battery storage, and recursive subnetworks---encapsulates its internal states, control laws, and inequality limits inside a local semismooth complementarity system. Static condensation exports a consistent terminal tangent to the host network through zero-fill-in diagonal stamps and on-demand coordination borders. For GFM converters sharing island-wide active power, consistent condensation yields the constraint-dependent effective participation sensitivity $w_i^{\\mathrm{eff}} = \\partial P_i / \\partial \\rho$ and active--reactive cross-coupling $\\partial Q_i / \\partial \\rho$ directly in the global Jacobian without altering sparsity. Combined with adjacent-face box-complementarity transitions, event-bordered recursive continuation, pure-matrix DC cold-start, and second-order local subgrid equivalents, GFEM-PF is validated from IEEE 39/118/300 and 1,750-bus SimBench 2034 networks up to the 70,000-bus ACTIVSg70k grid (11 iterations, 1.65 s cold start, 3,542 simultaneous reactive limits, zero KKT violations), achieving $<10^{-12}$ global/Kron parity and zero symbolic rebuilds across switching.",
+        "abstract_url": "https://arxiv.org/abs/2612.49967v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.49967",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.NA",
+          "cs.SY",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49967v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Tianshi Cheng, Venkata Dinavahi",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Generalized Finite-Element Formulation of Steady-State Power Flow Across Devices, Power Plants, and Recursive Subnetworks",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

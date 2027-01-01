@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.50267",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The classical Shannon-Nyquist sampling theorem can be viewed as a special case of a Reproducing Kernel Hilbert Space (RKHS) framework in which reconstruction depends on the chosen basis and on sample locations determined by the reproducing kernel. We develop this framework for a finite-dimensional subspace spanned by compactly supported wavelets, denoted as a wavelet subspace. Because the reproducing kernel diagonal is highly non-uniform for non-Haar wavelets, uniform sampling at the critical rate produces nearly singular frame operators. We propose a deterministic, optimization-free sampling algorithm that places $M$ samples at equal-probability quantiles of the normalized kernel energy density. It reduces to uniform sampling in the Fourier (Shannon) case, and to the midpoint grid, an instance of the optimal semi-uniform family, for Haar wavelets. For Haar wavelets, we prove via a parallelogram-law induction that semi-uniform sampling yields a tight frame. More generally, we establish that a quadrature-weighted frame operator derived from the sampling density satisfies an $O(N^2/M^2)$ near-tightness bound for an $N$-dimensional wavelet subspace, extending the Haar result to sufficiently regular wavelets, recovering exact tightness for Haar as a special case, and guaranteeing a non-degenerate frame whenever the kernel energy is bounded away from zero. Numerical experiments across five wavelet families demonstrate condition-number improvements over uniform sampling of up to 5 orders of magnitude at critical rates, enabling stable reconstruction where uniform sampling fails.",
+        "abstract_url": "https://arxiv.org/abs/2612.50267v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.50267",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.FA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50267v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Gil Shabat, Amir Averbuch",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Deterministic Kernel-Energy-Adapted Sampling for Subspaces Spanned by Wavelets",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

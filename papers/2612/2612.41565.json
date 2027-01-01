@@ -2,7 +2,7 @@
   "arxiv_id": "2612.41565",
   "first_seen_at": "2026-12-29T11:00:28.790916+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-30T04:02:38.497417+00:00",
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -52,6 +52,50 @@
         "version": 1
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Many systems of ratings or gradings allow values other than only the 0 and 1 of binary ratings. Likert scales (integer values) and continuous ranges are common scales for ratings, for example. The divergence or similarity between responses from a large language model (LLM) and the ground truth typically yields results on a continuous range, not limited to 0 and 1, too. Limiting ratings to only 0 and 1 is standard in classical conceptions of \"calibration,\" so they clearly require some extensions to handle the many applications in which ratings are not necessarily binary. Calibration involves estimates of confidence in the ratings, such as those that a machine-learned model like an LLM can easily provide. Cumulative statistics developed for assessing the calibration of confidence levels for binary ratings turn out to extend to assessing the calibration of confidence in such non-binary ratings. In the binary case, a confidence of x% (where x is an arbitrary number from 0 to 100) is perfectly calibrated when x% of the associated ratings are correct and the rest are incorrect. Calibration of non-binary ratings can be defined similarly, based on any function measuring the divergence or difference between ratings. Recently developed cumulative methods can then measure such calibration, via graphs and statistics summarizing the graphs into scalar metrics.",
+        "abstract_url": "https://arxiv.org/abs/2612.41565v2",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.41565",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "cs.AI",
+          "cs.LG",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.41565v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Bhaktipriya Radharapu, Evangelia Spiliopoulou, Mark Tygert, Adina Williams",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Measuring the calibration of non-binary ratings",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

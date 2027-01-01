@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.50215",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In continual learning and post-training, a learner must preserve performance on old tasks while learning new ones, yet the future task is often unknown when history is compressed. We ask how much historical information is required at fine old-task accuracy while fitting a new query exactly, and how query timing and structural features change this cost. Motivated by those questions, we introduce a shared-response framework that quantifies how large a collection of histories a single future response can simultaneously serve. For protective updates, the framework yields a general-rank fine-accuracy memory law tight within three logarithmic factors. For partially observed outputs, we obtain a sharp tolerance window, and at its center delaying the query until after compression raises the cost from $\\Theta(N)$ to $\\Theta(N^{3/2})$ bits for fixed rank $r\\ge2$ and dimensions of order $N$. We also obtain sharp separations for shared associations, private loss metrics, and individual ($\\Theta(Kn)$) versus average ($\\Theta(n)$) protection of $K$ tasks with $n$-dimensional inputs. The framework also applies beyond protective updates: (1) Viewing communication as a shared-response problem, we obtain a proof of the Jain--Klauck--Nayak strong direct-product theorem with a larger communication budget and without coordinate-wise extraction; (2) it characterizes the asymptotically exact memory--success tradeoff across the binary capacity window, resolving the critical-signal memorization conjecture of Brown, Bun, Feldman, Smith, and Talwar (STOC 2021). This also extends to Gaussian records and population learning: in the weak critical window, near-Bayes prediction for $k$ Gaussian records in $d$ dimensions requires $(1/4+o(1))kd\\log_2\\ln k$ bits of coordinate precision.",
+        "abstract_url": "https://arxiv.org/abs/2612.50215v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.50215",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50215v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Pinang Xu",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Information Required to Preserve Past Learning",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

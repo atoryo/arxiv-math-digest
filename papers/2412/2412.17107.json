@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2412.17107",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "4": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "When the momentum of an adaptive optimizer and the current gradient disagree in sign on a coordinate, Adam follows the momentum uphill and Cautious optimizers stop moving. We study a third option, Gradient Descent with Adaptive Momentum Scaling (Grams), which takes the direction of each coordinate from the current gradient and its magnitude from the Adam update. We show that Grams is normalized steepest descent in the geometry of the Adam magnitudes: among all updates that move every coordinate by at most as much as Adam, it maximizes the first-order decrease of the loss, in discrete and in continuous time. From a common state, one step of Grams reaches a lower loss than one step of Cautious Adam, which in turn beats Adam, whenever the step size is below an explicit threshold proportional to the conflict between momentum and gradient; the constant is unimprovable, and no such ordering holds for whole trajectories. A momentum-tracking Lyapunov function yields $O(1/T)$ stationarity without bounded gradients, linear convergence under the Polyak-{\\L}ojasiewicz condition, and summable total conflict; we also prove $O(1/\\sqrt{T})$ and $O(\\log T/T)$ rates with horizon-dependent step sizes. With stochastic gradients, Grams converges up to a residual of order $\\sigma^2$ for small step sizes, and we show that this order cannot be improved. In single runs, Grams attains lower validation perplexity than Adam, Lion, and their Cautious variants after 1,000 steps of Llama pre-training and the highest accuracy in a 10-epoch CIFAR-10 run, outperforms Adam and Cautious Adam in full fine-tuning, and matches Adam in parameter-efficient fine-tuning. Code: https://github.com/Gunale0926/Grams",
+        "abstract_url": "https://arxiv.org/abs/2412.17107v4",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2412.17107",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.DS",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2412.17107v4",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Yang Cao, Xiaoyu Li, Zhao Song",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Grams: Gradient Descent with Adaptive Momentum Scaling",
+        "updated_at": null,
+        "version": 4
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.49678",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Let $V_i(n)$ be the number of comparisons needed, in the worst case, to find the $i$-th largest of $n$ distinct elements. Of the 210 cells with $n \\le 32$ and $3 \\le i \\le \\lceil n/2 \\rceil$, 58 were already known exactly, and we improve a bound in 149 of the others. In 27 cells we now prove the exact value. Of the other improved cells, 116 have tighter upper and lower bounds, 3 a tighter upper bound only and 3 a tighter lower bound only. For the median the upper bound falls by 8 to 13 comparisons for $n$ from 20 to 30, and from 88 to 65 at $n = 32$. Every improved upper bound comes from a strategy found by a search program. Each strategy is checked by a short verifier in Python, printed in this paper, or by a transliteration of it into Rust when the strategy is too large for Python. Some lower bounds come from an exhaustive search that writes a refutation, checked by a second short verifier. The rest come from rules that relate neighboring cells, among them a rule of Sch\\\"onhage's that Knuth states without proof, which we prove. We also explain why a conjecture of the 1996 paper by Gasarch, Kelly and Pugh, that it is never wrong to compare two elements that have not been compared with anything, is false, and give a weaker form that has no known counterexample. If the weaker form is true, our exhaustive search gives one more lower bound, $V_5(25) \\ge 38$, and with it two more exact values; these are not counted above.",
+        "abstract_url": "https://arxiv.org/abs/2612.49678v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.49678",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49678v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "William Pugh",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Improved bounds on selecting the $i$-th largest of $n$ elements for $n \\le 32$",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

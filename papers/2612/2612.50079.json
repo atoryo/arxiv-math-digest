@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.50079",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Identifying codes distinguish vertices of a graph by the code vertices in their closed neighborhoods. Watching systems generalize this model by allowing each watcher to monitor a subset of the closed neighborhood of its location and several watchers to share a location. The goal is to minimize the number of watchers so that every vertex is monitored by a nonempty set of watchers unique to that vertex. We present an efficient polynomial-time approximation scheme (EPTAS) for this problem on interval graphs. Given an $n$-vertex interval graph $G$ and $0<\\epsilon\\le1$, our algorithm constructs a watching system of size at most $(1+\\epsilon)w(G)$ in time $2^{O(\\epsilon^{-4})}n^3\\log(n+1)$, where $w(G)$ is the minimum number of watchers. The algorithm partitions the graph into blocks of consecutive breadth-first search layers. For each block, a polynomial-time relaxation gives a lower bound on the local optimum. We either repair the relaxed solution by adding at most one watcher per layer or, when the lower bound is small, solve the local instance exactly. We complement this result with explicit inapproximability bounds. On split graphs, and hence on chordal graphs, the problem is NP-hard to approximate within any factor smaller than $1+1/260$. Moreover, it is APX-complete on bipartite graphs of maximum degree three, where it is NP-hard to approximate within any factor smaller than $1+1/396$. We also give a linear-time $5/3$-approximation algorithm for all graphs of maximum degree at most three.",
+        "abstract_url": "https://arxiv.org/abs/2612.50079v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.50079",
+        "authors": null,
+        "categories": [
+          "cs.DS",
+          "cs.CC",
+          "cs.DM",
+          "math.CO"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50079v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Gennaro Cordasco, Luisa Gargano, Adele A. Rescigno",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An Efficient Polynomial-Time Approximation Scheme for Watching Systems on Interval Graphs",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

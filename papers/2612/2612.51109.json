@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.51109",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We present an efficient parallel implementation of the Internodes method for the numerical solution of PDEs on computational domains split into two subdomains with non-conforming interfaces. The coupling between the two subdomains is enforced through local interpolation operators that transfer solution traces and flux information across non-matching meshes, yielding a block system solved via a preconditioned Schur complement approach. The performance of this implementation is assessed on 3D reaction-diffusion problems in different geometrical configurations, including hybrid discretizations. The implementation is built upon the deal.II library and embeds life-x components, and supports both non-conforming discretization and geometry. Numerical results confirm the expected convergence properties of the method and show the robustness of the preconditioned Schur complement solver. Strong-scaling experiments demonstrate good parallel efficiency up to 768 MPI processes on problems with up to 19 million degrees of freedom.",
+        "abstract_url": "https://arxiv.org/abs/2612.51109v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.51109",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.51109v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Filippo Zacchei, Agnese dall'Olio, Michele Bucelli, Pasquale Claudio Africa, Paola Gervasio",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Parallel Implementation of the INTERNODES Method for Non-Conforming Interface Coupling: Accuracy and Scalability Analysis",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.02722",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A staged search advances one candidate at a time through a ladder of stages, pays for each stage, and stops with the best result it may keep. Some stages only inform later decisions; others yield a result that can be kept. We formulate these choices as a staged Pandora's box with a designated set of collectable stages. When each candidate's readings and expected costs depend only on its own history, we show that an exact covered-call recursion gives each candidate a reservation index, and that advancing a candidate of largest index while that index exceeds the incumbent is optimal. The same recursion gives the optimal value and the exact loss of every advance or stop. It recovers classical single-stage search, nested inspection and the all-collectable Markov setting, and it prices changes to the problem: making a stage collectable or lowering a cost raises the value by an explicit covered-call overshoot, which can be zero, and resuming a paused candidate can pay even when nothing is learned about unobserved rewards, but never when readings are deterministic. What happens when candidates share information? No rule that sees only each candidate's own law is optimal for every problem, and making an intermediate reading collectable can change which candidate to inspect first. The index is nonetheless stable when sharing is small: under a coherent joint law, its regret is at most twice the horizon times a uniform bound on how much one reading moves the other candidates' local values, through their laws or their costs. Unknown costs reduce to their conditional means, but a shared cost is also a reading: a paid cost informs the other candidates' costs, cost information alone can make the index forgo the whole gain, and exact search becomes NP-hard. Exact experiments on finite laws, including 8,400 with shared scores and costs, check the results against direct Bellman optimization.",
+        "abstract_url": "https://arxiv.org/abs/2611.02722v2",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.02722",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.02722v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Long Vu, Jongseong Brad Choi, Binoy Ravindran, Zhoulai Fu",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "The Staged Pandora's Box: Reservation Indices for Cost-Aware Staged Search",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

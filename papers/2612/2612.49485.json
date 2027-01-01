@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.49485",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study how a first-order optimizer should turn noisy observations into bounded coordinate steps when the noise scale is unknown, and give a regret-minimax theory. With a known scale, the one-observation value is $1/2$, attained by clipping; with an unknown scale, it is $1$ for one observation and $3\\sqrt{3}/8$ for two i.i.d. observations. The scale-free paired response $(X+Y)/(|X|+|Y|)$ attains the two-observation value and gives $1/2$ under symmetric noise, while the minimax rule is not unique: under heterogeneous symmetric noise the paired response progresses where $\\operatorname{sign}(X+Y)$ stalls. An asymmetry barrier holds: every known-scale minimax rule lies in a quadratic band, and a single two-point skew law makes all such rules point uphill for gradients below $(\\sqrt{5}-2)\\sigma$, with an odd soft clip attaining the threshold. Extending the regret criterion to spectral constraints, we derive a minimax row-preconditioned polar update under uncertainty about row signs. Scale invariance and monotonicity characterize a family of power-law preconditioners, motivating Rhea, a row-wise RMS-preconditioned Muon optimizer. In a 100M-parameter BPE TinyStories study with three seeds, Rhea reaches 1.2030 at 1B tokens versus 1.2077 for Muon and 1.2450 for AdamW, and is lowest at both the 500M and 1B checkpoints.",
+        "abstract_url": "https://arxiv.org/abs/2612.49485v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49485",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49485v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Elioth Sanabria",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Regret-Minimax Clipping under Unknown Gradient Noise",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

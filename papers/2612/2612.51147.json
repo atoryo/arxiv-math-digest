@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.51147",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In modern data analysis, a single source of noisy observations is often insufficient, making data fusion essential. In clustering, for instance, multimodal sub-Gaussian noise can split each community into sub-clusters whose grouping is unidentifiable from features alone, requiring a second source such as labels or an interaction network. Yet fusing features with a network raises a core challenge: when the noise tails are unknown, the relative reliability of the two sources cannot be calibrated in advance. We address both challenges for community detection in the Degree-Corrected Contextual Stochastic Block Model with feature dimension sublinear in sample size, where community-specific centers, covariances, and noise tails are unknown. First, we establish a supervision barrier: whereas well-separated communities under Gaussian noise allow unsupervised recovery, labels or graph edges are necessary under sub-Gaussian noise at any separation. Second, we design an efficient adaptive fusion algorithm that resolves feature ambiguity via the network or labels and calibrates the feature-to-network weight without knowing the tails or model parameters. Above a sharp threshold in a combined graph-feature signal, our algorithm achieves exact recovery without labels even when neither source alone can, and below it attains an error rate decaying exponentially in this signal with sufficient labels. We further show that when tails can be heavier than a variance-matched Gaussian, this threshold and error exponent are minimax optimal even against an oracle knowing the noise law and model parameters. In the worst case, such tails weaken the feature signal and erase the covariance-difference gains of Gaussian models, yet adapting to unknown tails with our algorithm is asymptotically costless. Our theoretical findings are validated by extensive numerical experiments.",
+        "abstract_url": "https://arxiv.org/abs/2612.51147v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.51147",
+        "authors": null,
+        "categories": [
+          "math.ST",
+          "math.PR",
+          "stat.ME",
+          "stat.ML",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.51147v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Hai-Xiao Wang",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

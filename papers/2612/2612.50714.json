@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.50714",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study stochastic compositional minimax problems with convex regularizers. The outer function may be nonconvex in its first argument and is concave in the dual variable. We analyze the corrected stochastic compositional proximal gradient (CSCPG) method, which uses the same estimate of the inner expectation for both primal and dual updates. By separating the initial tracking error from accumulated sampling noise, we show that unit batches suffice from initialization onward if each tracking sample can be evaluated at two successive iterates. We measure stationarity using the Moreau envelope of the regularized primal value function. At a uniformly sampled primal iterate, we bound the expected squared norm of the envelope gradient by the square of the tolerance $\\epsilon$. Given a uniform variance bound $\\sigma_y^2$ for the stochastic dual gradient at the tracked input, CSCPG achieves this guarantee in $\\mathcal O(\\epsilon^{-6}+\\sigma_y^2\\epsilon^{-8})$ component evaluations. The bound reduces to $\\mathcal O(\\epsilon^{-6})$ when the dual noise standard deviation is at most proportional to the tolerance. Experiments show the correction reduces median tracking error in random function learning and predictive performance varies across four datasets in deep AUC maximization.",
+        "abstract_url": "https://arxiv.org/abs/2612.50714v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.50714",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50714v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Mengyao Zhang, Jia Wu, Shiqi Zheng",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Component complexity of proximal descent-ascent for stochastic compositional minimax optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

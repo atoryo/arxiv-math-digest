@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.51181",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A small average gradient norm along an optimization trajectory gives little guidance on which iterate to return. For smooth nonconvex objectives, we give high-probability guarantees for clipped stochastic gradient descent when the noise has a bounded conditional $p$th central moment, $1<p\\le2$. With known $p$, clipping one gradient per update bounds the average squared gradient norm by $O(T^{-2(p-1)/(3p-2)})$ at fixed confidence. The stepsize and threshold depend only on $p$ and the query budget $T$. Verification with fresh samples identifies an iterate at the corresponding gradient-norm rate. Two further methods select an iterate during training. The first clips a robust estimate formed from a sliding window of batch means and stores one vector per batch in the window. The second decreases the batch size and checks an iterate with a fresh large batch whenever the preliminary gradient norm halves. Without knowing $p$, it returns an iterate with gradient norm $\\widetilde O(T^{-(p-1)/(3p-2)})$ at fixed confidence.",
+        "abstract_url": "https://arxiv.org/abs/2612.51181v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.51181",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.51181v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Junchi Yang",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Boosting Your Confidence with Gradient Clipping under Heavy-Tailed Noise",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

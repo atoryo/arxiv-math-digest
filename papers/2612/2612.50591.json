@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.50591",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In 2004 Tsuchimura used 38 CPUs at 1.4 GHz for about 80 hours to determine how far one could travel from zero among the Gaussian primes in steps of at most $\\sqrt{32}$. On one RTX 4090 and its host CPU we recovered his farthest prime and his count of 103,711,268,594 reachable primes in one octant. Our fixed-radius census took 9.4 minutes, a roughly 500-fold difference in elapsed time between the two systems.\n  Tsuchimura had parallelised prime generation. Connectivity was the bottleneck.\n  We divide the connectivity calculation itself into independent jobs. Each can generate its part of the graph, compute local connectivity and discard the graph before any neighbour has begun. Neighbours independently find and order the connected groups in their common strip. Our Tile Operator reports how these groups connect within each job. We join reports by matching list entries, without exchanging vertex coordinates or testing further adjacencies in the original graph.\n  We prove that the local and streaming reductions preserve the answer to the annular crossing question and formalise the proof in Lean 4. At $\\sqrt{32}$ the crossing reports averaged 0.704 bits per distinct prime.\n  For jumps of at most $\\sqrt{40}$ we found a separating annulus in May 2026, giving the upper bound $|z|<855262145-\\sqrt{40}$ for every point reachable from zero. Tinsman later determined the exact reach. Our December repeat covered an estimated 5.45 trillion primes in 8.62 hours. The host processed 688.6 GB of reports with observed peak resident memory below 449 MiB.\n  We also explore the structure of connectivity beyond the reach of zero. For jumps of at most six units we traced an entire component of 215,967,229 unreachable primes. Its nearest prime lies some 23,615 units inside the circle through the farthest reachable prime.",
+        "abstract_url": "https://arxiv.org/abs/2612.50591v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.50591",
+        "authors": null,
+        "categories": [
+          "cs.DC",
+          "math.NT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50591v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Nick Oak",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Global Connectivity in Implicit Graphs via Independent Local Computations: The Gaussian Moat Problem at Trillion-Prime Scale",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

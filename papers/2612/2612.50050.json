@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.50050",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study the meta-Fibonacci recurrence $D(n)=D(D(n-1))+D(n-1-D(n-2))$, with $D(1)=D(2)=1$ (OEIS A055748). Like Hofstadter's $Q$ sequence, $D$ exhibits highly irregular fluctuations. Strikingly regular patterns occur near the boundaries of the generations $[2^k,2^{k+1}]$. Writing $n=2^k+m$, we define $d_k(m)=D(2^k+m)-2^{k-1}$. Assuming only the dyadic conjecture $D(2^k)=D(2^k+1)=2^{k-1}$ for $k\\geq2$, we give a computer-assisted proof that a fixed pattern of 49 consecutive entries recurs at different positions and vertical offsets in the reduced sequences $d_k$. A new copy (a \"castle\") emerges every 62 generations, starting at $k=24$, and all previously established castles persist. For $k\\geq24$, the first summand of the reduced recurrence vanishes on an initial interval $2\\leq m\\leq L_k$ and becomes positive at $m=L_k+1$. On this interval each entry is copied from the preceding generation. We call this the single-legged recurrence. A growing block of equal entries separates each castle from a 21-entry pattern to its left, the \"moat\". This configuration ensures persistence. The dynamics of a finite interval moving with the castle produces the next castle after 62 generations. The finite checks use exact integer arithmetic in a Fortran program included in the Appendix. Under the same conjecture we determine $L_k$ exactly and show that $L_{k+62}=L_k+62k+1823$ for $k\\geq24$. For $0\\leq m\\leq L_k$ with $m/k^2\\to x$ as $k\\to\\infty$, we prove that $x\\in[0,1/2]$ and $d_k(m)/k\\to1-\\sqrt{1-2x}$.",
+        "abstract_url": "https://arxiv.org/abs/2612.50050v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.50050",
+        "authors": null,
+        "categories": [
+          "cond-mat.stat-mech",
+          "math.CO",
+          "nlin.PS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50050v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Klaus Pinn",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Periodic Emergence and Persistence of Localized Patterns in a Chaotic Meta-Fibonacci Sequence",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

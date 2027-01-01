@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.49735",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Blind deconvolution recovers two unknown signals from their convolution. When the signals lie in known subspaces of dimensions $K$ and $N$, convex methods lift the problem to $K\\times N$ matrices, whereas methods that work directly on the signals are non-convex, and most of their guarantees concern the iterates of one algorithm. This paper shows that the problem can be posed, without lifting, as the minimization of an \\emph{invex} function, one whose stationary points are all global minimizers. One signal is eliminated by least squares, and the other is restricted to a convex set of fixed radius around an anchor computed from the data, with a bound on its flatness in frequency. For a random Gaussian subspace and a number of samples proportional to $K+N$, up to a logarithm and coherence factors, we prove that the objective is invex on this set and that the true pair is its only stationary point, up to the unavoidable scaling. The result is stable: for white noise of level $\\sigma$, small compared with the signal, every stationary point has with high probability an error of the order of $\\sigma\\sqrt{K+N}$, the best possible order for any estimator. For exact data, the proof also yields a projected gradient method that converges linearly from every point of the set. Experiments confirm the theory and show recovery from fewer samples than nuclear norm minimization, at a rate similar to that of regularized gradient descent. In channel estimation, the error is close to that with known symbols.",
+        "abstract_url": "https://arxiv.org/abs/2612.49735v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49735",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "math-ph",
+          "math.MP",
+          "stat.OT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49735v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Samuel Pinilla, Karen Egiazarian",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Blind Deconvolution via Invex Optimization",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

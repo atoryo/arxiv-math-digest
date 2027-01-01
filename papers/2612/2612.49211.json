@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.49211",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Let $K$ be the convex hull of $m$ points in $\\mathbb{R}^d$. For a variational inequality on $K$, each call to the Frank-Wolfe linear minimization oracle can be implemented by comparing $m$ inner products. How many calls suffice to attain a prescribed accuracy? For a strongly monotone linear operator $x\\mapsto Ax$ and step sizes $1/(k+1)$, the distance of the $k$th iterate to the solution is at most $C/k$, uniformly in the starting point and the choice of linear minimizers. The least such $C$ can be arbitrarily large even for triangles of diameter one.\n  Motivated by this worst-case behavior, we study the smoothed complexity of Frank-Wolfe dynamics. To this end, we fix $A$ before sampling and perturb $m\\ge d+1$ arbitrary points in the Euclidean unit ball by independent $N(0,\\sigma^2\\mathrm{id}_d/d)$ vectors, where $0<\\sigma\\le1$. For fixed operator bounds and every deterministic choice of the original points, with probability at least $1-\\delta$ the least such $C$ is bounded by a polynomial in $d,m,1/\\sigma,1/\\delta$ that is independent of these points. For symmetric $A$ the bound is also polynomial in its condition number.\n  For the convex hull of the $m=\\lceil\\lambda d\\rceil$ independent $N(0,\\mathrm{id}_d/d)$ columns of a matrix $X$, $\\lambda>2$, we relate $C$ to a classical problem in asymptotic geometric analysis. With probability at least $1-e^{-cd}$, $C$ has order $\\sqrt d$ and is comparable to the reciprocal of the Euclidean radius of the random section $\\mathbb{B}_1^m\\cap\\ker X$ of the crosspolytope. This radius is comparable to the Gelfand number $c_{d+1}(\\mathrm{id}:\\ell_1^m\\to\\ell_2^m)$, the minimum over central sections of codimension $d$.\n  On the same event every vertex oracle gives error of order $1/\\sqrt k$ for $1\\le k\\le d$ and returns $\\Theta(\\min\\{k,d\\})$ distinct vertices in every block of $k$ consecutive calls, for all $k\\ge1$.",
+        "abstract_url": "https://arxiv.org/abs/2612.49211v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49211",
+        "authors": null,
+        "categories": [
+          "math.OC",
+          "math.FA",
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49211v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Tobias Harks, Joscha Prochno",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "High-Dimensional Geometry and Smoothed Complexity of Frank--Wolfe Dynamics",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

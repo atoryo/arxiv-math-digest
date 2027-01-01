@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.49983",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We propose an operator iteration method (OI-GMRES) that combines neural networks with the generalized minimal residual method (GMRES) for solving partial differential equations (PDEs) with nonsymmetric operators. Starting from an initial function satisfying the boundary conditions, we progressively expand the approximation subspace by solving auxiliary equations to obtain new basis functions. Solving an auxiliary equation is analogous to introducing a preconditioning technique. Modified Gram-Schmidt orthogonalization reduces the residual minimization problem for the PDE to a residual minimization problem for a small-scale algebraic system. We derive error estimates for the boundary correction, establish the equivalence between the PDE residual and the residual of the small-scale algebraic system, and prove that the PDE residual is nonincreasing with the iteration count. We extend our method to a class of nonlinear PDEs by employing linearization strategies such as Picard and Newton linearization. Numerical experiments cover four linear and six nonlinear examples, including the incompressible and compressible Navier-Stokes equations and the Euler equations. The numerical results show that OI-GMRES can attain solution accuracy at the level of machine precision.",
+        "abstract_url": "https://arxiv.org/abs/2612.49983v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49983",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49983v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Yi Sun, Zhaodong Xu, Zhiqiang Sheng",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "An operator iteration method based on neural networks for solving nonsymmetric partial differential equations to machine precision",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

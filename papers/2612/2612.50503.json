@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.50503",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "This paper presents a new concept for building highly accurate and efficient linearized implicit schemes: the locally fitted linearization (LFL). Fully implicit schemes for systems of nonlinear evolution equations are robust and accurate, but every time step requires solving a large coupled nonlinear system. Linearized implicit schemes require only a single linear solve per equation, at the price of evaluating the nonlinear terms at a predicted state, so that their accuracy is limited by the quality of the prediction. In the LFL considered here, which is driven by nonlinear steps, each control volume receives its own prediction rule, fitted on the latest levels of the solution, refreshed by a few steps of the fully implicit scheme when the prediction degrades, and validated on its local history. The resulting implicit scheme (P-LFLI), which is only partially linearized, is combined with a finite volume discretization in space and the second-order backward differentiation formula (BDF2) in time, and applied to several Keller-Segel type chemotaxis models exhibiting pattern formation. In most of the tests, it reaches an accuracy close to that of the fully implicit scheme, at a cost of the same order as that of the linearized schemes. A spot-superposition criterion is also introduced to compare the schemes quantitatively on highly sensitive spiky patterns.",
+        "abstract_url": "https://arxiv.org/abs/2612.50503v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.50503",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50503v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "M. Benzakour Amine",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A locally fitted linearized implicit scheme driven by nonlinear steps: application to chemotaxis models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

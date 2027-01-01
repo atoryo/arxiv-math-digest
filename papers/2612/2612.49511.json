@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.49511",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "A local volatility model reproduces given marginal distributions. To add a stochastic variance $Y$ without changing these marginals, one divides $Y_t$ by its conditional expectation given the current position. The resulting equation, $dX_t=\\sigma(t,X_t)\\,\\sqrt{\\frac{Y_t}{\\mathbb{E}[Y_t\\mid X_t]}}dW_t$, is singular, because the conditional expectation is not continuous in the unknown law of $(X_t,Y_t)$. We prove that it has a strong solution when $Y$ is a diffusion process which is independent of $X_0$ and $W$ and takes values in a compact subset of $(0,\\infty)$, when $\\sigma$ is bounded from above and below and Lipschitz in space, and when $X_0$ has a continuous positive density. There is no condition on the size of the range of $Y$. Both marginals of $(X_t,Y_t)$ are known in advance, so that the only unknown is their coupling. We measure it by the mutual information of $X_t$ and $Y_t$, and show that its dissipation controls the derivative of $x\\mapsto\\mathbb{E}[Y_t\\mid X_t=x]$ in $L^2$. This is the regularity needed for the pathwise uniqueness argument of Yamada and Watanabe. We also prove that the solution is unique if the ratio of the largest and the smallest values of $Y$ is at most $e^\\pi$, by comparing the joint distribution functions of two solutions.",
+        "abstract_url": "https://arxiv.org/abs/2612.49511v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49511",
+        "authors": null,
+        "categories": [
+          "math.PR"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49511v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Scander Mustapha",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Well-posedness of calibrated stochastic volatility models via mutual information",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

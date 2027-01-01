@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.49444",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Gaussian Process (GP) models provide principled uncertainty quantification for learning-based control, but multi-step prediction is computationally expensive and generally results in non-Gaussian distributions. GP-Koopman models avoid this by placing GPs on the Koopman observables, so that the lifted distributions evolve linearly with exact Gaussian recursions. In this work, we extend GP-Koopman models to bilinear realizations of control-affine systems, characterize when they yield exact Gaussian propagation, and learn them from data by extending inverted GP optimization. Using a linearized surrogate, we formulate a GP-Koopman stochastic model predictive control (GPK-SMPC) problem whose chance constraints reduce to analytical tightenings, resulting in a convex problem. We establish recursive feasibility of the problem under exact state feedback, bounded prediction errors and a common contractive feedback gain, and validate the same on a scalar bistable system and the controlled predator-prey dynamics. In the case of a differential drive robot, where the learnt model does not meet the conditions for recursive feasibility, we show via Monte-Carlo simulation, that GPK-SMPC results in uncertainty-aware safe trajectories without the need for heuristic safety margins even in the presence of non-Gaussian measurement noise.",
+        "abstract_url": "https://arxiv.org/abs/2612.49444v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.49444",
+        "authors": null,
+        "categories": [
+          "eess.SY",
+          "cs.LG",
+          "cs.SY",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49444v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Abhigyan Majumdar, Navid Mojahed, Shima Nazari",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stochastic Model Predictive Control with Bilinear Gaussian Process-Koopman Models",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

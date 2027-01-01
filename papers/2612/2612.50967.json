@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.50967",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Given samples from a mixture of $k$ linear regressions, the goal is to learn the joint distribution of covariates and labels in total variation distance. The covariates are standard Gaussian in $\\mathbb{R}^d$, and the Gaussian noise has an unknown common standard deviation $\\sigma\\geq0$. We give an algorithm that, with probability at least $9/10$, outputs a sampler with error at most $\\epsilon$ using $(dk/\\epsilon)^{O(1)}$ samples and real-arithmetic operations. This removes the dependence on $\\sigma$ from the $\\mathrm{poly}(d,k)(1/\\epsilon)^{O(\\sigma^{-2})}$ sample bound of Diakonikolas and Kane (FOCS 2025), resolving their open question. Their bound assumes that $\\sigma$ is known and that the slopes have norm at most one. Fitting examples with small residuals can reduce the distance to a target slope by an arbitrarily large factor. For the remaining scales we estimate high-order moments using a bounded Gaussian weight and compressed linear measurements. When $\\sigma=0$ and every mixing weight is at least a given $\\alpha>0$, we recover all distinct slopes exactly with high probability in $\\mathrm{poly}(d,k,1/\\alpha)$ time, regardless of their separation.",
+        "abstract_url": "https://arxiv.org/abs/2612.50967v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.50967",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "cs.DS",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50967v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Yang Cao, Haoran Qi, Hanzhi Wang",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Learning Mixtures of Linear Regressions in Polynomial Time",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

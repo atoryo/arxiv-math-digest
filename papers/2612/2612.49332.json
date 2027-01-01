@@ -1,0 +1,52 @@
+{
+  "arxiv_id": "2612.49332",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "The problem of extracting the continuous ``off-grid\" frequencies of a $s$-sparse signal is a fundamental problem in signal processing. Given noisy samples in a temporal band of width $m$, the standard resolution is $1/m$. In the challenging super-resolution regime, where the minimum separation $\\Delta$ between the signal frequencies is smaller than $1/m$, the stability of this problem becomes increasingly ill-conditioned as $m\\Delta$ decreases. Proving that an efficient algorithm is optimal in the number of samples, resolution, and noise level has been a longstanding open problem. Suppose the spectrum consists of separated clumps each of cardinality at most $\\lambda$, there is a $\\delta>0$ such that $\\Delta\\geq \\delta$, each amplitude is at least $a_0>0$, and $\\eta$ is deterministic additive noise measured in the $\\ell^p$ norm for any $p\\in [2,\\infty]$. We prove that if $m\\geq 6s$ and $\\|\\eta\\|_p\\leq C_1 a_0 s^{-2} m^{1/p} (cm\\delta)^{2\\lambda-2}$ , then ESPRIT recovers the true signal frequencies with error at most $C_2 a_0^{-1} \\lambda s^3 m^{-1-1/p} (cm\\delta)^{-2\\lambda+2} \\|\\eta\\|_p$, where $C_1,C_2$ and $c\\in (0,1)$ are absolute constants. We provide a minimax lower bound for the frequency error which has the same dependence on $m$, $\\delta$, and $\\|\\eta\\|_p$. As a consequence of our results, ESPRIT is the first super-resolution algorithm that is provably optimal with respect to the three most important considerations of this problem.",
+        "abstract_url": "https://arxiv.org/abs/2612.49332v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49332",
+        "authors": null,
+        "categories": [
+          "math.CA",
+          "cs.IT",
+          "cs.NA",
+          "math.IT",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49332v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Albert Fannjiang, Weilin Li",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "ESPRIT is optimal for super-resolution",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "arxiv_id": "2612.47139",
   "first_seen_at": "2026-12-30T05:59:23.907137+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-31T04:00:12.186928+00:00",
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -43,6 +43,48 @@
         "title": "Optimal Sampling for Matrix Completion",
         "updated_at": null,
         "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    },
+    "2": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In 2014, Jain and Netrapalli asked whether an efficient algorithm could recover a rank-$r$, $n\\times n$ matrix of bounded incoherence from $O(nr\\log n)$ uniformly sampled entries, the information-theoretic limit. That same year, Xu, Jin and Zhou showed that coordinating observations could reduce the sample count to $O(nr\\log r)$. We attain the first bound with a nonconvex algorithm and prove the optimality of the second among all nonadaptive randomized sampling designs.\n  Under standard $\\mu$-incoherence, our algorithm converges geometrically to the exact matrix from $O(\\mu nr\\log n)$ uniformly sampled entries with high probability, even when the rank grows with the dimension. It reuses the same observations throughout and achieves relative Frobenius error $\\varepsilon$ in $O(\\mu nr^2\\log^2 n\\log(2r/\\varepsilon))$ exact-real operations at the sampling threshold. Neither the sampling bound nor the runtime depends on the condition number.\n  We also close a logarithmic gap in leverage-based matrix completion dating back to Chen et al. (2014). With exact leverage scores, rank $r\\ge2$ and constant error, we improve the $O(nr\\log^2 n)$ independent-inclusion guarantee to the optimal $\\Theta(\\min\\{n^2,nr\\log n\\})$. Arbitrary randomized sampling patterns achieve $\\Theta(\\min\\{n^2,nr\\log r\\})$, and our matching lower bound holds even for an expected observation budget. Deterministic patterns require $\\Theta(n^2)$.\n  We establish corresponding results for rectangular matrices of arbitrary aspect ratio, characterize the effects of imperfect leverage information, and identify separations between expected and fixed sampling budgets. The principal results are formally verified in Lean.",
+        "abstract_url": "https://arxiv.org/abs/2612.47139v2",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "replace",
+        "arxiv_id": "2612.47139",
+        "authors": null,
+        "categories": [
+          "cs.IT",
+          "math.IT",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.47139v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Emaan Hariri",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal Sampling and Nonconvex Recovery for Matrix Completion",
+        "updated_at": null,
+        "version": 2
       },
       "metadata_status": "pending",
       "summary_status": "pending"

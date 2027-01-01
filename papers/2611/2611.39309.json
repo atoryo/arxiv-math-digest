@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2611.39309",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In collective data availability sampling (DAS), an extractor reconstructs a block from samples collected by light clients. A single Merkle root authenticates symbols but does not certify code membership. Even when extraction succeeds, re-encoding the message may change some authenticated samples. How many clients suffice to limit these changes to $b$ distinct positions? In our model, the publisher can commit to any word and open it truthfully. Clients independently draw bounded-size checks from a fixed distribution, and every codeword passes every check. Recovery uses only authenticated samples. For positive-rate codes of block length $N$, we prove a lower bound of $\\Omega(N+N\\lambda/(b+1))$ clients when the completeness, consistency, and sample-preservation errors are each at most $2^{-\\lambda}$. Asymptotically good locally testable codes (LTCs) with a constant-fraction error decoder attain this bound. For any fixed finite field of characteristic $p$ and target rate $0<\\rho<1$, we construct such LTCs. Recursion along central quotients of a finite $p$-group gives an $O(N\\log N)$-time systematic encoder whose image is the entire check kernel. From the pooled samples, we recover and verify a codeword in $O(N)$ operations using only line-by-line erasure decoding. In the classical random-oracle model, our protocol requires no trusted setup and uses a single Merkle root sized for a given oracle-query budget. Each client checks one uniformly random line of constant length. With $O(N+\\lambda)$ clients, re-encoding changes at most $\\lambda$ observed positions, whereas preserving every observed symbol requires $\\Theta(N\\lambda)$ clients.",
+        "abstract_url": "https://arxiv.org/abs/2611.39309v2",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2611.39309",
+        "authors": null,
+        "categories": [
+          "cs.CR",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2611.39309v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Zihao Zhang, Kexi Huang, Jiaheng Zhang, Sihuang Hu",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Fast-Encodable Locally Testable Codes for Collective Data Availability Sampling",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.49699",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "High-dimensional fractional advection--diffusion problems are challenging because the fractional Laplacian introduces costly nonlocal interactions in physical space. We propose a Fourier-based PINN--FNO composite solver as a step toward high-dimensional fractional advection--diffusion. For linear problems, the solution is decomposed into homogeneous evolution and a source-response component. In Fourier space, the fractional Laplacian becomes the multiplier $|k|^\\alpha$, allowing a physics-informed neural network to enforce the transformed equation and initial data without directly evaluating the nonlocal integral. For the source-response component, Duhamel's principle gives a time convolution, and a Fourier neural operator learns the source-to-response map. The two outputs are superposed to reconstruct the full solution, with characteristic field amplitudes used for scaling and loss normalization. We test the solver on three one-dimensional problems and one two-dimensional Gaussian diffusion problem over ten fractional orders. In one dimension, it is most competitive at intermediate to high orders, depending on the error metric and solution regularity. For the two-dimensional Gaussian benchmark, it achieves the lowest MAE and RMSE among four neural solvers at all ten orders. In a separate two-dimensional test with a rotating drift, the predicted contours agree with a numerical reference for both the moving pulse and the plume from a fixed source. These results support Fourier-space physics constraints and operator learning as a promising route toward higher-dimensional fractional advection--diffusion, although broader high-dimensional validation remains future work.",
+        "abstract_url": "https://arxiv.org/abs/2612.49699v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49699",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49699v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Tian Gong, Pengbo Xu, Lijing Zhao, Huimin Zhu",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "A Fourier-Based PINN-FNO Composite Solver for Fractional Advection-Diffusion: Toward Multi-Dimensional Problems",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

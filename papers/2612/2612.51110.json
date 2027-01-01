@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.51110",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Multibody solvers linearize constrained rigid-flexible systems in independent states selected by numerical pivoting or tangent-space orthogonalization. At moving operating points of rolling vehicles or spinning rotorcraft, state transformations vary along the trajectory, so valid linearizations can report divergent frozen spectra or miss self-excited instabilities. This paper develops a post-linearization theory and procedure realizing exported linearizations in user-specified physical variables without modifying solver code. Compatibility conditions pair frozen-readout exports with cross-time fixed-chart factors and moving-readout LTV exports with direct differentiation. A row-normalized, column-equilibrated residual $\\rho_{P,\\infty}$ tests reduced-subspace closure invariantly under diagonal unit scaling. Complex resolvent identities, Bauer-Fike bounds, and generalized multi-blade coordinate (MBC) relations quantify approximate closure and harmonic cancellation, with 23 declarations (17 theorems/corollaries, 6 lemmas) machine-checked in Lean 4/Mathlib4. Five implementations (INSIDES, MSC Adams 2020, MuJoCo 4.2.0, Exudyn 1.14.6, symbolic Kane/Lagrange) validate the method on a rolling disk, spinning rotors ($\\max|\\mu|=2.311$), the IFToMM bicycle in straight motion (0-10 m/s, error $\\le 3.97\\times 10^{-8}$ s$^{-1}$ vs. 22.2 s$^{-1}$ frozen drift) and steady turning ($\\kappa\\in[0,0.357]$ m$^{-1}$, $p=4\\to 5$ re-closure $\\rho_{P,\\infty}\\le 1.50\\times 10^{-5}$), segmented flexible blades ($O(k_{\\mathrm{bend}}^{-1})$ decay), and a 118-state (265-coordinate, nine-element 3D Timoshenko-beam) four-loop swashplate rotorcraft, capturing $+1.83$ to $+4.30$ s$^{-1}$ ground resonance across $\\Omega\\in[28,54]$ rad/s (confirmed at $\\Omega=28$ rad/s by nonlinear DAE integration and 8-slice piecewise-constant Floquet analysis) missed by raw frozen spectra.",
+        "abstract_url": "https://arxiv.org/abs/2612.51110v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.51110",
+        "authors": null,
+        "categories": [
+          "cs.RO",
+          "cs.SY",
+          "eess.SY",
+          "math.DS"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.51110v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Zhiwen Xiao, Gexue Ren",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

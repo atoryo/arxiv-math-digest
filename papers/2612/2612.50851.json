@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.50851",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study $\\min_x\\max_y\\{f(x)+G(x,y)-g(y)\\}$ with separate gradient oracles for the smooth strongly convex functions $f,g$ and the smooth convex-concave coupling $G$. We extend the complexity separation of Borodich, Gasnikov and Kovalev (ICML 2025) from bilinear to nonlinear coupling. Let $\\mu_x,\\mu_y$ be the strong convexity parameters of $f,g$, $L_f,L_g$ their smoothness constants and $L_{xx},L_{yy},L_{xy}$ the block smoothness constants of $G$. For $0<\\varepsilon\\le 1/2$, one deterministic method reduces the weighted distance to the saddle point to an $\\varepsilon$-fraction of its initial value using simultaneously $O(\\sqrt{L_f/\\mu_x}\\log(1/\\varepsilon))$ gradients of $f$, $O(\\sqrt{L_g/\\mu_y}\\log(1/\\varepsilon))$ gradients of $g$ and $O((1+\\sqrt{\\max\\{L_{xx}/\\mu_x,L_{yy}/\\mu_y\\}}+L_{xy}/\\sqrt{\\mu_x\\mu_y}+\\sqrt{L_{xy}\\sqrt{L_{xx}L_{yy}}/(\\mu_x\\mu_y)})\\log(1/\\varepsilon))$ gradients of $G$. For halving the distance, each bound is optimal up to an absolute factor, even for randomized methods. For each oracle, the logarithmic factor is also necessary if the corresponding quantity $L_f/\\mu_x$, $L_g/\\mu_y$ or $\\max\\{1+L_{xx}/\\mu_x,1+L_{yy}/\\mu_y,L_{xy}/\\sqrt{\\mu_x\\mu_y}\\}$ is at least four. The previous separated bound for $G$ was linear in $\\max\\{L_{xx}/\\mu_x,L_{yy}/\\mu_y\\}$. For $\\mu_x=\\mu_y=1$, $L_{xx}=L_{yy}=D$ and $L_{xy}=\\sqrt D$, halving the distance requires $\\Theta(D^{3/4})$ coupling gradients in the worst case, compared with $\\Theta(\\sqrt D)$ for bilinear coupling. With a single gradient oracle for the whole objective, our lower bound matches the rescaled bound of Wang and Li (2020) up to logarithmic factors under their original Euclidean accuracy criterion. We also treat composite terms with stochastic or H\\\"older-continuous gradients and report numerical experiments. The main upper and lower bounds are formalized in Lean 4.",
+        "abstract_url": "https://arxiv.org/abs/2612.50851v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.50851",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50851v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Irina Podlipnova, Nhat Trung Nguyen, Ivan Dorofeev, Ivan Fomin, Yuriy Dorn, Alexander Gasnikov",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Optimal Oracle Complexity of Saddle-Point Problems with Nonlinear Coupling",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

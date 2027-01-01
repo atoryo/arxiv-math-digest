@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.50414",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Multispace reduced basis (MSRB) preconditioners accelerate parametric linear solves using iteration-dependent reduced-order models (ROMs) that account for how the underlying ROMs affect the iteration trajectory. However, existing convergence analyses mainly focus on Richardson iteration. To address this gap, we develop iteration-wise ROM accuracy criteria for MSRB-preconditioned flexible Krylov methods to guide adaptive basis construction. For the flexible generalized minimal residual method (FGMRES), we derive a sufficient ROM accuracy condition from a one-step residual bound to ensure a prescribed residual reduction at each iteration. For symmetric positive definite systems, we extend MSRB preconditioning to the flexible conjugate gradient method (FCG) and establish an exact one-step energy-error relation. To reduce offline costs, we develop a sweep-free defect bound for radiative transfer equations and an incremental Cholesky strategy for FCG that reuses existing operator blocks and Cholesky factors during tolerance selection.\n  Numerical experiments on radiative transfer and three-dimensional diffusion benchmarks demonstrate that the proposed bounds effectively capture solver convergence. Adaptive tolerance selection reduces basis storage by $19\\%$--$31\\%$ compared with uniformly tight SVD tolerances in the lattice and anisotropic diffusion benchmarks. For unseen parameter values, the proposed solvers achieve online speedups of $2.8$--$4.1\\times$ over the generalized minimal residual method (GMRES) with diffusion synthetic acceleration for radiative transfer and $2.7$--$3.0\\times$ over FCG with geometric multigrid for diffusion.",
+        "abstract_url": "https://arxiv.org/abs/2612.50414v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.50414",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50414v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Ning Tang, Zhichao Peng",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Analysis and Adaptive Construction of Multispace Reduced Basis Preconditioners for Flexible Krylov Methods",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

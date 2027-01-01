@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.49304",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We study gradient descent with exact gradients for convex optimization under different smoothness assumptions. Our stepsize rules require no prior knowledge of the smoothness constants, the initial distance to a minimizer or the iteration horizon.\n  One deterministic rule adapts to the smoothness order. At every iteration $N$, it guarantees an objective gap of $O(N^{-1})$ for a Lipschitz gradient, $O(N^{-4/3})$ for a Lipschitz Hessian and $O(N^{-1.5})$ for a Lipschitz third derivative. Given the order, a second rule improves the last two rates to $O(N^{-1.4461})$ and $O(N^{-1.6})$, respectively. For a third derivative with known H\\\"older exponent $\\alpha\\in(0,1)$, we obtain $O(N^{-2+2/(3+\\alpha)})$, which gives $O(N^{-10/7})$ for $\\alpha=1/2$.\n  For a Lipschitz third derivative, $1.6$ is the optimal exponent among deterministic scalar stepsize rules with dimension-independent bounds at every iterate. It drops to $1.5$ if the same rule must also guarantee $O(N^{-1})$ for a Lipschitz gradient.\n  Two randomized rules adapt to all three Lipschitz classes. For a Lipschitz gradient, Hessian or third derivative, the first gives expected gaps of $O(N^{-1.3608})$, $O(N^{-1.509})$ and $O(N^{-1.643})$, respectively, at the iterate with the smallest gradient norm. The second gives $O(N^{-1.306})$, $O(N^{-1.369})$ and $O(N^{-1.5})$ in expectation at the current iterate.",
+        "abstract_url": "https://arxiv.org/abs/2612.49304v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49304",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49304v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Maxim Divilkovskiy, Alexander Gasnikov, Nazarii Tupitsa",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stepsize-Based Acceleration of Gradient Descent with Unknown Smoothness Constants",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

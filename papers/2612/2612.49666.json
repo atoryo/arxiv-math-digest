@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.49666",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "For any positive integer $n$, quantum encrypted cloning maps an unknown quantum state into $2n$ shares arranged in $n$ copy-key pairs. The $n$ key subsystems form a single-use decryption key that allows recovery of the state from any one encrypted copy. A subset is authorized if it contains at least one complete pair and at least one share from every other pair. Ideally, every authorized subset recovers the input state exactly, whereas every other subset reveals no information about the input state. For a single-qubit input, the Yamaguchi-Kempf (YK) protocol [Phys. Rev. Lett. 136, 010801 (2026)] uses single-qubit shares and achieves exact recovery and zero information leakage for even $n$. However, Gianini et al. [arXiv:2604.10155] showed that certain unauthorized subsets leak partial information for odd $n$. Whether single-qubit shares suffice for odd $n$ remains open.\n  In this paper, we prove that for every odd $n$, no protocol using single-qubit subsystems achieves exact recovery and zero information leakage for a single-qubit input state. We then construct a three-level (qutrit) protocol that achieves both properties for every $n \\geq 1$. Together with the even-$n$ YK protocol, these results show that the minimum share dimension for a single-qubit input state is two for even $n$ and three for odd $n$. For qubit-based hardware, we also construct a stabilizer-code protocol with two-qubit subsystems that achieves exact recovery and zero information leakage for any two-qubit input state (and hence any single-qubit input state) for every $n \\geq 1$. The circuits of this stabilizer-code protocol use only controlled-$X$ gates, with linear gate complexity and logarithmic depth. In noisy simulations at $n = 50$ and two-qubit gate error rate $0.002$, our logarithmic-depth circuit attains entanglement fidelity $0.6016$ versus $0.4254$ for a two-copy YK baseline.",
+        "abstract_url": "https://arxiv.org/abs/2612.49666v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.49666",
+        "authors": null,
+        "categories": [
+          "quant-ph",
+          "cs.IT",
+          "math.IT"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49666v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Yingxian Hui, Yuwen Huang",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

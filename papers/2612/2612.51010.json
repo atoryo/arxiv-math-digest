@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.51010",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Resolving local flow paths across a continental flood domain can require billions of grid cells. We present GeoSWE, an open-source model that solves the full shallow-water equations on graphics processing units (GPUs). GeoSWE packs a prescribed set of raster cells and a narrow border of neighboring cells into one-dimensional arrays. Compact offsets retain the connections between cells. This flat layout and the conventional dense raster use the same finite-volume scheme. We separate the effects of implementation and domain selection in a standing-tide benchmark of Pinellas County, Florida, at 3 m resolution. On the same 214.4 million cells, the optimized flat implementation is 1.50 times faster per step than the dense implementation on one GPU. The root-mean-square difference in maximum depth is below 0.01 cm. Retaining 59 % of the cells gives a further speedup of 1.54, with a root-mean-square difference of about 1 cm on land. Of the four models tested, GeoSWE with this restricted domain uses the least memory per GPU and takes the least time per step. Despite close agreement on flood extent, the models differ in their ability to reproduce steady sheet flow on a slope, where GeoSWE's mean absolute relative depth error is below 1 %. We use radar rainfall and observed coastal water levels to simulate 72 h of Hurricane Helene (2024) over Pinellas County at 3 m, Florida at 10 m, and the conterminous United States at 30 m. The two larger runs use about 50 bytes of GPU memory per active cell. In the continental capacity test, one eight-GPU node completes the 72 h with 8.88 billion active cells in 8.9 h, including output. In separate synthetic tests, weak-scaling efficiency is about 99 % on 32 NVIDIA GPUs and 97 % on 1,024 AMD GPUs with 1.02 trillion cells.",
+        "abstract_url": "https://arxiv.org/abs/2612.51010v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.51010",
+        "authors": null,
+        "categories": [
+          "cs.CE",
+          "cs.NA",
+          "math.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.51010v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Peng Chen",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "GeoSWE: memory-efficient multi-GPU flood simulation from county to continent with the full shallow-water equations",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2612.49462",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "Toeplitz systems, characterized by matrices with uniform diagonals, arise in signal processing, time series analysis, and other numerical linear algebra settings. The Durbin and Levinson algorithms solve important Toeplitz systems using $\\Theta(N^2)$ arithmetic operations, but their usual formulations have span $\\Theta(N \\log N)$ because each recursion step contains inner products. Linear-span Toeplitz solvers are already known through Schur, Bareiss, and hybrid Schur-Levinson formulations. This paper gives lower-work specializations of that recurrence-based strategy for the Durbin and Levinson recurrences, and extends the same shifted-reduction construction to the split and two-step (double-split) Durbin and Levinson recurrences. Relative to the Schur-Levinson hybrid, the proposed linear-span Durbin algorithm reduces multiplications by about $57\\%$, while the split and two-step split Durbin variants reduce them by about $79\\%$ and $71\\%$. For the general Levinson problem, the proposed linear-span Levinson algorithm reduces multiplications by about $29\\%$, while the split Levinson and two-step even--odd split Levinson variants reduce them by about $57\\%$ and $36\\%$. Stability experiments indicate that these transformations preserve the numerical stability of the recurrences they specialize.",
+        "abstract_url": "https://arxiv.org/abs/2612.49462v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49462",
+        "authors": null,
+        "categories": [
+          "math.NA",
+          "cs.DS",
+          "cs.NA"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49462v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "William Scarbro, Sanjay Rajopadhye",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Linear-Span Toeplitz-Solving Algorithms",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

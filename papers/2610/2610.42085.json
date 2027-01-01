@@ -1,0 +1,50 @@
+{
+  "arxiv_id": "2610.42085",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "2": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "In freeze-thaw Bayesian optimization, a search trains candidates one increment at a time and stops under a specified condition. If we assign each increment a fixed cost, we can optimize and terminate the search using a linear utility defined as the incumbent score minus the cost of the increments taken. The expected-improvement (EI) acquisition function can then be used to buy another increment only when the largest expected improvement exceeds the increment's cost and to stop otherwise, whereas deeper look-ahead can promise gains that take several increments to appear. Under a fixed probabilistic model, we show that stopping is optimal at every state where this rule stops (an EI stop) when every advance from such a state leads almost surely to another EI stop. When this closure fails, the expected gain of the best plan with a fixed cap on further increments bounds the value of continuing at each EI stop from below, and where the bound is positive the plan promises a gain under the model. Is that promise worth acting on?\n  We prove an exact identity that decomposes the difference between a plan's promised and realized gain into the model's forecast errors along the plan. Across 35 LCBench tasks, plans of up to three further increments realize on average less than half of what they promise, mainly due to overestimated later improvements, and acting on the promise loses utility to EI stopping at high costs and gains at low costs, especially on smaller pools. We therefore certify a plan by its realized gain on fresh pools from the same tasks, using a betting test valid for any fixed forecaster to control the risk of deploying look-ahead where it does not pay on average.",
+        "abstract_url": "https://arxiv.org/abs/2610.42085v2",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2610.42085",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC",
+          "stat.ML"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2610.42085v2",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Long Vu, Jongseong Brad Choi, Binoy Ravindran, Zhoulai Fu",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Certified Look-Ahead Beyond Expected-Improvement for Cost-Aware Freeze-Thaw Bayesian Optimization",
+        "updated_at": null,
+        "version": 2
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

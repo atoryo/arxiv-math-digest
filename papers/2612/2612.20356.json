@@ -2,7 +2,7 @@
   "arxiv_id": "2612.20356",
   "first_seen_at": "2026-12-15T10:11:00.989902+00:00",
   "last_absent_at": null,
-  "last_seen_at": "2026-12-17T04:24:53.568418+00:00",
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
   "schema_version": 1,
   "versions": {
     "1": {
@@ -92,6 +92,47 @@
         "version": 2
       },
       "metadata_status": "complete",
+      "summary_status": "pending"
+    },
+    "3": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "replace-cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "We establish Cram\\'er-type Gaussian and multiplier bootstrap approximations for maxima of self-normalized sums under finite $r$th moment conditions, $2<r\\le3$. Let $X_1,\\ldots,X_n$ be independent centered random vectors in $\\mathbb{R}^p$, possibly with different distributions. Write $M_n=\\max_{1\\le j\\le p} |\\sum_i X_{ij}|/(\\sum_i X_{ij}^2)^{1/2}$ and $q_n(x)=\\mathbb{P}(\\|Z^{R_n}\\|_\\infty>x)$, where $Z^{R_n}\\sim N(0,R_n)$ and $R_n=\\mathrm{corr}(\\sum_i X_i)$. We derive a polynomial bound on the relative error in approximating $\\mathbb{P}(M_n>x)$ by $q_n(x)$, allowing the average maximal $r$th moment to diverge. The matrix $R_n$ may be dense and singular, provided its absolute pairwise correlations are uniformly bounded away from one. Suppose the standardized observations have uniformly bounded marginal third absolute moments and the average maximal third moment is $O\\{\\log^{3/2}(ep)\\}$. If $\\log p=o(n^{1/10})$, both approximations to $\\mathbb{P}(M_n>x)$ have vanishing relative error uniformly for $0\\le x=o(n^{1/6})$, with convergence in probability for the bootstrap. For estimating $q_n$ in relative error uniformly over $x\\ge0$, the multiplier bootstrap attains the minimax rate in probability over a class of distributions with unit marginal variances, the above correlation restriction and a prescribed bound on the maximal $r$th moment. If the average maximal moment grows too rapidly, the bootstrap can fail at a threshold where the Gaussian approximation remains valid. Under the third moment and dimension conditions above, the bootstrap test has null rejection probability $\\alpha_n\\{1+o(1)\\}$ for $\\alpha_n=n^{-a}$ with any fixed $a>0$ and arbitrary $R_n$. Applications include minimax detection of one-sparse signals in a heavy-tailed model and bootstrap inference for maxima of Studentized two-sample $U$-statistics, including Welch's $t$-statistics.",
+        "abstract_url": "https://arxiv.org/abs/2612.20356v3",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "replace-cross",
+        "arxiv_id": "2612.20356",
+        "authors": null,
+        "categories": [
+          "stat.ME",
+          "math.ST",
+          "stat.TH"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.20356v3",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Wenrui Wu, Xu Guo, Wen-Xin Zhou",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Cram\\'er-type Gaussian and bootstrap approximations for maxima of self-normalized sums",
+        "updated_at": null,
+        "version": 3
+      },
+      "metadata_status": "pending",
       "summary_status": "pending"
     }
   }

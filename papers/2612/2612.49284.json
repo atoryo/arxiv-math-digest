@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.49284",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "new"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "How many noisy function values are needed to minimize a convex function of $d$ variables? In the one-point model each query returns a single value with fresh randomness, and only the final recommendation is judged. For unit second moment, Bubeck et al.~(2016) conjectured a complexity of order $d^3/\\varepsilon^2$. Recent work refutes this for the Euclidean ball. We show that $\\widetilde{O}(d^{2+1/\\sqrt{2}}/\\varepsilon^2)$ queries suffice on every convex body. We also prove a log-free $O(d^2/\\varepsilon^4)$ bound and extend the lower bound $\\Omega(\\min\\{d^{5/2}/\\varepsilon^2,d^2/\\varepsilon^4\\})$ of Rajaraman and Han~(2026) from the ball to each prescribed body. The bounds agree up to constants for $d^{-1/4}\\lesssim\\varepsilon\\leq c$. For smaller errors the gap is at most $d^{1/\\sqrt{2}-1/2}$ up to logarithms.\n  Our algorithm works at two scales. It first learns a coarse Gaussian map of the region where the function is small. It reuses that map in every step of a long accelerated pass at high accuracy. A sampler turns one noisy number into a direction by using it to choose the sign of a random kick. A recursive prediction rule controls how the resulting noise affects the search. We also study smoothness, quadratic growth, structured level sets, heavy tails and additional adversarial errors.",
+        "abstract_url": "https://arxiv.org/abs/2612.49284v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "new",
+        "arxiv_id": "2612.49284",
+        "authors": null,
+        "categories": [
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.49284v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Mark Obozov, Darina Dvinskikh, Alexander Gasnikov",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "Stochastic Convex Optimization with One-Point Feedback Breaking the Cubic Barrier on Every Convex Body",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}

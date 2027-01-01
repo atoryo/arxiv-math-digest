@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.50276",
+  "first_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "last_absent_at": null,
+  "last_seen_at": "2027-01-01T05:41:22.485218+00:00",
+  "schema_version": 1,
+  "versions": {
+    "1": {
+      "announcements": [
+        {
+          "batch": "2027-01-01T00:00:00-05:00",
+          "item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "source": "https://rss.arxiv.org/rss/math",
+          "type": "cross"
+        }
+      ],
+      "delivery_status": "pending",
+      "metadata": {
+        "abstract": "How few nonzero paths does a neural network need to interpolate a given training sample, and how can we certify that no sparser network exists? For single-hidden-layer ReLU networks with bounded weights, we formulate this problem as a mixed-integer linear program (MILP). Exploiting the positive homogeneity of ReLU, we show that output weights can be restricted to signs while preserving every path product. For training samples containing targets of both signs, we exploit hidden-neuron permutation symmetry to reduce the $2^K$ possible output-sign patterns of a network with $K$ hidden neurons to $K-1$ subproblems. Further symmetry breaking within each subproblem allows us to strengthen valid inequalities for the formulation.\n  Across 230 instances derived from training samples of 10 observations of 23 binary classification tasks, our enhanced formulation certifies optimality on 169 instances within 900 CPU seconds, compared with 79 and 7 for the baselines MILP and MINLP. For networks with ten hidden neurons, the number of instances solved to proven optimality more than doubles, from 31 to 77. On training samples fit by both methods, our networks use approximately half as many nonzero paths as those obtained by $\\ell^1$-regularized gradient training. Despite their sparsity, our networks achieve a mean test accuracy of 76.2% at both widths considered, compared with 72.4% and 74.8% for the best-performing gradient method.",
+        "abstract_url": "https://arxiv.org/abs/2612.50276v1",
+        "announcement_date": "2027-01-01",
+        "announcement_type": "cross",
+        "arxiv_id": "2612.50276",
+        "authors": null,
+        "categories": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "feed_url": "https://rss.arxiv.org/rss/math",
+        "html_url": null,
+        "observed_at": "2027-01-01T05:41:22.485218+00:00",
+        "pdf_url": "https://arxiv.org/pdf/2612.50276v1",
+        "primary_category": null,
+        "public_at": null,
+        "public_time_basis": "実公開時刻の証拠なし",
+        "retrieved_at": "2027-01-01T05:41:22.569647+00:00",
+        "rss_creator": "Changwon Lee, Jeff Linderoth, Thiago Serra",
+        "rss_item_pub_date": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "scheduled_public_at": null,
+        "submitted_at": null,
+        "title": "What is the sparsest neural network that fits the data?",
+        "updated_at": null,
+        "version": 1
+      },
+      "metadata_status": "pending",
+      "summary_status": "pending"
+    }
+  }
+}
