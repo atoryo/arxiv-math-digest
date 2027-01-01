@@ -1,0 +1,161 @@
+{
+  "arxiv_id": "2612.50883",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ad49ea00d5611f07c9f0e870c7ad9c3a419463a75a322fa846979921a1642384",
+  "comparison_key": "0055452a737beb56c016cf8624e198e8e9a1ab6642f295ca22e8b4d5ed8f2a48",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:59:20.819777+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "32ac2f34eef0bf13b0fa37f6b47526669051be75371815af0ee2f00f52c04622",
+  "issues": [],
+  "key": "2612.50883v1",
+  "legacy_input_hash": "6201d96d5fd3272dbd866db8f2f5cdf936bd9754ab6e322ebc822bed1ad1e555",
+  "legacy_key": "bd2d7732baf7b71bc19ea6dc5f2e4f89e16c2d8eb10ef2ee965be38612753123",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50883",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "toric varieties"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Relative mirror symmetry for varieties with nef anticanonical class and instanton corrections",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "cbdfd87807e242b4a0eb53b4104b9742",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.50883",
+    "evidence_spans": [
+      {
+        "end": 97,
+        "id": 1,
+        "start": 0,
+        "text": "We consider a log Calabi--Yau pair $(X,D)$, where $-K_X$ is nef and $D=\\sum_{i=1}^m D_i$ is snc. "
+      },
+      {
+        "end": 144,
+        "id": 2,
+        "start": 97,
+        "text": "We study the $I$-function of the pair $(X,D)$. "
+      },
+      {
+        "end": 459,
+        "id": 4,
+        "start": 229,
+        "text": "We provide an enumerative meaning of this mirror map in terms of relative invariants of the bundle $(Y_i:=\\mathbb P(\\mathcal O_{D_i}\\oplus N_{D_i/X}),D_0)$ which can be considered as counting disk in $N_{D_i/X}=Y_i\\setminus D_0$. "
+      },
+      {
+        "end": 671,
+        "id": 5,
+        "start": 459,
+        "text": "In the toric case, these relative invariants coincide with the instanton corrections (open invariants) studied in \\cite{CLLT} and we recover the instanton corrected mirror potential for semi-Fano toric varieties."
+      }
+    ],
+    "inference": "ミラー対称性やグロモフ・ウイッテン理論的手法は代数多様体の幾何学的性質の理解に寄与する。",
+    "rationale": "ログ・カラビ・ヤウ多様体やファノ多様体、ミラー対称性を扱い、代数幾何学の枠組みで記述されているが、算術幾何学やモチーフ等の登録関心とは直接の接点がないため副次的。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "算術的側面やp進的ホモロジー理論への展開の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

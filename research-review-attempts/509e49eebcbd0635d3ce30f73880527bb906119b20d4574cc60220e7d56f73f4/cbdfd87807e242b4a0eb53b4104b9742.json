@@ -1,0 +1,137 @@
+{
+  "arxiv_id": "2612.50001",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "509e49eebcbd0635d3ce30f73880527bb906119b20d4574cc60220e7d56f73f4",
+  "comparison_key": "7b24e0d26e8beb7fb31324c183358957c66e6cf027f0bafb46213a852c9efb3e",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:59:20.819777+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "5f426c6973cbdcc15b2543a9d66fbbfbf62ff4654c1e9000f0aa51850ed015dd",
+  "issues": [],
+  "key": "2612.50001v1",
+  "legacy_input_hash": "8e61bdf5aebd6fe9d8d45720e06d00b6221fdb076fbf2b9cd1508da664ad0e2e",
+  "legacy_key": "25c1f24a5bcbe3de39bdb96d9076430cfe2212509452b3c45703a780a7e55ad8",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50001",
+    "categories": [
+      "math.CT",
+      "math.GN"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "algebraic geometry"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.CT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 67,
+    "title": "Describing coreflections arising from lower separation axioms pointfreely",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "cbdfd87807e242b4a0eb53b4104b9742",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        5,
+        7
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.50001",
+    "evidence_spans": [
+      {
+        "end": 100,
+        "id": 1,
+        "start": 0,
+        "text": "In pointfree topology, there is a classic dual equivalence between sober spaces and spatial frames. "
+      },
+      {
+        "end": 568,
+        "id": 5,
+        "start": 428,
+        "text": "Firstly, we show that Banaschewski--Pultr and Murayama dualities restrict to yield a duality between $T_2$-spaces and $T_2$-spatial frames. "
+      },
+      {
+        "end": 834,
+        "id": 7,
+        "start": 696,
+        "text": "This is done by utilizing the notion of Jacobson space from algebraic geometry and further refining it to that of locally Jacobson space. "
+      }
+    ],
+    "inference": null,
+    "rationale": "点フリー位相幾何学における分離公理とデュアル性を扱っており、代数幾何学の用語（Jacobson space）が言及されるが、登録関心との接点や研究関連性はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "代数幾何学やスキーム論的なヤコブソン空間との深い相互作用があるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
