@@ -1,7 +1,183 @@
 {
+  "arxiv_id": "2612.50741",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "5a0be44f150239b39a035eacfe69f019d97d67f904bfec5ba07daef6e7d61fb9",
+  "comparison_key": "2e2405dcffbf5c098fab6d38f4fe675af33f7274ac2bdafd0a3c0a193c4a01e3",
+  "data_commit": "1838fcb92791328eab85bc45033861bbe0e19906",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T22:58:26.990492+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "40bf36d2b4f20274a737db6195f0381298bab87856d362a8cf9fb6b835f3add8",
+  "issues": [],
+  "key": "2612.50741v1",
+  "legacy_input_hash": "b839db2d52a90317fc3d6e501d35e6427dd7df374c7bdb033385edbaab064e78",
+  "legacy_key": "213f319c9290ce3c41c4e20d497b6caff0c58ab151e8e3b57dad0afa6ed933d4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50741",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T22:56:09.638674+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "Galois representations",
+        "location": "abstract",
+        "points": 68,
+        "terms": [
+          "galois representations"
+        ]
+      },
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "modular forms"
+        ]
+      }
+    ],
+    "fields": [
+      "Galois representations",
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 68
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 72,
+    "title": "On the distribution of modular points on deformation spaces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "5d66341f3b6e4d1cb461f1c20d994f6f",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.50741",
+    "evidence_spans": [
+      {
+        "end": 106,
+        "id": 1,
+        "start": 0,
+        "text": "We study the distribution of modular forms on local deformation spaces of mod-$p$ Galois representations. "
+      },
+      {
+        "end": 333,
+        "id": 2,
+        "start": 106,
+        "text": "We show an exact formula: the number of eigenforms on a component equals a weighted sum of the component's multiplicities along Breuil--M\\'ezard cycles, together with global seed data defined in low weight and small conductor. "
+      },
+      {
+        "end": 411,
+        "id": 3,
+        "start": 333,
+        "text": "The analysis is based on commutative algebraic properties of patched modules. "
+      },
+      {
+        "end": 700,
+        "id": 4,
+        "start": 411,
+        "text": "Applying the analysis to local analogues of patched modules, and using the recent proof of the ghost conjecture, we also prove a lower bound on the number of components on crystalline deformation spaces for local mod-$p$ Galois representations that are reducible and sufficiently generic. "
+      },
+      {
+        "end": 858,
+        "id": 5,
+        "start": 700,
+        "text": "In the case of non-split reducible representations, our bound implies the number of formally smooth components grows linearly in terms of Hodge--Tate weights."
+      }
+    ],
+    "inference": "パッチされた加群の解析を通じて、p進ガロア表現の局所変形空間およびBreuil-Mézardサイクルに関する構造が深く解明されている。",
+    "rationale": "モジュラー形式とガロア表現の変形空間上の分布を扱い、Breuil-Mézardサイクルやパッチされた加群の可換代数を用いた精密な公式を証明している。特にガロア表現の局所変形空間における成分数や下界の評価を与えており、p進Hodge理論やガロア表現の分野に直接的な主要結果をもたらす。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "Galois representations",
+        "role": "main"
+      },
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "supporting"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
