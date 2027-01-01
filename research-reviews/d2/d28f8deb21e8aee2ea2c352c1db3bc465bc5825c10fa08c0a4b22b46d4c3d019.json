@@ -1,7 +1,156 @@
 {
+  "arxiv_id": "2612.41353",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "d28f8deb21e8aee2ea2c352c1db3bc465bc5825c10fa08c0a4b22b46d4c3d019",
+  "comparison_key": "e9303b36342978dc75e8d9ad914ac7508730195a535f732cd10094740dbf5380",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
   "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:12:36.026771+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "0ce540c01f138ceca4e0b4c75ee8a0c3467149c05c346231d0ebf1af9dc68bb0",
+  "issues": [],
+  "key": "2612.41353v1",
+  "legacy_input_hash": "5aa87ba755ed7dc92068f278abdf991a13f1e740c8ebf5523d9c0e6e0457e0b4",
+  "legacy_key": "92576bdafef52bc6c471dbdb7e1ae6851d492a400befd2f74ed88a9a6ea5ca49",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.41353",
+    "categories": [
+      "math.AG"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic geometry",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "moduli spaces"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic geometry"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "On Numerically Flat Bundles on GIT Quotients",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "aac1510a93ea4cfe86c71fd0ee70cb02",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.41353",
+    "evidence_spans": [
+      {
+        "end": 302,
+        "id": 2,
+        "start": 42,
+        "text": "Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty. "
+      },
+      {
+        "end": 560,
+        "id": 3,
+        "start": 302,
+        "text": "In arbitrary characteristic, we construct a fully faithful exact tensor functor from the category of numerically flat vector bundles on $X/\\!\\!/{G}$ to that on $X$, and show that the induced homomorphism of $S$--fundamental group-schemes is faithfully flat. "
+      },
+      {
+        "end": 729,
+        "id": 4,
+        "start": 560,
+        "text": "When $\\rm{Char}(k) = 0$, we show that this functor is an equivalence of categories, and hence the $S$--fundamental group-schemes of $X$ and $X/\\!\\!/{G}$ are isomorphic. "
+      },
+      {
+        "end": 913,
+        "id": 5,
+        "start": 729,
+        "text": "As an application, we determine the $S$--fundamental group-schemes of the moduli spaces of semistable principal $G$--bundles on a smooth complex projective curve of genus at least $2$."
+      }
+    ],
+    "inference": "標数0の場合の基礎的同値やS-基本群スキームの同型は、代数幾何学・モジュライ理論の構造理解に寄与する。",
+    "rationale": "代数多様体のGIT商上のベクトル束や基本群スキームを扱い、代数幾何学における基礎的な結果が得られている。算術幾何学の周辺的背景として一部言及され得る。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

@@ -1,0 +1,128 @@
+{
+  "arxiv_id": "2612.40904",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "c3943f58e31da096bbcf6d84474bf1c5d8ac83aeb16a1ef777e0cc8202f0b99d",
+  "comparison_key": "03fd1e9b2408ffb49349a66ec63ebf1b10d4e987be99a6a41464270b99d14a70",
+  "data_commit": "719372f15bb1a9d62cda8a9c4f03a8aa18e90db8",
+  "day": "2026-12-31",
+  "digest_date": "2026-12-26",
+  "evaluated_at": "2027-01-01T03:12:36.026771+00:00",
+  "first_candidate_date": "2026-12-26",
+  "input_hash": "e8e6630e1f717c1c74e1a1a67b06f9af811b7f0d386502d5d91a085959163142",
+  "issues": [],
+  "key": "2612.40904v1",
+  "legacy_input_hash": "28ee07a2a37d97af2c0fd06d564f9585574165f05ae030aa0a0d014f9e894b25",
+  "legacy_key": "16c70aeb28721aa47f003ead87a59f305a52d5dc409f118707feba1044fb886d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.40904",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T03:09:21.635215+00:00",
+    "evidence": [
+      {
+        "cooccurrences": [],
+        "field": "algebraic number theory",
+        "location": "abstract",
+        "points": 63,
+        "terms": [
+          "number field"
+        ]
+      }
+    ],
+    "fields": [
+      "algebraic number theory"
+    ],
+    "group": "borderline",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": true,
+    "points": {
+      "author": 0,
+      "category": 8,
+      "content": 63
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 71,
+    "title": "Simultaneous inhomogeneous approximation with moving targets",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "primary_pass",
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "aac1510a93ea4cfe86c71fd0ee70cb02",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.40904",
+    "evidence_spans": [
+      {
+        "end": 393,
+        "id": 2,
+        "start": 161,
+        "text": "We study the system\n  \\[\n  0<|\\alpha_j qu+\\beta_j-p_j|<H(u)^{-\\varepsilon}\\,|q|^{-d/r-\\varepsilon}\\qquad(1\\le j\\le r)\n  \\]\n  in $(u,q,p_1,\\dots,p_r)\\in\\Gamma\\times\\Z^{r+1}$, where $d=[\\Q(u):\\Q]$ and $H$ is the absolute Weil height. "
+      },
+      {
+        "end": 962,
+        "id": 5,
+        "start": 674,
+        "text": "We prove finiteness when $1,\\beta_1,\\dots,\\beta_r$ are linearly independent over an explicit number field, and, for $r=1$, as soon as $\\beta_1\\notin\\Q$, which removes the condition $|\\alpha_1qu|>1$ from Kumar's theorem; for $\\Gamma\\subset\\Q^\\times$ we determine the obstructions exactly. "
+      }
+    ],
+    "inference": null,
+    "rationale": "代数的数のディオファントス近似や超越数に関する結果であり、代数的整数論や算術幾何学の主要関心とは直接交わらない。記述は明確である。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
