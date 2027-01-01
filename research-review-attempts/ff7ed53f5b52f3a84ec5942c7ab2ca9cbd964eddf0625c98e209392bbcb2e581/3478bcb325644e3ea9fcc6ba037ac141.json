@@ -1,0 +1,130 @@
+{
+  "arxiv_id": "2612.49443",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "ff7ed53f5b52f3a84ec5942c7ab2ca9cbd964eddf0625c98e209392bbcb2e581",
+  "comparison_key": "a87a062088a752ffa1ddcba581898dc55b1348a9dfd4f4a7bcb029f575999dea",
+  "data_commit": "975dd90d65a78223967ff84fe98f700ae92869b7",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-01T23:56:22.994937+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "7f07ce8cd12d996d7518189dce880f0d6480bb5f4a574cbc63297f359c8d4559",
+  "issues": [],
+  "key": "2612.49443v1",
+  "legacy_input_hash": "a4d4576cb1f8476902ab880e950c2665f264d1f1cd22895e8020ccbcdfb8efee",
+  "legacy_key": "06f4980ee50c89d39ae6dea07ffedf963cf2df2e4e48c28feaf2934cd390864a",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49443",
+    "categories": [
+      "math.AG",
+      "math.QA",
+      "math.RT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-01T23:54:41.513595+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Propagation of vacua and its generalizations as a Galois-type correspondence",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "3478bcb325644e3ea9fcc6ba037ac141",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.49443",
+    "evidence_spans": [
+      {
+        "end": 432,
+        "id": 3,
+        "start": 211,
+        "text": "We show more generally that adding a point labeled by a universal cyclic module gives the same coinvariants as those obtained from the original modules under the action of a suitable subalgebra of the chiral Lie algebra. "
+      },
+      {
+        "end": 562,
+        "id": 4,
+        "start": 432,
+        "text": "Moreover, we show that these subalgebras and universal cyclic modules determine one another through a Galois-type correspondence. "
+      }
+    ],
+    "inference": null,
+    "rationale": "頂点代数上の加群やガロア型対応を扱うものであり、代数幾何学的な側面を含むが算術幾何やコホモロジー理論等の主要な関心とは直接結びつかない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic geometry",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
