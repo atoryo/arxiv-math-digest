@@ -1,7 +1,142 @@
 {
+  "arxiv_id": "2612.49792",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "80ddce6be8129bf71a86c760d33e4430054ad589a043fc1eea8457e3b9f8b982",
+  "comparison_key": "b9dd9a49f1b3a5be94d6c1933f17e6aadfc6477066ad6572521b69067dcb82a5",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:07:27.074802+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "1c83ebdc7ef36c5fd7a647be37e2544f440790fbdb2957d5d9101b7bc637af32",
+  "issues": [],
+  "key": "2612.49792v1",
+  "legacy_input_hash": "3577846b873099e23031dbc085a3d1f0f38dff634d15b4380308dbde4b093294",
+  "legacy_key": "f1240d0e4849d8a0e15092cc112d264b44b65669a472532603181e4dd9e25598",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49792",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "On the Drinfeld modules with global minimal equations",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "088f17ab91614756a06882708261fa37",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 50
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 50
+    },
+    "arxiv_id": "2612.49792",
+    "evidence_spans": [
+      {
+        "end": 275,
+        "id": 2,
+        "start": 145,
+        "text": "In this paper, we investigate the existence and asymptotic distribution of global minimal equations of Drinfeld modules over $K$. "
+      },
+      {
+        "end": 547,
+        "id": 3,
+        "start": 275,
+        "text": "To a rank-$r$ Drinfeld module $\\phi$ over $K$, we attach an $S$-Drinfeld class $\\overline{\\fa}_{\\phi/K}$ in the $S$-class group of $K$ and show that the triviality of $\\overline{\\fa}_{\\phi/K}$ is equivalent to the existence of an $S$-global minimal equation for $\\phi/K$. "
+      },
+      {
+        "end": 949,
+        "id": 4,
+        "start": 547,
+        "text": "If $(q,r)\\neq(2,1)$, we define an asymptotic density of rank $r$ Drinfeld modules admitting $S$-global minimal equation and show that the density is \\[ \\frac{\\zeta_{K,S}(\\mathfrak C_0,B_r)}{\\zeta_{K,S}(B_r)}, \\qquad B_r=\\sum_{i=1}^r(q^i-1), \\] where $\\zeta_{K,S}(s)$ is the $S$-zeta function and $\\zeta_{K,S}(\\mathfrak C,s)$ is the partial $S$-zeta function of the trivial ideal class $\\mathfrak C_0$. "
+      }
+    ],
+    "inference": "関数体上のドリンフェルト加群の変形・極小方程式の存在問題は、大域的類体論および数論的スキーム上のガロア表現やL関数の挙動に関連する。",
+    "rationale": "ドリンフェルト加群のグローバル極小方程式と大域的類数・ゼータ関数との関係に関する代数体・関数体上の数論的研究であり、算術幾何学や代数的数論の枠組みに深く関連する。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "arithmetic geometry",
+        "role": "supporting"
+      },
+      {
+        "interest": "algebraic number theory",
+        "role": "supporting"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
