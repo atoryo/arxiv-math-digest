@@ -1,0 +1,135 @@
+{
+  "arxiv_id": "2612.49713",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "00c88f49fb3826c077c9c960c356514b601795bc251c446066ae3cac2bd43073",
+  "comparison_key": "245b8d8db6a1c65b0281c9dc613a4830a17a28997d582e2b551f856c253ecb41",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:06:53.312116+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "d2db5a0fdd23797f9c847530498371c7a089b5e5d144dcd5c83f78d6c91ca0ec",
+  "issues": [],
+  "key": "2612.49713v1",
+  "legacy_input_hash": "c437b582912d4269732c7d1a948f75f16dde840c65d877385e44b6be6abb6d9a",
+  "legacy_key": "e0e003a036d31c29081381c35f051b73122c868b150bd64dde6453de96113eb3",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49713",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Fourth-moment asymptotics for Hecke--Maass forms in shrinking cusp strips",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "e23a6f8662fe4041b137eaaa23855e65",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.49713",
+    "evidence_spans": [
+      {
+        "end": 194,
+        "id": 1,
+        "start": 0,
+        "text": "Let $(u_j)$ be a real orthonormal basis of Hecke--Maass cusp forms of fixed parity on the modular surface $X$, with Laplace eigenvalues $1/4+t_j^2$ and hyperbolic area element $\\,\\mathrm{d} A$. "
+      },
+      {
+        "end": 554,
+        "id": 3,
+        "start": 308,
+        "text": "We prove unconditionally that for each form, uniformly for $t_j^{1/2}\\le Y<Z\\le\\infty$, $ I_j(S)=3\\int_Y^Z \\left(\\int_0^1|u_j(x+iy)|^2\\,\\mathrm{d} x\\right)^2 \\frac{\\,\\mathrm{d} y}{y^2}+O_\\epsilon(t_j^{-1+\\epsilon}), $ without endpoint smoothing. "
+      },
+      {
+        "end": 1412,
+        "id": 5,
+        "start": 652,
+        "text": "In spectral windows $(T,T+G]$, with sums normalized by $TG$, the mean of $\\sup_{T^{1/2}\\le Y<Z\\le\\infty} |\\sqrt{I_j(S)}-\\sqrt{27m/\\pi^2}|^2$ is $O_\\epsilon(T^{-1+\\epsilon})$ for $1\\le G\\le T/10$. On a single set of natural density one in each parity, for every fixed $0<\\rho<1/2$, $I_j(S)/m=27/\\pi^2+O(t_j^{-\\rho/2+o(1)})$ uniformly for $t_j^{1/2}\\le Y<Z\\le\\infty$ and $m\\ge t_j^{-1+\\rho}$. The uniform relative asymptotic fails at area $t_j^{-1}$: the strip $t_j/2\\le y<t_j$ has exponentially small fourth moment. For $T^{1/2+\\eta}\\le G\\le T/10$, $0<\\eta<1/2$, the mean absolute global fourth-moment error from $9/\\pi$ is $O_{\\eta,\\epsilon}(T^{-\\min(\\eta,1/12)+\\epsilon})$. On the same density-one set, $\\int_X|u_j|^4\\,\\mathrm{d} A=9/\\pi+O(t_j^{-1/12+o(1)})$."
+      }
+    ],
+    "inference": "保型形式のL関数や算術的応用との間接的関連の可能性があるが、本論文は解析的側面に特化している。",
+    "rationale": "モジュラー上のHecke-Maassカスプ形式に関するスペクトル理論の第四モーメント評価であり、代数的数論や保型形式の背景言及にとどまる。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
