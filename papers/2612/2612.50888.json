@@ -43,7 +43,7 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 2,
-      "summary_failure": "http_503",
+      "summary_failure": "suspect_latex_or_control",
       "summary_request": "265ed95af46d47c7a7f8dc0216fb19b0",
       "summary_result": {
         "content": null,
@@ -53,12 +53,17 @@
         "input_scope": "abstract",
         "model": "gemini-3.5-flash-lite",
         "prompt_version": "abstract-ja-7",
-        "request_id": "e8f668343a9f4ff4976dc93a18c1cb9e",
-        "request_tokens": {},
+        "request_id": "265ed95af46d47c7a7f8dc0216fb19b0",
+        "request_tokens": {
+          "candidates_token_count": 1220,
+          "prompt_token_count": 1057,
+          "thoughts_token_count": null,
+          "total_token_count": 2277
+        },
         "summary_schema_version": 2,
         "tokens_shared": false
       },
-      "summary_status": "reserved"
+      "summary_status": "failed"
     }
   }
 }
