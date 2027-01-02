@@ -1,0 +1,147 @@
+{
+  "arxiv_id": "2612.50095",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "1954df841074623cd2fe01da3b8ba47a81bc6f0876bdcf0472d547ca8e3fee37",
+  "comparison_key": "2f8b005437aa2dc9eec0d3d555c6d99de8acff632ebf979ae25d7a9fb2ffab09",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:08:23.678696+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "50e610e7a90b0e6ba866457f0111cc1c7ebb12b178fd38216fca27a6dc644a5d",
+  "issues": [],
+  "key": "2612.50095v1",
+  "legacy_input_hash": "d901bf2a53d4fa5886acb32a929160235c983f1ad6fbcf36b77dc9579373b1b1",
+  "legacy_key": "305537b587e20e3e2aee43837ec43081f97ee8a3220913995a4e7b4abb74588b",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50095",
+    "categories": [
+      "math.FA",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "What Can Banach Space Geometry Tell Us about the Goldbach Problem?",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "f5d0354a48214929818897c2e4a9c225",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.50095",
+    "evidence_spans": [
+      {
+        "end": 486,
+        "id": 2,
+        "start": 131,
+        "text": "For each $N\\in\\mathcal E$ we construct a real plane $X_N\\subset\\ell_4(\\mathbb Z)$ whose James and von Neumann--Jordan constants satisfy \\[\n  J(X_N)^4=J(X_N^*)^4\n  =4C_{\\mathrm{NJ}}(X_N)^2\n  =2+6\\sqrt{\\frac{2-t_N}{2+7t_N}},\n  \\qquad\n  t_N=\\frac{R(N)}{\\pi(N-1)}. \\] Either constant thus determines the proportion of primes $p<N$ for which $N-p$ is prime.\n  "
+      },
+      {
+        "end": 613,
+        "id": 3,
+        "start": 486,
+        "text": "We also construct two vectors $Y_N,F^{(N)}$ in a Gowers $U^2$ space and two coordinate subspaces $E_N,F_N$ over $\\mathbb Q_2$. "
+      },
+      {
+        "end": 749,
+        "id": 4,
+        "start": 613,
+        "text": "We prove that the binary Goldbach conjecture, $R(N)>0$ for every $N\\in\\mathcal E$, is equivalent to each of the following statements.\n  "
+      },
+      {
+        "end": 1712,
+        "id": 5,
+        "start": 749,
+        "text": "\\item[\\textup{(I)}] The James constants of the plane and its dual satisfy \\[\n  J(X_N)=J(X_N^*)<2^{3/4}\n  \\qquad (N\\in\\mathcal E). \\]\n  \\item[\\textup{(II)}] The von Neumann--Jordan constant of the plane satisfies \\[\n  C_{\\mathrm{NJ}}(X_N)<\\sqrt{2}\n  \\qquad (N\\in\\mathcal E). \\]\n  \\item[\\textup{(III)}] Birkhoff--James orthogonality is asymmetric for the two real vectors, \\[\n  Y_N\\perp_{\\!B}F^{(N)}\n  \\quad\\text{and}\\quad\n  F^{(N)}\\not\\perp_{\\!B}Y_N\n  \\qquad (N\\in\\mathcal E). \\]\n  \\item[\\textup{(IV)}] The two $2$-adic subspaces have a nonzero intersection, \\[\n  \\dim_{\\mathbb Q_2}(E_N\\cap F_N)>0\n  \\qquad (N\\in\\mathcal E). \\]\n  \\item[\\textup{(V)}] The relative lower von Neumann--Jordan quotient satisfies \\[\n  c(E_N,F_N)=\\tfrac{1}{16}\n  \\qquad (N\\in\\mathcal E). \\]\n  \\item[\\textup{(VI)}] Neither $2$-adic subspace is Birkhoff--James orthogonal to the other, \\[\n  E_N\\not\\perp_{\\!B}F_N\n  \\quad\\text{and}\\quad\n  F_N\\not\\perp_{\\!B}E_N\n  \\qquad (N\\in\\mathcal E). \\]"
+      }
+    ],
+    "inference": "2進数体上の部分空間の交わりがGoldbach予想と同値とされるが、p進コホモロジーや数論的幾何学の主要な関心とは直接結びつかない。",
+    "rationale": "ゴールドバッハ予想と、2進数体上の座標部分空間やバナッハ空間の幾何学的性質との同値性を扱っており、2進法的な対象が部分的に現れるが、算術幾何学の主要なトピックやコホモロジー理論とは直接的ではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "2進数体上の部分空間の幾何学的条件が数論的コホモロジーに与える影響"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
