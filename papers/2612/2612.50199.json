@@ -43,8 +43,86 @@
       },
       "metadata_status": "pending",
       "summary_attempts": 1,
+      "summary_failure": null,
       "summary_request": "99838fbb90574418a42214101ddaea77",
-      "summary_status": "reserved"
+      "summary_result": {
+        "content": {
+          "arxiv_id": "2612.50199",
+          "assumptions": null,
+          "background": null,
+          "concepts": [
+            "Bogomolov--Tian--Todorov theorems",
+            "Witt vectors",
+            "crystalline periods",
+            "differential forms"
+          ],
+          "conclusions": null,
+          "japanese_title": "微分形式の結晶的周期を通じたボゴモロフ・ティアン・トドロフの定理",
+          "main_results": "微分形式を用いたボゴモロフ・ティアン・トドロフ（Bogomolov--Tian--Todorov）の定理の証明、および射影的持ち上げの基準の与え方と、変形挙動の異なる2つのシンプレクティック多様体の構成。",
+          "methods": "その収縮が共同で障害を検知する微分形式の使用",
+          "prior_work": null,
+          "prompt_version": "abstract-ja-7",
+          "quality": {
+            "formulas": {},
+            "unknowns": {
+              "added": {
+                "assumptions": 0,
+                "prior_work": 1
+              },
+              "model_count": 0
+            },
+            "unused_in_summary": []
+          },
+          "question": null,
+          "results": [
+            {
+              "assumptions": [
+                "数値的Hodge--de Rham退化性",
+                "各形式の1つ上の次数における結晶的トルステン・フリーネス（torsion-freeness）"
+              ],
+              "conclusion": "Wittyベクトル上での障害のない変形と、形式を忘却することの形式的滑らかさが保証される。",
+              "evidence": "We prove Bogomolov--Tian--Todorov theorems for smooth proper varieties over perfect fields of positive characteristic using differential forms whose contractions jointly detect obstructions. Numerical Hodge--de Rham degeneration and crystalline torsion-freeness one degree above each form ensure unobstructed deformations over the Witt vectors and formal smoothness of forgetting the forms.",
+              "evidence_span": [
+                0,
+                390
+              ],
+              "methods": [
+                "収縮が共同で障害を検知する微分形式の使用"
+              ],
+              "name": "Bogomolov-Tian-Todorov定理の証明",
+              "object": "正標数の完備体上の滑らかな固有多様体",
+              "scope": "abstract",
+              "unknowns": [],
+              "unnecessary_assumptions": []
+            }
+          ],
+          "significance": "Brantner--Taelmanのカラビ・ヤウ（Calabi--Yau）の定理を精密化し、次数3のみに関わるシンプレクティック基準を与える。",
+          "subject": "正標数の完備体上の滑らかな固有多様体",
+          "summary": "本論文では、正標数の完備体上の滑らかな固有多様体に対し、収縮が共同で障害を検知する微分形式を用いてボゴモロフ・ティアン・トドロフ（Bogomolov--Tian--Todorov）の定理を証明している。数値的Hodge--de Rham退化性と各形式の1つ上の次数における結晶的トルステン・フリーネスが、Wittyベクトル上の障害のない変形および形式を忘却することの形式的滑らかさを保証することを示し、Brantner--Taelmanのカラビ・ヤウの定理を精密化して、次数3のみに関わるシンプレクティック基準を与えている。さらに射影的持ち上げの基準を与え、次数3の結晶的ねじれと逆の変形挙動を持つ2つのシンプレクティック多様体を構成している。",
+          "summary_schema_version": 2,
+          "unknowns": [
+            "Abstract に基づく生成結果では、数学的な仮定は未確認です。",
+            "Abstract に基づく生成結果では、先行研究との関係は未確認です。"
+          ],
+          "version": 1
+        },
+        "content_hash": "c5575a45a7fd25a366ac4ed7106199fc7e2a96daee83682aa053809a4017102d",
+        "generated_at": "2027-01-02T03:11:01.917902+00:00",
+        "input_contract_hash": "81cdaeff66c77570c8867781ded41aafde805edbeef19ce2d8fa7534e407a89a",
+        "input_scope": "abstract",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "abstract-ja-7",
+        "request_id": "99838fbb90574418a42214101ddaea77",
+        "request_tokens": {
+          "candidates_token_count": 761,
+          "prompt_token_count": 644,
+          "thoughts_token_count": null,
+          "total_token_count": 1405
+        },
+        "summary_schema_version": 2,
+        "tokens_shared": false
+      },
+      "summary_status": "complete"
     }
   }
 }
