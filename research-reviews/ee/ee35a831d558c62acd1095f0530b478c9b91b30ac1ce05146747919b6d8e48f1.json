@@ -1,7 +1,121 @@
 {
+  "arxiv_id": "2612.50203",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "ee35a831d558c62acd1095f0530b478c9b91b30ac1ce05146747919b6d8e48f1",
+  "comparison_key": "f98e13bf1e12a164b98ba8c49903c76a977278c8723a3599a52a2a008dba046c",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:09:11.976907+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "0a6b293fbce8be6b7b4294b91ff97fcbde35d6a0984e9adeabbee731dd252ad3",
+  "issues": [],
+  "key": "2612.50203v1",
+  "legacy_input_hash": "2db215309a4805fdddc78214322866866424e064267d8c9d5ca053b230bd1f84",
+  "legacy_key": "2a713d264652f7f8b38375ee9ee050ac69357eb8a9a2c343a638f8936a5c218d",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50203",
+    "categories": [
+      "cs.IT",
+      "math.CO",
+      "math.IT",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Extremal Type II $\\mathbb{Z}_{2k}$-codes of length $72$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "0e577bcc16e045b6b60ab6b2a45fac69",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.50203",
+    "evidence_spans": [
+      {
+        "end": 137,
+        "id": 1,
+        "start": 0,
+        "text": "It is shown that the extremal even unimodular lattice in dimension $72$ found by Nebe contains a $2k$-frame for every integer $k\\geq 4$. "
+      },
+      {
+        "end": 245,
+        "id": 2,
+        "start": 137,
+        "text": "As a consequence, there exists an extremal Type II $\\mathbb{Z}_{2k}$-code of length $72$ for every such $k$."
+      }
+    ],
+    "inference": null,
+    "rationale": "符号理論およびユニモジュラー格子に関する具体的な構成と結果であり、算術幾何学やp進コホモロジーの主要関心とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
