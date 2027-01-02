@@ -1,0 +1,144 @@
+{
+  "arxiv_id": "2612.50246",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "81fb2deb4e168f9e7d370f15f7a55e5b81ead1a22a09c2b2aeccdab01bdf083d",
+  "comparison_key": "5fc3e39a52becca4bbf2c4eda21460c5d493d3b73c22c74e9bfdab9c8f68fe77",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:09:53.640873+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "9ab6358dfebdf13d087adde2f5c979eaa3ea2eba24edfadb249d472c1ff9d16a",
+  "issues": [],
+  "key": "2612.50246v1",
+  "legacy_input_hash": "960b72a3135cb30a4ac60af7f37d3cb1f64e1fc108ca09ea34912081b7a8c413",
+  "legacy_key": "30c83e2bddcd5f80638c74f8f0b703a640a23e7651bf17e1e0001431523c7611",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.50246",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "A lower bound for the number of level-one self-dual cusp forms with trivial infinitesimal character",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "46b36b755193475eb1e9d8f5281108c1",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2
+      ],
+      "score": 50
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.50246",
+    "evidence_spans": [
+      {
+        "end": 181,
+        "id": 1,
+        "start": 0,
+        "text": "Let $N_k$ be the number of self-dual cuspidal automorphic representations of $\\mathrm{GL}_k/\\mathbb{Q}$ of level one with the infinitesimal character of the trivial representation. "
+      },
+      {
+        "end": 432,
+        "id": 2,
+        "start": 181,
+        "text": "We prove that \\[\n  N_k>3\\left(\\frac{h}{\\pi e^{3/2}}\\right)^{h^2},\n  \\qquad h=\\lfloor k/2\\rfloor\\ge38. \\] We use Ta\\\"ibi's specialization of the Arthur--Selberg trace formula to Euler--Poincar\\'e characteristics of split classical groups at level one. "
+      },
+      {
+        "end": 538,
+        "id": 3,
+        "start": 432,
+        "text": "We bound the noncentral elliptic terms by estimating the masses of centralizers of finite-order elements. "
+      },
+      {
+        "end": 705,
+        "id": 4,
+        "start": 538,
+        "text": "Summing these bounds over the coefficient systems arising in smaller ranks allows us to bound the contribution of nonsimple Arthur parameters by induction on the rank."
+      }
+    ],
+    "inference": "アーサー・セルバーグの跡公式やオイラー・ポアンカレ標数の評価を用いるため、大域的数論や保型形式の理論的枠組みが背景にある。",
+    "rationale": "自己双対カスプ的保型表現の数に関する下界を証明しており、数論分野の関心と一定の接点があるが、p進コホモロジーやモチーフとの直接のつながりは明示されていない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [
+      "保型表現とガロア表現の対応の明示的な利用の有無"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
