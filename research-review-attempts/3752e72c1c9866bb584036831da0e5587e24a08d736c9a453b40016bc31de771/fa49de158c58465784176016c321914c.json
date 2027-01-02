@@ -1,0 +1,144 @@
+{
+  "arxiv_id": "2612.49543",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "3752e72c1c9866bb584036831da0e5587e24a08d736c9a453b40016bc31de771",
+  "comparison_key": "0de404d4d7674a969694ee226c5bece319d8882c433105279835a15494de3e2d",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:06:13.847807+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "0dd592b93e9eda074b9ce3dff2062b116fdb9effc2e0ba51f6dcc990b7f14455",
+  "issues": [],
+  "key": "2612.49543v1",
+  "legacy_input_hash": "262b20b54feb083bdad2f6e700cd9210a06d36260b6e4633996396307698844e",
+  "legacy_key": "e092a23a6f8e750e200146c88dd98da144dda479e4d2964e3c6ec272eaaac15f",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49543",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Semistable $\\mathbb{Z}_p$-local systems and relative Breuil modules",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "fa49de158c58465784176016c321914c",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "I": {
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "L": {
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 100
+    },
+    "arxiv_id": "2612.49543",
+    "evidence_spans": [
+      {
+        "end": 301,
+        "id": 2,
+        "start": 105,
+        "text": "We extend Liu's integral classification of lattices in semistable representations to the setting of $p$-adic local systems on affinoid rigid analytic varieties admitting semistable formal models. "
+      },
+      {
+        "end": 447,
+        "id": 3,
+        "start": 301,
+        "text": "For a small semistable base ring $R$ over $\\mathcal{O}_K$, we define a category of relative Breuil modules over the associated Breuil ring $S_R$. "
+      },
+      {
+        "end": 631,
+        "id": 4,
+        "start": 447,
+        "text": "When $eh<p-1$, we establish an equivalence of categories between semistable $\\mathbb{Z}_p$-local systems with Hodge--Tate weights in $[0,h]$ and relative Breuil modules of weight $h$. "
+      },
+      {
+        "end": 818,
+        "id": 5,
+        "start": 631,
+        "text": "The proof combines Moon's classification of strongly divisible lattices over the completed Shilov points with the purity theorem for prismatic semistability of Du, Liu, Moon, and Shimizu."
+      }
+    ],
+    "inference": "p進Hodge理論およびp進局所系の枠組みに直接寄与し、prismatic cohomologyの周辺手法とも結びつく。",
+    "rationale": "Liuの半安定表現の整数論的分類をリジッド解析多様体上のp進局所系へ拡張し、相対Breuil加群との圏同値を証明しているため。また、プリズム的半安定性の純粋性定理を用いているため。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "p-adic Hodge theory",
+        "role": "main"
+      }
+    ],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}

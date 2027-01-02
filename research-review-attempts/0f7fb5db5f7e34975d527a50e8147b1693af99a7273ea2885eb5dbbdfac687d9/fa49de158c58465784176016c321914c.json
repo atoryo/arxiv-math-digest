@@ -1,0 +1,115 @@
+{
+  "arxiv_id": "2612.49555",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "0f7fb5db5f7e34975d527a50e8147b1693af99a7273ea2885eb5dbbdfac687d9",
+  "comparison_key": "4a02323cabff333c704a3a4525a08863b6e682ebc3263742f8fb839e5bbf9829",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:06:13.847807+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "63809ae8f6bb877d0bf1975c4336efaad88f9b16497f146900b88efa08ba9a08",
+  "issues": [],
+  "key": "2612.49555v1",
+  "legacy_input_hash": "447a7dd459a9dc197b4f81827f08ab50cf6faf6c7bd03b8ac2e180b90a81e262",
+  "legacy_key": "0a33a0b9008e2474d1aa7d03827b4d9a712a767ac20ecc66623907ce6b5c1e4c",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49555",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Hybrid Fibonacci-Tribonacci sequence and its unranked primes",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "fa49de158c58465784176016c321914c",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        3,
+        5
+      ],
+      "score": 100
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49555",
+    "evidence_spans": [
+      {
+        "end": 388,
+        "id": 3,
+        "start": 251,
+        "text": "In this paper we show that there are infinitely many primes that do not appear in the factorization of any of the terms of our sequence. "
+      },
+      {
+        "end": 658,
+        "id": 5,
+        "start": 555,
+        "text": "Using the Chebotarev density theorem, we obtain a positive lower bound for the density of these primes."
+      }
+    ],
+    "inference": null,
+    "rationale": "整数値の漸化式や素数に関する内容であり、登録された興味分野との接点が全くないため。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
