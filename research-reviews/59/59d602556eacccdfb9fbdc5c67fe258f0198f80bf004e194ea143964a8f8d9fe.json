@@ -1,7 +1,165 @@
 {
+  "arxiv_id": "2612.49963",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "59d602556eacccdfb9fbdc5c67fe258f0198f80bf004e194ea143964a8f8d9fe",
+  "comparison_key": "0a6c15f98f68930dc67b8d0e2fe8ade541723b3a260e916c8bb59e7d98c60cb6",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:08:04.967807+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "53a7b7c1de28a656e436fe17b59c24bd502bbe6b8cb4201b69ecef44f2417687",
+  "issues": [],
+  "key": "2612.49963v1",
+  "legacy_input_hash": "3b487db9f7dd9d201505afef1d0059ae715c5b2489fc8ec7581d17f94d9a5cc5",
+  "legacy_key": "616e160dde7a914a4490a58ae8ddb0bb8b4947eed89803d84dcc112a6d5612b1",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49963",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Harmonic Maass lifts of $k$-ranks: denominators and Rademacher formulas",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "68eb24e683fb424ca907468cfe42b446",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        8
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        2,
+        4
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        8,
+        9
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        2,
+        5,
+        6
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        8
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.49963",
+    "evidence_spans": [
+      {
+        "end": 157,
+        "id": 1,
+        "start": 0,
+        "text": "Let $\\ell=2k-1$ ($k\\ge2$) and let $\\mathcal{G}$ be the canonical weight-$3/2$ harmonic Maass lift of the modified $k$-rank divided by $2\\pi i\\sqrt{2/\\ell}$. "
+      },
+      {
+        "end": 336,
+        "id": 2,
+        "start": 157,
+        "text": "The least common denominator $T_{\\rm can}$ of its holomorphic Fourier coefficients satisfies $v_2(T_{\\rm can})=e_{\\ell}$, where $e_{4a+1}=6a+v_2(a!)$ and $e_{4a+3}=6a+2+v_2(a!)$. "
+      },
+      {
+        "end": 656,
+        "id": 4,
+        "start": 511,
+        "text": "Among lifts of the same weight, type and shadow with arbitrary finite principal parts, the minimum denominator is $D_{\\min}=24/\\gcd(24,\\ell-1)$. "
+      },
+      {
+        "end": 851,
+        "id": 5,
+        "start": 656,
+        "text": "For $m\\ge1$, the congruence $T_{\\rm can}\\mathcal{G}^{+}\\equiv W\\pmod{m}$ with integral weakly holomorphic $W$ of the same weight and type is solvable precisely when $m\\mid T_{\\rm can}/D_{\\min}$. "
+      },
+      {
+        "end": 1012,
+        "id": 6,
+        "start": 851,
+        "text": "Simultaneous attainment of the minimum denominator and minimum complex pole depth is equivalent to the vanishing of an explicit class in a finite abelian group. "
+      },
+      {
+        "end": 1354,
+        "id": 8,
+        "start": 1109,
+        "text": "Every modified even $k$-rank moment is a rational affine-linear combination of finitely many normalized Fourier coefficients of a Maass--Poincar\\'e sum with explicit principal part and convergent Rademacher series for its positive coefficients. "
+      },
+      {
+        "end": 1416,
+        "id": 9,
+        "start": 1354,
+        "text": "No nonzero positive-order moment values are required as input."
+      }
+    ],
+    "inference": "モジュラー形式のFourier係数やMaass--Poincare級数は、L関数や数論的保型形式の文脈で現れることがあるが、本アブストラクトでは明示的な結びつきは述べられていない。",
+    "rationale": "モジュラー形式やハーモニック・マース形式のフーリエ係数、分母、ラデマッハ公式に関する論文であり、代数的整数論におけるモジュラー形式の話題を含むが、p進コホモロジーやモティーフなどの主要な関心とは直接的な接点が薄い。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "保型形式の特殊値やL関数との関係が詳細に述べられれば数論的関連性が高まる可能性がある。",
+    "unknowns": [
+      "結果がどのようなL関数や特殊値の文脈に応用されるか"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

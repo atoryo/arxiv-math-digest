@@ -1,7 +1,140 @@
 {
+  "arxiv_id": "2612.49977",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "50f8c3c8a13c23454bf07a3c354fe695d64f2f1c9cb14e3f75f162caf4d5f261",
+  "comparison_key": "1db08f7a95f85ff86c97b56a82e79e457197c080deb09b8351f7fa0344209a23",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:08:04.967807+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "5e72ee79a9661cd71c8ea27a28890d39c8f8f24630da7f005972d0c864547291",
+  "issues": [],
+  "key": "2612.49977v1",
+  "legacy_input_hash": "5253b40f2da4a1b216cc60ed85dad4bcebede5f408826197a57d51ad405a8260",
+  "legacy_key": "0d30838840571bdd83036fe868541ac01a41f6b23b2b3b98552e78bb8d80163e",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49977",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Lucas-like polynomials, Fermat coefficients, and integral diagonals",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "68eb24e683fb424ca907468cfe42b446",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        1,
+        3
+      ],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 0
+    },
+    "arxiv_id": "2612.49977",
+    "evidence_spans": [
+      {
+        "end": 152,
+        "id": 1,
+        "start": 0,
+        "text": "We study the polynomials obtained by deleting the leading term of $2T_n(x/2)/x$ for odd $n$, where $T_n$ is the Chebyshev polynomial of the first kind. "
+      },
+      {
+        "end": 413,
+        "id": 3,
+        "start": 285,
+        "text": "The coefficients form two triangular arrays whose first subdiagonals give the pentagonal numbers of the first and second kinds. "
+      },
+      {
+        "end": 569,
+        "id": 4,
+        "start": 413,
+        "text": "On the diagonal $j-k=s+1$ of either array, the largest reduced denominator is the largest divisor of $2s+3$ coprime to $3$, and it occurs infinitely often. "
+      },
+      {
+        "end": 642,
+        "id": 5,
+        "start": 569,
+        "text": "Thus both diagonals are integral precisely when $2s+3$ is a power of $3$."
+      }
+    ],
+    "inference": null,
+    "rationale": "チェビシェフ多項式、ルーカス様多項式、フェルマー係数、整対角線といった組合せ論的・古典的な多項式の性質を扱っており、登録されている関心分野との接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }
