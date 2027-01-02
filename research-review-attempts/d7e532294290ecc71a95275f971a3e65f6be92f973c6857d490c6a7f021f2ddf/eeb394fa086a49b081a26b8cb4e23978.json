@@ -1,0 +1,126 @@
+{
+  "arxiv_id": "2612.49468",
+  "attempts": 2,
+  "attributed": false,
+  "cache_key": "d7e532294290ecc71a95275f971a3e65f6be92f973c6857d490c6a7f021f2ddf",
+  "comparison_key": "1ea6dab80d38e748c3560f7cbc6f3e81aa2651edcca37ee389bfa2736c4e3963",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:05:19.436361+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "f60bda31cad715e2f84990539ac71eb037c1884f408567310534ab1bac169802",
+  "issues": [],
+  "key": "2612.49468v1",
+  "legacy_input_hash": "ba7a3398d34c6494f8f363655d714137c3ba48f1d2c34290d7c052fc09ef1e90",
+  "legacy_key": "53f5a8ac246b44af661fbf3df736837bb9781bb7e7a9662d9ed38b25d70804f4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49468",
+    "categories": [
+      "math.AG",
+      "math.CV",
+      "math.PR"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Central limit theorem for energies of determinantal point processes on complex manifolds II",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "eeb394fa086a49b081a26b8cb4e23978",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49468",
+    "evidence_spans": [
+      {
+        "end": 152,
+        "id": 1,
+        "start": 0,
+        "text": "We study the Green energy of the Bergman determinantal point process associated with a positive holomorphic line bundle on a compact K\\\"ahler manifold. "
+      },
+      {
+        "end": 365,
+        "id": 3,
+        "start": 281,
+        "text": "In every complex dimension, we derive the asymptotics for expectation and variance. "
+      },
+      {
+        "end": 433,
+        "id": 4,
+        "start": 365,
+        "text": "We prove a central limit theorem in complex dimensions one and two. "
+      }
+    ],
+    "inference": null,
+    "rationale": "確率論・複素多様体論におけるデトナント点過程とグリーンエネルギーの極限定理を扱っており、数論的幾何やp進コホモロジー等の関心領域とは直接の接点がない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "数論的モジュライ空間の統計的性質への応用可能性"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
