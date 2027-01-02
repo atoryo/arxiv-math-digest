@@ -1,7 +1,138 @@
 {
+  "arxiv_id": "2612.49616",
   "attempts": 1,
+  "attributed": false,
+  "cache_key": "ee3f4b88fe7297e5f6fa218db826399e4e7d3ce830d5ea3bb193e3df6e2d7c7c",
+  "comparison_key": "5a780e68d7f332a30cbc2350eb4bd5dc2f5061a57a386e0d4703674ff5503091",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
   "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:06:33.695088+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "1e84aadf7b9df8438f1f67f27e220b67ed4ab52b6ff76349594ad2ca74a2be34",
+  "issues": [],
+  "key": "2612.49616v1",
+  "legacy_input_hash": "486fb1de96cf3853f9793be9f6c3140e6723843e388337fd3f9d00452e74e5bd",
+  "legacy_key": "6ee75d8fd547b5e35d4a3d4b4731db1d51c4d9b2e4703c2cc0bc0f64d03b7dc4",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49616",
+    "categories": [
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "The sign of the square-root terms in the limiting variance of Fricke-Hecke traces",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
   "request_id": "606bcbbeb1c94284ad7211846e099d9a",
+  "result": {
+    "F": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        4
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [
+        1,
+        4
+      ],
+      "score": 25
+    },
+    "arxiv_id": "2612.49616",
+    "evidence_spans": [
+      {
+        "end": 165,
+        "id": 1,
+        "start": 0,
+        "text": "We prove that in weight two the limiting variance of the normalized Fricke--Hecke trace has a negative square-root term at $y=m^2/4$ for every positive integer $m$. "
+      },
+      {
+        "end": 238,
+        "id": 2,
+        "start": 165,
+        "text": "The coefficient $V_m$ of $\\sqrt{y-m^2/4}$ satisfies $-V_m\\asymp\\sqrt m$. "
+      },
+      {
+        "end": 675,
+        "id": 4,
+        "start": 286,
+        "text": "We take the trace of $-T_pW_N^{\\rm Fr}/N$ on the newspace of trivial character, giving equal weight to squarefree $N\\in(X,X+X^\\theta]$ prime to $p$. Here $X=p/y$. For fixed $y>0$ and $1/5-\\eta\\le\\theta<1$, with some absolute $\\eta>0$, both limits exist as the prime $p$ tends to infinity. The proof uses covariances of Hurwitz class numbers and a finite calculation by interval arithmetic."
+      }
+    ],
+    "inference": "モジュラー形式のフーリエ係数やトレースの統計量はL関数やガロア表現と関連しうるが、この論文では主に数論的統計やフルヴィッツ類数の共分散を扱っている。",
+    "rationale": "モジュラー形式のHecke作用素のトレースに関する統計的性質を扱っており、代数的数論やモジュラー形式の文脈にやや関連するが、p進コホモロジーやモチーフなどの直接の主題ではない。",
+    "review_schema_version": 3,
+    "roles": [
+      {
+        "interest": "algebraic number theory",
+        "role": "mention"
+      }
+    ],
+    "uncertainty": "モーメントやL関数の特殊値との具体的な結びつきがより強く示されれば数論的な評価が変わる可能性がある。",
+    "unknowns": [
+      "Fricke-Hecke作用素の分散とL関数の特殊値との直接的な関係"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
   "schema_version": 1,
-  "status": "reserved"
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
 }

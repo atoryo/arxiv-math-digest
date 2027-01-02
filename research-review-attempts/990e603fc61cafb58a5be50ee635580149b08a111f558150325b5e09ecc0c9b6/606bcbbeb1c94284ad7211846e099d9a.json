@@ -1,0 +1,132 @@
+{
+  "arxiv_id": "2612.49694",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "990e603fc61cafb58a5be50ee635580149b08a111f558150325b5e09ecc0c9b6",
+  "comparison_key": "8c4d2ad928179682e085b1e021e0852d067e419129376bca4e26dfcec917052c",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:06:33.695088+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "59458e0592c054987af8408707ddb8808532b8754347e2b7464f9bdd36b3a1a8",
+  "issues": [],
+  "key": "2612.49694v1",
+  "legacy_input_hash": "2be680b8ff2d19b63463aa7f8e85f9413b802d609c865a87f7bb27a4ab5f5dc5",
+  "legacy_key": "c978cda460a495808c8a4b6324f08f3bf067606536e191cbc6318b44b5351648",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49694",
+    "categories": [
+      "math-ph",
+      "math.AG",
+      "math.MP"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.AG"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "orbifold Landau-Ginzburg mirror symmetry for $x^p+y^q$",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.AG"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "606bcbbeb1c94284ad7211846e099d9a",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [
+        1,
+        5
+      ],
+      "score": 25
+    },
+    "L": {
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "score": 25
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        2,
+        5
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49694",
+    "evidence_spans": [
+      {
+        "end": 222,
+        "id": 1,
+        "start": 0,
+        "text": "The Landau--Ginzburg/Landau--Ginzburg closed string mirror symmetry predicts the equivalence of FJRW theory for invertible singularities $W$ with the maximal diagonal symmetry $G_W$ and the Saito-Givenral theory of $W^T$. "
+      },
+      {
+        "end": 441,
+        "id": 2,
+        "start": 222,
+        "text": "In this paper we study a matrix factorization version of orbifold Landau-Ginzburg mirror symmetry for the plane curve singularities $W=x^p+y^q$, $p,q\\geq 2$, and every admissible diagonal symmetry group $G\\subset G_W$. "
+      },
+      {
+        "end": 891,
+        "id": 5,
+        "start": 672,
+        "text": "We identify this $B$-model with Tu's categorical Saito theory and establish genus-zero mirror symmetry through WDVV reconstruction and explicit computations of four-point invariants involving broad and twisted sectors. "
+      }
+    ],
+    "inference": "FJRW理論やミラー対称性は鏡像的モチーフやコホモロジー理論と接続しうるが、本アブストラクトからは具体的な数論的・p進的コホモロジーへの応用は読み取れない。",
+    "rationale": "ランダウ・ギンスブルグ・モデルのミラー対称性、行列因子化、圏論的セオリーを扱っており、代数幾何学や圏論の周辺であるが、登録された数論的・コホモロジー的関心事（p進コホモロジー、モチーフ、プリズムコホモロジーなど）との直接の接点はない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": "ミラー対称性の計算がp進的なコホモロジーやガロア表現の文脈に拡張されるかどうかが示されれば評価が変わる。",
+    "unknowns": [
+      "行列因子化とp進コホモロジー理論との関係"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
