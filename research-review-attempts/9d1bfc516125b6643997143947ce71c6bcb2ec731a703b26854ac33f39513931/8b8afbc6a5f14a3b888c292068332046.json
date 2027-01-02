@@ -1,0 +1,125 @@
+{
+  "arxiv_id": "2612.49489",
+  "attempts": 1,
+  "attributed": false,
+  "cache_key": "9d1bfc516125b6643997143947ce71c6bcb2ec731a703b26854ac33f39513931",
+  "comparison_key": "13890c29527d7fb834fb1a7b013186de56218cc66633e6d97e6208b9bc9494cf",
+  "data_commit": "25ecff30bb851c3850e21789351622df1c783056",
+  "day": "2027-01-01",
+  "digest_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:05:55.105928+00:00",
+  "first_candidate_date": "2027-01-02",
+  "input_hash": "c08fca7abfa58480e0521fd650ec722f6cbeb9f44284978b2e16db80f7ccc679",
+  "issues": [],
+  "key": "2612.49489v1",
+  "legacy_input_hash": "ec6e9aae40f69ce6194fddf7967ff8898e5c86ad8c52908fc238733b28ea7fe1",
+  "legacy_key": "5debe9e35829c706d7f222dd1068cedf73d0ddd4bebaab5f7124dd4ee9b23d26",
+  "method_version": "secondary-4",
+  "model": "gemini-3.5-flash-lite",
+  "primary": {
+    "arxiv_id": "2612.49489",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "cross_only": false,
+    "evaluated_at": "2027-01-02T03:05:08.107261+00:00",
+    "evidence": [],
+    "fields": [],
+    "group": "ordinary",
+    "matched_authors": [],
+    "matched_categories": [
+      "math.NT"
+    ],
+    "method_version": "research-screen-1",
+    "missing": [],
+    "over_limit": false,
+    "passed": false,
+    "points": {
+      "author": 0,
+      "category": 4,
+      "content": 0
+    },
+    "profile_version": "2026-12-07.1",
+    "score": 4,
+    "title": "Euler-Type partition identities with periodic sets of parts",
+    "version": 1
+  },
+  "primary_method": "research-screen-1",
+  "profile_hash": "8b16eda55be1ebf4c8daa15153c81854df127ff0512fbf27fcad5eb46d5afed9",
+  "profile_version": "2026-12-07.1",
+  "prompt_version": "research-review-ja-4.1",
+  "reason": null,
+  "reasons": [
+    "math.NT"
+  ],
+  "regenerated": false,
+  "regression_example": false,
+  "request_id": "8b8afbc6a5f14a3b888c292068332046",
+  "result": {
+    "F": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "I": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "L": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "Q": {
+      "evidence_ids": [
+        1,
+        3,
+        4
+      ],
+      "score": 75
+    },
+    "R": {
+      "evidence_ids": [],
+      "score": 0
+    },
+    "arxiv_id": "2612.49489",
+    "evidence_spans": [
+      {
+        "end": 207,
+        "id": 1,
+        "start": 0,
+        "text": "For $S\\subseteq\\mathbb{N}$ and $0\\in T\\subseteq\\mathbb{N}_0$, let $p(S,n)$ denote the number of partitions of $n$ into parts from $S$ and $p_T(n)$ the number of partitions of $n$ with multiplicities in $T$. "
+      },
+      {
+        "end": 419,
+        "id": 3,
+        "start": 300,
+        "text": "We prove that every admissible set $S$ of period $M$ is a union of the classes $\\{m\\geq1:\\gcd(m,M)=d\\}$ for $d\\mid M$. "
+      },
+      {
+        "end": 562,
+        "id": 4,
+        "start": 419,
+        "text": "We give a complete classification of admissible sets modulo $p^k$, $p^kq$, $p^kq^2$ and $pqr$, where $p,q,r$ are distinct primes and $k\\geq1$. "
+      }
+    ],
+    "inference": null,
+    "rationale": "オイラー型の分割恒等式や周期的な集合を持つ分割の分類を扱っており、組合せ論が主たる話題であるため、登録関心との接点は認められない。",
+    "review_schema_version": 3,
+    "roles": [],
+    "uncertainty": null,
+    "unknowns": [
+      "分割の周期性や admissible set の分類結果がガロア表現やモティーフなどの算術的対象の構造に結びつくかは不明。"
+    ],
+    "verification": {
+      "novelty": "unverified",
+      "proof": "unverified"
+    },
+    "version": 1
+  },
+  "schema_version": 1,
+  "scope": "title_abstract_categories",
+  "segment_version": "abstract-segments-1",
+  "status": "evaluated",
+  "validation_version": "independent-validation-2",
+  "version": 1
+}
